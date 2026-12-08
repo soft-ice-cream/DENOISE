@@ -1,0 +1,95 @@
+{
+  "sampler_commit": "c9ec7aecf5856ad9edcee41edec19dcc862a082e",
+  "source_code": {
+    "teacher_p/manifest.json": "f8e8791e83ffb9611ace80c6800c1441f8f68095a86289958c93001a2713dec4",
+    "teacher_p_multistep/__init__.py": "ef6254ed6849dcb55d7d336775a2e1ddbe9a8d79a6ee0ac4d5408103a385d109",
+    "teacher_p_multistep/sampler.py": "b3b36eb9234a0469f6ed19d66172f75daeabb7d5dfd0fb706a594dd102584f28",
+    "teacher_p/__init__.py": "aa5e1aca0ac06ea97af9d7594ec617f3792fb73ef50a5a113b48afb26039f425",
+    "teacher_p/backbone.py": "ffa8e663eb486103339b022990f521990f15c4027b01d590b3121876fd5c6b0a",
+    "teacher_p/model.py": "6e41cf97512be9aadf5845750d4c10ef3327cf3a4e81da1c324f9ddaca0b4286",
+    "route3_test_code/unconditional_score/experiments/mechanical_score_tail_coverage_dsm/acceleration_transfer/direct_frf_modal/solver.py": "653d0071c74e98d0078d21c5a3178c8cd7db98866b1e88486b14dc6591ab0c0b",
+    "route3_test_code/unconditional_score/experiments/mechanical_score_tail_coverage_dsm/acceleration_transfer/direct_frf_modal/run_fits.py": "afa7ee1b6ab30fac852da556f37b261ea38cd34ec8d241b32205396389dd2801",
+    "route3_test_code/unconditional_score/experiments/mechanical_score_tail_coverage_dsm/acceleration_transfer/all_mode_review/reconstruction.py": "349ea8abd07c8f6ea784d91cb4f40f919f07cbf55d360812dced4f4294b38f30",
+    "route3_test_code/unconditional_score/experiments/mechanical_score_tail_coverage_dsm/acceleration_transfer/signals.py": "dcac9201491a43a734536d36e7f3733dc16133b85bd8b0408c86acdb5bb0e8f6",
+    "route3_test_code/unconditional_score/diagnostics/pure_v2_modal_identification/modal.py": "68848f8954b5606a3f88b396e72b61d9cc704554e04e873d07aa5bc54e6f3311"
+  },
+  "original_files": {
+    "five_case_latest_20261203\\VERIFY.json": "5a4b865a2a9601d703cbd4b7276701fb5e793ca60d8a77e530fcf2819e47f02e",
+    "frf_examples_0_5_10_15db_1hz/CASE_DATA.npz": "c2427468d1bf86e52d2deca49186aa5051e18ba72c85da692b149180e2f23c14",
+    "frf_many_peaks_0_5_10_15db/CASE_DATA.npz": "caf49eb48e23c89e0844bf9abae9d7920d4eb70f25eba7b9f2bf081456df12c6",
+    "frf_eight_plus_peaks/CASE_DATA.npz": "59bd5c9be85287481a1f57d18f96b2fabddb429f72040369773061af4d3f53f2",
+    "frf_classical_comparison/CASE_DATA.npz": "ea06827cb5880bbd43c3c8d9275a9ac8a42544036dbfb2025f89157ce2713afd",
+    "frf_classical_comparison/CASE_PARAMETERS.json": "d3f57abbbf46e9ac3506394b8b9bdc66d1e933ed9bdf646d5773a62939e5eac9",
+    "run01/ACQUISITION.npz": "3569ceea03b4e8b1064564fc86addc34498e9e572f55788d57d2192e974429e7",
+    "run01/scale/SCALE.json": "0d3f7c5a336357cda902763f2b61ff3644cb0c6b13956e6bf6a70d40eafc5733",
+    "five_case_latest_20261203/SIGNALS_AND_FRF.npz": "b28fbb4af727ec4a5a8f4d4ea14b22eb6ae79776e5e4bb59b44795416ae227ce"
+  },
+  "evaluation_scripts": {
+    "run.py": "65a807d5433bda8ed10cfb69a2a11ebf94475344b4b8a9b918bae1da6cc5d2ad",
+    "report.py": "5eb789f1a6541aa173f4b224ce45b1966eb14a405e07e11856ce9f9dafd59d64"
+  },
+  "teacher_weights": {
+    "C_checkpoint": "7c6da332386eb1d807f6c82bf6e216f85d9c0df040189d613e9976d0e9205961",
+    "physical_input_checkpoint": "1bd32d32a92c205df376ddd222dc25c7e1db1d9fb3b37fa00460322b3dc5d125",
+    "physical_synthesis_checkpoint": "136b4bb2c84e9a854596cb5a704012cd8d2165ef04bc11c577bd42a51459cf5f",
+    "template_file": "d282a73f7dfc4f993db243246d86864fd357f563dbb1d9058e8a06a632a1ebf9",
+    "backbone_definition": "ffa8e663eb486103339b022990f521990f15c4027b01d590b3121876fd5c6b0a",
+    "C_ema": "bb1149b1357bae0cc61cbf143e1798d2af7a1c1bcbe6e9e29e42b11aae58f559"
+  },
+  "execution": {
+    "steps": 4,
+    "draws": 4,
+    "rho": 1,
+    "eta": 0.5,
+    "stop_sigma": 0.015,
+    "seed": 202601,
+    "rng_by_nominal_db": {
+      "0": 0,
+      "5": 1,
+      "10": 2,
+      "15": 3
+    },
+    "gpu": "NVIDIA GeForce RTX 3070",
+    "torch": "2.6.0+cu124",
+    "dtype": "float32",
+    "p1_seconds": 0.3945534999947995,
+    "p4_seconds": 0.6062060000258498,
+    "replay_bitwise": true,
+    "historical_p1_max_relative_l2": 0.0,
+    "historical_p1_bitwise": true
+  },
+  "exact_observations": 20,
+  "stable_pole_orders": [
+    2,
+    4,
+    6,
+    8,
+    10,
+    12,
+    14,
+    16,
+    18,
+    20,
+    22,
+    24
+  ],
+  "fit_records": 80,
+  "nfe_counts": {
+    "1": 1,
+    "16": 19
+  },
+  "assets": {
+    "METRICS.csv": "db069b913eb4f93a20daaee9b1bd61e3c1cbdf50283ff1bec635e7e3d85ca2ae",
+    "LOCAL_PEAKS.csv": "6ee7aec50207d390bf7fb10a8d2ffbfdaf126ed9a9410da0530e3f8e9afb4bb3",
+    "MODAL.csv": "8fdd46b14c14c7569cc59f404e17f88240f629684c71711ff4ac84902cafc390",
+    "BY_MODE.csv": "1710f85e4e9dc415ac38f33beca2bdd919a06fd53c247c268183c0db6c933a22",
+    "POLES.csv": "074fd2a358ad9cdd4fd30e979f12bf75c71bbeaac6a9acb2654fcd7574a45aa7",
+    "PREDICTIONS.npz": "7765856ad92bee8bbfafc93b0a57ff7ba25e13423f4ce4146be3c2d06fd52067",
+    "RESULTS.md": "285719e4f108fad63d5bf379be34786c0d248258167828cbfce63a5943ed0864",
+    "Q1-0-g-00255.png": "fa87e9567a820c00559ba4de41099ff8dbecbc9f9324e3a91cc3eb1375b33560",
+    "Q1-0-g-00290.png": "440f47aea64a6cd50baf96a410db1398996ee116d07ddadc385aa9a9429a3398",
+    "Q1-0-g-00361.png": "05dce6854b608fa33886f5c361a1125f614335a2a0e1743fccfa133a84a2d383",
+    "scale-0-g-00178.png": "007e73e49167e6c1a7a17b2d616ecee5f19f40c4be271f6b6876de0dddc86ae2",
+    "test_highcount_00101.png": "22f15f654227ac03f3170d096cffb623d63f631b2d36512e9857c8b9dd6d3307"
+  }
+}

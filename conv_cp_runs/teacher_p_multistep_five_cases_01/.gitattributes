@@ -1,0 +1,2 @@
+# Keep the verified hashes identical on all platforms.
+* -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol
