@@ -1,0 +1,140 @@
+{
+  "experiment": "mechanical_v14_01",
+  "development_action": "warmup_stopped",
+  "training_updates": 32000,
+  "anchor": {
+    "fs_hz": 512,
+    "length": 2048,
+    "records": 384,
+    "hot": {
+      "17": 136,
+      "29": 124
+    },
+    "warmup": {
+      "17": 50,
+      "29": 59
+    },
+    "warmup_retry": {
+      "17": 56,
+      "29": 52
+    }
+  },
+  "code": [
+    {
+      "path": "program/v14_acquisition.py",
+      "sha256": "b1da9ea176f9a5f81af3fe97729602597d8690241e396fdde9202b5b479c34e1",
+      "bytes": 6264
+    },
+    {
+      "path": "program/v14_data.py",
+      "sha256": "fc294f0626b4ae3e935f3c68003248d9a067921902298d2c07545d8b6070cf63",
+      "bytes": 15070
+    },
+    {
+      "path": "program/v14_evaluate.py",
+      "sha256": "c330a6df4628e41950e2fa84d21de468148af9514bf25897b784567793f80ed6",
+      "bytes": 9157
+    },
+    {
+      "path": "program/v14_grid_common.py",
+      "sha256": "56bb2160ffd2b3228134052aa48a36ea1e6a1648dbb35305c4ccd4787f296ebb",
+      "bytes": 2838
+    },
+    {
+      "path": "program/v14_model.py",
+      "sha256": "24c9c5ca3f6b9d550167e33bd352e0f10ff64de04a20dc707d3ccff5293eecaf",
+      "bytes": 4487
+    },
+    {
+      "path": "program/v14_preflight.py",
+      "sha256": "b04d231e167e064b1f1174608dd5a636fd5934e827d628672131650cb7b04e2e",
+      "bytes": 23709
+    },
+    {
+      "path": "program/v14_resume.py",
+      "sha256": "b04d46a33fd41afdb2a17231bd5a34a153a6046b5b4f66be49789b7d996119f0",
+      "bytes": 1586
+    },
+    {
+      "path": "program/v14_run.py",
+      "sha256": "a070482724349c11466b9d23df0b99594d30497a362f82e050ae8cf25c929250",
+      "bytes": 10472
+    },
+    {
+      "path": "program/v14_score.py",
+      "sha256": "0aeb369f4527eb0fbdee93548eece08cc1e66041dc5b913e581a69e49055b8d7",
+      "bytes": 5334
+    },
+    {
+      "path": "program/v14_train.py",
+      "sha256": "a45c76fd6c18e1e91c7db4088a46caaad9260aea4c50665baad852d0044a087d",
+      "bytes": 11486
+    }
+  ],
+  "checkpoints": [
+    {
+      "phase": "warmup",
+      "seed": 17,
+      "step": 4000,
+      "path": "training/warmup/seed_17/step_04000.pt",
+      "sha256": "8e88c7ec7bfe2c7f0873053c428eb2c13bd7af04a602a3d73c6a13f5a24dc07a",
+      "bytes": 4665342
+    },
+    {
+      "phase": "warmup",
+      "seed": 17,
+      "step": 8000,
+      "path": "training/warmup/seed_17/step_08000.pt",
+      "sha256": "c2cced8288444f27073c1939c2b0cc55f6acb93779413e6b4f2b0adee1a98ab5",
+      "bytes": 5994686
+    },
+    {
+      "phase": "warmup",
+      "seed": 29,
+      "step": 4000,
+      "path": "training/warmup/seed_29/step_04000.pt",
+      "sha256": "208e01bde3782816c5dcadb2e9bbf873d6398e7a7ca7e7476689a32d76a9cbb0",
+      "bytes": 4665342
+    },
+    {
+      "phase": "warmup",
+      "seed": 29,
+      "step": 8000,
+      "path": "training/warmup/seed_29/step_08000.pt",
+      "sha256": "f5e764ad3058675dbb61a829f3e535889ab99fa8ec40f986d03f4d31c3cfeab5",
+      "bytes": 5994686
+    },
+    {
+      "phase": "warmup_retry",
+      "seed": 17,
+      "step": 4000,
+      "path": "training/warmup_retry/seed_17/step_04000.pt",
+      "sha256": "bbd2bb694d46afcedfaa945dc50ab60e6fdb8796548f4cf226e45f796aefb620",
+      "bytes": 4665342
+    },
+    {
+      "phase": "warmup_retry",
+      "seed": 17,
+      "step": 8000,
+      "path": "training/warmup_retry/seed_17/step_08000.pt",
+      "sha256": "a17ca2939afc4bf4d93353f86a1d79b3ca7d1fdef6eb89743af14679dad1f203",
+      "bytes": 5994686
+    },
+    {
+      "phase": "warmup_retry",
+      "seed": 29,
+      "step": 4000,
+      "path": "training/warmup_retry/seed_29/step_04000.pt",
+      "sha256": "3836c2cc7210668681ea367e5288f6246f4cd638e49a045a23e84772f42a798d",
+      "bytes": 4665342
+    },
+    {
+      "phase": "warmup_retry",
+      "seed": 29,
+      "step": 8000,
+      "path": "training/warmup_retry/seed_29/step_08000.pt",
+      "sha256": "d4bcd9791fe8f5e4b0d34745883ff9f68d61b7d259fc9c541174eb74c3efad95",
+      "bytes": 5994686
+    }
+  ]
+}
