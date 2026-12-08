@@ -1,0 +1,58 @@
+{
+  "teacher": "P",
+  "endpoint": "spectral_dictionary_synthesis physical",
+  "source_review": "conv_cp_runs/mechanical_v5_teacher_review/inference.json",
+  "original_release_seal_sha256": "0d002b3e86a65a321d1a473d0ceff792ba85fb5078814d063435bb5df9c41d2f",
+  "original_release_manifest_sha256": "e24d9330c0a7bac8c6c6941d09f6e7f198b93a6765806db0e05c2d8cee74239f",
+  "input": {
+    "fs_hz": 512,
+    "samples": 2048,
+    "acceleration_scale": 69332.40595134764,
+    "sigma_normalized_range": [
+      0.003,
+      1.0
+    ]
+  },
+  "files": {
+    "C_checkpoint": {
+      "file": "weights/C-original.pt",
+      "sha256": "7c6da332386eb1d807f6c82bf6e216f85d9c0df040189d613e9976d0e9205961",
+      "bytes": 4507730,
+      "source": "unconditional_score/experiments/mechanical_score_tail_coverage_dsm/acceleration_transfer/dense_modal_pilot/models/control/last.pt",
+      "updates": 400
+    },
+    "physical_input_checkpoint": {
+      "file": "weights/physical-input.pt",
+      "sha256": "1bd32d32a92c205df376ddd222dc25c7e1db1d9fb3b37fa00460322b3dc5d125",
+      "bytes": 101198,
+      "source": "unconditional_score/experiments/mechanical_score_tail_coverage_dsm/acceleration_transfer/modal_research_program/spectral_matched_atoms/models/physical/last.pt",
+      "updates": 768
+    },
+    "physical_synthesis_checkpoint": {
+      "file": "weights/physical-synthesis.pt",
+      "sha256": "136b4bb2c84e9a854596cb5a704012cd8d2165ef04bc11c577bd42a51459cf5f",
+      "bytes": 58858,
+      "source": "unconditional_score/experiments/mechanical_score_tail_coverage_dsm/acceleration_transfer/modal_research_program/spectral_dictionary_synthesis/models/physical/last.pt",
+      "updates": 768
+    },
+    "template_file": {
+      "file": "weights/TEMPLATES.npz",
+      "sha256": "d282a73f7dfc4f993db243246d86864fd357f563dbb1d9058e8a06a632a1ebf9",
+      "bytes": 42402663,
+      "source": "unconditional_score/experiments/mechanical_score_tail_coverage_dsm/acceleration_transfer/modal_research_program/spectral_matched_atoms/TEMPLATES.npz"
+    },
+    "backbone_definition": {
+      "file": "backbone.py",
+      "sha256": "ffa8e663eb486103339b022990f521990f15c4027b01d590b3121876fd5c6b0a",
+      "bytes": 6653,
+      "source": "unconditional_score/diagnostics/input_bypass_full_validation/backbone_definition.py"
+    },
+    "C_ema": {
+      "file": "weights/C-ema.pt",
+      "sha256": "bb1149b1357bae0cc61cbf143e1798d2af7a1c1bcbe6e9e29e42b11aae58f559",
+      "bytes": 1066570,
+      "source_sha256": "7c6da332386eb1d807f6c82bf6e216f85d9c0df040189d613e9976d0e9205961",
+      "state_sha256": "7631a7596da732c8ce922ac7d511f7d310b98b533a074a7cc95ee971586ad511"
+    }
+  }
+}
