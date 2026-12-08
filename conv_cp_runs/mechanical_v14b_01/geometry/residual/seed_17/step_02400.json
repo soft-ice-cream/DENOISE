@@ -1,0 +1,16 @@
+{
+  "checkpoint": "residual/seed_17/step_02400.pt",
+  "checkpoint_sha256": "fb512cadbb18d656df7742583ee65475f5a6f062eadd5102c01ebf5e4aa1ef1b",
+  "details_sha256": "b40bb01adce71c6df8b34211d3acd6207538d08cb78adf183a51e4a3d87da256",
+  "seed": 17,
+  "step": 2400,
+  "arms": {
+    "residual": {
+      "probes": 26,
+      "max_gradient_error": 4.440892098500626e-16,
+      "max_asymmetry": 6.938893903907228e-17,
+      "max_directional_error": 7.668308210639907e-10,
+      "max_unit_error": 8.881784197001252e-16
+    }
+  }
+}

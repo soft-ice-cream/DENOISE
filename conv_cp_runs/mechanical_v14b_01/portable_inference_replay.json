@@ -1,0 +1,58 @@
+{
+  "checkpoint": "training/mixed/seed_17/step_04000.pt",
+  "arm": "P",
+  "checks": [
+    {
+      "fs": 512,
+      "n": 2048,
+      "relative_l2": 0.0,
+      "max_abs": 0.0,
+      "identity_fallback": true
+    },
+    {
+      "fs": 1024,
+      "n": 1536,
+      "relative_l2": 0.0,
+      "max_abs": 0.0,
+      "identity_fallback": true
+    },
+    {
+      "fs": 512,
+      "n": 2560,
+      "relative_l2": 0.0,
+      "max_abs": 0.0,
+      "identity_fallback": true
+    },
+    {
+      "fs": 512,
+      "n": 2048,
+      "relative_l2": 0.0,
+      "max_abs": 0.0,
+      "identity_fallback": true,
+      "frozen_hot_returned": true,
+      "arm": "residual"
+    },
+    {
+      "fs": 1024,
+      "n": 1536,
+      "relative_l2": 0.0,
+      "max_abs": 0.0,
+      "identity_fallback": true,
+      "frozen_hot_returned": false,
+      "arm": "residual"
+    },
+    {
+      "fs": 512,
+      "n": 2560,
+      "relative_l2": 0.0,
+      "max_abs": 0.0,
+      "identity_fallback": true,
+      "frozen_hot_returned": false,
+      "arm": "residual"
+    }
+  ],
+  "residual_checkpoint": {
+    "path": "training/residual/seed_17/step_04800.pt",
+    "sha256": "950ca28f5cd2a181e4f32563e095d24f5b500ed5848c5ef875676f1f85ed19fa"
+  }
+}

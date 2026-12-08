@@ -1,0 +1,16 @@
+{
+  "checkpoint": "mixed/seed_29/step_04000.pt",
+  "checkpoint_sha256": "365ae06d99ce52319c7cb6fc20610ddb42a276092fed90c6a388a42beb7e959d",
+  "details_sha256": "4ab42667d87e33b201994f7ec5329af708c429cbd4040971142a848513e71a47",
+  "seed": 29,
+  "step": 4000,
+  "arms": {
+    "P": {
+      "probes": 26,
+      "max_gradient_error": 4.440892098500626e-16,
+      "max_asymmetry": 6.245004513516506e-17,
+      "max_directional_error": 8.752843450032799e-10,
+      "max_unit_error": 8.344019919448442e-16
+    }
+  }
+}

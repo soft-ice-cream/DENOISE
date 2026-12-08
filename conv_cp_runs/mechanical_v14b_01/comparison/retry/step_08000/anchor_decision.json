@@ -1,0 +1,178 @@
+{
+  "v14b_retry_clean_17_08000": {
+    "seed": 17,
+    "estimates": {
+      "near": -0.10677083333333333,
+      "singleton": -0.0234375,
+      "separated": -0.0703125,
+      "prefix": 0.5607390400158888,
+      "gain": 0.0859375
+    },
+    "gates": {
+      "near": false,
+      "singleton": true,
+      "separated": true,
+      "prefix": true,
+      "gain": true
+    },
+    "engineering": false,
+    "near_records": 384,
+    "near_complete": 39,
+    "near_scored": 384,
+    "zero_stable_poles": 286,
+    "off_frf": 0.5388905851476307,
+    "peak_frf": 0.03727160075242991,
+    "versus_hot": {
+      "parents": 192,
+      "paired_records": 384,
+      "mean": -0.2526041666666667,
+      "lo": -0.3046875,
+      "hi": -0.20052083333333334,
+      "decision_lo": -0.3046875,
+      "decision_hi": -0.20052083333333334,
+      "rare_zero_bound": null
+    },
+    "versus_u": {
+      "parents": 192,
+      "paired_records": 384,
+      "mean": -0.20052083333333331,
+      "lo": -0.2526041666666667,
+      "hi": -0.15104166666666666,
+      "decision_lo": -0.2526041666666667,
+      "decision_hi": -0.15104166666666666,
+      "rare_zero_bound": null
+    }
+  },
+  "v14b_retry_P_17_08000": {
+    "seed": 17,
+    "estimates": {
+      "near": -0.08854166666666667,
+      "singleton": -0.02734375,
+      "separated": -0.0546875,
+      "prefix": 0.5558909888535406,
+      "gain": 0.10416666666666667
+    },
+    "gates": {
+      "near": false,
+      "singleton": true,
+      "separated": true,
+      "prefix": true,
+      "gain": true
+    },
+    "engineering": false,
+    "near_records": 384,
+    "near_complete": 46,
+    "near_scored": 384,
+    "zero_stable_poles": 287,
+    "off_frf": 0.5435838860050862,
+    "peak_frf": 0.03729805999441332,
+    "versus_hot": {
+      "parents": 192,
+      "paired_records": 384,
+      "mean": -0.234375,
+      "lo": -0.28645833333333337,
+      "hi": -0.18229166666666669,
+      "decision_lo": -0.28645833333333337,
+      "decision_hi": -0.18229166666666669,
+      "rare_zero_bound": null
+    },
+    "versus_u": {
+      "parents": 192,
+      "paired_records": 384,
+      "mean": -0.18229166666666669,
+      "lo": -0.234375,
+      "hi": -0.1328125,
+      "decision_lo": -0.234375,
+      "decision_hi": -0.1328125,
+      "rare_zero_bound": null
+    }
+  },
+  "v14b_retry_clean_29_08000": {
+    "seed": 29,
+    "estimates": {
+      "near": -0.10416666666666667,
+      "singleton": -0.015625,
+      "separated": -0.0625,
+      "prefix": 0.7796329130900348,
+      "gain": 0.08854166666666667
+    },
+    "gates": {
+      "near": false,
+      "singleton": true,
+      "separated": true,
+      "prefix": true,
+      "gain": true
+    },
+    "engineering": false,
+    "near_records": 384,
+    "near_complete": 40,
+    "near_scored": 384,
+    "zero_stable_poles": 299,
+    "off_frf": 0.560604870790396,
+    "peak_frf": 0.0376164692051856,
+    "versus_hot": {
+      "parents": 192,
+      "paired_records": 384,
+      "mean": -0.21875,
+      "lo": -0.26822916666666663,
+      "hi": -0.171875,
+      "decision_lo": -0.26822916666666663,
+      "decision_hi": -0.171875,
+      "rare_zero_bound": null
+    },
+    "versus_u": {
+      "parents": 192,
+      "paired_records": 384,
+      "mean": -0.15625,
+      "lo": -0.20833333333333331,
+      "hi": -0.10677083333333334,
+      "decision_lo": -0.20833333333333331,
+      "decision_hi": -0.10677083333333334,
+      "rare_zero_bound": null
+    }
+  },
+  "v14b_retry_P_29_08000": {
+    "seed": 29,
+    "estimates": {
+      "near": -0.0859375,
+      "singleton": -0.02734375,
+      "separated": -0.07421875,
+      "prefix": 0.7939604595103614,
+      "gain": 0.10677083333333333
+    },
+    "gates": {
+      "near": false,
+      "singleton": true,
+      "separated": true,
+      "prefix": true,
+      "gain": true
+    },
+    "engineering": false,
+    "near_records": 384,
+    "near_complete": 47,
+    "near_scored": 384,
+    "zero_stable_poles": 297,
+    "off_frf": 0.5670470706316983,
+    "peak_frf": 0.03785347727139723,
+    "versus_hot": {
+      "parents": 192,
+      "paired_records": 384,
+      "mean": -0.20052083333333331,
+      "lo": -0.25,
+      "hi": -0.15364583333333334,
+      "decision_lo": -0.25,
+      "decision_hi": -0.15364583333333334,
+      "rare_zero_bound": null
+    },
+    "versus_u": {
+      "parents": 192,
+      "paired_records": 384,
+      "mean": -0.13802083333333334,
+      "lo": -0.1875,
+      "hi": -0.08854166666666667,
+      "decision_lo": -0.1875,
+      "decision_hi": -0.08854166666666667,
+      "rare_zero_bound": null
+    }
+  }
+}

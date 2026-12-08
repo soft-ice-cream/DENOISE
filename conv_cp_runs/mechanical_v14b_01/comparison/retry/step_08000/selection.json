@@ -1,0 +1,30 @@
+{
+  "phase": "retry",
+  "selected": null,
+  "arms": {
+    "clean": {
+      "names": [
+        "v14b_retry_clean_17_08000",
+        "v14b_retry_clean_29_08000"
+      ],
+      "warm": false,
+      "anchor": false,
+      "boundary": null,
+      "net_gain": null,
+      "selected": false
+    },
+    "P": {
+      "names": [
+        "v14b_retry_P_17_08000",
+        "v14b_retry_P_29_08000"
+      ],
+      "warm": false,
+      "anchor": false,
+      "boundary": null,
+      "net_gain": null,
+      "selected": false
+    }
+  },
+  "protected": false,
+  "any_anchor": false
+}

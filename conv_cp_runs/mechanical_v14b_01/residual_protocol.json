@@ -1,0 +1,22 @@
+{
+  "rank": 4,
+  "modified_convolutions": [
+    0,
+    2,
+    4
+  ],
+  "lr": 0.0001,
+  "anchor": [
+    512,
+    2048
+  ],
+  "input_steps": 8000,
+  "active_steps": 4800,
+  "milestones": [
+    2400,
+    4800
+  ],
+  "source_sha256": "25b897d1dd58444a251a3a6716db713a2065128c8d62fd81198ec2d3260e1d23",
+  "inference_source": "221212ca4143c01e2bd6cae76af3f7e1afc38f48c65417e8d72fccce2e00f260",
+  "original": "7166a1235a6db546cf9dde6a397c7053bedd8c307d1874d7008b32e09e18fda3"
+}

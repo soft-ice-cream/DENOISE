@@ -1,0 +1,12 @@
+{
+  "seed": 17,
+  "phase": "mixed",
+  "step": 4000,
+  "arms": [
+    "P"
+  ],
+  "seconds": 1059.264305699995,
+  "files": {
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v14b_01\\training\\mixed\\seed_17\\step_04000.pt": "cd676ff6274c796da9af0135898db5664a7e9cb10b75cc593bab142f308dfbb4"
+  }
+}

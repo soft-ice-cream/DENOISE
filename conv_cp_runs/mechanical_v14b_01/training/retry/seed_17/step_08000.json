@@ -1,0 +1,13 @@
+{
+  "seed": 17,
+  "phase": "retry",
+  "step": 8000,
+  "arms": [
+    "clean",
+    "P"
+  ],
+  "seconds": 4115.31363379996,
+  "files": {
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v14b_01\\training\\retry\\seed_17\\step_08000.pt": "32e3bc8f3bd460f7b892201f2b5b15af99f3f3f8fb9680aca8083e633db59e2a"
+  }
+}

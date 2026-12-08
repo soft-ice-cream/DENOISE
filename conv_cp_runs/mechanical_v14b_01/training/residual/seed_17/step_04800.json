@@ -1,0 +1,12 @@
+{
+  "seed": 17,
+  "phase": "residual",
+  "step": 4800,
+  "arms": [
+    "residual"
+  ],
+  "seconds": 1218.308451399993,
+  "files": {
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v14b_01\\training\\residual\\seed_17\\step_04800.pt": "950ca28f5cd2a181e4f32563e095d24f5b500ed5848c5ef875676f1f85ed19fa"
+  }
+}

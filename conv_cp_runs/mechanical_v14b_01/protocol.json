@@ -1,0 +1,161 @@
+{
+  "files": {
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v14_01\\training_protocol.json": "8fe9e1ff0572224781353912153efe9c15b1ef46a3d4d7b3507fd392a29c3147",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v14_01\\verification.json": "f9f7e2d6f7f009c944a1f8002e298e633e5754e53e4843c2ced55bf34402bae1",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v14_01\\data\\mixture7030\\seal.json": "7d9c8594185b9ed98a5dd68076cb316a347e9892cd1b91a4ef7486de6cc77a49",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v13_01\\comparison\\confirm\\freeze.json": "37c532d10d25331216ce32d87ffabc860607ef8820808b32e22c8f1149972b42",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v6_01\\preflight\\loss_calibration.json": "afb9c8a638df52baa7cfb080390cf16048d53bca0abc00934523336c3049fb15",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_1d_v14b_teacher_retained_crossgrid_plan_refined.md": "d57bb35baa86328cfb30394fdba6b6237392646f2595e4e210a441bbd10d024a",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v14_01\\program\\v14_acquisition.py": "b1da9ea176f9a5f81af3fe97729602597d8690241e396fdde9202b5b479c34e1",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v14_01\\program\\v14_data.py": "fc294f0626b4ae3e935f3c68003248d9a067921902298d2c07545d8b6070cf63",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v14_01\\program\\v14_evaluate.py": "c330a6df4628e41950e2fa84d21de468148af9514bf25897b784567793f80ed6",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v14_01\\program\\v14_grid_common.py": "56bb2160ffd2b3228134052aa48a36ea1e6a1648dbb35305c4ccd4787f296ebb",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v14_01\\program\\v14_model.py": "24c9c5ca3f6b9d550167e33bd352e0f10ff64de04a20dc707d3ccff5293eecaf",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v14_01\\program\\v14_preflight.py": "b04d231e167e064b1f1174608dd5a636fd5934e827d628672131650cb7b04e2e",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v14_01\\program\\v14_resume.py": "b04d46a33fd41afdb2a17231bd5a34a153a6046b5b4f66be49789b7d996119f0",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v14_01\\program\\v14_run.py": "a070482724349c11466b9d23df0b99594d30497a362f82e050ae8cf25c929250",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v14_01\\program\\v14_score.py": "0aeb369f4527eb0fbdee93548eece08cc1e66041dc5b913e581a69e49055b8d7",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v14_01\\program\\v14_train.py": "a45c76fd6c18e1e91c7db4088a46caaad9260aea4c50665baad852d0044a087d",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v14b_01\\program\\v14b_common.py": "35acd264d6b84b1682fd84e35cf4185e7201bc689516e63e8568133793f5e08d",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v14b_01\\program\\v14b_evaluate.py": "7c89611b6bf8e7c81240508fcc1f1469fc0fb34b0226f438025143f23675cbbe",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v14b_01\\program\\v14b_train.py": "54563b804c883fba6f8ce3be0976bc4081d02fdd6038dad0c84f85039912184e",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v6_01\\score\\dev\\raw\\audit.json": "520e47449defbc4cc78efb8cb1accf33492e29f5362142c406a62a82b33daab8",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v6_01\\score\\dev\\clean\\audit.json": "c710d1e95f8d852b8bd82607543b17135b084272c3d9e1af37d59210f59dfaea",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v6_01\\score\\dev\\A_17\\audit.json": "b6d50c1bfc49407f80eb4f0ef75beaf1d3bafe9d9f4252e9a1ebb4811b04228a",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v6_01\\score\\dev\\b0\\audit.json": "b72428aced4c9dc2d88ed23d6b81878820a3017a6bb96ba7c45fcaca5a2cd9b6",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v6_01\\score\\dev\\T0\\audit.json": "ee4a1eba798a94c4d372c723a986c1c77c28b9419a8b17d4091839cc5d06a5f0",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v6_01\\score\\dev\\P\\audit.json": "297db615d843472b27c30583773fd459f161f49df984c70776067cd35ccca355",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v13_01\\score\\dev\\Hot_17_s24000\\audit.json": "1a6c2fd9b701266d89e96ac0cd3f0c56d5fd5d1b5b9c958744bf915291f2a785",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v12_01\\score\\dev\\U_17\\audit.json": "cf1299a7368c36b8606260232c0adea41ecdd7ad591c7c6615da5447598b2081",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v13_01\\score\\dev\\Hot_29_s24000\\audit.json": "71ab970e35f32943b708aba882a7b769ece29fbacaa991479150564333ede858",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v12_01\\score\\dev\\U_29\\audit.json": "2d388e0400baf815e9429d8e62d7d2f334ad7175184e12313235dcec844d373b"
+  },
+  "hot": {
+    "17": {
+      "seed": 17,
+      "arm": "Hot",
+      "step": 24000,
+      "phase": "initialization",
+      "checkpoint": "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v13_01\\training\\initialization\\seed_17\\step_24000.pt",
+      "checkpoint_sha256": "4a0b984018fd4ee9864b3169eab71450e2357c7fe6e68141db15b7504cdb7d5c"
+    },
+    "29": {
+      "seed": 29,
+      "arm": "Hot",
+      "step": 24000,
+      "phase": "initialization",
+      "checkpoint": "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v13_01\\training\\initialization\\seed_29\\step_24000.pt",
+      "checkpoint_sha256": "30dce7cc4f8f1720dcb7de4b50cad725b5695037b75a7ec649bf0b7fa2b8e7d3"
+    }
+  },
+  "teacher": {
+    "C_ema": "7631a7596da732c8ce922ac7d511f7d310b98b533a074a7cc95ee971586ad511",
+    "C_checkpoint": "7c6da332386eb1d807f6c82bf6e216f85d9c0df040189d613e9976d0e9205961",
+    "physical_input_checkpoint": "1bd32d32a92c205df376ddd222dc25c7e1db1d9fb3b37fa00460322b3dc5d125",
+    "physical_synthesis_checkpoint": "136b4bb2c84e9a854596cb5a704012cd8d2165ef04bc11c577bd42a51459cf5f",
+    "template_file": "d282a73f7dfc4f993db243246d86864fd357f563dbb1d9058e8a06a632a1ebf9",
+    "release_seal": "0d002b3e86a65a321d1a473d0ceff792ba85fb5078814d063435bb5df9c41d2f",
+    "release_manifest": "e24d9330c0a7bac8c6c6941d09f6e7f198b93a6765806db0e05c2d8cee74239f"
+  },
+  "seeds": [
+    17,
+    29
+  ],
+  "development_grids": [
+    [
+      512,
+      1536
+    ],
+    [
+      512,
+      2048
+    ],
+    [
+      512,
+      3072
+    ],
+    [
+      1024,
+      1536
+    ],
+    [
+      1024,
+      2048
+    ],
+    [
+      1024,
+      3072
+    ],
+    [
+      512,
+      2560
+    ]
+  ],
+  "planned_confirmation_grids": [
+    [
+      256,
+      1024
+    ],
+    [
+      512,
+      2048
+    ],
+    [
+      1024,
+      4096
+    ],
+    [
+      2048,
+      8192
+    ],
+    [
+      512,
+      512
+    ],
+    [
+      512,
+      1024
+    ],
+    [
+      512,
+      4096
+    ]
+  ],
+  "microbatches": {
+    "512/1536": 32,
+    "512/2048": 32,
+    "512/3072": 32,
+    "1024/1536": 32,
+    "1024/2048": 32,
+    "1024/3072": 32
+  },
+  "first_schedule": {
+    "head": 0.0003,
+    "backbone": 0.0001,
+    "final": 1e-05
+  },
+  "retry": {
+    "warmup": 500,
+    "backbone": 3e-05,
+    "head": 0.0001,
+    "final": 1e-05
+  },
+  "mixture_phase": "warm",
+  "anchor_fraction": 0.225,
+  "batch": 32,
+  "milestones": {
+    "indomain": [
+      4000
+    ],
+    "mixed": [
+      4000,
+      8000
+    ]
+  },
+  "rolling_interval": 500,
+  "development_bootstrap": 10000,
+  "warm_margin": -0.03,
+  "select_margin": -0.02,
+  "front_tail_margin": -1.0,
+  "zero_margin": 0.03
+}

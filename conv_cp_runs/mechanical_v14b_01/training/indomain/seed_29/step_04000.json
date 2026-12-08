@@ -1,0 +1,13 @@
+{
+  "seed": 29,
+  "phase": "indomain",
+  "step": 4000,
+  "arms": [
+    "clean",
+    "P"
+  ],
+  "seconds": 2081.8001266999927,
+  "files": {
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v14b_01\\training\\indomain\\seed_29\\step_04000.pt": "a82c534757de13b36a44f44973f781ebf9384cf330522f782817a1c4633914ac"
+  }
+}

@@ -1,0 +1,2 @@
+# Preserve artifact bytes used by the protocol and SHA-256 manifest on every platform.
+* -text whitespace=blank-at-eol,blank-at-eof,space-before-tab,cr-at-eol

@@ -1,0 +1,23 @@
+{
+  "checkpoint": "retry/seed_29/step_04000.pt",
+  "checkpoint_sha256": "aa8cd909424daec05791660bf6a64fd3abf63750924ad9bc4df2de511759a5ab",
+  "details_sha256": "59c194323e61b8de7de94485e95c311480847e5c43416e94b29f897a73640628",
+  "seed": 29,
+  "step": 4000,
+  "arms": {
+    "clean": {
+      "probes": 26,
+      "max_gradient_error": 4.440892098500626e-16,
+      "max_asymmetry": 8.586881206085195e-17,
+      "max_directional_error": 8.630555714539412e-10,
+      "max_unit_error": 7.771561172376096e-16
+    },
+    "P": {
+      "probes": 26,
+      "max_gradient_error": 4.440892098500626e-16,
+      "max_asymmetry": 4.7704895589362195e-17,
+      "max_directional_error": 8.722630950863675e-10,
+      "max_unit_error": 8.881784197001252e-16
+    }
+  }
+}

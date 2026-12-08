@@ -1,0 +1,23 @@
+{
+  "native_archive": "unconditional_score\\experiments\\mechanical_score_tail_coverage_dsm\\acceleration_transfer\\modal_research_program\\spectral_dictionary_synthesis\\predictions\\confirm.npz",
+  "reference_sha256": "eb631f6a4de0925d493411969c1ecc014fb092431c0e3bc2f5f8d5c3b4b8fb31",
+  "rows": 32,
+  "max_allowed_relative_l2": 2e-06,
+  "stage_errors": {
+    "C": {
+      "max_relative_l2": 0.0,
+      "max_abs": 0.0,
+      "bitwise_equal": true
+    },
+    "physical_input": {
+      "max_relative_l2": 0.0,
+      "max_abs": 0.0,
+      "bitwise_equal": true
+    },
+    "physical_synthesis": {
+      "max_relative_l2": 0.0,
+      "max_abs": 0.0,
+      "bitwise_equal": true
+    }
+  }
+}

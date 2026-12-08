@@ -1,0 +1,14 @@
+{
+  "registered_sha256": "25b897d1dd58444a251a3a6716db713a2065128c8d62fd81198ec2d3260e1d23",
+  "corrected_sha256": "579334deb7c8de7e1727e8b3c01c439bda4ebff2d7115b6eddde2c811ee3380d",
+  "other_code_identical": true,
+  "unchanged_ast_sha256": "aa37c4f5498c6b8a15a14afb4c625073ef09e8e6812fc2e3af5845df2d3afe88",
+  "completed_checkpoints": {
+    "training/residual/seed_17/step_02400.pt": "fb512cadbb18d656df7742583ee65475f5a6f062eadd5102c01ebf5e4aa1ef1b",
+    "training/residual/seed_17/step_04800.pt": "950ca28f5cd2a181e4f32563e095d24f5b500ed5848c5ef875676f1f85ed19fa",
+    "training/residual/seed_29/step_02400.pt": "b38d69e4da003f16535d7f50fa85daf718e11f554830e9fc9e623bb2c25583d6",
+    "training/residual/seed_29/step_04800.pt": "dedfae49e2be76a4d394e6e42094a8277e3164215d8f193be535fcbcb075cbd4"
+  },
+  "cause": "The shared replay summary also includes clean and raw scores, which have no waveform comparison field.",
+  "resolution": "Check waveform equality only for the two Hot predictions and modal equality for all controls."
+}
