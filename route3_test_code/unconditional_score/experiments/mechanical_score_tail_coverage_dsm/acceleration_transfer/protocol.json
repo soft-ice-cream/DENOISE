@@ -1,0 +1,57 @@
+{
+  "task": "frozen displacement EMA on simulated single-hit acceleration, followed by conditional acceleration DSM",
+  "plan_sha256": "c6abefd3b3b85a1ba14ee5ce642a0fd743e5241578fb8169255383340143bfc3",
+  "root_seed": 2026120141,
+  "streams": {
+    "eligibility": 1, "engineering": 2, "scale": 3, "calibration": 4,
+    "Q1": 5, "train": 6, "dev": 7, "dev_cal": 8, "calibration2": 9,
+    "Q2": 10, "bootstrap": 11, "training": 12, "dsm_dev": 13
+  },
+  "family_order": ["singleton", "separated", "near", "weak"],
+  "branches": ["local", "global"],
+  "engineering_parents": 128,
+  "engineering_clean_candidate_floor": 0.9,
+  "scale_parents": 256,
+  "calibration": {"singleton": 200, "near": 100, "weak": 100},
+  "confirmation_per_family": 160,
+  "extra_natural_null": 240,
+  "proposal_cap_per_branch": 131072,
+  "proposal_block": 256,
+  "contact_seconds": 0.004,
+  "snr_db": [5, 10, 20],
+  "nominal_false_second": 0.05,
+  "primary_snr": 10,
+  "primary_replica": 0,
+  "replicas": 2,
+  "sigma_limits": [0.003, 1.0],
+  "bootstrap_draws": 8000,
+  "main_support_fraction": 0.9,
+  "noninferiority_complete": -0.02,
+  "substantial_loss": -0.05,
+  "substantial_error_ratio": 1.1,
+  "false_report_margin": 0.02,
+  "strong_hit_margin": -0.01,
+  "full_window": "profile and R2 at 10 dB, replica 0",
+  "free_window": "profile and R2 for all SNRs and replicas",
+  "clean_check": "known-order candidates on engineering parents; native and calibrated variants on confirmation parents",
+  "sparse_discordant_count": 5,
+  "checkpoint": {
+    "B0": "experiments/mechanical_score_tail_coverage_dsm/modal_parameter_supervision_pilot/run01/B/last.pt",
+    "T0": "experiments/mix26_long_training/checkpoints/seed_7311/last.pt"
+  },
+  "checkpoint_sha256": {
+    "B0": "4ac1c7c06c4eb93b466dc7317adeb8d6f01d479c837c8566800212d764fd3534",
+    "T0": "6c1413c3968ba411712caa400fce08e19141b66431ce5547fa055e10b007921c"
+  },
+  "ema_sha256": {
+    "B0": "db8ff6d4a87d4558660e088848a6aabf44b7d8f9e39b69dc302b1a348c63bbfe",
+    "T0": "8fa974870b024379a31a8180216b43e44eed792b9732d2c9bfbb44d9084fd798"
+  },
+  "training": {
+    "parents": 8192, "steps": 4096, "batch": 8, "micro_batch": 2,
+    "lr": 0.0001, "warmup": 100, "betas": [0.9, 0.99], "weight_decay": 0,
+    "ema_decay": 0.995, "clip_grad": 1.0, "checkpoint_every": 256,
+    "development_every": 1024, "development_parents": 256,
+    "dsm_dev_sigmas": [0.003, 0.01, 0.03, 0.1, 0.3, 0.7, 1.0]
+  }
+}

@@ -1,0 +1,224 @@
+{
+  "sampling": {
+    "fs_hz": 512,
+    "samples": 2048,
+    "prefix_samples": 38
+  },
+  "development": {
+    "observations": 3072,
+    "parents": 512,
+    "observed": "conv_cp_runs/mechanical_v3_01/data/dev_observed.npz",
+    "truth": "conv_cp_runs/mechanical_v3_01/data/dev_truth.npz",
+    "slices": {
+      "near_10db": {
+        "snr_db": 10,
+        "group": "near",
+        "records": 384
+      },
+      "singleton_10db": {
+        "snr_db": 10,
+        "group": "singleton",
+        "records": 256
+      },
+      "separated_10db": {
+        "snr_db": 10,
+        "group": "separated",
+        "records": 256
+      },
+      "prefix_20db": {
+        "snr_db": 20,
+        "start": 0,
+        "stop_exclusive": 38,
+        "records": 1024
+      },
+      "pure_noise_suffix": {
+        "file": "conv_cp_runs/mechanical_v2_01/historical/noise.npz",
+        "start": 38,
+        "stop_exclusive": 2048,
+        "records": 512
+      }
+    },
+    "original_v13_protocol_sha256": "b6c57bcf8ad66420dab263c902476ba728411f32a226be4ede3c9b8f6baa7ffc",
+    "original_v13_rules": {
+      "screen_complete": 92,
+      "per_seed_min_gain": 12,
+      "parent_bootstrap_draws": 10000,
+      "limits": {
+        "near": -0.05,
+        "singleton": 0.03,
+        "separated": 0.03,
+        "prefix": -1.0,
+        "gain": 0.03,
+        "teacher": -0.05,
+        "cost": -0.03
+      }
+    }
+  },
+  "force_spectrum": {
+    "file": "route3_test_code/unconditional_score/experiments/mechanical_score_tail_coverage_dsm/acceleration_transfer/run01/ACQUISITION.npz",
+    "unit_spectrum_field": "unit_force_spectrum",
+    "valid_bin_mask": "fri",
+    "per_record_impulse_field": "impulse",
+    "band_hz": [
+      10,
+      220
+    ]
+  },
+  "original_result_tables": {
+    "continuation": {
+      "by_id": "conv_cp_runs/mechanical_v13_01/comparison/continuation/step_05000/by_id.csv",
+      "engineering": "conv_cp_runs/mechanical_v13_01/comparison/continuation/step_05000/engineering.csv"
+    },
+    "initialization": {
+      "by_id": "conv_cp_runs/mechanical_v13_01/comparison/initialization/step_24000/by_id.csv",
+      "engineering": "conv_cp_runs/mechanical_v13_01/comparison/initialization/step_24000/engineering.csv"
+    }
+  },
+  "confirmation_registry": {
+    "near_records": 2048,
+    "directory": "conv_cp_runs/mechanical_v13_01/data/confirm",
+    "seal": "conv_cp_runs/mechanical_v13_01/data/confirm/seal.json",
+    "decision": "conv_cp_runs/mechanical_v13_01/comparison/confirm/decision.json",
+    "read_after_stage_2_pass": true
+  },
+  "files": {
+    "conv_cp_runs/mechanical_v13_01/comparison/continuation/step_05000/by_id.csv": {
+      "sha256": "f8ea685e44027b4f330b452397415554c2941b84134a6810fd7488783be582b6",
+      "bytes": 1521931
+    },
+    "conv_cp_runs/mechanical_v13_01/comparison/continuation/step_05000/engineering.csv": {
+      "sha256": "4d10eb12ed3116545f0b49501edc010f7366f6a863d1eeb43c051c960badb792",
+      "bytes": 1026
+    },
+    "conv_cp_runs/mechanical_v13_01/comparison/initialization/step_24000/by_id.csv": {
+      "sha256": "a1c20385996ea1473236c7cc35344696c4f1472b62fd13ffcbd863651e0c7429",
+      "bytes": 1537131
+    },
+    "conv_cp_runs/mechanical_v13_01/comparison/initialization/step_24000/engineering.csv": {
+      "sha256": "ff376652750f58b28911992324af33947a65b7abef6f1c65f6beae74b4a87c47",
+      "bytes": 1065
+    },
+    "conv_cp_runs/mechanical_v13_01/program/v13_evaluate.py": {
+      "sha256": "7ad559efab6cc64e7918eb0768e27bbd1a65b0e57e702118915e1cee3e8f4bf5",
+      "bytes": 8402,
+      "matches_frozen_source": true
+    },
+    "conv_cp_runs/mechanical_v2_01/historical/noise.npz": {
+      "sha256": "6ffa45976357744e68a3b3b364e25af8db11bc35d523db8658ddb476c4aa8cb7",
+      "bytes": 8060983,
+      "matches_frozen_source": true
+    },
+    "conv_cp_runs/mechanical_v2_01/program/prepare.py": {
+      "sha256": "03a363255f23ece63aca19f0c6e9a3be9a6a544261e01d978a485ca7106a73f6",
+      "bytes": 10486
+    },
+    "conv_cp_runs/mechanical_v2_01/program/v2_model.py": {
+      "sha256": "c7f67dcee7cc1a18a30de6b52f1c3ad89af9312c111c9540b1d3a35b6682c55b",
+      "bytes": 2845,
+      "matches_frozen_source": true
+    },
+    "conv_cp_runs/mechanical_v2_01/program/v2_score.py": {
+      "sha256": "855cda23b8512fecbf99f4e5e6cba240063006975f1fef820d08641e4ebb4771",
+      "bytes": 16243,
+      "matches_frozen_source": true
+    },
+    "conv_cp_runs/mechanical_v2_01/program/v2_support.py": {
+      "sha256": "baec0a69d0cb8459b7634a2b02f9f54c34bdc7502b13e273206329d6cda8e59b",
+      "bytes": 2237
+    },
+    "conv_cp_runs/mechanical_v3_01/data/dev_observed.npz": {
+      "sha256": "f81094522e79a53a199f71264c17413095c7fdfc455f9ae37272569a6d28c2c9",
+      "bytes": 23611802,
+      "matches_frozen_source": true
+    },
+    "conv_cp_runs/mechanical_v3_01/data/dev_truth.npz": {
+      "sha256": "b7fd5dda08c0317af14f97cd4ab182e9f5c041de2bd879b79cadfba2866797ba",
+      "bytes": 4353190,
+      "matches_frozen_source": true
+    },
+    "conv_cp_runs/mechanical_v3_01/program/v3_common.py": {
+      "sha256": "7e0b00d26bf1e026ce1ea9c102f1d0d5d7fed66561aa5105c0c985e2a11a4d24",
+      "bytes": 2780
+    },
+    "conv_cp_runs/mechanical_v3_01/program/v3_data.py": {
+      "sha256": "236e31a20ef8bfa731fcb4f0c8f4cb296d7ac9f74f9588855e665183c56d2386",
+      "bytes": 10859,
+      "matches_frozen_source": true
+    },
+    "conv_cp_runs/mechanical_v3_01/program/v3_scoring.py": {
+      "sha256": "9e9127c0a97ef8756a870e8014219594eecb2ba3a545f190221b89cd0b4641f1",
+      "bytes": 7986,
+      "matches_frozen_source": true
+    },
+    "conv_cp_runs/mechanical_v3_01/program/v3_stats.py": {
+      "sha256": "24b541a7dda8b502611c27fe3a33cc746229f777b6c1c20219adc06e67b743fa",
+      "bytes": 20215,
+      "matches_frozen_source": true
+    },
+    "conv_cp_runs/mechanical_v5_01/program/v5_model.py": {
+      "sha256": "6645e074bcef2fcfeb6ed83571045feb24bfd66d66ba89859fd6f3564435456b",
+      "bytes": 4600,
+      "matches_frozen_source": true
+    },
+    "conv_cp_runs/mechanical_v7_01/program/v7_evaluate.py": {
+      "sha256": "b4743f03be282f20b4ce0a1db474bb018c341cc9d0553d9def6d66bc39e2a4c4",
+      "bytes": 15063,
+      "matches_frozen_source": true
+    },
+    "conv_cp_runs/mechanical_v7_01/program/v7_potential.py": {
+      "sha256": "bb08fa0678cabb47c40fd897b930597e0fdc5a82e3779a3cb6c16a60d9c08484",
+      "bytes": 15541,
+      "matches_frozen_source": true
+    },
+    "route3_test_code/unconditional_score/diagnostics/pure_v2_modal_identification/modal.py": {
+      "sha256": "68848f8954b5606a3f88b396e72b61d9cc704554e04e873d07aa5bc54e6f3311",
+      "bytes": 26719,
+      "matches_frozen_source": true
+    },
+    "route3_test_code/unconditional_score/experiments/mechanical_score_tail_coverage_dsm/acceleration_transfer/all_mode_review/reconstruction.py": {
+      "sha256": "349ea8abd07c8f6ea784d91cb4f40f919f07cbf55d360812dced4f4294b38f30",
+      "bytes": 6967,
+      "matches_frozen_source": true
+    },
+    "route3_test_code/unconditional_score/experiments/mechanical_score_tail_coverage_dsm/acceleration_transfer/direct_frf_modal/inputs.py": {
+      "sha256": "1866dcc03009679caaba29be875f156674ce7573c00070ff0f3fbc8a3a6f8436",
+      "bytes": 10020,
+      "matches_frozen_source": true
+    },
+    "route3_test_code/unconditional_score/experiments/mechanical_score_tail_coverage_dsm/acceleration_transfer/direct_frf_modal/run_fits.py": {
+      "sha256": "afa7ee1b6ab30fac852da556f37b261ea38cd34ec8d241b32205396389dd2801",
+      "bytes": 7466,
+      "matches_frozen_source": true
+    },
+    "route3_test_code/unconditional_score/experiments/mechanical_score_tail_coverage_dsm/acceleration_transfer/direct_frf_modal/solver.py": {
+      "sha256": "653d0071c74e98d0078d21c5a3178c8cd7db98866b1e88486b14dc6591ab0c0b",
+      "bytes": 3709,
+      "matches_frozen_source": true
+    },
+    "route3_test_code/unconditional_score/experiments/mechanical_score_tail_coverage_dsm/acceleration_transfer/experiment.py": {
+      "sha256": "052cec86705a8d4d313ecf10c520ff6209078678d5786b813773748977155e2d",
+      "bytes": 6643
+    },
+    "route3_test_code/unconditional_score/experiments/mechanical_score_tail_coverage_dsm/acceleration_transfer/protocol.json": {
+      "sha256": "1719960ada6597ccaffcdc5fa0b9e717fa2e90ee98dc29a15c3e9228b64a3e21",
+      "bytes": 2420
+    },
+    "route3_test_code/unconditional_score/experiments/mechanical_score_tail_coverage_dsm/acceleration_transfer/run01/ACQUISITION.npz": {
+      "sha256": "3569ceea03b4e8b1064564fc86addc34498e9e572f55788d57d2192e974429e7",
+      "bytes": 52889,
+      "matches_frozen_source": true
+    },
+    "route3_test_code/unconditional_score/experiments/mechanical_score_tail_coverage_dsm/acceleration_transfer/signals.py": {
+      "sha256": "dcac9201491a43a734536d36e7f3733dc16133b85bd8b0408c86acdb5bb0e8f6",
+      "bytes": 23822
+    },
+    "route3_test_code/unconditional_score/experiments/mechanical_score_tail_coverage_dsm/single_hit_measured_force_recovery/force_forward.py": {
+      "sha256": "792eed559b3832b0e4b1631fda763b255bb458b8cb63dacfc7e8edaed92106bd",
+      "bytes": 10836
+    },
+    "route3_test_code/unconditional_score/experiments/mechanical_score_tail_coverage_dsm/single_hit_measured_force_recovery/PROTOCOL.json": {
+      "sha256": "e8c90326d7f0f60865f7d92491927ce56c7761b2babac0f6511e13242ec6c721",
+      "bytes": 2373
+    }
+  }
+}
