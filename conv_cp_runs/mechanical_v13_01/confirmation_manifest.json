@@ -1,0 +1,217 @@
+{
+  "parents": 5888,
+  "records": 35328,
+  "shard_count": 8,
+  "sampling": {
+    "fs_hz": 512,
+    "samples": 2048,
+    "prefix_samples": 38,
+    "snr_db": [
+      5,
+      10,
+      20
+    ],
+    "replicates": 2
+  },
+  "slices": {
+    "near_10db": {
+      "snr_db": 10,
+      "group": "near",
+      "records": 2048
+    },
+    "singleton_10db": {
+      "snr_db": 10,
+      "group": "singleton",
+      "records": 3072
+    },
+    "separated_10db": {
+      "snr_db": 10,
+      "group": "separated",
+      "records": 6144
+    },
+    "prefix_20db": {
+      "snr_db": 20,
+      "start": 0,
+      "stop_exclusive": 38,
+      "records": 11776
+    },
+    "pure_noise_suffix": {
+      "path": "conv_cp_runs/mechanical_v2_01/historical/noise.npz",
+      "start": 38,
+      "stop_exclusive": 2048,
+      "records": 512
+    }
+  },
+  "seal": {
+    "path": "conv_cp_runs/mechanical_v13_01/data/confirm/seal.json",
+    "sha256": "e7032982e551728f58fd9b91bef7363bdfe83e61b2b812dd16da9ad3c703ad40",
+    "bytes": 49844
+  },
+  "engineering_scores": {
+    "path": "conv_cp_runs/mechanical_v13_01/comparison/confirm/engineering.csv",
+    "sha256": "d16fdb63bb2eb4cb21963f0bb301cd9d7b1ae5e27f6a3227e50dd23a9494ea38",
+    "bytes": 2745
+  },
+  "shards": [
+    {
+      "name": "v13_confirm_00",
+      "parents": 736,
+      "records": 4416,
+      "observed": {
+        "path": "conv_cp_runs/mechanical_v13_01/data/confirm/v13_confirm_00_observed.npz",
+        "sha256": "37df7a221cc808b3705e69d40694520074f62c64c56a82c25ac664be2851e5fc",
+        "bytes": 33930510
+      },
+      "truth": {
+        "path": "conv_cp_runs/mechanical_v13_01/data/confirm/v13_confirm_00_truth.npz",
+        "sha256": "e02d8342e0f03b94ee4f44eb831e65695d6574d926ecde1fe9c4c1045fa26aa1",
+        "bytes": 6242782
+      },
+      "fingerprints": {
+        "path": "conv_cp_runs/mechanical_v13_01/data/confirm/v13_confirm_00_fingerprints.json",
+        "sha256": "cf84758e74387ae09d9ea5520b959355ea5e07317364310d4865db2ddb04b3f4",
+        "bytes": 107499
+      }
+    },
+    {
+      "name": "v13_confirm_01",
+      "parents": 736,
+      "records": 4416,
+      "observed": {
+        "path": "conv_cp_runs/mechanical_v13_01/data/confirm/v13_confirm_01_observed.npz",
+        "sha256": "9e8945174d1630233df185c29e2157f40c2a2bb0952ce859ea7146bb57ea8bc7",
+        "bytes": 33937197
+      },
+      "truth": {
+        "path": "conv_cp_runs/mechanical_v13_01/data/confirm/v13_confirm_01_truth.npz",
+        "sha256": "5bd4a3d8b5a815684609ad074fb6dd4960dca8eff25411acd961c8772607f342",
+        "bytes": 6223940
+      },
+      "fingerprints": {
+        "path": "conv_cp_runs/mechanical_v13_01/data/confirm/v13_confirm_01_fingerprints.json",
+        "sha256": "add364b5db874fa8992d41d4fc6f1779550b56cbc61314c3362f4f116c5bd5ab",
+        "bytes": 107499
+      }
+    },
+    {
+      "name": "v13_confirm_02",
+      "parents": 736,
+      "records": 4416,
+      "observed": {
+        "path": "conv_cp_runs/mechanical_v13_01/data/confirm/v13_confirm_02_observed.npz",
+        "sha256": "8c6e6954b6b16d284b7d7dc045973ce3d09970ae7a75493870cfbd6fcb7f6d52",
+        "bytes": 33934384
+      },
+      "truth": {
+        "path": "conv_cp_runs/mechanical_v13_01/data/confirm/v13_confirm_02_truth.npz",
+        "sha256": "12de452b59a15fed1c89e63ac0dc9ebe4e7225e69617aad6e1dd441ab05dade2",
+        "bytes": 6235518
+      },
+      "fingerprints": {
+        "path": "conv_cp_runs/mechanical_v13_01/data/confirm/v13_confirm_02_fingerprints.json",
+        "sha256": "bc9c777bc34323e8b231c09a8e767d1d96f752559c7100974ab6961ef4b9ad37",
+        "bytes": 107499
+      }
+    },
+    {
+      "name": "v13_confirm_03",
+      "parents": 736,
+      "records": 4416,
+      "observed": {
+        "path": "conv_cp_runs/mechanical_v13_01/data/confirm/v13_confirm_03_observed.npz",
+        "sha256": "79d85d14e4e4e715adddc3acf2f470c67f514962f374716f8681359760b4a5e9",
+        "bytes": 33933229
+      },
+      "truth": {
+        "path": "conv_cp_runs/mechanical_v13_01/data/confirm/v13_confirm_03_truth.npz",
+        "sha256": "5467aec34227c3598d81d193fd59ac6ef42539eec2f0ec5950aabaa820ecb49c",
+        "bytes": 6240713
+      },
+      "fingerprints": {
+        "path": "conv_cp_runs/mechanical_v13_01/data/confirm/v13_confirm_03_fingerprints.json",
+        "sha256": "910de0bedaa6d2d28781c782171d339d8c7f696f6cce57e7d41ab6470e7668b7",
+        "bytes": 107499
+      }
+    },
+    {
+      "name": "v13_confirm_04",
+      "parents": 736,
+      "records": 4416,
+      "observed": {
+        "path": "conv_cp_runs/mechanical_v13_01/data/confirm/v13_confirm_04_observed.npz",
+        "sha256": "017fbaa3ae14ad49c38e2229802a47b3773de8f99464796f05cf79ead9726442",
+        "bytes": 33940296
+      },
+      "truth": {
+        "path": "conv_cp_runs/mechanical_v13_01/data/confirm/v13_confirm_04_truth.npz",
+        "sha256": "ed33f701e99999f9998b3f25a4ea63a8463512328adfa4bc3f6da77ff0670ab7",
+        "bytes": 6245769
+      },
+      "fingerprints": {
+        "path": "conv_cp_runs/mechanical_v13_01/data/confirm/v13_confirm_04_fingerprints.json",
+        "sha256": "376710ee4df223ff507d32b3fd3440e117e09db8dcec3e30ef3143e3e80ff7eb",
+        "bytes": 107499
+      }
+    },
+    {
+      "name": "v13_confirm_05",
+      "parents": 736,
+      "records": 4416,
+      "observed": {
+        "path": "conv_cp_runs/mechanical_v13_01/data/confirm/v13_confirm_05_observed.npz",
+        "sha256": "3c813dafd803125b85121b40bbd6d1b6636ec4cee6fc39b62cc9f16f326c725d",
+        "bytes": 33934124
+      },
+      "truth": {
+        "path": "conv_cp_runs/mechanical_v13_01/data/confirm/v13_confirm_05_truth.npz",
+        "sha256": "4cc55856dc19520feb43520194f986522433cf450e5966ae6bafc03b47d88479",
+        "bytes": 6244939
+      },
+      "fingerprints": {
+        "path": "conv_cp_runs/mechanical_v13_01/data/confirm/v13_confirm_05_fingerprints.json",
+        "sha256": "c9ec935a2d24a09a684c38949e0fdf17e4d3e5ed9afad7d7009843ffbe6263d3",
+        "bytes": 107499
+      }
+    },
+    {
+      "name": "v13_confirm_06",
+      "parents": 736,
+      "records": 4416,
+      "observed": {
+        "path": "conv_cp_runs/mechanical_v13_01/data/confirm/v13_confirm_06_observed.npz",
+        "sha256": "d2bf85c4667b459561cd97aed6704774650134037ad86d21f14a13b36a2e4484",
+        "bytes": 33929840
+      },
+      "truth": {
+        "path": "conv_cp_runs/mechanical_v13_01/data/confirm/v13_confirm_06_truth.npz",
+        "sha256": "a3019693ece94cd7ced39055c864d5eeb0b5b9bb9bdab7bca85e5707fe52ccbc",
+        "bytes": 6243101
+      },
+      "fingerprints": {
+        "path": "conv_cp_runs/mechanical_v13_01/data/confirm/v13_confirm_06_fingerprints.json",
+        "sha256": "42a837ca1884d85e534785882188979d0b7117494c3954c9c95382d6355a4e9a",
+        "bytes": 107499
+      }
+    },
+    {
+      "name": "v13_confirm_07",
+      "parents": 736,
+      "records": 4416,
+      "observed": {
+        "path": "conv_cp_runs/mechanical_v13_01/data/confirm/v13_confirm_07_observed.npz",
+        "sha256": "fb42efbed402a5679ca1cefcb28cce4f7176e87f6e453a77680eab87b63bc1ae",
+        "bytes": 33932555
+      },
+      "truth": {
+        "path": "conv_cp_runs/mechanical_v13_01/data/confirm/v13_confirm_07_truth.npz",
+        "sha256": "45f3e182d8f7cdd094dead0ab5cb5d1264db129ed6a1d6c10dfbdb85f34b649a",
+        "bytes": 6243643
+      },
+      "fingerprints": {
+        "path": "conv_cp_runs/mechanical_v13_01/data/confirm/v13_confirm_07_fingerprints.json",
+        "sha256": "f001a169d09b5390030e0c04e7b267b0b6c5562cc3ccc4f17f23f89c88f94dbf",
+        "bytes": 107499
+      }
+    }
+  ]
+}

@@ -29,3 +29,7 @@
 /route3_test_code/unconditional_score/experiments/mechanical_score_tail_coverage_dsm/acceleration_transfer/signals.py -text
 /route3_test_code/unconditional_score/experiments/mechanical_score_tail_coverage_dsm/single_hit_measured_force_recovery/force_forward.py -text
 /route3_test_code/unconditional_score/experiments/mechanical_score_tail_coverage_dsm/single_hit_measured_force_recovery/PROTOCOL.json -text
+
+# Preserve the original confirmation board and engineering export.
+/conv_cp_runs/mechanical_v13_01/data/confirm/* -text
+/conv_cp_runs/mechanical_v13_01/comparison/confirm/engineering.csv -text

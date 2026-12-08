@@ -1,0 +1,1870 @@
+{
+  "freeze_sha256": "37c532d10d25331216ce32d87ffabc860607ef8820808b32e22c8f1149972b42",
+  "seed": 202612071301,
+  "panels": {
+    "v13_confirm_00": {
+      "parents": 736,
+      "families": {
+        "singleton": 192,
+        "separated": 384,
+        "near": 128,
+        "weak": 32
+      },
+      "by_branch": {
+        "near": {
+          "local": 64,
+          "global": 64
+        },
+        "singleton": {
+          "local": 96,
+          "global": 96
+        },
+        "separated": {
+          "local": 192,
+          "global": 192
+        },
+        "weak": {
+          "global": 32
+        }
+      },
+      "near_gap_counts": [
+        57,
+        43,
+        28
+      ],
+      "observations": 4416,
+      "draws": [
+        {
+          "offset": 606617469,
+          "file": "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v13_01\\data\\confirm\\generated\\v13_confirm_00\\draw_00\\SEAL.json",
+          "sha256": "4152bb63356c4354df93703fa51eae0d4392c5aa018237981a95a5dc31d4fc15",
+          "duplicate_parents": []
+        }
+      ],
+      "observed": {
+        "file": "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v13_01\\data\\confirm\\v13_confirm_00_observed.npz",
+        "sha256": "37df7a221cc808b3705e69d40694520074f62c64c56a82c25ac664be2851e5fc"
+      },
+      "truth": {
+        "file": "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v13_01\\data\\confirm\\v13_confirm_00_truth.npz",
+        "sha256": "e02d8342e0f03b94ee4f44eb831e65695d6574d926ecde1fe9c4c1045fa26aa1"
+      },
+      "fingerprints": {
+        "file": "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v13_01\\data\\confirm\\v13_confirm_00_fingerprints.json",
+        "sha256": "cf84758e74387ae09d9ea5520b959355ea5e07317364310d4865db2ddb04b3f4"
+      }
+    },
+    "v13_confirm_01": {
+      "parents": 736,
+      "families": {
+        "singleton": 192,
+        "separated": 384,
+        "near": 128,
+        "weak": 32
+      },
+      "by_branch": {
+        "near": {
+          "local": 64,
+          "global": 64
+        },
+        "singleton": {
+          "local": 96,
+          "global": 96
+        },
+        "separated": {
+          "local": 192,
+          "global": 192
+        },
+        "weak": {
+          "global": 32
+        }
+      },
+      "near_gap_counts": [
+        55,
+        57,
+        16
+      ],
+      "observations": 4416,
+      "draws": [
+        {
+          "offset": 509547285,
+          "file": "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v13_01\\data\\confirm\\generated\\v13_confirm_01\\draw_00\\SEAL.json",
+          "sha256": "995d3d7ce52b72b4e9909329da1f3c9cf0463ada805c477b05d292cbbf5c1b3d",
+          "duplicate_parents": []
+        }
+      ],
+      "observed": {
+        "file": "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v13_01\\data\\confirm\\v13_confirm_01_observed.npz",
+        "sha256": "9e8945174d1630233df185c29e2157f40c2a2bb0952ce859ea7146bb57ea8bc7"
+      },
+      "truth": {
+        "file": "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v13_01\\data\\confirm\\v13_confirm_01_truth.npz",
+        "sha256": "5bd4a3d8b5a815684609ad074fb6dd4960dca8eff25411acd961c8772607f342"
+      },
+      "fingerprints": {
+        "file": "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v13_01\\data\\confirm\\v13_confirm_01_fingerprints.json",
+        "sha256": "add364b5db874fa8992d41d4fc6f1779550b56cbc61314c3362f4f116c5bd5ab"
+      }
+    },
+    "v13_confirm_02": {
+      "parents": 736,
+      "families": {
+        "near": 128,
+        "singleton": 192,
+        "separated": 384,
+        "weak": 32
+      },
+      "by_branch": {
+        "near": {
+          "local": 64,
+          "global": 64
+        },
+        "singleton": {
+          "local": 96,
+          "global": 96
+        },
+        "separated": {
+          "local": 192,
+          "global": 192
+        },
+        "weak": {
+          "global": 32
+        }
+      },
+      "near_gap_counts": [
+        53,
+        50,
+        25
+      ],
+      "observations": 4416,
+      "draws": [
+        {
+          "offset": 1937583374,
+          "file": "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v13_01\\data\\confirm\\generated\\v13_confirm_02\\draw_00\\SEAL.json",
+          "sha256": "da798d1357f355fe031aedf1b19f029ffcd55890ab4b3a81ee0f9d0ee0c9847c",
+          "duplicate_parents": []
+        }
+      ],
+      "observed": {
+        "file": "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v13_01\\data\\confirm\\v13_confirm_02_observed.npz",
+        "sha256": "8c6e6954b6b16d284b7d7dc045973ce3d09970ae7a75493870cfbd6fcb7f6d52"
+      },
+      "truth": {
+        "file": "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v13_01\\data\\confirm\\v13_confirm_02_truth.npz",
+        "sha256": "12de452b59a15fed1c89e63ac0dc9ebe4e7225e69617aad6e1dd441ab05dade2"
+      },
+      "fingerprints": {
+        "file": "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v13_01\\data\\confirm\\v13_confirm_02_fingerprints.json",
+        "sha256": "bc9c777bc34323e8b231c09a8e767d1d96f752559c7100974ab6961ef4b9ad37"
+      }
+    },
+    "v13_confirm_03": {
+      "parents": 736,
+      "families": {
+        "near": 128,
+        "singleton": 192,
+        "separated": 384,
+        "weak": 32
+      },
+      "by_branch": {
+        "near": {
+          "local": 64,
+          "global": 64
+        },
+        "singleton": {
+          "local": 96,
+          "global": 96
+        },
+        "separated": {
+          "local": 192,
+          "global": 192
+        },
+        "weak": {
+          "global": 32
+        }
+      },
+      "near_gap_counts": [
+        57,
+        49,
+        22
+      ],
+      "observations": 4416,
+      "draws": [
+        {
+          "offset": 908579935,
+          "file": "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v13_01\\data\\confirm\\generated\\v13_confirm_03\\draw_00\\SEAL.json",
+          "sha256": "44e3cc9b716d06705b54d1f29bec7bbb75c1ba865b4ccccd4e2c5b63eb6647ad",
+          "duplicate_parents": []
+        }
+      ],
+      "observed": {
+        "file": "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v13_01\\data\\confirm\\v13_confirm_03_observed.npz",
+        "sha256": "79d85d14e4e4e715adddc3acf2f470c67f514962f374716f8681359760b4a5e9"
+      },
+      "truth": {
+        "file": "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v13_01\\data\\confirm\\v13_confirm_03_truth.npz",
+        "sha256": "5467aec34227c3598d81d193fd59ac6ef42539eec2f0ec5950aabaa820ecb49c"
+      },
+      "fingerprints": {
+        "file": "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v13_01\\data\\confirm\\v13_confirm_03_fingerprints.json",
+        "sha256": "910de0bedaa6d2d28781c782171d339d8c7f696f6cce57e7d41ab6470e7668b7"
+      }
+    },
+    "v13_confirm_04": {
+      "parents": 736,
+      "families": {
+        "singleton": 192,
+        "near": 128,
+        "separated": 384,
+        "weak": 32
+      },
+      "by_branch": {
+        "near": {
+          "local": 64,
+          "global": 64
+        },
+        "singleton": {
+          "local": 96,
+          "global": 96
+        },
+        "separated": {
+          "local": 192,
+          "global": 192
+        },
+        "weak": {
+          "global": 32
+        }
+      },
+      "near_gap_counts": [
+        55,
+        53,
+        20
+      ],
+      "observations": 4416,
+      "draws": [
+        {
+          "offset": 2036427332,
+          "file": "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v13_01\\data\\confirm\\generated\\v13_confirm_04\\draw_00\\SEAL.json",
+          "sha256": "b199e3952633908ecf7d340054fd265f5f3f26be3dc99c599bf64b9c03ec902a",
+          "duplicate_parents": []
+        }
+      ],
+      "observed": {
+        "file": "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v13_01\\data\\confirm\\v13_confirm_04_observed.npz",
+        "sha256": "017fbaa3ae14ad49c38e2229802a47b3773de8f99464796f05cf79ead9726442"
+      },
+      "truth": {
+        "file": "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v13_01\\data\\confirm\\v13_confirm_04_truth.npz",
+        "sha256": "ed33f701e99999f9998b3f25a4ea63a8463512328adfa4bc3f6da77ff0670ab7"
+      },
+      "fingerprints": {
+        "file": "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v13_01\\data\\confirm\\v13_confirm_04_fingerprints.json",
+        "sha256": "376710ee4df223ff507d32b3fd3440e117e09db8dcec3e30ef3143e3e80ff7eb"
+      }
+    },
+    "v13_confirm_05": {
+      "parents": 736,
+      "families": {
+        "singleton": 192,
+        "near": 128,
+        "separated": 384,
+        "weak": 32
+      },
+      "by_branch": {
+        "near": {
+          "local": 64,
+          "global": 64
+        },
+        "singleton": {
+          "local": 96,
+          "global": 96
+        },
+        "separated": {
+          "local": 192,
+          "global": 192
+        },
+        "weak": {
+          "global": 32
+        }
+      },
+      "near_gap_counts": [
+        55,
+        46,
+        27
+      ],
+      "observations": 4416,
+      "draws": [
+        {
+          "offset": 1899104471,
+          "file": "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v13_01\\data\\confirm\\generated\\v13_confirm_05\\draw_00\\SEAL.json",
+          "sha256": "2500ab79eb267b9d6bb324b803f0a3aa6bd095adcb23b4d05548318f381079cb",
+          "duplicate_parents": []
+        }
+      ],
+      "observed": {
+        "file": "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v13_01\\data\\confirm\\v13_confirm_05_observed.npz",
+        "sha256": "3c813dafd803125b85121b40bbd6d1b6636ec4cee6fc39b62cc9f16f326c725d"
+      },
+      "truth": {
+        "file": "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v13_01\\data\\confirm\\v13_confirm_05_truth.npz",
+        "sha256": "4cc55856dc19520feb43520194f986522433cf450e5966ae6bafc03b47d88479"
+      },
+      "fingerprints": {
+        "file": "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v13_01\\data\\confirm\\v13_confirm_05_fingerprints.json",
+        "sha256": "c9ec935a2d24a09a684c38949e0fdf17e4d3e5ed9afad7d7009843ffbe6263d3"
+      }
+    },
+    "v13_confirm_06": {
+      "parents": 736,
+      "families": {
+        "singleton": 192,
+        "separated": 384,
+        "near": 128,
+        "weak": 32
+      },
+      "by_branch": {
+        "near": {
+          "local": 64,
+          "global": 64
+        },
+        "singleton": {
+          "local": 96,
+          "global": 96
+        },
+        "separated": {
+          "local": 192,
+          "global": 192
+        },
+        "weak": {
+          "global": 32
+        }
+      },
+      "near_gap_counts": [
+        57,
+        56,
+        15
+      ],
+      "observations": 4416,
+      "draws": [
+        {
+          "offset": 312394425,
+          "file": "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v13_01\\data\\confirm\\generated\\v13_confirm_06\\draw_00\\SEAL.json",
+          "sha256": "2ecf413b64b7e0452619dacc42e23890b41e1d45cdb5d58f4de44f4fa4d3665d",
+          "duplicate_parents": []
+        }
+      ],
+      "observed": {
+        "file": "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v13_01\\data\\confirm\\v13_confirm_06_observed.npz",
+        "sha256": "d2bf85c4667b459561cd97aed6704774650134037ad86d21f14a13b36a2e4484"
+      },
+      "truth": {
+        "file": "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v13_01\\data\\confirm\\v13_confirm_06_truth.npz",
+        "sha256": "a3019693ece94cd7ced39055c864d5eeb0b5b9bb9bdab7bca85e5707fe52ccbc"
+      },
+      "fingerprints": {
+        "file": "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v13_01\\data\\confirm\\v13_confirm_06_fingerprints.json",
+        "sha256": "42a837ca1884d85e534785882188979d0b7117494c3954c9c95382d6355a4e9a"
+      }
+    },
+    "v13_confirm_07": {
+      "parents": 736,
+      "families": {
+        "separated": 384,
+        "singleton": 192,
+        "near": 128,
+        "weak": 32
+      },
+      "by_branch": {
+        "near": {
+          "local": 64,
+          "global": 64
+        },
+        "singleton": {
+          "local": 96,
+          "global": 96
+        },
+        "separated": {
+          "local": 192,
+          "global": 192
+        },
+        "weak": {
+          "global": 32
+        }
+      },
+      "near_gap_counts": [
+        61,
+        46,
+        21
+      ],
+      "observations": 4416,
+      "draws": [
+        {
+          "offset": 945679422,
+          "file": "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v13_01\\data\\confirm\\generated\\v13_confirm_07\\draw_00\\SEAL.json",
+          "sha256": "1171d3b1fe680c0b5ca0d348dccb73a7dc7a6192fa829fcdfb5357aeddaf939e",
+          "duplicate_parents": []
+        }
+      ],
+      "observed": {
+        "file": "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v13_01\\data\\confirm\\v13_confirm_07_observed.npz",
+        "sha256": "fb42efbed402a5679ca1cefcb28cce4f7176e87f6e453a77680eab87b63bc1ae"
+      },
+      "truth": {
+        "file": "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v13_01\\data\\confirm\\v13_confirm_07_truth.npz",
+        "sha256": "45f3e182d8f7cdd094dead0ab5cb5d1264db129ed6a1d6c10dfbdb85f34b649a"
+      },
+      "fingerprints": {
+        "file": "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v13_01\\data\\confirm\\v13_confirm_07_fingerprints.json",
+        "sha256": "f001a169d09b5390030e0c04e7b267b0b6c5562cc3ccc4f17f23f89c88f94dbf"
+      }
+    }
+  },
+  "overlaps": {
+    "v2_train/v13_confirm_00": [
+      0,
+      0
+    ],
+    "v2_train/v13_confirm_01": [
+      0,
+      0
+    ],
+    "v2_train/v13_confirm_02": [
+      0,
+      0
+    ],
+    "v2_train/v13_confirm_03": [
+      0,
+      0
+    ],
+    "v2_train/v13_confirm_04": [
+      0,
+      0
+    ],
+    "v2_train/v13_confirm_05": [
+      0,
+      0
+    ],
+    "v2_train/v13_confirm_06": [
+      0,
+      0
+    ],
+    "v2_train/v13_confirm_07": [
+      0,
+      0
+    ],
+    "v2_train_extra/v13_confirm_00": [
+      0,
+      0
+    ],
+    "v2_train_extra/v13_confirm_01": [
+      0,
+      0
+    ],
+    "v2_train_extra/v13_confirm_02": [
+      0,
+      0
+    ],
+    "v2_train_extra/v13_confirm_03": [
+      0,
+      0
+    ],
+    "v2_train_extra/v13_confirm_04": [
+      0,
+      0
+    ],
+    "v2_train_extra/v13_confirm_05": [
+      0,
+      0
+    ],
+    "v2_train_extra/v13_confirm_06": [
+      0,
+      0
+    ],
+    "v2_train_extra/v13_confirm_07": [
+      0,
+      0
+    ],
+    "v2_dev/v13_confirm_00": [
+      0,
+      0
+    ],
+    "v2_dev/v13_confirm_01": [
+      0,
+      0
+    ],
+    "v2_dev/v13_confirm_02": [
+      0,
+      0
+    ],
+    "v2_dev/v13_confirm_03": [
+      0,
+      0
+    ],
+    "v2_dev/v13_confirm_04": [
+      0,
+      0
+    ],
+    "v2_dev/v13_confirm_05": [
+      0,
+      0
+    ],
+    "v2_dev/v13_confirm_06": [
+      0,
+      0
+    ],
+    "v2_dev/v13_confirm_07": [
+      0,
+      0
+    ],
+    "v2_verify/v13_confirm_00": [
+      0,
+      0
+    ],
+    "v2_verify/v13_confirm_01": [
+      0,
+      0
+    ],
+    "v2_verify/v13_confirm_02": [
+      0,
+      0
+    ],
+    "v2_verify/v13_confirm_03": [
+      0,
+      0
+    ],
+    "v2_verify/v13_confirm_04": [
+      0,
+      0
+    ],
+    "v2_verify/v13_confirm_05": [
+      0,
+      0
+    ],
+    "v2_verify/v13_confirm_06": [
+      0,
+      0
+    ],
+    "v2_verify/v13_confirm_07": [
+      0,
+      0
+    ],
+    "v2_blind_regular/v13_confirm_00": [
+      0,
+      0
+    ],
+    "v2_blind_regular/v13_confirm_01": [
+      0,
+      0
+    ],
+    "v2_blind_regular/v13_confirm_02": [
+      0,
+      0
+    ],
+    "v2_blind_regular/v13_confirm_03": [
+      0,
+      0
+    ],
+    "v2_blind_regular/v13_confirm_04": [
+      0,
+      0
+    ],
+    "v2_blind_regular/v13_confirm_05": [
+      0,
+      0
+    ],
+    "v2_blind_regular/v13_confirm_06": [
+      0,
+      0
+    ],
+    "v2_blind_regular/v13_confirm_07": [
+      0,
+      0
+    ],
+    "v2_blind_dense/v13_confirm_00": [
+      0,
+      0
+    ],
+    "v2_blind_dense/v13_confirm_01": [
+      0,
+      0
+    ],
+    "v2_blind_dense/v13_confirm_02": [
+      0,
+      0
+    ],
+    "v2_blind_dense/v13_confirm_03": [
+      0,
+      0
+    ],
+    "v2_blind_dense/v13_confirm_04": [
+      0,
+      0
+    ],
+    "v2_blind_dense/v13_confirm_05": [
+      0,
+      0
+    ],
+    "v2_blind_dense/v13_confirm_06": [
+      0,
+      0
+    ],
+    "v2_blind_dense/v13_confirm_07": [
+      0,
+      0
+    ],
+    "historical_q1/v13_confirm_00": [
+      0,
+      0
+    ],
+    "historical_q1/v13_confirm_01": [
+      0,
+      0
+    ],
+    "historical_q1/v13_confirm_02": [
+      0,
+      0
+    ],
+    "historical_q1/v13_confirm_03": [
+      0,
+      0
+    ],
+    "historical_q1/v13_confirm_04": [
+      0,
+      0
+    ],
+    "historical_q1/v13_confirm_05": [
+      0,
+      0
+    ],
+    "historical_q1/v13_confirm_06": [
+      0,
+      0
+    ],
+    "historical_q1/v13_confirm_07": [
+      0,
+      0
+    ],
+    "historical_dense/v13_confirm_00": [
+      0,
+      0
+    ],
+    "historical_dense/v13_confirm_01": [
+      0,
+      0
+    ],
+    "historical_dense/v13_confirm_02": [
+      0,
+      0
+    ],
+    "historical_dense/v13_confirm_03": [
+      0,
+      0
+    ],
+    "historical_dense/v13_confirm_04": [
+      0,
+      0
+    ],
+    "historical_dense/v13_confirm_05": [
+      0,
+      0
+    ],
+    "historical_dense/v13_confirm_06": [
+      0,
+      0
+    ],
+    "historical_dense/v13_confirm_07": [
+      0,
+      0
+    ],
+    "historical_latest/v13_confirm_00": [
+      0,
+      0
+    ],
+    "historical_latest/v13_confirm_01": [
+      0,
+      0
+    ],
+    "historical_latest/v13_confirm_02": [
+      0,
+      0
+    ],
+    "historical_latest/v13_confirm_03": [
+      0,
+      0
+    ],
+    "historical_latest/v13_confirm_04": [
+      0,
+      0
+    ],
+    "historical_latest/v13_confirm_05": [
+      0,
+      0
+    ],
+    "historical_latest/v13_confirm_06": [
+      0,
+      0
+    ],
+    "historical_latest/v13_confirm_07": [
+      0,
+      0
+    ],
+    "v2_generic8/v13_confirm_00": [
+      0,
+      0
+    ],
+    "v2_generic8/v13_confirm_01": [
+      0,
+      0
+    ],
+    "v2_generic8/v13_confirm_02": [
+      0,
+      0
+    ],
+    "v2_generic8/v13_confirm_03": [
+      0,
+      0
+    ],
+    "v2_generic8/v13_confirm_04": [
+      0,
+      0
+    ],
+    "v2_generic8/v13_confirm_05": [
+      0,
+      0
+    ],
+    "v2_generic8/v13_confirm_06": [
+      0,
+      0
+    ],
+    "v2_generic8/v13_confirm_07": [
+      0,
+      0
+    ],
+    "v3_dev/v13_confirm_00": [
+      0,
+      0
+    ],
+    "v3_dev/v13_confirm_01": [
+      0,
+      0
+    ],
+    "v3_dev/v13_confirm_02": [
+      0,
+      0
+    ],
+    "v3_dev/v13_confirm_03": [
+      0,
+      0
+    ],
+    "v3_dev/v13_confirm_04": [
+      0,
+      0
+    ],
+    "v3_dev/v13_confirm_05": [
+      0,
+      0
+    ],
+    "v3_dev/v13_confirm_06": [
+      0,
+      0
+    ],
+    "v3_dev/v13_confirm_07": [
+      0,
+      0
+    ],
+    "v3_confirm_00/v13_confirm_00": [
+      0,
+      0
+    ],
+    "v3_confirm_00/v13_confirm_01": [
+      0,
+      0
+    ],
+    "v3_confirm_00/v13_confirm_02": [
+      0,
+      0
+    ],
+    "v3_confirm_00/v13_confirm_03": [
+      0,
+      0
+    ],
+    "v3_confirm_00/v13_confirm_04": [
+      0,
+      0
+    ],
+    "v3_confirm_00/v13_confirm_05": [
+      0,
+      0
+    ],
+    "v3_confirm_00/v13_confirm_06": [
+      0,
+      0
+    ],
+    "v3_confirm_00/v13_confirm_07": [
+      0,
+      0
+    ],
+    "v3_confirm_01/v13_confirm_00": [
+      0,
+      0
+    ],
+    "v3_confirm_01/v13_confirm_01": [
+      0,
+      0
+    ],
+    "v3_confirm_01/v13_confirm_02": [
+      0,
+      0
+    ],
+    "v3_confirm_01/v13_confirm_03": [
+      0,
+      0
+    ],
+    "v3_confirm_01/v13_confirm_04": [
+      0,
+      0
+    ],
+    "v3_confirm_01/v13_confirm_05": [
+      0,
+      0
+    ],
+    "v3_confirm_01/v13_confirm_06": [
+      0,
+      0
+    ],
+    "v3_confirm_01/v13_confirm_07": [
+      0,
+      0
+    ],
+    "v3_confirm_02/v13_confirm_00": [
+      0,
+      0
+    ],
+    "v3_confirm_02/v13_confirm_01": [
+      0,
+      0
+    ],
+    "v3_confirm_02/v13_confirm_02": [
+      0,
+      0
+    ],
+    "v3_confirm_02/v13_confirm_03": [
+      0,
+      0
+    ],
+    "v3_confirm_02/v13_confirm_04": [
+      0,
+      0
+    ],
+    "v3_confirm_02/v13_confirm_05": [
+      0,
+      0
+    ],
+    "v3_confirm_02/v13_confirm_06": [
+      0,
+      0
+    ],
+    "v3_confirm_02/v13_confirm_07": [
+      0,
+      0
+    ],
+    "v3_confirm_03/v13_confirm_00": [
+      0,
+      0
+    ],
+    "v3_confirm_03/v13_confirm_01": [
+      0,
+      0
+    ],
+    "v3_confirm_03/v13_confirm_02": [
+      0,
+      0
+    ],
+    "v3_confirm_03/v13_confirm_03": [
+      0,
+      0
+    ],
+    "v3_confirm_03/v13_confirm_04": [
+      0,
+      0
+    ],
+    "v3_confirm_03/v13_confirm_05": [
+      0,
+      0
+    ],
+    "v3_confirm_03/v13_confirm_06": [
+      0,
+      0
+    ],
+    "v3_confirm_03/v13_confirm_07": [
+      0,
+      0
+    ],
+    "v3_confirm_04/v13_confirm_00": [
+      0,
+      0
+    ],
+    "v3_confirm_04/v13_confirm_01": [
+      0,
+      0
+    ],
+    "v3_confirm_04/v13_confirm_02": [
+      0,
+      0
+    ],
+    "v3_confirm_04/v13_confirm_03": [
+      0,
+      0
+    ],
+    "v3_confirm_04/v13_confirm_04": [
+      0,
+      0
+    ],
+    "v3_confirm_04/v13_confirm_05": [
+      0,
+      0
+    ],
+    "v3_confirm_04/v13_confirm_06": [
+      0,
+      0
+    ],
+    "v3_confirm_04/v13_confirm_07": [
+      0,
+      0
+    ],
+    "v3_confirm_05/v13_confirm_00": [
+      0,
+      0
+    ],
+    "v3_confirm_05/v13_confirm_01": [
+      0,
+      0
+    ],
+    "v3_confirm_05/v13_confirm_02": [
+      0,
+      0
+    ],
+    "v3_confirm_05/v13_confirm_03": [
+      0,
+      0
+    ],
+    "v3_confirm_05/v13_confirm_04": [
+      0,
+      0
+    ],
+    "v3_confirm_05/v13_confirm_05": [
+      0,
+      0
+    ],
+    "v3_confirm_05/v13_confirm_06": [
+      0,
+      0
+    ],
+    "v3_confirm_05/v13_confirm_07": [
+      0,
+      0
+    ],
+    "v3_confirm_06/v13_confirm_00": [
+      0,
+      0
+    ],
+    "v3_confirm_06/v13_confirm_01": [
+      0,
+      0
+    ],
+    "v3_confirm_06/v13_confirm_02": [
+      0,
+      0
+    ],
+    "v3_confirm_06/v13_confirm_03": [
+      0,
+      0
+    ],
+    "v3_confirm_06/v13_confirm_04": [
+      0,
+      0
+    ],
+    "v3_confirm_06/v13_confirm_05": [
+      0,
+      0
+    ],
+    "v3_confirm_06/v13_confirm_06": [
+      0,
+      0
+    ],
+    "v3_confirm_06/v13_confirm_07": [
+      0,
+      0
+    ],
+    "v3_confirm_07/v13_confirm_00": [
+      0,
+      0
+    ],
+    "v3_confirm_07/v13_confirm_01": [
+      0,
+      0
+    ],
+    "v3_confirm_07/v13_confirm_02": [
+      0,
+      0
+    ],
+    "v3_confirm_07/v13_confirm_03": [
+      0,
+      0
+    ],
+    "v3_confirm_07/v13_confirm_04": [
+      0,
+      0
+    ],
+    "v3_confirm_07/v13_confirm_05": [
+      0,
+      0
+    ],
+    "v3_confirm_07/v13_confirm_06": [
+      0,
+      0
+    ],
+    "v3_confirm_07/v13_confirm_07": [
+      0,
+      0
+    ],
+    "teacher_00/v13_confirm_00": [
+      0,
+      0
+    ],
+    "teacher_00/v13_confirm_01": [
+      0,
+      0
+    ],
+    "teacher_00/v13_confirm_02": [
+      0,
+      0
+    ],
+    "teacher_00/v13_confirm_03": [
+      0,
+      0
+    ],
+    "teacher_00/v13_confirm_04": [
+      0,
+      0
+    ],
+    "teacher_00/v13_confirm_05": [
+      0,
+      0
+    ],
+    "teacher_00/v13_confirm_06": [
+      0,
+      0
+    ],
+    "teacher_00/v13_confirm_07": [
+      0,
+      0
+    ],
+    "teacher_01/v13_confirm_00": [
+      0,
+      0
+    ],
+    "teacher_01/v13_confirm_01": [
+      0,
+      0
+    ],
+    "teacher_01/v13_confirm_02": [
+      0,
+      0
+    ],
+    "teacher_01/v13_confirm_03": [
+      0,
+      0
+    ],
+    "teacher_01/v13_confirm_04": [
+      0,
+      0
+    ],
+    "teacher_01/v13_confirm_05": [
+      0,
+      0
+    ],
+    "teacher_01/v13_confirm_06": [
+      0,
+      0
+    ],
+    "teacher_01/v13_confirm_07": [
+      0,
+      0
+    ],
+    "mechanical_v7_01/v7_confirm_00/v13_confirm_00": [
+      0,
+      0
+    ],
+    "mechanical_v7_01/v7_confirm_00/v13_confirm_01": [
+      0,
+      0
+    ],
+    "mechanical_v7_01/v7_confirm_00/v13_confirm_02": [
+      0,
+      0
+    ],
+    "mechanical_v7_01/v7_confirm_00/v13_confirm_03": [
+      0,
+      0
+    ],
+    "mechanical_v7_01/v7_confirm_00/v13_confirm_04": [
+      0,
+      0
+    ],
+    "mechanical_v7_01/v7_confirm_00/v13_confirm_05": [
+      0,
+      0
+    ],
+    "mechanical_v7_01/v7_confirm_00/v13_confirm_06": [
+      0,
+      0
+    ],
+    "mechanical_v7_01/v7_confirm_00/v13_confirm_07": [
+      0,
+      0
+    ],
+    "mechanical_v7_01/v7_confirm_01/v13_confirm_00": [
+      0,
+      0
+    ],
+    "mechanical_v7_01/v7_confirm_01/v13_confirm_01": [
+      0,
+      0
+    ],
+    "mechanical_v7_01/v7_confirm_01/v13_confirm_02": [
+      0,
+      0
+    ],
+    "mechanical_v7_01/v7_confirm_01/v13_confirm_03": [
+      0,
+      0
+    ],
+    "mechanical_v7_01/v7_confirm_01/v13_confirm_04": [
+      0,
+      0
+    ],
+    "mechanical_v7_01/v7_confirm_01/v13_confirm_05": [
+      0,
+      0
+    ],
+    "mechanical_v7_01/v7_confirm_01/v13_confirm_06": [
+      0,
+      0
+    ],
+    "mechanical_v7_01/v7_confirm_01/v13_confirm_07": [
+      0,
+      0
+    ],
+    "v8_confirm_00/v13_confirm_00": [
+      0,
+      0
+    ],
+    "v8_confirm_00/v13_confirm_01": [
+      0,
+      0
+    ],
+    "v8_confirm_00/v13_confirm_02": [
+      0,
+      0
+    ],
+    "v8_confirm_00/v13_confirm_03": [
+      0,
+      0
+    ],
+    "v8_confirm_00/v13_confirm_04": [
+      0,
+      0
+    ],
+    "v8_confirm_00/v13_confirm_05": [
+      0,
+      0
+    ],
+    "v8_confirm_00/v13_confirm_06": [
+      0,
+      0
+    ],
+    "v8_confirm_00/v13_confirm_07": [
+      0,
+      0
+    ],
+    "v8_confirm_01/v13_confirm_00": [
+      0,
+      0
+    ],
+    "v8_confirm_01/v13_confirm_01": [
+      0,
+      0
+    ],
+    "v8_confirm_01/v13_confirm_02": [
+      0,
+      0
+    ],
+    "v8_confirm_01/v13_confirm_03": [
+      0,
+      0
+    ],
+    "v8_confirm_01/v13_confirm_04": [
+      0,
+      0
+    ],
+    "v8_confirm_01/v13_confirm_05": [
+      0,
+      0
+    ],
+    "v8_confirm_01/v13_confirm_06": [
+      0,
+      0
+    ],
+    "v8_confirm_01/v13_confirm_07": [
+      0,
+      0
+    ],
+    "v8_confirm_02/v13_confirm_00": [
+      0,
+      0
+    ],
+    "v8_confirm_02/v13_confirm_01": [
+      0,
+      0
+    ],
+    "v8_confirm_02/v13_confirm_02": [
+      0,
+      0
+    ],
+    "v8_confirm_02/v13_confirm_03": [
+      0,
+      0
+    ],
+    "v8_confirm_02/v13_confirm_04": [
+      0,
+      0
+    ],
+    "v8_confirm_02/v13_confirm_05": [
+      0,
+      0
+    ],
+    "v8_confirm_02/v13_confirm_06": [
+      0,
+      0
+    ],
+    "v8_confirm_02/v13_confirm_07": [
+      0,
+      0
+    ],
+    "v8_confirm_03/v13_confirm_00": [
+      0,
+      0
+    ],
+    "v8_confirm_03/v13_confirm_01": [
+      0,
+      0
+    ],
+    "v8_confirm_03/v13_confirm_02": [
+      0,
+      0
+    ],
+    "v8_confirm_03/v13_confirm_03": [
+      0,
+      0
+    ],
+    "v8_confirm_03/v13_confirm_04": [
+      0,
+      0
+    ],
+    "v8_confirm_03/v13_confirm_05": [
+      0,
+      0
+    ],
+    "v8_confirm_03/v13_confirm_06": [
+      0,
+      0
+    ],
+    "v8_confirm_03/v13_confirm_07": [
+      0,
+      0
+    ],
+    "v8_confirm_04/v13_confirm_00": [
+      0,
+      0
+    ],
+    "v8_confirm_04/v13_confirm_01": [
+      0,
+      0
+    ],
+    "v8_confirm_04/v13_confirm_02": [
+      0,
+      0
+    ],
+    "v8_confirm_04/v13_confirm_03": [
+      0,
+      0
+    ],
+    "v8_confirm_04/v13_confirm_04": [
+      0,
+      0
+    ],
+    "v8_confirm_04/v13_confirm_05": [
+      0,
+      0
+    ],
+    "v8_confirm_04/v13_confirm_06": [
+      0,
+      0
+    ],
+    "v8_confirm_04/v13_confirm_07": [
+      0,
+      0
+    ],
+    "v8_confirm_05/v13_confirm_00": [
+      0,
+      0
+    ],
+    "v8_confirm_05/v13_confirm_01": [
+      0,
+      0
+    ],
+    "v8_confirm_05/v13_confirm_02": [
+      0,
+      0
+    ],
+    "v8_confirm_05/v13_confirm_03": [
+      0,
+      0
+    ],
+    "v8_confirm_05/v13_confirm_04": [
+      0,
+      0
+    ],
+    "v8_confirm_05/v13_confirm_05": [
+      0,
+      0
+    ],
+    "v8_confirm_05/v13_confirm_06": [
+      0,
+      0
+    ],
+    "v8_confirm_05/v13_confirm_07": [
+      0,
+      0
+    ],
+    "v8_confirm_06/v13_confirm_00": [
+      0,
+      0
+    ],
+    "v8_confirm_06/v13_confirm_01": [
+      0,
+      0
+    ],
+    "v8_confirm_06/v13_confirm_02": [
+      0,
+      0
+    ],
+    "v8_confirm_06/v13_confirm_03": [
+      0,
+      0
+    ],
+    "v8_confirm_06/v13_confirm_04": [
+      0,
+      0
+    ],
+    "v8_confirm_06/v13_confirm_05": [
+      0,
+      0
+    ],
+    "v8_confirm_06/v13_confirm_06": [
+      0,
+      0
+    ],
+    "v8_confirm_06/v13_confirm_07": [
+      0,
+      0
+    ],
+    "v8_confirm_07/v13_confirm_00": [
+      0,
+      0
+    ],
+    "v8_confirm_07/v13_confirm_01": [
+      0,
+      0
+    ],
+    "v8_confirm_07/v13_confirm_02": [
+      0,
+      0
+    ],
+    "v8_confirm_07/v13_confirm_03": [
+      0,
+      0
+    ],
+    "v8_confirm_07/v13_confirm_04": [
+      0,
+      0
+    ],
+    "v8_confirm_07/v13_confirm_05": [
+      0,
+      0
+    ],
+    "v8_confirm_07/v13_confirm_06": [
+      0,
+      0
+    ],
+    "v8_confirm_07/v13_confirm_07": [
+      0,
+      0
+    ],
+    "T0_fixed_displacement_train/v13_confirm_00": [
+      0,
+      0
+    ],
+    "T0_fixed_displacement_train/v13_confirm_01": [
+      0,
+      0
+    ],
+    "T0_fixed_displacement_train/v13_confirm_02": [
+      0,
+      0
+    ],
+    "T0_fixed_displacement_train/v13_confirm_03": [
+      0,
+      0
+    ],
+    "T0_fixed_displacement_train/v13_confirm_04": [
+      0,
+      0
+    ],
+    "T0_fixed_displacement_train/v13_confirm_05": [
+      0,
+      0
+    ],
+    "T0_fixed_displacement_train/v13_confirm_06": [
+      0,
+      0
+    ],
+    "T0_fixed_displacement_train/v13_confirm_07": [
+      0,
+      0
+    ],
+    "historical_geometry_index/v13_confirm_00": [
+      0,
+      0
+    ],
+    "historical_geometry_index/v13_confirm_01": [
+      0,
+      0
+    ],
+    "historical_geometry_index/v13_confirm_02": [
+      0,
+      0
+    ],
+    "historical_geometry_index/v13_confirm_03": [
+      0,
+      0
+    ],
+    "historical_geometry_index/v13_confirm_04": [
+      0,
+      0
+    ],
+    "historical_geometry_index/v13_confirm_05": [
+      0,
+      0
+    ],
+    "historical_geometry_index/v13_confirm_06": [
+      0,
+      0
+    ],
+    "historical_geometry_index/v13_confirm_07": [
+      0,
+      0
+    ],
+    "retrain_historical/v13_confirm_00": [
+      0,
+      0
+    ],
+    "retrain_historical/v13_confirm_01": [
+      0,
+      0
+    ],
+    "retrain_historical/v13_confirm_02": [
+      0,
+      0
+    ],
+    "retrain_historical/v13_confirm_03": [
+      0,
+      0
+    ],
+    "retrain_historical/v13_confirm_04": [
+      0,
+      0
+    ],
+    "retrain_historical/v13_confirm_05": [
+      0,
+      0
+    ],
+    "retrain_historical/v13_confirm_06": [
+      0,
+      0
+    ],
+    "retrain_historical/v13_confirm_07": [
+      0,
+      0
+    ],
+    "physical_synthesis_head/v13_confirm_00": [
+      0,
+      0
+    ],
+    "physical_synthesis_head/v13_confirm_01": [
+      0,
+      0
+    ],
+    "physical_synthesis_head/v13_confirm_02": [
+      0,
+      0
+    ],
+    "physical_synthesis_head/v13_confirm_03": [
+      0,
+      0
+    ],
+    "physical_synthesis_head/v13_confirm_04": [
+      0,
+      0
+    ],
+    "physical_synthesis_head/v13_confirm_05": [
+      0,
+      0
+    ],
+    "physical_synthesis_head/v13_confirm_06": [
+      0,
+      0
+    ],
+    "physical_synthesis_head/v13_confirm_07": [
+      0,
+      0
+    ],
+    "matched_template_base/v13_confirm_00": [
+      0,
+      0
+    ],
+    "matched_template_base/v13_confirm_01": [
+      0,
+      0
+    ],
+    "matched_template_base/v13_confirm_02": [
+      0,
+      0
+    ],
+    "matched_template_base/v13_confirm_03": [
+      0,
+      0
+    ],
+    "matched_template_base/v13_confirm_04": [
+      0,
+      0
+    ],
+    "matched_template_base/v13_confirm_05": [
+      0,
+      0
+    ],
+    "matched_template_base/v13_confirm_06": [
+      0,
+      0
+    ],
+    "matched_template_base/v13_confirm_07": [
+      0,
+      0
+    ],
+    "adjacent_spectral_head_initialization/v13_confirm_00": [
+      0,
+      0
+    ],
+    "adjacent_spectral_head_initialization/v13_confirm_01": [
+      0,
+      0
+    ],
+    "adjacent_spectral_head_initialization/v13_confirm_02": [
+      0,
+      0
+    ],
+    "adjacent_spectral_head_initialization/v13_confirm_03": [
+      0,
+      0
+    ],
+    "adjacent_spectral_head_initialization/v13_confirm_04": [
+      0,
+      0
+    ],
+    "adjacent_spectral_head_initialization/v13_confirm_05": [
+      0,
+      0
+    ],
+    "adjacent_spectral_head_initialization/v13_confirm_06": [
+      0,
+      0
+    ],
+    "adjacent_spectral_head_initialization/v13_confirm_07": [
+      0,
+      0
+    ],
+    "C_dense_control/v13_confirm_00": [
+      0,
+      0
+    ],
+    "C_dense_control/v13_confirm_01": [
+      0,
+      0
+    ],
+    "C_dense_control/v13_confirm_02": [
+      0,
+      0
+    ],
+    "C_dense_control/v13_confirm_03": [
+      0,
+      0
+    ],
+    "C_dense_control/v13_confirm_04": [
+      0,
+      0
+    ],
+    "C_dense_control/v13_confirm_05": [
+      0,
+      0
+    ],
+    "C_dense_control/v13_confirm_06": [
+      0,
+      0
+    ],
+    "C_dense_control/v13_confirm_07": [
+      0,
+      0
+    ],
+    "long_tail_A/v13_confirm_00": [
+      0,
+      0
+    ],
+    "long_tail_A/v13_confirm_01": [
+      0,
+      0
+    ],
+    "long_tail_A/v13_confirm_02": [
+      0,
+      0
+    ],
+    "long_tail_A/v13_confirm_03": [
+      0,
+      0
+    ],
+    "long_tail_A/v13_confirm_04": [
+      0,
+      0
+    ],
+    "long_tail_A/v13_confirm_05": [
+      0,
+      0
+    ],
+    "long_tail_A/v13_confirm_06": [
+      0,
+      0
+    ],
+    "long_tail_A/v13_confirm_07": [
+      0,
+      0
+    ],
+    "long_tail_gradient_calibration/v13_confirm_00": [
+      0,
+      0
+    ],
+    "long_tail_gradient_calibration/v13_confirm_01": [
+      0,
+      0
+    ],
+    "long_tail_gradient_calibration/v13_confirm_02": [
+      0,
+      0
+    ],
+    "long_tail_gradient_calibration/v13_confirm_03": [
+      0,
+      0
+    ],
+    "long_tail_gradient_calibration/v13_confirm_04": [
+      0,
+      0
+    ],
+    "long_tail_gradient_calibration/v13_confirm_05": [
+      0,
+      0
+    ],
+    "long_tail_gradient_calibration/v13_confirm_06": [
+      0,
+      0
+    ],
+    "long_tail_gradient_calibration/v13_confirm_07": [
+      0,
+      0
+    ],
+    "v13_confirm_00/v13_confirm_01": [
+      0,
+      0
+    ],
+    "v13_confirm_00/v13_confirm_02": [
+      0,
+      0
+    ],
+    "v13_confirm_00/v13_confirm_03": [
+      0,
+      0
+    ],
+    "v13_confirm_00/v13_confirm_04": [
+      0,
+      0
+    ],
+    "v13_confirm_00/v13_confirm_05": [
+      0,
+      0
+    ],
+    "v13_confirm_00/v13_confirm_06": [
+      0,
+      0
+    ],
+    "v13_confirm_00/v13_confirm_07": [
+      0,
+      0
+    ],
+    "v13_confirm_01/v13_confirm_02": [
+      0,
+      0
+    ],
+    "v13_confirm_01/v13_confirm_03": [
+      0,
+      0
+    ],
+    "v13_confirm_01/v13_confirm_04": [
+      0,
+      0
+    ],
+    "v13_confirm_01/v13_confirm_05": [
+      0,
+      0
+    ],
+    "v13_confirm_01/v13_confirm_06": [
+      0,
+      0
+    ],
+    "v13_confirm_01/v13_confirm_07": [
+      0,
+      0
+    ],
+    "v13_confirm_02/v13_confirm_03": [
+      0,
+      0
+    ],
+    "v13_confirm_02/v13_confirm_04": [
+      0,
+      0
+    ],
+    "v13_confirm_02/v13_confirm_05": [
+      0,
+      0
+    ],
+    "v13_confirm_02/v13_confirm_06": [
+      0,
+      0
+    ],
+    "v13_confirm_02/v13_confirm_07": [
+      0,
+      0
+    ],
+    "v13_confirm_03/v13_confirm_04": [
+      0,
+      0
+    ],
+    "v13_confirm_03/v13_confirm_05": [
+      0,
+      0
+    ],
+    "v13_confirm_03/v13_confirm_06": [
+      0,
+      0
+    ],
+    "v13_confirm_03/v13_confirm_07": [
+      0,
+      0
+    ],
+    "v13_confirm_04/v13_confirm_05": [
+      0,
+      0
+    ],
+    "v13_confirm_04/v13_confirm_06": [
+      0,
+      0
+    ],
+    "v13_confirm_04/v13_confirm_07": [
+      0,
+      0
+    ],
+    "v13_confirm_05/v13_confirm_06": [
+      0,
+      0
+    ],
+    "v13_confirm_05/v13_confirm_07": [
+      0,
+      0
+    ],
+    "v13_confirm_06/v13_confirm_07": [
+      0,
+      0
+    ]
+  },
+  "parents": 5888,
+  "observations": 35328,
+  "ancestry_sources": {
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v7_01\\data\\confirm\\seal.json": "a327abf3c7db6cd00aa66f73214ae2bf3ae3e38bcacc0c0e36f8d71f6209e784",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v7_01\\data\\confirm\\v7_confirm_00_fingerprints.json": "de77a2ab0c93265947878bdc7293b593ffb0be9649f87c7d1b8bb35162a8313d",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v7_01\\data\\confirm\\v7_confirm_01_fingerprints.json": "7946d602796a52c47b49e3d239ceb254deb9021aebb03d01bb830b922209f732",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v8_01\\data\\confirm\\seal.json": "cc9cf6cf0a8efeb16221c7431c3b7a035d55b835da6a520cec6b85be09bfbbe0",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v8_01\\data\\confirm\\v8_confirm_00_fingerprints.json": "97da0bc1b44fc520eed7a8c1ada06c51be52ce2fdcee63e2c69ff089ad134e1f",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v8_01\\data\\confirm\\v8_confirm_01_fingerprints.json": "2def958050e474af7c0b1f678f7a0b91d8f627176bbfac560f5915de44937be2",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v8_01\\data\\confirm\\v8_confirm_02_fingerprints.json": "07afeb59d3623f1cbbe2bd10d5e1bbf215ea2cf54a3e7f4c9d28e11bc8476436",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v8_01\\data\\confirm\\v8_confirm_03_fingerprints.json": "0dd096fcee910b9d04c15509b7925f49ffc3a8d0e119b31a3f50fe5162a70305",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v8_01\\data\\confirm\\v8_confirm_04_fingerprints.json": "5031f27f8c7eae4ed0f1c78343909e9f1cb8a0213414331dff893ec00ef5b6d8",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v8_01\\data\\confirm\\v8_confirm_05_fingerprints.json": "53d1a88cc12f0a4f1f41e49a3ac4c1aa61aa04391c8b916988a870cf96798c26",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v8_01\\data\\confirm\\v8_confirm_06_fingerprints.json": "af8c1deea9613eb2c3da94602037d67a419dde9731fbc4ee2a06f71e94c11ffa",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v8_01\\data\\confirm\\v8_confirm_07_fingerprints.json": "b995c2efadcc12513cc04460b3fe29c0849643425c355a2860bd7f8179e8260b",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\unconditional_score\\experiments\\mix26_training_repair\\DATA\\train.jsonl": "c42d56dc56d8b382f651e6959c0d9062ed8a4e72bccba247122cacfee5943635",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\unconditional_score\\experiments\\mix26_training_repair\\DATA\\train.npz": "a5cb5d4957fff92aae965ad8dcfb4bbd3888fe5550a69dc2ca532bb98b0da265",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\unconditional_score\\experiments\\mix26_training_repair\\DATA\\manifest.json": "c61dd4a361574b7009dfc4d3acf4e6e6a8cbb6aee5792a2139766a9b9d4f7df2",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\unconditional_score\\experiments\\mechanical_score_tail_coverage_dsm\\adaptive_long_dsm\\run01\\HISTORICAL_IDS.npz": "f82e807785b89963bcb0efc03230b795925d5f07d41e5f8dd16b17ec7763b14d",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\unconditional_score\\experiments\\mix26_training_repair\\DATA\\dev.jsonl": "e05ad5e8df98ca1029c1abb3991e21edcf4b36f2aa31d6aae67400c65e78bbdf",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\unconditional_score\\experiments\\mix26_training_repair\\DATA\\test_gain_boundary.jsonl": "1a082598fa018c17947dea0ec9a9026f147a3d6edcac04144471326aed3e1bab",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\unconditional_score\\experiments\\mix26_training_repair\\DATA\\test_highcount.jsonl": "6cc7bfb8e438170e64411a2a224aa525fd65bb3b55c8969479c524e69ef51cb8",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\unconditional_score\\experiments\\mix26_training_repair\\DATA\\test_iid.jsonl": "f9634237cd94ad463da8fd4a18841d811ff4315350716ea0dc220de0f1152e58",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\unconditional_score\\experiments\\mix26_training_repair\\DATA\\test_nearfreq.jsonl": "9681004a4ce7de74f8888a78ca5489fafb96c0a4c02f1a4f8395bef63bc28422",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\unconditional_score\\experiments\\mix26_training_repair\\DATA\\test_weak.jsonl": "c02c089f44640905ec9f812c167a3f2702cb876a419a8cbf003c29659ae4f273",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\unconditional_score\\experiments\\mix26_training_repair\\DATA\\test_window_shifted.jsonl": "51f12f2822268fc827b1660db88e3173d9e3b58fd3b9e5cbe923d72aa20c20bf",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\unconditional_score\\experiments\\mechanical_score_tail_coverage_dsm\\acceleration_transfer\\run01\\calibration\\parents\\parents.json": "2d318578a6a5869232592eef18ba830b3f8c85b2a14fad5c1441222bdc9e35c6",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\unconditional_score\\experiments\\mechanical_score_tail_coverage_dsm\\acceleration_transfer\\run01\\engineering\\parents\\parents.json": "2ef541669311cba4ca0b0bfda10af18a81b21e08b2b0380502a013c795e6564c",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\unconditional_score\\experiments\\mechanical_score_tail_coverage_dsm\\acceleration_transfer\\run01\\Q1\\natural_null\\parents.json": "d95720b04485ab28ed42ec4f84eb728e7a46ab1da8eb9019b3a6e6efd033f567",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\unconditional_score\\experiments\\mechanical_score_tail_coverage_dsm\\acceleration_transfer\\run01\\Q1\\parents\\parents.json": "1251126d5db6feb17182e7c09aa32b53836bf67e79c81256cdb5dfc7d6b3ca00",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\unconditional_score\\experiments\\mechanical_score_tail_coverage_dsm\\acceleration_transfer\\run01\\scale\\parents.json": "0efe9a38b742ff5103d1fd29f7a39a4f981f21a511f11d88afa4b59bbcbd4f6c",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\unconditional_score\\experiments\\mechanical_score_tail_coverage_dsm\\modal_parameter_supervision_pilot\\run01\\calibration\\IDENTITIES.json": "c9a412ac098f1c7c4f8c122c3d64fe10649a737cabb692c90f34efe488ba68a4",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\unconditional_score\\experiments\\mechanical_score_tail_coverage_dsm\\modal_parameter_supervision_pilot\\run01\\confirmation\\IDENTITIES.json": "db76d1ba33049b63de8226e66c25f4243779d94021101adbf1da497f2dceb2a8",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\unconditional_score\\experiments\\mechanical_score_tail_coverage_dsm\\modal_parameter_supervision_pilot\\run01\\development\\IDENTITIES.json": "3ddd41f43222eaf534fbdb5dfc95afa7be88153d1732d4e009fdaf7900f94206",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\unconditional_score\\experiments\\mechanical_score_tail_coverage_dsm\\modal_parameter_supervision_pilot\\run01\\engineering\\IDENTITIES.json": "ca452585acf33b244f3e9f8c1cc9901ce3f1dc732f682a009d23cef57ca5d6b0",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\unconditional_score\\experiments\\mechanical_score_tail_coverage_dsm\\modal_parameter_supervision_pilot\\run01\\smoke\\IDENTITIES.json": "5651076207ae2bacec66287413d219a9f1c11e33b97bad50744cb9ffcbaa7796",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\unconditional_score\\experiments\\mechanical_score_tail_coverage_dsm\\modal_parameter_supervision_pilot\\run01\\train\\IDENTITIES.json": "c99cfec3c95bbb81642fb3778450f551486a47b6be9493cda333cff55db84e16",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\unconditional_score\\experiments\\mechanical_score_tail_coverage_dsm\\modal_parameter_supervision_pilot\\run01\\tuning\\IDENTITIES.json": "f4f893d9c9ae77ce1e54c4b2969c7db9ed785572bebdb2ff0f9110a6edc3134e",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\unconditional_score\\experiments\\mechanical_score_tail_coverage_dsm\\acceleration_transfer\\frf_classical_comparison\\CASE_PARAMETERS.json": "d3f57abbbf46e9ac3506394b8b9bdc66d1e933ed9bdf646d5773a62939e5eac9",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\unconditional_score\\experiments\\mechanical_score_tail_coverage_dsm\\acceleration_transfer\\frf_eight_plus_peaks\\CASE_PARAMETERS.json": "f619a9a5a1494fe77297621d1e959b421d2daa03ba048dbb57139c68ac0a5dfb",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\unconditional_score\\experiments\\mechanical_score_tail_coverage_dsm\\acceleration_transfer\\frf_many_peaks_0_5_10_15db\\CASE_PARAMETERS.json": "1966536dd6075c9afe78afb4170d028b2ca85faacee103c53405b8bd0cbee960",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\unconditional_score\\experiments\\mechanical_score_tail_coverage_dsm\\acceleration_transfer\\modal_research_program\\spectral_dictionary_synthesis\\data\\train.npz": "18ec6900e2544dfac5a26b1d4ef7062ea19f70cf9994886c985122822c87229e",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\unconditional_score\\experiments\\mechanical_score_tail_coverage_dsm\\acceleration_transfer\\modal_research_program\\spectral_context_replication\\data\\train.npz": "26bbc54792125e3ca0245ca24aa12e26d19c6c693ff18de54ade5ecd6a56c95c",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\unconditional_score\\experiments\\mechanical_score_tail_coverage_dsm\\acceleration_transfer\\modal_research_program\\spectral_context_pilot\\data\\train.npz": "9f781fa2a14fb183aa92de94e87b95a24272eac85a803dfbe71c5d307f076419",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\unconditional_score\\experiments\\mechanical_score_tail_coverage_dsm\\acceleration_transfer\\dense_modal_pilot\\data\\train.npz": "56e9bc0b608dd9c69d7299ce57456c16fc74988cc754532dbe886af3698daae7",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\unconditional_score\\experiments\\mechanical_score_tail_coverage_dsm\\acceleration_transfer\\long_tail_paired_pilot\\run01\\data\\train.npz": "9e744b6f0e93ff9a3b377345a6e204588a70dd2c3d0903b5d02fa8a9a2280960",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\unconditional_score\\experiments\\mechanical_score_tail_coverage_dsm\\acceleration_transfer\\long_tail_paired_pilot\\run01\\data\\tune.npz": "ab0d067c01e1d0ca601a4878f420a53caad1e286a20a6327dcd33f15d32b6536",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\unconditional_score\\experiments\\mechanical_score_tail_coverage_dsm\\acceleration_transfer\\long_tail_paired_pilot\\panel.py": "d25e8a2c1057d292d7689e0903b274d314e33d0f2b943843f17f6b966c129ade",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\conv_cp_runs\\mechanical_v5_teacher_review\\overlap.json": "3ab573c941451e13f3392967ab58eccf64b1c7de49dda3183c741ceedbb6489d",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\unconditional_score\\experiments\\mechanical_score_tail_coverage_dsm\\acceleration_transfer\\run01\\ELIGIBILITY.json": "2b8f88aa48e6b751310c1dbe3626da0bb21163aabbc9875d082575d2a7a61bb3",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\unconditional_score\\experiments\\mechanical_score_tail_coverage_dsm\\acceleration_transfer\\signals.py": "dcac9201491a43a734536d36e7f3733dc16133b85bd8b0408c86acdb5bb0e8f6",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\unconditional_score\\experiments\\mechanical_score_tail_coverage_dsm\\acceleration_transfer\\experiment.py": "052cec86705a8d4d313ecf10c520ff6209078678d5786b813773748977155e2d",
+    "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\unconditional_score\\experiments\\mechanical_score_tail_coverage_dsm\\acceleration_transfer\\modal_research_program\\spectral_dictionary_synthesis\\models\\ENDPOINTS.json": "e24d9330c0a7bac8c6c6941d09f6e7f198b93a6765806db0e05c2d8cee74239f"
+  }
+}

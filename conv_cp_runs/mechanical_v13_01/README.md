@@ -27,6 +27,8 @@
 python conv_cp_runs/mechanical_v13_01/program/score_dev_archive.py predictions.npz --out dev-score --workers 4
 ```
 
-## 独立确认板封存登记
+## 独立确认板
 
-原 2,048 条近频确认记录的本地目录为 `data/confirm/`。封存文件为 `data/confirm/seal.json`，决策文件为 `comparison/confirm/decision.json`。以上路径相对于本目录，确认板记录及文件内容在 Stage 2 通过门控后读取。[路径登记](development_manifest.json)
+原确认板的 8 个分片共含 5,888 个父结构、35,328 条波形。其中 2,048 条为 `snr == 10` 且 `group == "near"` 的近频确认记录。每片的观测与真值按 `id` 对齐，工程切片的筛选条件记录在清单中。[原始分片](data/confirm/) · [原封存清单](data/confirm/seal.json) · [工程评分汇总](comparison/confirm/engineering.csv)
+
+原 `seal.json` 的 SHA-256 与工作区原件一致，文件中的路径保留生成时的工作区位置。在其他电脑上可用确认板清单的仓库相对路径定位分片，并核对 SHA-256。后续实验仍按 Stage 2 通过门控后使用确认板的流程执行。[分片路径和 SHA-256](confirmation_manifest.json)
