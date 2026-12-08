@@ -1,0 +1,108 @@
+{
+  "format": "conv-cp-inference-state-dict-v1",
+  "models": {
+    "v13-hot": {
+      "17": {
+        "file": "v13-hot-seed17-step24000.pt",
+        "seed": 17,
+        "step": 24000,
+        "artifact": "inference_state_dict",
+        "sha256": "6e943c66ba3882e096b0cc2e66bfbe76670a38be236c6162719fdf40a177b5f8",
+        "source_checkpoint_sha256": "4a0b984018fd4ee9864b3169eab71450e2357c7fe6e68141db15b7504cdb7d5c",
+        "source_phase": "initialization",
+        "independent_near": {
+          "complete": 680,
+          "records": 2048,
+          "paired_u_difference_pp": 7.91015625,
+          "paired_u_lower_pp": 5.76171875,
+          "paired_u_upper_pp": 10.009765625
+        }
+      },
+      "29": {
+        "file": "v13-hot-seed29-step24000.pt",
+        "seed": 29,
+        "step": 24000,
+        "artifact": "inference_state_dict",
+        "sha256": "fffea68da72f05f8b07a2d80d6d86c8553d6745d3d34cb399526f8dcbf0c50af",
+        "source_checkpoint_sha256": "30dce7cc4f8f1720dcb7de4b50cad725b5695037b75a7ec649bf0b7fa2b8e7d3",
+        "source_phase": "initialization",
+        "independent_near": {
+          "complete": 619,
+          "records": 2048,
+          "paired_u_difference_pp": 4.1015625,
+          "paired_u_lower_pp": 1.85546875,
+          "paired_u_upper_pp": 6.300048828124982
+        }
+      }
+    },
+    "v14-warmup": {
+      "17": {
+        "file": "v14-warmup-seed17-step08000.pt",
+        "seed": 17,
+        "step": 8000,
+        "artifact": "inference_state_dict",
+        "sha256": "d83573ef6bcd1afd72364742328941248e759259d79378fdaffa5ac75739c8aa",
+        "source_checkpoint_sha256": "c2cced8288444f27073c1939c2b0cc55f6acb93779413e6b4f2b0adee1a98ab5",
+        "source_phase": "warmup",
+        "validation_stage": "experimental_warmup"
+      },
+      "29": {
+        "file": "v14-warmup-seed29-step08000.pt",
+        "seed": 29,
+        "step": 8000,
+        "artifact": "inference_state_dict",
+        "sha256": "8ae6c77ce6e193da44c45ea30772e0cba02298ee5ee0485bfae9c835ee6922df",
+        "source_checkpoint_sha256": "f5e764ad3058675dbb61a829f3e535889ab99fa8ec40f986d03f4d31c3cfeab5",
+        "source_phase": "warmup",
+        "validation_stage": "experimental_warmup"
+      }
+    },
+    "v14-warmup-retry": {
+      "17": {
+        "file": "v14-warmup-retry-seed17-step04000.pt",
+        "seed": 17,
+        "step": 4000,
+        "artifact": "inference_state_dict",
+        "sha256": "c0988ecfb84f08a67ce0be265eb5e38eaf7f9b35e4ccee49e0f746f5d312f9ff",
+        "source_checkpoint_sha256": "98368c159af6d29726b232d03016e285f65f094623b1ff94ae0318d3a74061f3",
+        "source_phase": "warmup_retry",
+        "validation_stage": "experimental_warmup"
+      },
+      "29": {
+        "file": "v14-warmup-retry-seed29-step04000.pt",
+        "seed": 29,
+        "step": 4000,
+        "artifact": "inference_state_dict",
+        "sha256": "6c552a3665009396cadda37c8caba1a6f7004b2ef3d1901842e79171ed62bfa9",
+        "source_checkpoint_sha256": "3836c2cc7210668681ea367e5288f6246f4cd638e49a045a23e84772f42a798d",
+        "source_phase": "warmup_retry",
+        "validation_stage": "experimental_warmup"
+      }
+    }
+  },
+  "anchor_dictionary": {
+    "file": "dictionary_512_2048.npz",
+    "sha256": "7000613e3977e73a59c0a87473a58221d2d145985403b04a221ba6b312347030",
+    "shape": [
+      3364,
+      1682
+    ],
+    "source_sha256": "d282a73f7dfc4f993db243246d86864fd357f563dbb1d9058e8a06a632a1ebf9",
+    "bytes": 21094850
+  },
+  "input": {
+    "anchor_hz": 512,
+    "anchor_samples": 2048,
+    "simulated_acceleration_scale": 69332.40595134764,
+    "sigma_supported_normalized": [
+      0.003,
+      1.0
+    ],
+    "native_sample_rates": [
+      256,
+      512,
+      1024,
+      2048
+    ]
+  }
+}

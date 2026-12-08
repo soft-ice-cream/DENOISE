@@ -1,0 +1,138 @@
+{
+  "v13_hot": {
+    "batch": 32,
+    "report_every": 500,
+    "head_lr": 0.0003,
+    "group_clip": 1.0,
+    "continuation_rates": {
+      "A": 3e-05,
+      "B": 0.0001
+    },
+    "weight_scale": 2.0,
+    "initialization_rates": {
+      "Hot": 0.0001,
+      "Cold": 0.0001
+    },
+    "initialization_optimizer": "reset both; start stream after A/B",
+    "horizons": {
+      "continuation": [
+        2500,
+        5000
+      ],
+      "weighted": [
+        5000
+      ],
+      "initialization": [
+        12000,
+        24000
+      ]
+    }
+  },
+  "v14": {
+    "seeds": [
+      17,
+      29
+    ],
+    "batch": 32,
+    "microbatches": {
+      "512/1536": 32,
+      "512/2048": 32,
+      "512/3072": 32,
+      "1024/1536": 32,
+      "1024/2048": 32,
+      "1024/3072": 32
+    },
+    "grids": [
+      [
+        512,
+        1536
+      ],
+      [
+        512,
+        2048
+      ],
+      [
+        512,
+        3072
+      ],
+      [
+        1024,
+        1536
+      ],
+      [
+        1024,
+        2048
+      ],
+      [
+        1024,
+        3072
+      ]
+    ],
+    "development_grids": [
+      [
+        512,
+        1536
+      ],
+      [
+        512,
+        2048
+      ],
+      [
+        512,
+        3072
+      ],
+      [
+        1024,
+        1536
+      ],
+      [
+        1024,
+        2048
+      ],
+      [
+        1024,
+        3072
+      ],
+      [
+        512,
+        2560
+      ]
+    ],
+    "mixture": {
+      "P1": 2000,
+      "P2": 2000,
+      "P3": 1600,
+      "P4": 2400
+    },
+    "equal_mixture": {
+      "P1": 2000,
+      "P2": 2000,
+      "P3": 2000,
+      "P4": 2000
+    },
+    "warmup": {
+      "steps": 8000,
+      "interim": 4000,
+      "margin": -0.03,
+      "anchor_fraction": 0.15,
+      "backup_anchor_fraction": 0.225,
+      "backups": 1,
+      "objective": "clean"
+    },
+    "supervision": {
+      "steps": 24000,
+      "interim": 12000,
+      "arms": {
+        "A": "clean",
+        "B": "mixed"
+      },
+      "development_margin": -0.02,
+      "tie": "A"
+    },
+    "training_rates": {
+      "head": 0.0003,
+      "backbone": 0.0001,
+      "final": 1e-05
+    }
+  }
+}
