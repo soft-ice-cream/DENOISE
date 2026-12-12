@@ -1,0 +1,24 @@
+{
+  "version": "MIX26_LOW_SIGMA_PILOT_V1",
+  "parent": "MIX25 step4000 EMA, paired by source seed",
+  "parent_sha256": {
+    "7311": "92d7aad9a259698f6335eb7d58aaa327919267dec31e7dd1ef9d88d3649b99eb",
+    "9473": "b01780a8ace2181c6bbaf00d916ad421bd129b94efba280cc273abe245436a6b"
+  },
+  "seeds": [7311, 9473],
+  "arms": ["T0", "T1", "T2"],
+  "updates": 1000,
+  "effective_batch": 8,
+  "micro_batch": 2,
+  "optimizer": {"kind": "AdamW", "lr": 0.0001, "betas": [0.9, 0.99], "weight_decay": 0.0, "warmup_steps": 100, "clip_grad": 1.0},
+  "ema_decay": 0.995,
+  "precision": "FP32 no autocast/TF32, MATH SDPA",
+  "sigma_bins": [0.003, 0.012818610191887021, 0.05477225575051661, 0.23403473193207158, 1.0],
+  "T0": "eight independent logUniform(0.003,1) samples per update",
+  "T1": "two samples from each of four equal log-width bins per update",
+  "T2": "four samples logUniform(0.003,0.03), four logUniform(0.03,1) per update",
+  "evaluation_sigmas": [0.003, 0.005, 0.01, 0.02, 0.03, 0.05, 0.1, 0.2, 0.4, 0.7, 1.0],
+  "validation_steps": [0, 500, 1000],
+  "checkpoint_every": 100,
+  "data_manifest_sha256": "c61dd4a361574b7009dfc4d3acf4e6e6a8cbb6aee5792a2139766a9b9d4f7df2"
+}

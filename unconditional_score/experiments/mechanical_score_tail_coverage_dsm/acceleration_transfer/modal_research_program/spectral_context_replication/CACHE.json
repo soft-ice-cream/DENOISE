@@ -1,0 +1,9 @@
+{
+  "npz": "3f072ac1585b25d049c7dece61611d1bd175a10fa0325aaf32ed4a9882e9d6a3",
+  "data": "26bbc54792125e3ca0245ca24aa12e26d19c6c693ff18de54ade5ecd6a56c95c",
+  "parents": 1536,
+  "noise_realizations": 6144,
+  "seed": 120264493,
+  "C_state": "7631a7596da732c8ce922ac7d511f7d310b98b533a074a7cc95ee971586ad511",
+  "cache_implementation": "8891968d9d074b3b18558d4da46e61ffb723c34157959a85522826e06c267b5b"
+}

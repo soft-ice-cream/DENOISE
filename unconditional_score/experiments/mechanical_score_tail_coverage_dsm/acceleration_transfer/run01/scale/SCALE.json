@@ -1,0 +1,11 @@
+{
+  "x": 0.4650187711726629,
+  "a": 69332.40595134764,
+  "acceleration_calibration_median_rms": 21046.29072893888,
+  "original_displacement_train_normalized_median_rms": 0.3035563304078559,
+  "calibration_seal_sha256": {
+    "clean.npz": "6dadd0bc13bae972b6c89ae81bc80a40026366b99fa0ca60c513c07077a0e85c",
+    "parents.json": "0efe9a38b742ff5103d1fd29f7a39a4f981f21a511f11d88afa4b59bbcbd4f6c"
+  },
+  "units": "simulation mass, impulse and engine output gain, no absolute sensor calibration"
+}

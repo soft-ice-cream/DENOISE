@@ -1,0 +1,77 @@
+{
+  "scope": "simulation_only",
+  "source": {
+    "source_3000": {
+      "path": "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\unconditional_score\\diagnostics\\pure_v2_4s_followup\\checkpoint_3000.pt",
+      "sha256": "fccd0479b1b5caa760eae5835aac26b1da9d738b31cc90edc8db5cc4180dc7f3",
+      "step": 3000,
+      "raw_sha256": "6a6c146d1d4895be74530e3ef5ff3f28d157a8426ddda2fc3735dc3c3a724e88",
+      "ema_sha256": "a2851e3699cf4c20c58c8e67ad49e190a1e99ef714124e02a1e9ced375d8b31c"
+    },
+    "source_4000": {
+      "CONTINUE_J": {
+        "path": "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\unconditional_score\\diagnostics\\reference_impulse_paired_v1\\CHECKPOINTS\\CONTINUE_J\\checkpoint_4000.pt",
+        "sha256": "a70d460321e4d33ebe70e292f827a8fc3882292bbd09c37e110f45eff107377b",
+        "raw_sha256": "38999418eb8b317a39dc7690dd6e3fde7b2377c13f47336a0e3da765fee14cbd",
+        "ema_sha256": "7a629afb1c5722b3072d20188faa7fe979c1877bedd52176f7e1edabd40c587c"
+      },
+      "REFERENCE_J": {
+        "path": "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\unconditional_score\\diagnostics\\reference_impulse_paired_v1\\CHECKPOINTS\\REFERENCE_J\\checkpoint_4000.pt",
+        "sha256": "a2f099d36621c8b245b493413f3c21b54bab3402bf655cbc5cfe8e5e8ccdc11d",
+        "raw_sha256": "fe773951bc82807dee232c49547ce0a5355ce4b253c06a20d5d862363651e141",
+        "ema_sha256": "2fc54346cd04270e66ac80cbc417b202d9cc4020775565562e804aa9bb4f7218"
+      }
+    },
+    "scale_v2": 0.4650187711726629,
+    "scale_asset_sha256": "ad2f8c0c1c3e1464ce8868c18ad99bd070ca1c778f6233285de8704ae2ef4e47",
+    "modal_evaluator_sha256": "68848f8954b5606a3f88b396e72b61d9cc704554e04e873d07aa5bc54e6f3311",
+    "legacy_report_sha256": "ee49be02dcb1efb79e21e843be099bdecabe20613fdc10c6b8fff4c5e02d9cd1"
+  },
+  "root_seed": 731262011,
+  "source_steps": {
+    "ALIGN_R0": 4000,
+    "ALIGN_R1": 3000
+  },
+  "target_step": 10000,
+  "added_paired_updates": {
+    "ALIGN_R0": 6000,
+    "ALIGN_R1": 7000
+  },
+  "total_branch_updates_cap": 26000,
+  "train_wall_cap_seconds": 10800,
+  "global_wall_cap_seconds": 28800,
+  "report_reserve_seconds": 1800,
+  "network_inputs": [
+    "u",
+    "sigma"
+  ],
+  "J_ref": 1.02469507659596,
+  "N": 2048,
+  "fs": 512,
+  "scale_v2": 0.4650187711726629,
+  "sigma_data": 1.0,
+  "training_sigma_support": [
+    0.003,
+    1.0
+  ],
+  "development_steps": [
+    4000,
+    7000,
+    10000
+  ],
+  "P_REF_sigma": [
+    0.003,
+    0.01,
+    0.03,
+    0.05,
+    0.1,
+    0.3,
+    1.0
+  ],
+  "P_RAND_sigma": [
+    0.05,
+    0.1
+  ],
+  "no_SDE_until_numeric_gate": true,
+  "posterior_calibration_status": "not_established"
+}

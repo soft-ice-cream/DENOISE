@@ -1,0 +1,143 @@
+{
+  "data": {
+    "kind": "controlled_local_global_continuous",
+    "n": 256,
+    "fs": 512.0,
+    "components_path": "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\unconditional_score\\diagnostics\\random_modal_gaussian_mixture\\mixture_components.npz",
+    "components_sha256": "5c800465e316fc6d497dbcd8b055ef4cb023ebbe698887cf2c5a2e8067d8461e",
+    "parameters_path": "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\unconditional_score\\diagnostics\\random_modal_gaussian_mixture\\components.json",
+    "parameters_sha256": "6c18246a05561ef7ef1209cd75135e9d4fad16dcde185a1e2bdb98909e992c6e",
+    "benchmark_manifest_sha256": "0f0a55050dd5bafffe71ffd89de8d85232c9e0da9bce0277c6b013bc83605048"
+  },
+  "model": {
+    "base": 16,
+    "multipliers": [
+      1,
+      2,
+      4
+    ],
+    "embedding": 64,
+    "dropout": 0.0,
+    "attention": true,
+    "attention_heads": 4,
+    "position_channel": true
+  },
+  "model_options": {
+    "input_bypass": false
+  },
+  "noise": {
+    "min": 0.003,
+    "max": 10.0,
+    "log_mean": -1.0,
+    "log_std": 1.2,
+    "uniform_fraction": 0.2
+  },
+  "meta": {
+    "scale": 0.7091884983690206,
+    "sigma_data": 1.0,
+    "normalization_id": "479342365b4e9bf3712211c82d76f575c1df17b6bc2f8633ddda329f82db428c"
+  },
+  "source": {
+    "source": "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\unconditional_score\\experiments\\broad_modal_v1_training_sufficiency\\TRAINING_U\\checkpoint_20000.pt",
+    "source_file_sha256": "59767fc2209c6d28991eb4091491ca0af8f5e4ad89fc57b3ce200bac1f2da1ba",
+    "parameter_sha256": "d82ea862cd3c62d3d112cd7c6bf5c2f379ce7fb6f9e87874eca55030faf5a23a",
+    "package": "C:\\Users\\89516\\Documents\\ChatGPT\\denoise\\unconditional_score\\diagnostics\\u_budget_posterior_comparison_v1\\frozen_U20000_EMA.pt",
+    "package_sha256": "985eb5062366a24e309728028aff0169628161dce021e3e610a4178d5a30c159"
+  },
+  "train": {
+    "steps": 10000,
+    "micro_batch": 32,
+    "accumulation": 2,
+    "lr": 2e-05,
+    "warmup": 100,
+    "betas": [
+      0.9,
+      0.99
+    ],
+    "weight_decay": 0.0,
+    "clip_grad": 1.0,
+    "ema_half_life_samples": 20000,
+    "precision": "FP32",
+    "schedule": "warmup_constant",
+    "save_every": 500,
+    "log_every": 50,
+    "target": "branch argument STD stable_DSM_F or RB conditional_mean_F",
+    "loss": "all_coordinate_mean"
+  },
+  "eval": {
+    "original_sigmas": [
+      0.003,
+      0.01,
+      0.03,
+      0.1,
+      0.3,
+      1.0,
+      3.0,
+      10.0
+    ],
+    "steps": [
+      0,
+      1000,
+      5000,
+      10000
+    ],
+    "main_endpoint": "new stage10000 EMA",
+    "development_versions": [
+      "raw",
+      "EMA"
+    ],
+    "confirmation_after_both_completed": true,
+    "batch": 32,
+    "fixed_figure_records": [
+      0,
+      1
+    ],
+    "bootstrap_replicates": 2000
+  },
+  "seeds": {
+    "train": {
+      "shared_theta": 202611101001,
+      "shared_a": 202611101002,
+      "shared_r": 202611101003,
+      "extra_local_theta": 202611101004,
+      "extra_local_a": 202611101005,
+      "extra_local_r": 202611101006,
+      "global_theta": 202611101007,
+      "global_a": 202611101008,
+      "global_r": 202611101009,
+      "permutation": 202611101010,
+      "epsilon": 202611101011,
+      "sigma": 202611101012
+    },
+    "global_torch": 202611101102,
+    "bootstrap": 75021,
+    "validation": {
+      "local": {
+        "theta": 75100,
+        "a": 75101,
+        "r": 75102,
+        "epsilon": 75103
+      },
+      "global": {
+        "theta": 75110,
+        "a": 75111,
+        "r": 75112,
+        "epsilon": 75113
+      }
+    },
+    "confirmation": {
+      "local": {
+        "theta": 75200,
+        "a": 75201,
+        "r": 75202,
+        "epsilon": 75203
+      },
+      "global": {
+        "theta": 75210,
+        "a": 75211,
+        "r": 75212,
+        "epsilon": 75213
+      }
+    }
+  }
+}

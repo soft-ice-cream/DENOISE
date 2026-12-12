@@ -1,0 +1,202 @@
+{
+  "version": 1,
+  "quotas": {
+    "train": [
+      192,
+      192,
+      96
+    ],
+    "dev": [
+      32,
+      32,
+      24
+    ],
+    "confirm": [
+      80,
+      80,
+      48
+    ]
+  },
+  "groups": [
+    "dense5",
+    "dense8",
+    "guard"
+  ],
+  "split_seeds": {
+    "train": 120263101,
+    "dev": 120263102,
+    "confirm": 120263103
+  },
+  "seed_sequence": "[split_seed, group_index, branch_index (global=0/local=1/highcount=2), role_index]",
+  "roles": [
+    "structure",
+    "orientation",
+    "impact",
+    "gain",
+    "measurement_noise"
+  ],
+  "windows": {
+    "n": 2048,
+    "fs": 512,
+    "sensor": {
+      "high_hz": 32768,
+      "sample_rate_hz": 512,
+      "length": 2048,
+      "contact_seconds": 0.004,
+      "free_start_samples": 38,
+      "free_start_seconds": 0.07421875,
+      "fir_delay_seconds": 0.0697021484375,
+      "fir_length": 4569,
+      "area_error": 0.0,
+      "force_eligible_lines": 841,
+      "band_lines": 841,
+      "coordinate": "simulation mass, impulse and engine output gain, no absolute sensor calibration",
+      "phase": "absolute time, output rectangular 0-4 s, known force including centered FIR prehistory"
+    }
+  },
+  "pair_hz": 4,
+  "band_hz": [
+    10,
+    220
+  ],
+  "sigma_range": [
+    0.003,
+    1
+  ],
+  "nominal_snr_db": 10,
+  "selection": "dense5 native global m5/6; dense8 MIX26 highcount conditioned on m8/9/10; for each, closest damped frequency spacing <=4Hz. guard m1-3, spacing >4Hz, alternating equal local and global parents. All fd in [10,220].",
+  "effective_impulse": "J times gain; highcount gain=1 per archive; global/local .75 atom at 1 plus .25 log-uniform [.125,8].",
+  "history_geometry_count": 51568,
+  "historical_sources": {
+    "experiments\\mechanical_score_tail_coverage_dsm\\adaptive_long_dsm\\run01\\HISTORICAL_IDS.npz": {
+      "sha256": "f82e807785b89963bcb0efc03230b795925d5f07d41e5f8dd16b17ec7763b14d",
+      "rows": 37512
+    },
+    "experiments\\mix26_training_repair\\DATA\\dev.jsonl": {
+      "sha256": "e05ad5e8df98ca1029c1abb3991e21edcf4b36f2aa31d6aae67400c65e78bbdf",
+      "rows": 256
+    },
+    "experiments\\mix26_training_repair\\DATA\\test_gain_boundary.jsonl": {
+      "sha256": "1a082598fa018c17947dea0ec9a9026f147a3d6edcac04144471326aed3e1bab",
+      "rows": 128
+    },
+    "experiments\\mix26_training_repair\\DATA\\test_highcount.jsonl": {
+      "sha256": "6cc7bfb8e438170e64411a2a224aa525fd65bb3b55c8969479c524e69ef51cb8",
+      "rows": 128
+    },
+    "experiments\\mix26_training_repair\\DATA\\test_iid.jsonl": {
+      "sha256": "f9634237cd94ad463da8fd4a18841d811ff4315350716ea0dc220de0f1152e58",
+      "rows": 256
+    },
+    "experiments\\mix26_training_repair\\DATA\\test_nearfreq.jsonl": {
+      "sha256": "9681004a4ce7de74f8888a78ca5489fafb96c0a4c02f1a4f8395bef63bc28422",
+      "rows": 128
+    },
+    "experiments\\mix26_training_repair\\DATA\\test_weak.jsonl": {
+      "sha256": "c02c089f44640905ec9f812c167a3f2702cb876a419a8cbf003c29659ae4f273",
+      "rows": 128
+    },
+    "experiments\\mix26_training_repair\\DATA\\test_window_shifted.jsonl": {
+      "sha256": "51f12f2822268fc827b1660db88e3173d9e3b58fd3b9e5cbe923d72aa20c20bf",
+      "rows": 128
+    },
+    "experiments\\mix26_training_repair\\DATA\\train.jsonl": {
+      "sha256": "c42d56dc56d8b382f651e6959c0d9062ed8a4e72bccba247122cacfee5943635",
+      "rows": 2048
+    },
+    "experiments\\mechanical_score_tail_coverage_dsm\\acceleration_transfer\\run01\\calibration\\parents\\parents.json": {
+      "sha256": "2d318578a6a5869232592eef18ba830b3f8c85b2a14fad5c1441222bdc9e35c6",
+      "rows": 400
+    },
+    "experiments\\mechanical_score_tail_coverage_dsm\\acceleration_transfer\\run01\\engineering\\parents\\parents.json": {
+      "sha256": "2ef541669311cba4ca0b0bfda10af18a81b21e08b2b0380502a013c795e6564c",
+      "rows": 128
+    },
+    "experiments\\mechanical_score_tail_coverage_dsm\\acceleration_transfer\\run01\\Q1\\natural_null\\parents.json": {
+      "sha256": "d95720b04485ab28ed42ec4f84eb728e7a46ab1da8eb9019b3a6e6efd033f567",
+      "rows": 240
+    },
+    "experiments\\mechanical_score_tail_coverage_dsm\\acceleration_transfer\\run01\\Q1\\parents\\parents.json": {
+      "sha256": "1251126d5db6feb17182e7c09aa32b53836bf67e79c81256cdb5dfc7d6b3ca00",
+      "rows": 640
+    },
+    "experiments\\mechanical_score_tail_coverage_dsm\\acceleration_transfer\\run01\\scale\\parents.json": {
+      "sha256": "0efe9a38b742ff5103d1fd29f7a39a4f981f21a511f11d88afa4b59bbcbd4f6c",
+      "rows": 256
+    },
+    "experiments\\mechanical_score_tail_coverage_dsm\\modal_parameter_supervision_pilot\\run01\\calibration\\IDENTITIES.json": {
+      "sha256": "c9a412ac098f1c7c4f8c122c3d64fe10649a737cabb692c90f34efe488ba68a4",
+      "rows": 600
+    },
+    "experiments\\mechanical_score_tail_coverage_dsm\\modal_parameter_supervision_pilot\\run01\\confirmation\\IDENTITIES.json": {
+      "sha256": "db76d1ba33049b63de8226e66c25f4243779d94021101adbf1da497f2dceb2a8",
+      "rows": 1280
+    },
+    "experiments\\mechanical_score_tail_coverage_dsm\\modal_parameter_supervision_pilot\\run01\\development\\IDENTITIES.json": {
+      "sha256": "3ddd41f43222eaf534fbdb5dfc95afa7be88153d1732d4e009fdaf7900f94206",
+      "rows": 96
+    },
+    "experiments\\mechanical_score_tail_coverage_dsm\\modal_parameter_supervision_pilot\\run01\\engineering\\IDENTITIES.json": {
+      "sha256": "ca452585acf33b244f3e9f8c1cc9901ce3f1dc732f682a009d23cef57ca5d6b0",
+      "rows": 32
+    },
+    "experiments\\mechanical_score_tail_coverage_dsm\\modal_parameter_supervision_pilot\\run01\\smoke\\IDENTITIES.json": {
+      "sha256": "5651076207ae2bacec66287413d219a9f1c11e33b97bad50744cb9ffcbaa7796",
+      "rows": 16
+    },
+    "experiments\\mechanical_score_tail_coverage_dsm\\modal_parameter_supervision_pilot\\run01\\train\\IDENTITIES.json": {
+      "sha256": "c99cfec3c95bbb81642fb3778450f551486a47b6be9493cda333cff55db84e16",
+      "rows": 8000
+    },
+    "experiments\\mechanical_score_tail_coverage_dsm\\modal_parameter_supervision_pilot\\run01\\tuning\\IDENTITIES.json": {
+      "sha256": "f4f893d9c9ae77ce1e54c4b2969c7db9ed785572bebdb2ff0f9110a6edc3134e",
+      "rows": 256
+    },
+    "experiments\\mechanical_score_tail_coverage_dsm\\acceleration_transfer\\frf_classical_comparison\\CASE_PARAMETERS.json": {
+      "sha256": "d3f57abbbf46e9ac3506394b8b9bdc66d1e933ed9bdf646d5773a62939e5eac9",
+      "rows": 18
+    },
+    "experiments\\mechanical_score_tail_coverage_dsm\\acceleration_transfer\\frf_eight_plus_peaks\\CASE_PARAMETERS.json": {
+      "sha256": "f619a9a5a1494fe77297621d1e959b421d2daa03ba048dbb57139c68ac0a5dfb",
+      "rows": 3
+    },
+    "experiments\\mechanical_score_tail_coverage_dsm\\acceleration_transfer\\frf_many_peaks_0_5_10_15db\\CASE_PARAMETERS.json": {
+      "sha256": "1966536dd6075c9afe78afb4170d028b2ca85faacee103c53405b8bd0cbee960",
+      "rows": 3
+    },
+    "experiments/mechanical_score_tail_coverage_dsm/acceleration_transfer/long_tail_paired_pilot/run01/data/calibration.npz": {
+      "sha256": "607a863f2f90442d2b7c32290c83c8036f6236b60313bc9e9e725b70933a6ac5",
+      "rows": 160
+    },
+    "experiments/mechanical_score_tail_coverage_dsm/acceleration_transfer/long_tail_paired_pilot/run01/data/confirm.npz": {
+      "sha256": "31105d2901f96c8884ea40817f8de41ef63779480d028853e669fc66f5d94e97",
+      "rows": 384
+    },
+    "experiments/mechanical_score_tail_coverage_dsm/acceleration_transfer/long_tail_paired_pilot/run01/data/train.npz": {
+      "sha256": "9e744b6f0e93ff9a3b377345a6e204588a70dd2c3d0903b5d02fa8a9a2280960",
+      "rows": 1024
+    },
+    "experiments/mechanical_score_tail_coverage_dsm/acceleration_transfer/long_tail_paired_pilot/run01/data/tune.npz": {
+      "sha256": "ab0d067c01e1d0ca601a4878f420a53caad1e286a20a6327dcd33f15d32b6536",
+      "rows": 64
+    },
+    "experiments/mechanical_score_tail_coverage_dsm/acceleration_transfer/long_tail_paired_pilot/pole_support_validation/forward_time/run/new/data/confirm.npz": {
+      "sha256": "8e9752c2ab07f19ba94599ee75c6367b7e477f9c23f3ae89c36ca0ca4ba2dd3c",
+      "rows": 480
+    }
+  },
+  "generator_sources": {
+    "diagnostics/pure_v2_4s_pilot/pilot.py": "384b79815af5a1470cb59e18e7417e72f51d0737c1993849e02a6dcbab2fef03",
+    "experiments/mix26_training_repair/build_data.py": "0a1ae4ac2e7569529a0c0567a0a6c0a234b8cb8730a83bcd195ae69aa2554c5e",
+    "experiments/mechanical_score_tail_coverage_dsm/acceleration_transfer/signals.py": "dcac9201491a43a734536d36e7f3733dc16133b85bd8b0408c86acdb5bb0e8f6",
+    "experiments/mechanical_score_tail_coverage_dsm/acceleration_transfer/experiment.py": "052cec86705a8d4d313ecf10c520ff6209078678d5786b813773748977155e2d",
+    "experiments/mechanical_score_tail_coverage_dsm/acceleration_transfer/protocol.json": "1719960ada6597ccaffcdc5fa0b9e717fa2e90ee98dc29a15c3e9228b64a3e21",
+    "experiments/mechanical_score_tail_coverage_dsm/acceleration_transfer/run01/scale/SCALE.json": "0d3f7c5a336357cda902763f2b61ff3644cb0c6b13956e6bf6a70d40eafc5733",
+    "experiments/mechanical_score_tail_coverage_dsm/acceleration_transfer/run01/ACQUISITION.npz": "3569ceea03b4e8b1064564fc86addc34498e9e572f55788d57d2192e974429e7",
+    "experiments/continuous_modal_broad_v1_controlled/data_law.py": "1329efedd62182655a8a315d3b770bfb16ac580b3281d573cb4652d0c88acc5b",
+    "experiments/continuous_modal_local_v1/data_continuous.py": "7efe20380f03868bf3bd9a83d942eba33053ad8b2f6d15c02d2da1ce142672f1",
+    "diagnostics/posterior_path_weighting_control_v1/config.json": "c78ced4c0a3f80c7b16be7546f257d2d290ecb92426f57a59346635919e9316d",
+    "diagnostics/simulation_path_replication_v1/PV1_GENERATION_SPEC.json": "226ebbb5d4566d20fd167d0de0c019230213f9c395fbf6b91cfe80c3d22abec3"
+  },
+  "script_sha256": "e8b120cf2473a84b107611b4150f45d3e3102a1dac3c64e991b347e1c5f4859e"
+}

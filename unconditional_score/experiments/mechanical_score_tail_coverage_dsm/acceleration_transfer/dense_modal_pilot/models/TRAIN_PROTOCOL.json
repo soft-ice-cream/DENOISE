@@ -1,0 +1,45 @@
+{
+  "config": {
+    "steps": 400,
+    "batch_per_group": 2,
+    "total_batch": 6,
+    "microbatch": 2,
+    "data_seed": 2026120321,
+    "torch_seed": 2026120322,
+    "lr": 3e-05,
+    "warmup": 40,
+    "clip": 1.0,
+    "betas": [
+      0.9,
+      0.99
+    ],
+    "weight_decay": 0.0,
+    "ema_decay": 0.99,
+    "auxiliary_weight": 0.15,
+    "snr_dB": [
+      7.0,
+      15.0
+    ],
+    "noise_support": [
+      0.003,
+      1.0
+    ],
+    "groups": [
+      "dense5",
+      "dense8",
+      "guard"
+    ],
+    "grouping": "per-group shuffled cycles",
+    "input_noise": "Gaussian, independent by row/step; log SNR in dB uniform over support intersection",
+    "training_target": "q target = -epsilon; D = u + sigma*q",
+    "auxiliary": "Per row, per true mode: mean of squared complex orthonormal FFT(D-x) over |f-fd|<=max(1 Hz,alpha/(2pi)), 10-220 Hz, divided by mean band power of orthonormal FFT(x) plus sigma^2. Average equally over modes and rows; overlapping bands contribute once per mode.",
+    "train_score": "uniform mean across all samples and time coordinates",
+    "state_selection": "step 400 EMA for both; frozen A EMA as third reference; no model/threshold selection on dev or confirm"
+  },
+  "checkpoint_SHA256": "4f93f4fc951bee542b3579e99b3a693b6938ce530f25c22be25142f763489802",
+  "ema_SHA256": "7d7b1e0c67a7c3a13cdb8d8469e36a20cca47bba8714e692875ff7b912f329c4",
+  "source": "long_tail_paired_pilot\\run01\\A\\last.pt",
+  "train_sha256": "56e9bc0b608dd9c69d7299ce57456c16fc74988cc754532dbe886af3698daae7",
+  "script_sha256": "82d1698b2ad638975239fe6e24a68023b7ea3629e83d25c8176991928a114f53",
+  "data_generator_sha256": "e8b120cf2473a84b107611b4150f45d3e3102a1dac3c64e991b347e1c5f4859e"
+}

@@ -1,0 +1,83 @@
+{
+  "frozen_files": {
+    "experiments/mechanical_score_tail_coverage_dsm/acceleration_transfer/dense_pole_preservation/assess.py": "428f2d4517d7333e776950c9b565efe9916c76e5cd008c4673aa2a265051e5bd",
+    "experiments/mechanical_score_tail_coverage_dsm/acceleration_transfer/dense_pole_preservation/readers.py": "79c24ad0fd1c64708558518a8fb21e92f8790e3fcc5cb87ca2ce74f96063415f",
+    "experiments/mechanical_score_tail_coverage_dsm/acceleration_transfer/dense_pole_preservation/PROTOCOL.md": "677e59289eae957f685e3d220302b44ef43811b68e5640249298312c0f5376f7",
+    "experiments/mechanical_score_tail_coverage_dsm/acceleration_transfer/dense_pole_preservation/model/ENDPOINT.json": "449dd8857ecde895ad1d0eee67e23f8e96fe9651a0610eea91c8426c04b325c1",
+    "diagnostics/pure_v2_modal_identification/modal.py": "68848f8954b5606a3f88b396e72b61d9cc704554e04e873d07aa5bc54e6f3311",
+    "experiments/mechanical_score_tail_coverage_dsm/acceleration_transfer/dense_modal_pilot/evaluate.py": "34125af03a0793f624f5f1b74f61685c3ca06af365243cc7b85ffdf1c5a0a40b",
+    "experiments/mechanical_score_tail_coverage_dsm/acceleration_transfer/direct_frf_modal/solver.py": "653d0071c74e98d0078d21c5a3178c8cd7db98866b1e88486b14dc6591ab0c0b",
+    "experiments/mechanical_score_tail_coverage_dsm/acceleration_transfer/dense_modal_pilot/models/ENDPOINT_LOCK.json": "9293eedd6123b326bf73113de9425ed650eeb08dc377605d76b83a0e6aaa5b40"
+  },
+  "calibration": {
+    "data": "c7d7d82331e640dc7e45908fefd4a43966f8c9d19e6b4d09d2af87f6b4c5eb7a",
+    "prediction": "02266202cb44563588ea7186c033bae48ab6ff8ae2f2faee2bedd5eb2624df38",
+    "parent_count": 240,
+    "max_force_closure": 3.570042317627704e-08
+  },
+  "rules": {
+    "R0": {
+      "raw": {
+        "threshold": 0.0,
+        "unfiltered_any_extra": 13,
+        "after_any_extra": 13,
+        "parents": 192,
+        "allowed_any_extra": 28
+      },
+      "frozen": {
+        "threshold": 3.075552608136278,
+        "unfiltered_any_extra": 38,
+        "after_any_extra": 28,
+        "parents": 192,
+        "allowed_any_extra": 28
+      },
+      "control": {
+        "threshold": 3.0481053727849283,
+        "unfiltered_any_extra": 32,
+        "after_any_extra": 28,
+        "parents": 192,
+        "allowed_any_extra": 28
+      },
+      "candidate": {
+        "threshold": 3.051208387055836,
+        "unfiltered_any_extra": 33,
+        "after_any_extra": 28,
+        "parents": 192,
+        "allowed_any_extra": 28
+      }
+    },
+    "R1": {
+      "raw": {
+        "threshold": 3.2613010643878355,
+        "unfiltered_any_extra": 76,
+        "after_any_extra": 28,
+        "parents": 192,
+        "allowed_any_extra": 28
+      },
+      "frozen": {
+        "threshold": 4.064609369361717,
+        "unfiltered_any_extra": 115,
+        "after_any_extra": 28,
+        "parents": 192,
+        "allowed_any_extra": 28
+      },
+      "control": {
+        "threshold": 4.043211328002806,
+        "unfiltered_any_extra": 115,
+        "after_any_extra": 28,
+        "parents": 192,
+        "allowed_any_extra": 28
+      },
+      "candidate": {
+        "threshold": 4.025550144873164,
+        "unfiltered_any_extra": 114,
+        "after_any_extra": 28,
+        "parents": 192,
+        "allowed_any_extra": 28
+      }
+    }
+  },
+  "confidence": "longest adjacent-order run + 2/pi atan(norm(fitted component)/norm(H))",
+  "max_any_extra": 28,
+  "calibration_dense_parents": 192
+}

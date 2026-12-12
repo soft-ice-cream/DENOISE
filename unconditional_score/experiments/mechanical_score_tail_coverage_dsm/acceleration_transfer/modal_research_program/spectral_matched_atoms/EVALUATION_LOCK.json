@@ -1,0 +1,25 @@
+{
+  "cutoff": 4.0264551179034065,
+  "arms": [
+    "raw",
+    "C",
+    "initial",
+    "rotated",
+    "physical"
+  ],
+  "files": {
+    "PROTOCOL.md": "816e9aa5c1f1bd99fd28123a1ceefd493040279ba7fc2878824c54a53919f1fa",
+    "run.py": "544f70144b8036e54245d4eee1c06dcd922e26d1b6a77d3d65ced8a57ff59956",
+    "score.py": "3c51a8e7f07b310b30827a9da90f721146f6da7cc6bfd62abae2f4996ba35b60",
+    "templates.py": "18eeb2426af695cbd341bcedcfb542b12537811b67dd21d540c413118864ec52",
+    "TEMPLATES.npz": "d282a73f7dfc4f993db243246d86864fd357f563dbb1d9058e8a06a632a1ebf9",
+    "TEMPLATES.json": "2caeebf00879f4a0691087c559b96410f9f6b532a53cd90a356031c0f8cf3c14",
+    "generate.py": "156dc0b2557e9cb92e8b9e850216c87b09a36085c35c10b7fbe909f0ca0c742c",
+    "data/manifest.json": "5e815d41fe5f852007a802453084cad06d81701ef2e6d4e009ca2b7192d809ca",
+    "../spectral_temporal_context/run.py": "fef2ef0410cd0acc7291151f270ac459897e7a13e2315f5692ea1775fcad897e",
+    "../spectral_context_pilot/evaluate.py": "c8c9d4a88f3018db52a1d0c068338aaa495f2b819d599666d602ceb2518225c5",
+    "../spectral_context_pilot/heads.py": "a7c870dc5f45b6abcff87cf4f37fc1ab1d7c82e834fa548f6bf9c3d7aa66e0ea",
+    "../spectral_context_pilot/models/ENDPOINTS.json": "97fff937731899e5bbbb912839b98075d641fe004ee34d4d765582f03c21f586",
+    "../spectral_context_replication/CACHE.json": "77d7885fffb69c376ed61cb3bc20b81129af7327a47a366781552ddb73f0b5b1"
+  }
+}

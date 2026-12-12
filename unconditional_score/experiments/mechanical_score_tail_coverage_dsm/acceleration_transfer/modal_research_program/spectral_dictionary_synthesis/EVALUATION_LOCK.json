@@ -1,0 +1,28 @@
+{
+  "cutoff": 4.0264551179034065,
+  "arms": [
+    "raw",
+    "C",
+    "initial",
+    "rotated",
+    "physical"
+  ],
+  "files": {
+    "PROTOCOL.md": "a5b79955b8d7a4386fc0925e4bf32b07b4526145623a0feeb23f6419c67de1e3",
+    "run.py": "deec85f918f636e569ca6d52b457ae3660346dda5c550840750377455d3b1740",
+    "score.py": "c2b931eacad3e096d9aa950635fd133b28ce2fae40375e78c537a2888e95785a",
+    "generate.py": "11a89f63118e163bab1823b23f3d0cbbeb8e6a66f3a82147853c26194f67e27a",
+    "data/manifest.json": "736cb017678d00e0b78fa088882990ed229ede7249be0ffd1272d8acd1dce23d",
+    "CACHE.json": "8556e4ad6d2ebedfce8d036914109436c22d89d1ad747eaec5ad6b5ad9f4ef35",
+    "../spectral_matched_atoms/run.py": "544f70144b8036e54245d4eee1c06dcd922e26d1b6a77d3d65ced8a57ff59956",
+    "../spectral_matched_atoms/models/ENDPOINTS.json": "00793866b75aad7161d1fd28f7961ddcf252ac9e04a437ca94ec079b7d6e6754",
+    "../spectral_matched_atoms/models/physical/last.pt": "1bd32d32a92c205df376ddd222dc25c7e1db1d9fb3b37fa00460322b3dc5d125",
+    "../spectral_matched_atoms/TEMPLATES.npz": "d282a73f7dfc4f993db243246d86864fd357f563dbb1d9058e8a06a632a1ebf9",
+    "../spectral_matched_atoms/TEMPLATES.json": "2caeebf00879f4a0691087c559b96410f9f6b532a53cd90a356031c0f8cf3c14",
+    "../spectral_matched_atoms/EVALUATION_LOCK.json": "ccd0d173c52746af0019af71ccdc75501477945a26da8c14a06ade2b4d100cf7",
+    "../spectral_temporal_context/run.py": "fef2ef0410cd0acc7291151f270ac459897e7a13e2315f5692ea1775fcad897e",
+    "../spectral_context_pilot/heads.py": "a7c870dc5f45b6abcff87cf4f37fc1ab1d7c82e834fa548f6bf9c3d7aa66e0ea",
+    "../spectral_context_pilot/evaluate.py": "c8c9d4a88f3018db52a1d0c068338aaa495f2b819d599666d602ceb2518225c5",
+    "../score_peak_groups.py": "ba3af511ef5ef08fd624542bf72b6cc65cf046bba9dd7c0474c9798c0bd8ca98"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "norm_error": 4.440892098500626e-16,
+  "gram_error": 1.1102230246251565e-15,
+  "unit_response_error": 6.661338147750939e-16,
+  "sample_white_variance": 0.9885254044871908,
+  "sha": "d282a73f7dfc4f993db243246d86864fd357f563dbb1d9058e8a06a632a1ebf9",
+  "shape": [
+    3364,
+    1682
+  ]
+}
