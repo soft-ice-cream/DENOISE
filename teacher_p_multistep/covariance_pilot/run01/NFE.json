@@ -1,0 +1,15 @@
+{
+ "reserved": {
+  "engineering": 450,
+  "replay": 2040,
+  "dev": 186564,
+  "chain": 4096
+ },
+ "used": {
+  "engineering": 450,
+  "replay": 1920,
+  "dev": 186564,
+  "chain": 4096
+ },
+ "actual": 193030
+}

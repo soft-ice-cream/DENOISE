@@ -1,0 +1,14 @@
+# Frozen Teacher P · paired sensor noise development run
+
+Follow the [frozen protocol](../COLORED_NOISE_PAIRED_PROTOCOL.md). Execute in order from the **research workspace** with its existing PyTorch CUDA, NumPy, SciPy and Matplotlib environment. Use the published checkout as P_RELEASE (defaults to .github-delivery-v14). A public checkout alone lacks the local acquisition code, historical C1 panel and original sensor recordings. No raw sensor recording or injected waveform is distributed here.
+
+Use a fresh output root for a separate reproduction. The scripts target conv_cp_runs/teacher_p_sensor_covariance_pair_v1/run01 in the current workspace. Keep a completed run read-only. The experimental unit is a parent, not a frequency bin or an individual noise realization.
+
+1. Run core.py to check the original two file hashes, spectra, generators and exact Gaussian controls.
+2. Run pilot_teacher.py to check P and replay 120 C1 records. Run score.py replay to check the same SK2 scores against the archived rows.
+3. Run parents.py to build only the 64 development and 16 invisible-mode parents. This also freezes the absolute noise control. No confirmation parents are generated.
+4. Run run_dev.py, chains.py and score.py once. The latter can also run as score.py watch while the GPU phase is active. Check that 114 prediction shards and the corresponding 114 score shards exist. The first three GPU shards of conditions cover 10 dB W, D-PSD and L-PSD.
+5. Run analysis.py and figures.py after the readers finish. Raw waveforms and detailed candidate fits stay local. The English CSV columns f1 and recall use fractions. frf is complex relative L2. W in the arm column denotes direct whitening, W in the spec column denotes a white noise law. C, R, est and perm are covariance reuse, complement only, estimated spectrum and reversed spectrum. Suffix four means the full four-step branch was eligible. Exact W-equivalent copies are reused after explicit neural equality checks.
+6. Run archive_frf.py for local complex spectra, then verify.py for final reconciliation and the post-hoc flips table. Compare the locked development criteria against PRIMARY, SUMMARY, NEGATIVE and BOOTSTRAP. No release, training or independent confirmation is triggered by these scripts. See [development results](run01/RESULTS_REPORT.md).
+
+Each prediction file holds the clean normalized mechanical waveform, generated disturbance, actual FP32 input and predictions. The accompanying metadata includes seeds through the parent, replica and template identifiers. Reconstruct complex FRFs locally with the matching parent force and score.info_for followed by batch1_reader.conform. P4_S_LOCAL contains short-chain queries and is for numerical diagnostics only. NFE_LEDGER counts reservations, NFE.json corrects the legacy replay for its single-step fallback records. No optimization is used.

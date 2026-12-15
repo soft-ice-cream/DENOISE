@@ -1,0 +1,9 @@
+{
+ "protocol_sha": "29fc673eb1fe902c26c30e4549aadd8526238b20ef5cfee2c64ea917c300f262",
+ "split": 1,
+ "seed": 20261215,
+ "fixed_sigma": 0.07143107899007599,
+ "python": "3.10.6 (tags/v3.10.6:9c7b4bd, Aug  1 2022, 21:53:49) [MSC v.1932 64 bit (AMD64)]",
+ "numpy": "2.2.6",
+ "confirmation": false
+}

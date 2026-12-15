@@ -1,0 +1,35 @@
+{
+ "status": "verified",
+ "records": 3648,
+ "max_mse_diff": 1.3322676295501878e-15,
+ "source": {
+  "analysis.py": "5298312f6c92d96e42f7164050caf2aed0a905578b2215946dbe523a379ac6f2",
+  "archive_frf.py": "68cef0c1cf848468a5ea9caa23ea05bec88077cd40e7c70acc908050a76e6b63",
+  "chains.py": "1aca493a8d08947bb0b2473e4a28d3766d8f55d30798f9718d37c10861c825b4",
+  "core.py": "f21c22ad870f3e572227c3c818828e7b36efcdef1c88607876dae096435644c9",
+  "figures.py": "d1078d7aa8d91e3d2bad6f385d927e6f218aa241990e0e6275b1cda754b0f6c1",
+  "parents.py": "4ed65b12ccd54b5e14e4a154dca06109f41254899dca90c5f234801d704237f5",
+  "pilot_teacher.py": "7fdfe7f202c84dbaccc22a2d877cf3e1c6f8a704e3931060b8bad9203bba717a",
+  "run_dev.py": "77e7f6defd840e2cba05629a6e1e607101c18fb9488133e68da55189c4fd8a3d",
+  "score.py": "2457fc01134615f66a32ea767e9ecfc413033d85966c30b0c1d04b99a95afc66",
+  "verify.py": "9c76975fa4de063672905862a79bb7a4d603deac1d0b22dbc9ccd421222dd916"
+ },
+ "protocol": "29fc673eb1fe902c26c30e4549aadd8526238b20ef5cfee2c64ea917c300f262",
+ "nfe": {
+  "reserved": {
+   "engineering": 450,
+   "replay": 2040,
+   "dev": 186564,
+   "chain": 4096
+  },
+  "used": {
+   "engineering": 450,
+   "replay": 1920,
+   "dev": 186564,
+   "chain": 4096
+  },
+  "actual": 193030
+ },
+ "independent_confirmation": false,
+ "training": 0
+}
