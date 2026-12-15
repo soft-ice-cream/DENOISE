@@ -1,0 +1,197 @@
+{
+  "archive_sha256": "e382184636c14d93f709f5355c5401bdaf4f13edd42aa370f16bd469331195f3",
+  "members": {
+    "白score到任意协方差score_数学推导_20261029.md": "c4daac2c0ddbe4408f0a6fb55334e36cdec613c477ee85f939f8197a14257dca",
+    "白score二阶矩转换_改动与失效原因分析_20261029.md": "51d14dfcd952c0789c045747223f7c10293956b104bdc6c3db848ca0bd8dab21",
+    "白转有色验证_长期工作记录.md": "31486043cce1e1a1ef0cb465efcb9c2428250a28739de052eea93a3ece862444",
+    "白噪声模型重新训练报告.md": "f33cb12a18d5a96dd443b79b93880bd7c26c544895e756d71bd03b071327852e",
+    "白噪声FRF改进报告.md": "482015976cf599ae108fc5fb938dbecb14d005c8a9f8fbdfc7b88901c1ec6aca",
+    "universal_v2_model.py": "29ffe8ececf51f975d5ac6ad2daf5642b49b91755f3286314ed84ecbadea3ca4",
+    "impact_diffusion.py": "8cd357156e3d967d997e00a62c1dfe3449a7ac3aac30546338e6f0402d6fb298",
+    "ema_step60000.pt": "4020abdfcd3840bbd9accb0bfc641b3c69487bb98468b55503c7e11f923da843",
+    "coverage/ema.pt": "70121350defbf0d35dc8710accaf0fcd5955ecb93abe26444a48caa0cb7b3438",
+    "infer.py": "c0ec6112ca533b937724971db8eb9369767662175d96c7adce845d7c9d7c7127",
+    "frf_refine.py": "6fce55eba1f8c79fb158d1c9071608ce4724d20235791f235e6dd426a13a82da"
+  },
+  "inputs": {
+    "VERIFY.json": "45bbb13527a77410bf913fd273b7a1075df75c7da35072e870895b65b619904d",
+    "SPECTRAL_TEMPLATES.npz": "c8e1fcf6b16192f7b04ef7586cbda99eec03e37c6ca879a263c6c1ff599beab7",
+    "protocol.json": "3bd8fd199b8e929bad9d1a7141cd15e20b98cb0d5525eda447104766755c711a",
+    "P4_S_LOCAL.npz": "d0eec1c2196455dc3db87111d87d1d0cc18ac6ca74fb2beab56c7b511204e026",
+    "parents.json": "16642508a23d82b6f0b032c6e075de189531d7a5dc4e837fb1ec1f3eff25788f",
+    "P4_S_DIAGNOSTICS.json": "7efd025f07a501ec8d63e735d9834036b6228e9f99cd68d9204d733a574e15db",
+    "CACHE_SHA.json": "03abff516c41bc3982bd4069076e67d2529e76c9f7d5353d231acd6ce193d610",
+    "waves/26_D-PSD_fixed_000.npz": "aea5318797f718a70c122741725df7a7daa8cc4fa319e4eace71b43e42391516",
+    "waves/26_D-PSD_fixed_032.npz": "b0620490a4fe0ff0fb571d8a9cce0fb69cb36beba072bb591ea070b41a81965d",
+    "waves/26_D-PSD_fixed_064.npz": "65e50a27a09a92506a0f3a09ee74bc54e6349a14f68e9db6ed10630f1305f5de",
+    "waves/26_D-PSD_fixed_096.npz": "fd7c24723af701dc831f3486a46cdb8cd8287718be2da5f5db41f99630e22778",
+    "waves/27_L-PSD_fixed_000.npz": "1193896f487e6a524c04d3813c2eaea574e86162a8b03eb432ec553cf148a174",
+    "waves/27_L-PSD_fixed_032.npz": "7d6f4bb9a5786a40900bed6df4e0fb20ed22e2e1d94b3a41255cb31a14a42948",
+    "waves/27_L-PSD_fixed_064.npz": "846682012a39e0305d390df6e3e6bdd8fef013263a0d29b72eb62aa627735352",
+    "waves/27_L-PSD_fixed_096.npz": "1333c7ac06c3cac6a3727b57e0dfca38ad45103336aef53fc63018d0f5912673"
+  },
+  "gaussian_abs_error": {
+    "low_anchor_score": 0.0,
+    "low_anchor_mean": 1.2412670766236366e-16,
+    "high_anchor_moment_score": 5.551115123125783e-16
+  },
+  "teacher_forward_calls": 0,
+  "spectra": {
+    "D-PSD": {
+      "lambda_max_over_min": 26.47667109609713,
+      "residual_rank": 2046,
+      "residual_positive_condition": 2782.219723512583,
+      "top256_trace_fraction": 0.5560207733602016,
+      "rank95": 1180,
+      "fixed_tau": 0.0330071349065903,
+      "max_archived_steps_rel_diff": 0.0,
+      "max_path_identity_abs": 6.661338147750939e-16,
+      "consistency": {
+        "first32": {
+          "per_record": {
+            "dev-1-00": 1.4900714217778097,
+            "dev-1-01": 1.3150321022783806,
+            "dev-2-00": 1.3756367729078918,
+            "dev-2-01": 1.4206576051974218,
+            "dev-3-00": 1.3840877812109835,
+            "dev-3-01": 1.3578373719026398,
+            "dev-4-00": 1.344947062323629,
+            "dev-4-01": 1.3929997464147394
+          },
+          "rms_noise_units": {
+            "min": 1.3150321022783806,
+            "median": 1.3798622770594378,
+            "max": 1.4900714217778097
+          },
+          "exact_zero_prior_control": {
+            "min": 1.514508404344993,
+            "median": 1.5664017929133975,
+            "max": 1.6654533814173975
+          },
+          "exact_zero_prior_per_record": {
+            "dev-1-00": 1.6654533814173975,
+            "dev-1-01": 1.5253702980551416,
+            "dev-2-00": 1.5587084504402038,
+            "dev-2-01": 1.5959610192636877,
+            "dev-3-00": 1.588933570206986,
+            "dev-3-01": 1.5404123654319266,
+            "dev-4-00": 1.514508404344993,
+            "dev-4-01": 1.5740951353865915
+          },
+          "input_rounding_delta_max": 2.9033273563072726e-09
+        },
+        "last32": {
+          "per_record": {
+            "dev-1-00": 0.7247263148990168,
+            "dev-1-01": 0.6818638092427237,
+            "dev-2-00": 0.6474135291723219,
+            "dev-2-01": 0.6969320888634871,
+            "dev-3-00": 0.6948095465471492,
+            "dev-3-01": 0.6716301568828216,
+            "dev-4-00": 0.6706702856708242,
+            "dev-4-01": 0.6988315854016885
+          },
+          "rms_noise_units": {
+            "min": 0.6474135291723219,
+            "median": 0.6883366778949365,
+            "max": 0.7247263148990168
+          },
+          "exact_zero_prior_control": {
+            "min": 0.6244549147231272,
+            "median": 0.6475779390635539,
+            "max": 0.6691784434105935
+          },
+          "exact_zero_prior_per_record": {
+            "dev-1-00": 0.6663662335599307,
+            "dev-1-01": 0.6489399008483442,
+            "dev-2-00": 0.6244549147231272,
+            "dev-2-01": 0.6691784434105935,
+            "dev-3-00": 0.666844979339926,
+            "dev-3-01": 0.640112843165295,
+            "dev-4-00": 0.6447542909396952,
+            "dev-4-01": 0.6462159772787635
+          },
+          "input_rounding_delta_max": 3.534334047650134e-09
+        }
+      }
+    },
+    "L-PSD": {
+      "lambda_max_over_min": 91.54394819879356,
+      "residual_rank": 2046,
+      "residual_positive_condition": 46337.16948884619,
+      "top256_trace_fraction": 0.5505712654997584,
+      "rank95": 1550,
+      "fixed_tau": 0.02566522587969254,
+      "max_archived_steps_rel_diff": 0.0,
+      "max_path_identity_abs": 9.71445146547012e-16,
+      "consistency": {
+        "first32": {
+          "per_record": {
+            "dev-1-00": 3.0993988846407348,
+            "dev-1-01": 2.793342184597046,
+            "dev-2-00": 2.7994831992749605,
+            "dev-2-01": 2.889048309283834,
+            "dev-3-00": 2.8176361704629707,
+            "dev-3-01": 2.9412825413331087,
+            "dev-4-00": 2.846702439885168,
+            "dev-4-01": 2.8520084394430993
+          },
+          "rms_noise_units": {
+            "min": 2.793342184597046,
+            "median": 2.8493554396641336,
+            "max": 3.0993988846407348
+          },
+          "exact_zero_prior_control": {
+            "min": 4.105988057840651,
+            "median": 4.3514931601547895,
+            "max": 4.654322340246249
+          },
+          "exact_zero_prior_per_record": {
+            "dev-1-00": 4.654322340246249,
+            "dev-1-01": 4.128052935252974,
+            "dev-2-00": 4.325044331713233,
+            "dev-2-01": 4.105988057840651,
+            "dev-3-00": 4.377941988596346,
+            "dev-3-01": 4.438713151754073,
+            "dev-4-00": 4.3132412212150415,
+            "dev-4-01": 4.380330629092396
+          },
+          "input_rounding_delta_max": 5.681199066742693e-09
+        },
+        "last32": {
+          "per_record": {
+            "dev-1-00": 1.9307996230222173,
+            "dev-1-01": 1.781645883785259,
+            "dev-2-00": 1.8080025838413978,
+            "dev-2-01": 1.8041428674437405,
+            "dev-3-00": 1.7727347128024173,
+            "dev-3-01": 1.8951498720901685,
+            "dev-4-00": 1.8802283206174086,
+            "dev-4-01": 1.9144788496546465
+          },
+          "rms_noise_units": {
+            "min": 1.7727347128024173,
+            "median": 1.8441154522294032,
+            "max": 1.9307996230222173
+          },
+          "exact_zero_prior_control": {
+            "min": 1.7070766806603948,
+            "median": 1.7387670987213353,
+            "max": 1.8125200122464318
+          },
+          "exact_zero_prior_per_record": {
+            "dev-1-00": 1.8125200122464318,
+            "dev-1-01": 1.7406502385823621,
+            "dev-2-00": 1.7368839588603082,
+            "dev-2-01": 1.7070766806603948,
+            "dev-3-00": 1.7266085544451932,
+            "dev-3-01": 1.7654975130981827,
+            "dev-4-00": 1.7217183209093756,
+            "dev-4-01": 1.7711657558754346
+          },
+          "input_rounding_delta_max": 6.054746926054122e-09
+        }
+      }
+    }
+  }
+}
