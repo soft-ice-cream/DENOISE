@@ -1,0 +1,558 @@
+{
+ "hash": "d71a996f718dfc29991ba63c42a658f387b1ede350a093ec7bc5d0eaca8d2938",
+ "time_utc": "2026-12-15T09:55:39Z",
+ "stats": [
+  {
+   "file": "01_D-PSD_10_000.npz",
+   "seconds": 3.3649861812591553,
+   "rejected": {
+    "freq_damping": 311293,
+    "freq": 14910,
+    "damping": 5575
+   },
+   "edges": 5862,
+   "unique": 204
+  },
+  {
+   "file": "01_D-PSD_10_032.npz",
+   "seconds": 5.277399063110352,
+   "rejected": {
+    "freq_damping": 368836,
+    "damping": 7383,
+    "freq": 15477
+   },
+   "edges": 12658,
+   "unique": 232
+  },
+  {
+   "file": "01_D-PSD_10_064.npz",
+   "seconds": 4.7305498123168945,
+   "rejected": {
+    "freq_damping": 333579,
+    "freq": 14672,
+    "damping": 5876
+   },
+   "edges": 10905,
+   "unique": 210
+  },
+  {
+   "file": "01_D-PSD_10_096.npz",
+   "seconds": 6.721193313598633,
+   "rejected": {
+    "freq_damping": 393795,
+    "freq": 16274,
+    "damping": 6981
+   },
+   "edges": 16582,
+   "unique": 240
+  },
+  {
+   "file": "02_L-PSD_10_000.npz",
+   "seconds": 3.15030837059021,
+   "rejected": {
+    "freq_damping": 298057,
+    "freq": 13691,
+    "damping": 5599
+   },
+   "edges": 5352,
+   "unique": 182
+  },
+  {
+   "file": "02_L-PSD_10_032.npz",
+   "seconds": 4.973254919052124,
+   "rejected": {
+    "freq_damping": 357799,
+    "damping": 7590,
+    "freq": 14905
+   },
+   "edges": 11573,
+   "unique": 216
+  },
+  {
+   "file": "02_L-PSD_10_064.npz",
+   "seconds": 4.340963840484619,
+   "rejected": {
+    "freq_damping": 322950,
+    "damping": 6159,
+    "freq": 14085
+   },
+   "edges": 9794,
+   "unique": 194
+  },
+  {
+   "file": "02_L-PSD_10_096.npz",
+   "seconds": 6.16352105140686,
+   "rejected": {
+    "freq_damping": 374257,
+    "damping": 7390,
+    "freq": 15153
+   },
+   "edges": 14808,
+   "unique": 224
+  },
+  {
+   "file": "28_D-PSD_10_000.npz",
+   "seconds": 3.5092661380767822,
+   "rejected": {
+    "freq_damping": 226168,
+    "freq": 11073,
+    "damping": 3777
+   },
+   "edges": 8302,
+   "unique": 144
+  },
+  {
+   "file": "29_L-PSD_10_000.npz",
+   "seconds": 3.121598720550537,
+   "rejected": {
+    "freq_damping": 214675,
+    "freq": 9845,
+    "damping": 3903
+   },
+   "edges": 7016,
+   "unique": 128
+  },
+  {
+   "file": "00_W_10_000.npz",
+   "seconds": 1.59244966506958,
+   "rejected": {
+    "freq_damping": 157131,
+    "freq": 7741,
+    "damping": 2490
+   },
+   "edges": 2576,
+   "unique": 92
+  },
+  {
+   "file": "00_W_10_032.npz",
+   "seconds": 2.2480247020721436,
+   "rejected": {
+    "freq_damping": 165903,
+    "damping": 2892,
+    "freq": 7313
+   },
+   "edges": 5062,
+   "unique": 96
+  },
+  {
+   "file": "00_W_10_064.npz",
+   "seconds": 1.977851390838623,
+   "rejected": {
+    "freq_damping": 156693,
+    "damping": 2406,
+    "freq": 7269
+   },
+   "edges": 4312,
+   "unique": 90
+  },
+  {
+   "file": "00_W_10_096.npz",
+   "seconds": 2.5666117668151855,
+   "rejected": {
+    "freq_damping": 167032,
+    "freq": 6799,
+    "damping": 2712
+   },
+   "edges": 5997,
+   "unique": 96
+  },
+  {
+   "file": "07_D-PSD_0_000.npz",
+   "seconds": 1.78407883644104,
+   "rejected": {
+    "freq_damping": 176311,
+    "freq": 8779,
+    "damping": 2620
+   },
+   "edges": 2796,
+   "unique": 106
+  },
+  {
+   "file": "07_D-PSD_0_032.npz",
+   "seconds": 2.3117599487304688,
+   "rejected": {
+    "freq_damping": 188836,
+    "damping": 3463,
+    "freq": 8387
+   },
+   "edges": 4542,
+   "unique": 114
+  },
+  {
+   "file": "07_D-PSD_0_064.npz",
+   "seconds": 2.5626487731933594,
+   "rejected": {
+    "freq_damping": 209757,
+    "damping": 3679,
+    "freq": 9767
+   },
+   "edges": 4836,
+   "unique": 124
+  },
+  {
+   "file": "07_D-PSD_0_096.npz",
+   "seconds": 2.932713508605957,
+   "rejected": {
+    "freq_damping": 212456,
+    "freq": 8855,
+    "damping": 4293
+   },
+   "edges": 6153,
+   "unique": 126
+  },
+  {
+   "file": "08_L-PSD_0_000.npz",
+   "seconds": 1.653156042098999,
+   "rejected": {
+    "freq_damping": 163217,
+    "freq": 8016,
+    "damping": 2448
+   },
+   "edges": 2548,
+   "unique": 98
+  },
+  {
+   "file": "08_L-PSD_0_032.npz",
+   "seconds": 2.2091152667999268,
+   "rejected": {
+    "freq_damping": 180938,
+    "damping": 3360,
+    "freq": 7996
+   },
+   "edges": 4272,
+   "unique": 110
+  },
+  {
+   "file": "08_L-PSD_0_064.npz",
+   "seconds": 2.3954527378082275,
+   "rejected": {
+    "freq_damping": 200701,
+    "freq": 9099,
+    "damping": 3617
+   },
+   "edges": 4666,
+   "unique": 120
+  },
+  {
+   "file": "08_L-PSD_0_096.npz",
+   "seconds": 2.8322935104370117,
+   "rejected": {
+    "freq_damping": 205499,
+    "freq": 8130,
+    "damping": 4441
+   },
+   "edges": 5907,
+   "unique": 124
+  },
+  {
+   "file": "13_D-PSD_5_000.npz",
+   "seconds": 1.8816874027252197,
+   "rejected": {
+    "freq_damping": 187138,
+    "damping": 2832,
+    "freq": 9284
+   },
+   "edges": 3080,
+   "unique": 112
+  },
+  {
+   "file": "13_D-PSD_5_032.npz",
+   "seconds": 2.6237220764160156,
+   "rejected": {
+    "freq_damping": 203733,
+    "damping": 3701,
+    "freq": 8693
+   },
+   "edges": 5784,
+   "unique": 122
+  },
+  {
+   "file": "13_D-PSD_5_064.npz",
+   "seconds": 2.7948362827301025,
+   "rejected": {
+    "damping": 3623,
+    "freq_damping": 215619,
+    "freq": 10043
+   },
+   "edges": 5757,
+   "unique": 128
+  },
+  {
+   "file": "13_D-PSD_5_096.npz",
+   "seconds": 3.2022616863250732,
+   "rejected": {
+    "freq_damping": 215986,
+    "freq": 8588,
+    "damping": 3998
+   },
+   "edges": 7401,
+   "unique": 128
+  },
+  {
+   "file": "14_L-PSD_5_000.npz",
+   "seconds": 1.8891010284423828,
+   "rejected": {
+    "freq_damping": 183244,
+    "damping": 2849,
+    "freq": 8713
+   },
+   "edges": 3067,
+   "unique": 110
+  },
+  {
+   "file": "14_L-PSD_5_032.npz",
+   "seconds": 2.493250608444214,
+   "rejected": {
+    "freq_damping": 198348,
+    "damping": 3693,
+    "freq": 8425
+   },
+   "edges": 5553,
+   "unique": 120
+  },
+  {
+   "file": "14_L-PSD_5_064.npz",
+   "seconds": 2.70387601852417,
+   "rejected": {
+    "freq_damping": 210144,
+    "damping": 3512,
+    "freq": 9349
+   },
+   "edges": 5666,
+   "unique": 126
+  },
+  {
+   "file": "14_L-PSD_5_096.npz",
+   "seconds": 3.0783352851867676,
+   "rejected": {
+    "freq_damping": 209438,
+    "freq": 8269,
+    "damping": 3935
+   },
+   "edges": 7265,
+   "unique": 126
+  },
+  {
+   "file": "19_D-PSD_15_000.npz",
+   "seconds": 1.882981777191162,
+   "rejected": {
+    "freq_damping": 195059,
+    "freq": 9623,
+    "damping": 2746
+   },
+   "edges": 3293,
+   "unique": 116
+  },
+  {
+   "file": "19_D-PSD_15_032.npz",
+   "seconds": 2.8232500553131104,
+   "rejected": {
+    "freq_damping": 216632,
+    "damping": 3424,
+    "freq": 9024
+   },
+   "edges": 7382,
+   "unique": 128
+  },
+  {
+   "file": "19_D-PSD_15_064.npz",
+   "seconds": 2.3464996814727783,
+   "rejected": {
+    "freq_damping": 184573,
+    "freq": 8512,
+    "damping": 2454
+   },
+   "edges": 5617,
+   "unique": 108
+  },
+  {
+   "file": "19_D-PSD_15_096.npz",
+   "seconds": 3.3472354412078857,
+   "rejected": {
+    "freq_damping": 203853,
+    "freq": 8654,
+    "damping": 2927
+   },
+   "edges": 8623,
+   "unique": 120
+  },
+  {
+   "file": "20_L-PSD_15_000.npz",
+   "seconds": 1.9093973636627197,
+   "rejected": {
+    "freq_damping": 194171,
+    "freq": 9120,
+    "damping": 2841
+   },
+   "edges": 3346,
+   "unique": 116
+  },
+  {
+   "file": "20_L-PSD_15_032.npz",
+   "seconds": 2.9030754566192627,
+   "rejected": {
+    "freq_damping": 211740,
+    "damping": 3333,
+    "freq": 8476
+   },
+   "edges": 7225,
+   "unique": 126
+  },
+  {
+   "file": "20_L-PSD_15_064.npz",
+   "seconds": 2.3543715476989746,
+   "rejected": {
+    "freq_damping": 181951,
+    "freq": 8022,
+    "damping": 2569
+   },
+   "edges": 5573,
+   "unique": 108
+  },
+  {
+   "file": "20_L-PSD_15_096.npz",
+   "seconds": 3.326915740966797,
+   "rejected": {
+    "freq_damping": 202507,
+    "damping": 3079,
+    "freq": 8276
+   },
+   "edges": 8662,
+   "unique": 120
+  },
+  {
+   "file": "25_L-REAL_10_000.npz",
+   "seconds": 1.7967503070831299,
+   "rejected": {
+    "freq_damping": 179756,
+    "freq": 8471,
+    "damping": 2483
+   },
+   "edges": 3283,
+   "unique": 110
+  },
+  {
+   "file": "25_L-REAL_10_032.npz",
+   "seconds": 2.8466665744781494,
+   "rejected": {
+    "freq_damping": 209253,
+    "freq": 8368,
+    "damping": 3633
+   },
+   "edges": 6806,
+   "unique": 124
+  },
+  {
+   "file": "25_L-REAL_10_064.npz",
+   "seconds": 2.5480856895446777,
+   "rejected": {
+    "freq_damping": 191917,
+    "damping": 3009,
+    "freq": 8409
+   },
+   "edges": 5680,
+   "unique": 114
+  },
+  {
+   "file": "25_L-REAL_10_096.npz",
+   "seconds": 3.4097518920898438,
+   "rejected": {
+    "freq_damping": 213182,
+    "damping": 3719,
+    "freq": 8631
+   },
+   "edges": 8531,
+   "unique": 126
+  },
+  {
+   "file": "26_D-PSD_fixed_000.npz",
+   "seconds": 2.089641809463501,
+   "rejected": {
+    "freq_damping": 210703,
+    "freq": 10441,
+    "damping": 3131
+   },
+   "edges": 3413,
+   "unique": 128
+  },
+  {
+   "file": "26_D-PSD_fixed_032.npz",
+   "seconds": 2.7865452766418457,
+   "rejected": {
+    "freq_damping": 215278,
+    "damping": 3649,
+    "freq": 8832
+   },
+   "edges": 7006,
+   "unique": 128
+  },
+  {
+   "file": "26_D-PSD_fixed_064.npz",
+   "seconds": 2.6536478996276855,
+   "rejected": {
+    "freq_damping": 216500,
+    "freq": 10075,
+    "damping": 3488
+   },
+   "edges": 5531,
+   "unique": 128
+  },
+  {
+   "file": "26_D-PSD_fixed_096.npz",
+   "seconds": 3.297502040863037,
+   "rejected": {
+    "freq_damping": 216035,
+    "freq": 8699,
+    "damping": 3746
+   },
+   "edges": 7782,
+   "unique": 128
+  },
+  {
+   "file": "27_L-PSD_fixed_000.npz",
+   "seconds": 2.1681506633758545,
+   "rejected": {
+    "freq_damping": 209458,
+    "freq": 9746,
+    "damping": 3140
+   },
+   "edges": 3488,
+   "unique": 128
+  },
+  {
+   "file": "27_L-PSD_fixed_032.npz",
+   "seconds": 2.7183518409729004,
+   "rejected": {
+    "freq_damping": 213574,
+    "damping": 3664,
+    "freq": 8690
+   },
+   "edges": 7050,
+   "unique": 128
+  },
+  {
+   "file": "27_L-PSD_fixed_064.npz",
+   "seconds": 2.4702539443969727,
+   "rejected": {
+    "freq_damping": 213555,
+    "freq": 9536,
+    "damping": 3583
+   },
+   "edges": 5524,
+   "unique": 128
+  },
+  {
+   "file": "27_L-PSD_fixed_096.npz",
+   "seconds": 2.8853838443756104,
+   "rejected": {
+    "freq_damping": 213549,
+    "freq": 8561,
+    "damping": 3859
+   },
+   "edges": 7786,
+   "unique": 128
+  }
+ ],
+ "reverse_invariance": 436,
+ "code": "fc9c7da7c598bbebde8dc2d4f1f325f1b57fe11594d05980553c1d26ec0325f8"
+}

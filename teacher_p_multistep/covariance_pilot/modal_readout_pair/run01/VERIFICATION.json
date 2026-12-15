@@ -1,0 +1,152 @@
+{
+ "selected_shards": 50,
+ "unique": 6682,
+ "refit": 6224,
+ "reused": 458,
+ "records": 35072,
+ "replay_abs_max": 0.0,
+ "prefilter_rejects": {
+  "freq_damping": 11102779,
+  "freq": 487766,
+  "damping": 191274
+ },
+ "edge_counts": {
+  "all_unique": {
+   "eligible": 321693,
+   "fallback": 1,
+   "links_11": 278637,
+   "neighbor": 39824,
+   "split": 9485,
+   "co_long": 254,
+   "split_near": 557,
+   "links_00": 31643,
+   "links_01": 8828,
+   "links_10": 2585
+  },
+  "raw": {
+   "eligible": 9710,
+   "fallback": 0,
+   "links_11": 9012,
+   "neighbor": 181,
+   "split": 3,
+   "co_long": 0,
+   "split_near": 1,
+   "links_00": 490,
+   "links_10": 68,
+   "links_01": 140
+  },
+  "P1": {
+   "eligible": 12936,
+   "fallback": 0,
+   "links_11": 11691,
+   "neighbor": 1277,
+   "split": 215,
+   "co_long": 0,
+   "split_near": 6,
+   "links_00": 889,
+   "links_10": 108,
+   "links_01": 248
+  },
+  "P4": {
+   "eligible": 13676,
+   "fallback": 0,
+   "links_11": 11561,
+   "neighbor": 2221,
+   "split": 636,
+   "co_long": 0,
+   "split_near": 31,
+   "links_00": 1622,
+   "links_01": 396,
+   "links_10": 97
+  },
+  "C": {
+   "eligible": 13933,
+   "fallback": 0,
+   "links_11": 11754,
+   "neighbor": 2474,
+   "split": 631,
+   "co_long": 6,
+   "split_near": 37,
+   "links_00": 1635,
+   "links_01": 472,
+   "links_10": 72
+  },
+  "clean": {
+   "eligible": 4082,
+   "fallback": 0,
+   "links_11": 4049,
+   "neighbor": 39,
+   "split": 2,
+   "co_long": 0,
+   "split_near": 0,
+   "links_00": 16,
+   "links_01": 14,
+   "links_10": 3
+  },
+  "R": {
+   "eligible": 13118,
+   "fallback": 0,
+   "links_11": 10291,
+   "neighbor": 2793,
+   "split": 772,
+   "co_long": 40,
+   "split_near": 67,
+   "links_00": 2129,
+   "links_01": 596,
+   "links_10": 102
+  },
+  "perm": {
+   "eligible": 13223,
+   "fallback": 0,
+   "links_11": 11356,
+   "neighbor": 1826,
+   "split": 450,
+   "co_long": 5,
+   "split_near": 13,
+   "links_01": 320,
+   "links_00": 1462,
+   "links_10": 85
+  },
+  "est": {
+   "eligible": 13957,
+   "fallback": 0,
+   "links_11": 11829,
+   "neighbor": 2372,
+   "split": 561,
+   "co_long": 5,
+   "split_near": 50,
+   "links_00": 1587,
+   "links_10": 83,
+   "links_01": 458
+  }
+ },
+ "added_true_C": {
+  "total": 27,
+  "other": 12,
+  "B_local": 27,
+  "B_full": 27,
+  "B_local_rawfit": 27,
+  "B_full_rawfit": 27,
+  "repeat": 22,
+  "weak": 15
+ },
+ "allband_negative_parents": {
+  "C": 6,
+  "P4": 4
+ },
+ "checks": [
+  "identity closure for every record and every reader pair",
+  "baseline lists and links",
+  "unchanged mse and frf",
+  "blind seal"
+ ],
+ "scripts": {
+  "blind.py": "fc9c7da7c598bbebde8dc2d4f1f325f1b57fe11594d05980553c1d26ec0325f8",
+  "cache.py": "90858453f429acf126d24b10426f2f7996410cdf3625a7ad2cc441857fe94fce",
+  "evaluate.py": "7f719fe1c92f86214a72711a22ba5ae0f38263a0f9deb45f0017e80db650076f",
+  "finish.py": "cc0073cfcd79324066e1567e8c0f1211cbd56d46990632b8286919f59f78c126",
+  "statistics_pair.py": "dbb9b72a25205b944cd972a3ca97ea06c0bb9a60ef1f9298a68cd973fa30cdfe"
+ },
+ "system": "Windows",
+ "scipy": "1.15.3"
+}

@@ -1,0 +1,32 @@
+{
+ "sha256": "4aab08e22569b291575dba484c4b56d8999342ca76625507cbb0109213c38df8",
+ "baseline": "4e77f73349394052431297fd605b96700ba26fe0",
+ "versions": [
+  "R00",
+  "R01",
+  "R10",
+  "R11"
+ ],
+ "main": "C vs P4 R11",
+ "bootstrap": [
+  2026121511,
+  10000
+ ],
+ "cut": 5.071567770038975,
+ "root_limits": [
+  0.005,
+  0.1,
+  0.15
+ ],
+ "half_window": 3,
+ "cluster": 0.5,
+ "dedup": [
+  0.25,
+  0.6666666666666666,
+  1.5
+ ],
+ "neural_calls": 0,
+ "confirm": false,
+ "python": "3.10.6 (tags/v3.10.6:9c7b4bd, Aug  1 2022, 21:53:49) [MSC v.1932 64 bit (AMD64)]",
+ "numpy": "2.2.6"
+}

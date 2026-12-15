@@ -1,0 +1,135 @@
+{
+ "totals": {
+  "raw": {
+   "n_eligible": 1216,
+   "hits": 641,
+   "extras": 10,
+   "weak_hit": 84
+  },
+  "P1": {
+   "n_eligible": 1216,
+   "hits": 832,
+   "extras": 18,
+   "weak_hit": 239
+  },
+  "P4": {
+   "n_eligible": 1216,
+   "hits": 840,
+   "extras": 17,
+   "weak_hit": 248
+  },
+  "C": {
+   "n_eligible": 1216,
+   "hits": 850,
+   "extras": 26,
+   "weak_hit": 267
+  },
+  "clean": {
+   "n_eligible": 1216,
+   "hits": 1212,
+   "extras": 0,
+   "weak_hit": 604
+  },
+  "R": {
+   "n_eligible": 1216,
+   "hits": 728,
+   "extras": 38,
+   "weak_hit": 174
+  },
+  "perm": {
+   "n_eligible": 1216,
+   "hits": 836,
+   "extras": 10,
+   "weak_hit": 240
+  },
+  "est": {
+   "n_eligible": 1216,
+   "hits": 861,
+   "extras": 27,
+   "weak_hit": 271
+  }
+ },
+ "shards": [
+  {
+   "file": "01_D-PSD_10_000.npz",
+   "unique": 204,
+   "reuse": 52,
+   "sk2": 152,
+   "error": 0.0,
+   "wall": 14.964924097061157
+  },
+  {
+   "file": "01_D-PSD_10_032.npz",
+   "unique": 232,
+   "reuse": 62,
+   "sk2": 170,
+   "error": 0.0,
+   "wall": 17.19826054573059
+  },
+  {
+   "file": "01_D-PSD_10_064.npz",
+   "unique": 210,
+   "reuse": 52,
+   "sk2": 158,
+   "error": 0.0,
+   "wall": 16.242728233337402
+  },
+  {
+   "file": "01_D-PSD_10_096.npz",
+   "unique": 240,
+   "reuse": 64,
+   "sk2": 176,
+   "error": 0.0,
+   "wall": 18.772403478622437
+  },
+  {
+   "file": "02_L-PSD_10_000.npz",
+   "unique": 182,
+   "reuse": 50,
+   "sk2": 132,
+   "error": 0.0,
+   "wall": 13.136836767196655
+  },
+  {
+   "file": "02_L-PSD_10_032.npz",
+   "unique": 216,
+   "reuse": 62,
+   "sk2": 154,
+   "error": 0.0,
+   "wall": 16.45743727684021
+  },
+  {
+   "file": "02_L-PSD_10_064.npz",
+   "unique": 194,
+   "reuse": 52,
+   "sk2": 142,
+   "error": 0.0,
+   "wall": 14.980097532272339
+  },
+  {
+   "file": "02_L-PSD_10_096.npz",
+   "unique": 224,
+   "reuse": 64,
+   "sk2": 160,
+   "error": 0.0,
+   "wall": 17.474021911621094
+  },
+  {
+   "file": "28_D-PSD_10_000.npz",
+   "unique": 144,
+   "reuse": 0,
+   "sk2": 144,
+   "error": 0.0,
+   "wall": 10.517608165740967
+  },
+  {
+   "file": "29_L-PSD_10_000.npz",
+   "unique": 128,
+   "reuse": 0,
+   "sk2": 128,
+   "error": 0.0,
+   "wall": 9.072534084320068
+  }
+ ],
+ "elapsed": 30.576107025146484
+}
