@@ -1,0 +1,48 @@
+name: pyFRF inference
+on: workflow_dispatch
+permissions:
+  contents: write
+defaults:
+  run:
+    shell: bash
+jobs:
+  measure:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONPATH: .:src:scripts
+      MPLBACKEND: Agg
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            teacher_p
+            teacher_p_multistep
+            scripts
+            outputs/pyfrf
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          mkdir -p outputs/pyfrf/inference
+          echo "$GITHUB_SHA $GITHUB_RUN_ID" > outputs/pyfrf/inference/source.txt
+          python -m pip install -q numpy==2.2.6 scipy==1.15.3 matplotlib==3.10.3 PyWavelets==1.8.0 PyYAML==6.0.2 vmdpy==0.2
+          python -m pip install -q torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip freeze > outputs/pyfrf/inference/versions.txt
+          python -u scripts/pyfrf_infer.py 2>&1 | tee outputs/pyfrf/inference/run.log
+      - if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add --sparse outputs/pyfrf/inference
+          git diff --cached --quiet && exit 0
+          git commit -m "Archive pyFRF inference $GITHUB_RUN_ID"
+          git pull --rebase origin main
+          git push origin HEAD:main
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pyfrf-inference
+          path: outputs/pyfrf/inference/
