@@ -15,7 +15,7 @@ def fetch(name,md5):
     for url in ['https://zenodo.org/records/15516419/files/'+name+'?download=1','https://zenodo.org/api/records/15516419/files/'+name+'/content']:
         if not p.exists() or hashlib.md5(p.read_bytes()).hexdigest()!=md5:
             print(url,flush=True)
-            r=subprocess.run(['curl','-fLsS','--max-time','245','--retry','1','--retry-max-time','60',url,'-o',str(p)])
+            r=subprocess.run(['curl','-fLsS','--max-time','650','--retry','0',url,'-o',str(p)])
             if r.returncode:continue
         if hashlib.md5(p.read_bytes()).hexdigest()==md5:
             print(name,p.stat().st_size,'verified',md5,flush=True)

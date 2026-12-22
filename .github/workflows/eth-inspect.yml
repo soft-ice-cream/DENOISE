@@ -1,11 +1,11 @@
-name: ETH frame data inspection
+name: Optional ETH full ZIP inspection
 on: workflow_dispatch
 permissions:
   contents: write
 jobs:
   inspect:
     runs-on: ubuntu-24.04
-    timeout-minutes: 15
+    timeout-minutes: 28
     steps:
       - uses: actions/checkout@v4
         with:
