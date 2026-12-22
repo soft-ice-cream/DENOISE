@@ -1,0 +1,10 @@
+{
+  "label": "q=-S^(-1)(y-x)/sigma",
+  "primary": false,
+  "seed": [
+    2026122117,
+    91
+  ],
+  "script": "bac8650d8d59544d6a47f7ee81745ae9b7f5bfdd10af07a4798d37a3d3479ff2",
+  "manifest": "69697f855d586acfb86c10a40a08a5d887c17894e6646a61c5eb4e321b0d9a1f"
+}
