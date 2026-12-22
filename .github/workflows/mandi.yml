@@ -1,0 +1,33 @@
+name: IIT Mandi impact data screening
+on: workflow_dispatch
+permissions:
+  contents: write
+jobs:
+  screen:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            scripts
+            outputs/mandi
+      - run: git pull --ff-only origin main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - shell: bash
+        run: |
+          mkdir -p outputs/mandi
+          pip install -q numpy==2.2.6 scipy==1.15.3 openpyxl==3.1.5 requests
+          python -u scripts/mandi.py 2>&1 | tee outputs/mandi/screen.log
+      - if: always()
+        shell: bash
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add --sparse outputs/mandi
+          git diff --cached --quiet && exit 0
+          git commit -m "IIT Mandi public data screening $GITHUB_RUN_ID"
+          git pull --rebase origin main
+          git push origin HEAD:main
