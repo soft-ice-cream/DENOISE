@@ -37,11 +37,11 @@ nm,units,noise,eh=data(el)
 assert units[1]=='g'
 sd=noise[2499:25000,1].std(ddof=1)
 print('electric',len(noise)/500,sd,sd**2)
-src=sorted(t for t in items if 'undamaged_section/' in t.lower() and t.lower().endswith('.xlsx') and not '~$' in t)
-print('undamaged files',len(src))
+src=sorted(t for t in items if 'experimental data/' in t.lower() and 'position' in t.lower() and t.lower().endswith('.xlsx') and not '~$' in t)
+print('all experimental files',len(src))
 inventory=[];tracks=[];hits=[]
 for t in src:
-    n=t.split('/')[-1]
+    n='/'.join(t.split('/')[-2:])
     try:
         names,units,Y,h=data(t)
         ai=[names.index('A'+str(j)) for j in range(1,13)]
@@ -86,5 +86,10 @@ if hits:
         if not s:continue
         v=np.array([x['ratio_db'] for x in tracks if x['length']==w])
         print(w,'hits',len(s),'channels',len(v),'pre quantiles',np.percentile(v,[0,10,25,50,75,90,100]),'under10/20/30',sum(v<=10),sum(v<=20),sum(v<=30),'electrical median',np.median([x['el_db'] for x in tracks if x['length']==w]))
+        for state in sorted(set(t['file'].split('/')[0] for t in tracks)):
+            part=[t for t in tracks if t['length']==w and t['file'].split('/')[0]==state]
+            if not part:continue
+            v0=np.array([t['ratio_db'] for t in part])
+            print(state,len(part),np.round(np.percentile(v0,[0,50,100]),3),int(sum(v0<=20)),int(sum(v0<=30)))
         print('by strike',np.percentile([x['median_db'] for x in s],[0,25,50,75,100]))
         for u in sorted(s,key=lambda t:t['median_db'])[:3]:print(u['file'],u['hit'],round(u['median_db'],2),u['le20'])
