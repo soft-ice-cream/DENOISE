@@ -1,0 +1,70 @@
+{
+  "seed": 2026122117,
+  "head_parameters": 5707,
+  "teacher_sha": "63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f",
+  "teacher_assets": {
+    "C_checkpoint": {
+      "file": "weights/C-original.pt",
+      "sha256": "7c6da332386eb1d807f6c82bf6e216f85d9c0df040189d613e9976d0e9205961",
+      "bytes": 4507730,
+      "source": "unconditional_score/experiments/mechanical_score_tail_coverage_dsm/acceleration_transfer/dense_modal_pilot/models/control/last.pt",
+      "updates": 400
+    },
+    "physical_input_checkpoint": {
+      "file": "weights/physical-input.pt",
+      "sha256": "1bd32d32a92c205df376ddd222dc25c7e1db1d9fb3b37fa00460322b3dc5d125",
+      "bytes": 101198,
+      "source": "unconditional_score/experiments/mechanical_score_tail_coverage_dsm/acceleration_transfer/modal_research_program/spectral_matched_atoms/models/physical/last.pt",
+      "updates": 768
+    },
+    "physical_synthesis_checkpoint": {
+      "file": "weights/physical-synthesis.pt",
+      "sha256": "136b4bb2c84e9a854596cb5a704012cd8d2165ef04bc11c577bd42a51459cf5f",
+      "bytes": 58858,
+      "source": "unconditional_score/experiments/mechanical_score_tail_coverage_dsm/acceleration_transfer/modal_research_program/spectral_dictionary_synthesis/models/physical/last.pt",
+      "updates": 768
+    },
+    "template_file": {
+      "file": "weights/TEMPLATES.npz",
+      "sha256": "d282a73f7dfc4f993db243246d86864fd357f563dbb1d9058e8a06a632a1ebf9",
+      "bytes": 42402663,
+      "source": "unconditional_score/experiments/mechanical_score_tail_coverage_dsm/acceleration_transfer/modal_research_program/spectral_matched_atoms/TEMPLATES.npz"
+    },
+    "backbone_definition": {
+      "file": "backbone.py",
+      "sha256": "ffa8e663eb486103339b022990f521990f15c4027b01d590b3121876fd5c6b0a",
+      "bytes": 6653,
+      "source": "unconditional_score/diagnostics/input_bypass_full_validation/backbone_definition.py"
+    },
+    "C_ema": {
+      "file": "weights/C-ema.pt",
+      "sha256": "bb1149b1357bae0cc61cbf143e1798d2af7a1c1bcbe6e9e29e42b11aae58f559",
+      "bytes": 1066570,
+      "source_sha256": "7c6da332386eb1d807f6c82bf6e216f85d9c0df040189d613e9976d0e9205961",
+      "state_sha256": "7631a7596da732c8ce922ac7d511f7d310b98b533a074a7cc95ee971586ad511"
+    }
+  },
+  "weights": [
+    {
+      "path": "weights_0256.pt",
+      "sha256": "68c77c8d842dd73c3fa95401e37ff03dd7b5bae2eea1fb289b3a73d570e883f6",
+      "step": 256,
+      "samples": 3072
+    },
+    {
+      "path": "weights_0512.pt",
+      "sha256": "fb8c7f5dbf320b14816ac1587fcb3d3986303441625350a5997bcb1cbc3f9f39",
+      "step": 512,
+      "samples": 6144
+    }
+  ],
+  "train_clean": "6a005e89e392b74ec540ea5387a20da21a7e6e49779d85ee1df39f980774a598",
+  "templates": "2dbf17577bd0f7b137a7e479581775b0ea18602acfcadb62a9505ca0127132d7",
+  "source": {
+    "train.py": "ad8af3331ed457c1bed83ab77618fb8cba0c31a3be3ebedb616a0ec8e5c341dd",
+    "mechanical.py": "3f5d39ccda14047a0d56ab2e3c123eaa2829ab86bdf3f23c670684aa87613ccd",
+    "PROTOCOL.md": "f2a98f1b99623dc432ee2ce1f6891920c3ca9476039121176fcbf657fce0995c"
+  },
+  "torch": "2.6.0+cpu",
+  "numpy": "2.2.6"
+}

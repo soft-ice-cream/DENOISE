@@ -1,0 +1,41 @@
+{
+  "Gaussian": {
+    "mean_identity": 2.220446049250313e-16,
+    "finite_difference": 2.8835156484774416e-11,
+    "score_quadrature": 1.3322676295501878e-15,
+    "mean_quadrature": 5.551115123125783e-16
+  },
+  "Mixture": {
+    "mean_identity": 2.220446049250313e-16,
+    "finite_difference": 2.540045951349157e-11,
+    "score_quadrature": 4.440892098500626e-16,
+    "mean_quadrature": 1.1102230246251565e-15
+  },
+  "energy_errors": [
+    0.0,
+    4.440892098500626e-16,
+    0.0
+  ],
+  "mechanical_controls": [
+    {
+      "source": "dev-1-00",
+      "rel16": 0.0,
+      "exact_hash": true
+    },
+    {
+      "source": "dev-2-01",
+      "rel16": 0.0,
+      "exact_hash": true
+    },
+    {
+      "source": "dev-3-08",
+      "rel16": 0.0,
+      "exact_hash": false
+    },
+    {
+      "source": "dev-4-00",
+      "rel16": 0.0,
+      "exact_hash": true
+    }
+  ]
+}

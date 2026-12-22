@@ -1,0 +1,10 @@
+controls {'Gaussian': {'mean_identity': np.float64(2.220446049250313e-16), 'finite_difference': np.float64(2.8835156484774416e-11), 'score_quadrature': np.float64(1.3322676295501878e-15), 'mean_quadrature': np.float64(5.551115123125783e-16)}, 'Mixture': {'mean_identity': np.float64(2.220446049250313e-16), 'finite_difference': np.float64(2.540045951349157e-11), 'score_quadrature': np.float64(4.440892098500626e-16), 'mean_quadrature': np.float64(1.1102230246251565e-15)}, 'energy_errors': [0.0, 4.440892098500626e-16, 0.0], 'mechanical_controls': [{'source': 'dev-1-00', 'rel16': 0.0, 'exact_hash': True}, {'source': 'dev-2-01', 'rel16': 0.0, 'exact_hash': True}, {'source': 'dev-3-08', 'rel16': 0.0, 'exact_hash': False}, {'source': 'dev-4-00', 'rel16': 0.0, 'exact_hash': True}]}
+training parents ready 6a005e89e392b74ec540ea5387a20da21a7e6e49779d85ee1df39f980774a598
+step 64 seconds 11.52 {'base_loss': np.float64(0.11826789937913418), 'Spectrum': np.float64(0.08292836503824219), 'Fraction': np.float64(0.08588020340539515)}
+step 128 seconds 22.91 {'base_loss': np.float64(0.12034201284404844), 'Spectrum': np.float64(0.06923153746174648), 'Fraction': np.float64(0.07026161416433752)}
+step 192 seconds 34.36 {'base_loss': np.float64(0.11929999361746013), 'Spectrum': np.float64(0.06328837451292202), 'Fraction': np.float64(0.06270234542898834)}
+step 256 seconds 45.65 {'base_loss': np.float64(0.11726847779937088), 'Spectrum': np.float64(0.05722255149157718), 'Fraction': np.float64(0.05601847224170342)}
+step 320 seconds 57.02 {'base_loss': np.float64(0.11931098415516317), 'Spectrum': np.float64(0.055940912803635), 'Fraction': np.float64(0.054941622889600694)}
+step 384 seconds 68.46 {'base_loss': np.float64(0.11953273846302181), 'Spectrum': np.float64(0.05365252209594473), 'Fraction': np.float64(0.0520427122246474)}
+step 448 seconds 80.14 {'base_loss': np.float64(0.11923748953267932), 'Spectrum': np.float64(0.05138793570222333), 'Fraction': np.float64(0.04982561123324558)}
+step 512 seconds 91.69 {'base_loss': np.float64(0.12074005475733429), 'Spectrum': np.float64(0.05131091392831877), 'Fraction': np.float64(0.04970602580578998)}
