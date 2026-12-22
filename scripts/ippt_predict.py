@@ -52,7 +52,7 @@ groups=[['M'+str(i)+a for i in (1,2,3) for a in 'XYZ']+['S1Z','S2Z','S3Z'],['M'+
 def ref(x):return all(x[k]==x[0] for k in range(len(x)))
 for p in sorted(set(n.split('_')[0] for n in src)):
     for k in [1,2,3]:
-        ids=[[src[f'{p}_{o}_Test_{k}.txt']['force'] for o in g] for g in groups]
+        ids=[[src[f'{p}_{o}_Test_{k}.txt']['force'] for o in g] for g in (groups if p.startswith('E') else [groups[0][:9],groups[1]+groups[0][9:]])]
         assert all(map(ref,ids)) and ids[0][0]!=ids[1][0]
 names=[f'E{i}Z_{o}_Test_{k}.txt' for k in (1,2,3) for i in range(1,5) for o in sum(groups,[])]
 files={t.name:t for t in ts}
