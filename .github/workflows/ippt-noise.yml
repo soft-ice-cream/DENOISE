@@ -1,0 +1,48 @@
+name: IPPT noise
+on: workflow_dispatch
+permissions:
+  contents: write
+defaults:
+  run:
+    shell: bash
+jobs:
+  measure:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONPATH: .:src:scripts
+      MPLBACKEND: Agg
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            scripts
+            outputs/ippt/predict
+            outputs/ippt/unified
+            outputs/ippt/noise
+          fetch-depth: 1
+      - run: git pull --ff-only origin main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          mkdir -p outputs/ippt/noise
+          echo "$GITHUB_SHA $GITHUB_RUN_ID" > outputs/ippt/noise/source.txt
+          python -m pip install -q numpy==2.2.6
+          python -m pip freeze > outputs/ippt/noise/versions.txt
+          python -u scripts/ippt_noise.py 2>&1 | tee outputs/ippt/noise/run.log
+      - if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add --sparse outputs/ippt/noise
+          git diff --cached --quiet && exit 0
+          git commit -m "Archive IPPT noise $GITHUB_RUN_ID"
+          git pull --rebase origin main
+          git push origin HEAD:main
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ippt-noise
+          path: outputs/ippt/noise/
