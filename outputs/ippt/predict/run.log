@@ -22,8 +22,31 @@ Folders: 1
 Files: 1386
 Size:       1498742784
 Compressed: 142865032
-Traceback (most recent call last):
-  File "/home/runner/work/DENOISE/DENOISE/scripts/ippt_predict.py", line 56, in <module>
-    assert all(map(ref,ids)) and ids[0][0]!=ids[1][0]
-           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
-AssertionError
+range sigma SI [5.60515962e-09 1.25304773e-08 3.31617318e-08] RMS normalized [ 16.00060844 155.88706207 487.14407349]
+0
+12
+24
+36
+48
+60
+72
+84
+96
+108
+120
+132
+144
+156
+168
+180
+192
+204
+216
+228
+240
+min rel force 160-1200 0.247471222163818 0.2680539103420786
+peak [  83.92942047 1086.01074219 4823.63378906]
+raw [0. 0. 0.]
+P1 [0.00043187 0.00061747 0.00364679]
+P4 [0.00035805 0.00056117 0.00417589]
+PC [0.00026373 0.0008288  0.00522164]
