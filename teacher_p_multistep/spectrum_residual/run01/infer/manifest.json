@@ -1,0 +1,51 @@
+{
+  "source": "5fad505239db51044c97678ea4830f9d0b46e2941e01113270a8bd86ad9dd897",
+  "checkpoint": {
+    "path": "weights_0512.pt",
+    "sha256": "fb8c7f5dbf320b14816ac1587fcb3d3986303441625350a5997bcb1cbc3f9f39",
+    "step": 512,
+    "samples": 6144
+  },
+  "teacher": "63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f",
+  "clean": "4fa07cc10f8452eaea51120364e02ef0ce942369f2444a528ceb4c88ff564809",
+  "test_parents": "2b29c5a0a9aca52ca90bfefc756559e8186158a9bab37bfe7bc37783c786fbe5",
+  "weights": {
+    "W": [
+      1,
+      0,
+      0
+    ],
+    "D": [
+      0,
+      1,
+      0
+    ],
+    "L": [
+      0,
+      0,
+      1
+    ],
+    "M": [
+      0.2,
+      0.35,
+      0.45
+    ]
+  },
+  "seed": 2026122117,
+  "sigma": 0.07143107801675797,
+  "P4C_white_relative": 1.415640014101882e-07,
+  "hashes": {
+    "waves_W_0.npz": "b0d9aad15d6ab6f6bc1770d30e80e530f0bdc007aaa9701793b4c00e05de9b8f",
+    "waves_D_0.npz": "ff8a5c9baeb7d75370626a4895bd09c142716a6adbf96c1962488a725c273912",
+    "waves_L_0.npz": "d405e7cca09e4ee5759fd15b87034ac94383334d1426c76e3a3c25f58d7b5a33",
+    "waves_M_0.npz": "fedb02f5f0b1536925092f113233a8106d430c254cca059f4bc3f13cec9e6f4f",
+    "waves_W_1.npz": "5b39ac21cdd9e617d9ab2688e2ab9b3e8b0b33e9c8f6e9eed0190fae5bf1d785",
+    "waves_D_1.npz": "71633801fc935611f763bac0420e1b1e1598c2a5aedff8bc217c4b287f5f9ec7",
+    "waves_L_1.npz": "e9c9d1b43251979623fd5d0b9b892cb89a79a5394e032bf57741d463fc6cc8d3",
+    "waves_M_1.npz": "d13c0b11e681f3f973565395f9b8e0780c2803b685218eb377abe47e2ac94678"
+  },
+  "head_sha": {
+    "Spectrum": "48a6cab97deacea1f3dea3c081b1a3a332cdc8216516e4765a18280dedb268df",
+    "Fraction": "203a4034f89c5cd761b098682ed235cfb72bae73376d577ff17b22f9f2f1b075"
+  }
+}
