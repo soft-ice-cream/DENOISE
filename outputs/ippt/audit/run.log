@@ -1,0 +1,35 @@
+https://info.ippt.gov.pl/~ljank/benchmark/unmodified.7z 6153ab27b2805c8852848bf2f52af37e6c6e5c9b094d0ebd13aadb8759aadd0f 142865032
+
+7-Zip 23.01 (x64) : Copyright (c) 1999-2023 Igor Pavlov : 2023-06-20
+ 64-bit locale=C.UTF-8 Threads:2 OPEN_MAX:65536
+
+Scanning the drive for archives:
+1 file, 142865032 bytes (137 MiB)
+
+Extracting archive: /home/runner/work/_temp/raw.7z
+--
+Path = /home/runner/work/_temp/raw.7z
+Type = 7z
+Physical Size = 142865032
+Headers Size = 7379
+Method = LZMA:27
+Solid = +
+Blocks = 1
+
+Everything is Ok
+
+Folders: 1
+Files: 1386
+Size:       1498742784
+Compressed: 142865032
+1386 [PosixPath('/home/runner/work/_temp/unpacked/unmodified/E1Z_M1X_Test_1.txt'), PosixPath('/home/runner/work/_temp/unpacked/unmodified/E1Z_M1X_Test_2.txt'), PosixPath('/home/runner/work/_temp/unpacked/unmodified/E1Z_M1X_Test_3.txt')] [PosixPath('/home/runner/work/_temp/unpacked/unmodified/M6Z_S3Z_Test_2.txt'), PosixPath('/home/runner/work/_temp/unpacked/unmodified/M6Z_S3Z_Test_3.txt')]
+counts 1386 Counter({12: 66, 9: 66})
+inputs [('E1Z', 63), ('E2Z', 63), ('E3Z', 63), ('E4Z', 63), ('M1X', 63), ('M1Y', 63), ('M1Z', 63), ('M2X', 63), ('M2Y', 63), ('M2Z', 63), ('M3X', 63), ('M3Y', 63), ('M3Z', 63), ('M4X', 63), ('M4Y', 63), ('M4Z', 63), ('M5X', 63), ('M5Y', 63), ('M5Z', 63), ('M6X', 63), ('M6Y', 63), ('M6Z', 63)]
+outputs [('M1X', 66), ('M1Y', 66), ('M1Z', 66), ('M2X', 66), ('M2Y', 66), ('M2Z', 66), ('M3X', 66), ('M3Y', 66), ('M3Z', 66), ('M4X', 66), ('M4Y', 66), ('M4Z', 66), ('M5X', 66), ('M5Y', 66), ('M5Z', 66), ('M6X', 66), ('M6Y', 66), ('M6Z', 66), ('S1Z', 66), ('S2Z', 66), ('S3Z', 66)]
+idx peak count rms tail min [[298.0, 301.0, 305.0, 307.0, 313.0], [61.8682, 147.437, 255.805, 363.138, 483.395], [1.0, 1.0, 1.0, 1.0, 1.0], [0.8933101034712742, 3.1247509379360605, 5.59691641455798, 8.948894740340965, 17.930880457303118], [0.436864171952818, 0.8310632224945154, 1.305140047613028, 1.9508361981373419, 3.7828483695429065], [9.48554405010058e-05, 0.005566102324939233, 0.012476091490652328, 0.03127785588851146, 0.0376090456217369]]
+peak bins [('744', 278), ('648', 259), ('612', 242), ('1008', 234), ('1112', 211), ('1060', 196), ('996', 181), ('768', 171), ('724', 155), ('572', 152), ('232', 146), ('1064', 145), ('984', 144), ('980', 139), ('716', 137), ('584', 136), ('1092', 132), ('1108', 130), ('1144', 128), ('1676', 125), ('136', 123), ('932', 121), ('1652', 119), ('1156', 119), ('696', 115), ('1160', 113), ('904', 112), ('624', 110), ('1032', 104), ('1012', 103)]
+['E1Z_M1X_Test_1.txt', 'E1Z_M1Y_Test_1.txt', 'E1Z_M1Z_Test_1.txt', 'E1Z_M2X_Test_1.txt', 'E1Z_M2Y_Test_1.txt', 'E1Z_M2Z_Test_1.txt', 'E1Z_M3X_Test_1.txt', 'E1Z_M3Y_Test_1.txt', 'E1Z_M3Z_Test_1.txt', 'E1Z_S1Z_Test_1.txt', 'E1Z_S2Z_Test_1.txt', 'E1Z_S3Z_Test_1.txt']
+['E1Z_M1X_Test_2.txt', 'E1Z_M1Y_Test_2.txt', 'E1Z_M1Z_Test_2.txt', 'E1Z_M2X_Test_2.txt', 'E1Z_M2Y_Test_2.txt', 'E1Z_M2Z_Test_2.txt', 'E1Z_M3X_Test_2.txt', 'E1Z_M3Y_Test_2.txt', 'E1Z_M3Z_Test_2.txt', 'E1Z_S1Z_Test_2.txt', 'E1Z_S2Z_Test_2.txt', 'E1Z_S3Z_Test_2.txt']
+['E1Z_M1X_Test_3.txt', 'E1Z_M1Y_Test_3.txt', 'E1Z_M1Z_Test_3.txt', 'E1Z_M2X_Test_3.txt', 'E1Z_M2Y_Test_3.txt', 'E1Z_M2Z_Test_3.txt', 'E1Z_M3X_Test_3.txt', 'E1Z_M3Y_Test_3.txt', 'E1Z_M3Z_Test_3.txt', 'E1Z_S1Z_Test_3.txt', 'E1Z_S2Z_Test_3.txt', 'E1Z_S3Z_Test_3.txt']
+['E1Z_M4X_Test_1.txt', 'E1Z_M4Y_Test_1.txt', 'E1Z_M4Z_Test_1.txt', 'E1Z_M5X_Test_1.txt', 'E1Z_M5Y_Test_1.txt', 'E1Z_M5Z_Test_1.txt', 'E1Z_M6X_Test_1.txt', 'E1Z_M6Y_Test_1.txt', 'E1Z_M6Z_Test_1.txt']
+['E1Z_M4X_Test_2.txt', 'E1Z_M4Y_Test_2.txt', 'E1Z_M4Z_Test_2.txt', 'E1Z_M5X_Test_2.txt', 'E1Z_M5Y_Test_2.txt', 'E1Z_M5Z_Test_2.txt', 'E1Z_M6X_Test_2.txt', 'E1Z_M6Y_Test_2.txt', 'E1Z_M6Z_Test_2.txt']
