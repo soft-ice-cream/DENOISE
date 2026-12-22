@@ -1,0 +1,84 @@
+Public archive 200 application/zip 552710167
+size 552710167
+87
+Time history response and numerical models of a 3D shear frame/MATERIALS/Dynamic Analysis/Abaqus1.xlsx
+Time history response and numerical models of a 3D shear frame/MATERIALS/Dynamic Analysis/Acceleration_comparision.m
+Time history response and numerical models of a 3D shear frame/MATERIALS/Frequencies comparison/comparision.xlsx
+Time history response and numerical models of a 3D shear frame/MATERIALS/MATLAB Model/Damaged_type1.xlsx
+Time history response and numerical models of a 3D shear frame/MATERIALS/MATLAB Model/frame3D.m
+Time history response and numerical models of a 3D shear frame/MATERIALS/MATLAB Model/StiffMass.m
+Time history response and numerical models of a 3D shear frame/MATERIALS/MATLAB Model/Undamaged.xlsx
+Time history response and numerical models of a 3D shear frame/MATERIALS/MATLAB Model/Damaged_type2.xlsx
+Time history response and numerical models of a 3D shear frame/MATERIALS/MATLAB Model/stiffassemble.m
+Time history response and numerical models of a 3D shear frame/MATERIALS/MATLAB Model/massassemble.m
+Time history response and numerical models of a 3D shear frame/MATERIALS/Noise Data/Main.m
+Time history response and numerical models of a 3D shear frame/MATERIALS/Noise Data/Test_cov2.xlsx
+Time history response and numerical models of a 3D shear frame/MATERIALS/Nonlinear Stress-Strain data/ramburg_osgoods.m
+Time history response and numerical models of a 3D shear frame/MATERIALS/Nonlinear Stress-Strain data/ramburg osgoods.xlsx
+Time history response and numerical models of a 3D shear frame/MATERIALS/Experimental Data/Comparision_Experimetal_frequencies/Comparision_psd_frequency.m
+Time history response and numerical models of a 3D shear frame/MATERIALS/Experimental Data/Damaged_type1/FDD.m
+Time history response and numerical models of a 3D shear frame/MATERIALS/Experimental Data/Damaged_type1/heavy_position2_28th_jan.xlsx
+Time history response and numerical models of a 3D shear frame/MATERIALS/Experimental Data/Damaged_type1/heavy_position3_28th_jan.xlsx
+Time history response and numerical models of a 3D shear frame/MATERIALS/Experimental Data/Damaged_type1/heavy_position1_28th_jan.xlsx
+Time history response and numerical models of a 3D shear frame/MATERIALS/Experimental Data/Damaged_type1/heavy_position6_28th_jan.xlsx
+Time history response and numerical models of a 3D shear frame/MATERIALS/Experimental Data/Damaged_type1/heavy_position5_28th_jan.xlsx
+Time history response and numerical models of a 3D shear frame/MATERIALS/Experimental Data/Damaged_type1/heavy_position8_28th_jan.xlsx
+Time history response and numerical models of a 3D shear frame/MATERIALS/Experimental Data/Damaged_type1/heavy_position4_28th_jan.xlsx
+Time history response and numerical models of a 3D shear frame/MATERIALS/Experimental Data/Damaged_type1/heavy_position7_28th_jan.xlsx
+Time history response and numerical models of a 3D shear frame/MATERIALS/Experimental Data/Damaged_type1/Modal_Anl.m
+Time history response and numerical models of a 3D shear frame/MATERIALS/Experimental Data/Damaged_type1/heavy_position11_28th_jan.xlsx
+Time history response and numerical models of a 3D shear frame/MATERIALS/Experimental Data/Damaged_type1/heavy_position13_28th_jan.xlsx
+Time history response and numerical models of a 3D shear frame/MATERIALS/Experimental Data/Damaged_type1/heavy_position12_28th_jan.xlsx
+Time history response and numerical models of a 3D shear frame/MATERIALS/Experimental Data/Damaged_type1/heavy_position14_28th_jan.xlsx
+Time history response and numerical models of a 3D shear frame/MATERIALS/Experimental Data/Damaged_type1/heavy_position15_28th_jan.xlsx
+Time history response and numerical models of a 3D shear frame/MATERIALS/Experimental Data/Damaged_type1/heavy_position16_28th_jan.xlsx
+Time history response and numerical models of a 3D shear frame/MATERIALS/Experimental Data/Damaged_type1/heavy_position9_28th_jan.xlsx
+Time history response and numerical models of a 3D shear frame/MATERIALS/Experimental Data/Damaged_type1/heavy_position10_28th_jan.xlsx
+Time history response and numerical models of a 3D shear frame/MATERIALS/Experimental Data/Damaged_type2/FDD.m
+Time history response and numerical models of a 3D shear frame/MATERIALS/Experimental Data/Damaged_type2/lightbeam_position1_28th_jan.xlsx
+Time history response and numerical models of a 3D shear frame/MATERIALS/Noise Data/Test_cov2.xlsx ['Data1', 'Events', 'DataInfo']
+Data1 35298 4
+['Time', 'AI 1', 'AI 2', 'AI 3', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None]
+['s', 'g', 'N', 'microstrain', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None]
+[0, -0.003746, -0.0426024, 0.0033078, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None]
+[0.002, -0.0036448, -0.0445667, 0.0020819, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None]
+[0.004, -0.0037026, -0.038674, -0.0019417, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None]
+Events 3 4
+['Event type', 'Event', 'Time', 'Comment', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None]
+[1, 'storing started at', 0, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None]
+[2, 'storing stopped at', 70.592, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None]
+Time history response and numerical models of a 3D shear frame/MATERIALS/Experimental Data/Undamaged_section/und_position1_28th_jan.xlsx ['Single value', 'Data1', 'Events', 'DataInfo']
+Single value 6 3
+['Ave Count', None, 0, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None]
+[None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None]
+['FRF', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None]
+['Progress', None, '4.3385881E-316', None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None]
+[None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None, None]
+Data1 44302 17
+['Time', 'A1', 'A2', 'A3', 'A4', 'A5', 'A6', 'A7', 'A8', 'A9', 'A10', 'A11', 'A12', 'S1', 'S2', 'S3', 'F', None, None, None, None]
+['s', 'g', 'g', 'g', 'g', 'g', 'g', 'g', 'g', 'g', 'g', 'g', 'g', 'microstrain', 'microstrain', 'microstrain', 'N', None, None, None, None]
+[0, -5.99e-05, 0.0006046, 0.0017327, 0.0023663, 0.0031729, 0.0008643, 0.0016507, -7.3e-06, 0.0016845, 0.0029263, 8.99e-05, -0.0013216, -0.0053593, 0.0037398, 0.003518, -0.0213471, None, None, None, None]
+[0.002, 0.0002507, 0.0003466, 0.0017327, 0.00107, 0.0013987, 0.0015597, 0.001332, 0.0008724, -0.0009662, 0.0029408, -0.0001157, -0.0009561, -0.0100674, 0.0053749, 0.003788, -0.0246202, None, None, None, None]
+[0.004, 5.84e-05, 0.0003618, 0.0021105, 0.0007037, 0.0014578, 0.0022406, 0.0018535, -0.0003805, 0.0019592, 0.003434, -0.000664, -0.0005906, -0.0061655, 0.0018217, 0.0026067, -0.0246202, None, None, None, None]
+clear all;
+close all;
+clc;
+
+%% Acc Data
+data = xlsread('Test_cov2','Data1');
+fs=500;
+%%
+ini=2500;fin=25000;
+L=length(data(ini:fin,2))-1;
+t=0:1/fs:L/fs;
+figure(1),subplot(311)
+plot(t,data(ini:fin,2),'LineWidth',1.5)
+xlabel('Time (Sec)')
+ylabel('Acceleration (g)')
+%saveas(gcf,'Acc.png')
+subplot(312),plot(t,data(ini:fin,4),'LineWidth',1.5)
+xlabel('Time (Sec)')
+ylabel('Strain (\mu\epsilon) ')
+%saveas(gcf,'Strain.png')
+subplot(313),plot(t,data(ini:fin,3),'LineWidth',1.5)
+xlabel('
