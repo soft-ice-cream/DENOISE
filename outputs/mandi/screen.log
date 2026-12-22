@@ -1,39 +1,99 @@
 Public archive 200 application/zip 552710167
 size 552710167
 electric 70.592 0.0002780060381534357 7.728735724976954e-08
-undamaged files 16
-und_position10_28th_jan.xlsx 88.6 3.804|31.556|57.918 24.4 True
-und_position11_28th_jan.xlsx 81.048 6.18|32.45|60.32 31.5 True
-und_position12_28th_jan.xlsx 83.624 5.5|29.436|60.338 25.3 True
-und_position13_28th_jan.xlsx 82.776 3.826|29.634|59.83 40.0 True
-und_position14_28th_jan.xlsx 85.32 5.164|28.954|60.486 32.7 True
-und_position15_28th_jan.xlsx 80.344 3.656|26.86|54.826 33.2 True
-und_position16_28th_jan.xlsx 79.432 5.116|28.68|54.67 30.5 True
-und_position1_28th_jan.xlsx 88.6 4.206|30.382|58.846 29.9 True
-und_position2_28th_jan.xlsx 89.448 5.152|30.082|60.608 36.4 True
-und_position3_28th_jan.xlsx 89.224 6.194|29.804|59.432 42.9 True
-und_position4_28th_jan.xlsx 84.616 4.316|29.874|58.248 26.3 True
-und_position5_28th_jan.xlsx 88.68 6.85|31.73|58.774 32.3 True
-und_position6_28th_jan.xlsx 88.12 3.692|29.198|60.684 35.3 True
-und_position7_28th_jan.xlsx 88.12 4.506|29.324|59.752 43.1 True
-und_position8_28th_jan.xlsx 90.744 4.672|29.442|57.96 49.9 True
-und_position9_28th_jan.xlsx 86.552 0.756|26.762|59.564 30.0 False
-background g [0.0003229  0.00072766 0.00102831 0.00150357 0.00422434]
-0.25 hits 45 channels 540 pre quantiles [34.48375677 46.02521498 50.72437448 55.08376054 59.67881939 64.30634057
- 76.62455221] under10/20/30 0 0 0 electrical median 65.86422163398731
-by strike [43.61819962 53.62984097 55.58654676 57.23683887 66.7010341 ]
-und_position1_28th_jan.xlsx 2 43.62 0
-und_position1_28th_jan.xlsx 3 43.95 0
-und_position1_28th_jan.xlsx 1 44.48 0
-1 hits 45 channels 540 pre quantiles [29.70318112 40.55883572 45.4770145  49.66801714 54.39285317 58.82262222
- 71.15449864] under10/20/30 0 0 1 electrical median 60.50195844657818
-by strike [38.44474623 48.41683791 50.50264879 52.08534833 60.96499322]
-und_position1_28th_jan.xlsx 2 38.44 0
-und_position1_28th_jan.xlsx 3 38.76 0
-und_position1_28th_jan.xlsx 1 39.14 0
-4 hits 45 channels 540 pre quantiles [24.40449325 34.88441953 39.6734913  43.69760416 48.46695872 52.82863933
- 65.21049492] under10/20/30 0 0 14 electrical median 54.64352099586846
-by strike [32.54000732 42.55786395 44.51322853 46.17453757 54.97779004]
-und_position1_28th_jan.xlsx 2 32.54 0
-und_position1_28th_jan.xlsx 3 32.82 0
-und_position1_28th_jan.xlsx 1 33.21 0
+all experimental files 64
+Damaged_type1/heavy_position10_28th_jan.xlsx 82.76 4.16|26.214|58.078 32.0 True
+Damaged_type1/heavy_position11_28th_jan.xlsx 82.216 3.86|29.108|60.192 33.7 True
+Damaged_type1/heavy_position12_28th_jan.xlsx 84.04 3.936|29.896|58.048 28.2 True
+Damaged_type1/heavy_position13_28th_jan.xlsx 81.432 2.824|27.278|55.89 34.7 True
+Damaged_type1/heavy_position14_28th_jan.xlsx 83.384 4.998|30.7|56.06 30.7 True
+Damaged_type1/heavy_position15_28th_jan.xlsx 82.952 4.22|30.36|59.63 23.5 True
+Damaged_type1/heavy_position16_28th_jan.xlsx 89.496 4.09|28.63|46.156|67.994 21.6 True
+Damaged_type1/heavy_position1_28th_jan.xlsx 82.6 4.522|30.262|56.864 43.4 True
+Damaged_type1/heavy_position2_28th_jan.xlsx 87.144 3.704|31.408|56.82 59.6 True
+Damaged_type1/heavy_position3_28th_jan.xlsx 88.568 2.844|30.126|57.602 64.0 True
+Damaged_type1/heavy_position4_28th_jan.xlsx 95.272 4.07|31.722|65.166 62.2 True
+Damaged_type1/heavy_position5_28th_jan.xlsx 86.328 3.262|33.0|60.632 66.7 True
+Damaged_type1/heavy_position6_28th_jan.xlsx 85.832 4.348|30.508|63.398 40.3 True
+Damaged_type1/heavy_position7_28th_jan.xlsx 95.08 4.0|33.154|62.134 46.8 True
+Damaged_type1/heavy_position8_28th_jan.xlsx 90.536 4.286|27.076|59.824 30.4 True
+Damaged_type1/heavy_position9_28th_jan.xlsx 82.088 7.888|33.956|57.576 42.3 True
+Damaged_type2/lightbeam_position10_28th_jan.xlsx 85.976 5.444|30.744|61.648 27.4 True
+Damaged_type2/lightbeam_position11_28th_jan.xlsx 89.672 4.552|29.97|58.186 24.9 True
+Damaged_type2/lightbeam_position12_28th_jan.xlsx 88.536 7.586|35.414|62.658 22.8 True
+Damaged_type2/lightbeam_position13_28th_jan.xlsx 89.4 0.146|32.042|61.202 29.1 False
+Damaged_type2/lightbeam_position14_28th_jan.xlsx 89.736 5.302|32.74|56.894 29.2 True
+Damaged_type2/lightbeam_position15_28th_jan.xlsx 88.072 0.942|34.762|59.052 30.0 False
+Damaged_type2/lightbeam_position16_28th_jan.xlsx 81.0 4.418|21.366|53.024 19.2 True
+Damaged_type2/lightbeam_position1_28th_jan.xlsx 87.048 3.084|30.34|56.12 43.8 True
+Damaged_type2/lightbeam_position2_28th_jan.xlsx 90.808 2.246|31.458|67.07 51.1 False
+Damaged_type2/lightbeam_position3_28th_jan.xlsx 97.656 3.022|35.638|70.026 43.0 True
+Damaged_type2/lightbeam_position4_28th_jan.xlsx 116.04 2.888|43.35|72.434 33.7 True
+Damaged_type2/lightbeam_position5_28th_jan.xlsx 100.584 3.068|31.812|66.386 31.0 True
+Damaged_type2/lightbeam_position6_28th_jan.xlsx 82.776 2.056|32.582|59.912 47.5 False
+Damaged_type2/lightbeam_position7_28th_jan.xlsx 88.28 3.568|31.182|63.024 42.7 True
+Damaged_type2/lightbeam_position8_28th_jan.xlsx 90.04 5.844|32.66|61.496 46.9 True
+Damaged_type2/lightbeam_position9_28th_jan.xlsx 88.824 4.32|32.152|61.992 36.4 True
+Damaged_type3/reduc_position10_27th_jan.xlsx 78.904 4.206|30.704|57.564 21.7 True
+Damaged_type3/reduc_position11_27th_jan.xlsx 88.056 5.156|30.99|62.342 29.9 True
+Damaged_type3/reduc_position12_27th_jan.xlsx 89.64 4.95|33.114|60.174 19.8 True
+Damaged_type3/reduc_position13_27th_jan.xlsx 93.288 4.234|29.018|58.772 24.3 True
+Damaged_type3/reduc_position14_27th_jan.xlsx 83.976 5.35|30.44|59.818 23.3 True
+Damaged_type3/reduc_position15_27th_jan.xlsx 81.816 4.246|30.018|53.33 30.5 True
+Damaged_type3/reduc_position16_27th_jan.xlsx 80.808 0.2|27.746|57.66|58.782 20.7 False
+Damaged_type3/reduc_position1_27th_jan.xlsx 65.0 5.852|23.062|40.76 19.9 True
+Damaged_type3/reduc_position2_27th_jan.xlsx 59.976 3.526|21.172|40.724 39.9 True
+Damaged_type3/reduc_position3_27th_jan.xlsx 87.512 2.698|30.98|60.616 36.4 True
+Damaged_type3/reduc_position4_27th_jan.xlsx 89.16 2.978|29.828|59.48 33.3 True
+Damaged_type3/reduc_position5_27th_jan.xlsx 90.44 5.594|31.144|60.564 37.6 True
+Damaged_type3/reduc_position6_27th_jan.xlsx 90.264 3.568|32.372|58.892 33.2 True
+Damaged_type3/reduc_position7_27th_jan.xlsx 89.64 4.824|29.574|60.194 44.3 True
+Damaged_type3/reduc_position8_27th_jan.xlsx 89.208 4.538|31.09|59.93 47.1 True
+Damaged_type3/reduc_position9_27th_jan.xlsx 87.576 4.286|29.268|57.328 21.5 True
+Undamaged_section/und_position10_28th_jan.xlsx 88.6 3.804|31.556|57.918 24.4 True
+Undamaged_section/und_position11_28th_jan.xlsx 81.048 6.18|32.45|60.32 31.5 True
+Undamaged_section/und_position12_28th_jan.xlsx 83.624 5.5|29.436|60.338 25.3 True
+Undamaged_section/und_position13_28th_jan.xlsx 82.776 3.826|29.634|59.83 40.0 True
+Undamaged_section/und_position14_28th_jan.xlsx 85.32 5.164|28.954|60.486 32.7 True
+Undamaged_section/und_position15_28th_jan.xlsx 80.344 3.656|26.86|54.826 33.2 True
+Undamaged_section/und_position16_28th_jan.xlsx 79.432 5.116|28.68|54.67 30.5 True
+Undamaged_section/und_position1_28th_jan.xlsx 88.6 4.206|30.382|58.846 29.9 True
+Undamaged_section/und_position2_28th_jan.xlsx 89.448 5.152|30.082|60.608 36.4 True
+Undamaged_section/und_position3_28th_jan.xlsx 89.224 6.194|29.804|59.432 42.9 True
+Undamaged_section/und_position4_28th_jan.xlsx 84.616 4.316|29.874|58.248 26.3 True
+Undamaged_section/und_position5_28th_jan.xlsx 88.68 6.85|31.73|58.774 32.3 True
+Undamaged_section/und_position6_28th_jan.xlsx 88.12 3.692|29.198|60.684 35.3 True
+Undamaged_section/und_position7_28th_jan.xlsx 88.12 4.506|29.324|59.752 43.1 True
+Undamaged_section/und_position8_28th_jan.xlsx 90.744 4.672|29.442|57.96 49.9 True
+Undamaged_section/und_position9_28th_jan.xlsx 86.552 0.756|26.762|59.564 30.0 False
+background g [0.00030088 0.000777   0.00122048 0.00195436 0.01705451]
+0.25 hits 175 channels 2100 pre quantiles [24.49092374 42.56877932 47.92623414 53.64982459 59.17086668 65.2059706
+ 87.25808673] under10/20/30 0 0 12 electrical median 66.18276111158652
+Damaged_type1 588 [24.491 52.486 87.258] 0 10
+Damaged_type2 432 [28.578 53.209 74.519] 0 2
+Damaged_type3 540 [32.119 52.962 79.896] 0 0
+Undamaged_section 540 [34.484 55.084 76.625] 0 0
+by strike [39.79431503 49.47349894 54.20612808 57.73707999 68.64574035]
+Damaged_type1/heavy_position15_28th_jan.xlsx 2 39.79 0
+Damaged_type1/heavy_position16_28th_jan.xlsx 2 39.81 0
+Damaged_type3/reduc_position1_27th_jan.xlsx 1 40.02 0
+1 hits 175 channels 2100 pre quantiles [19.27927748 37.38865567 42.70953854 48.42342044 53.88788441 59.76356302
+ 81.66383007] under10/20/30 0 1 43 electrical median 60.83231568690705
+Damaged_type1 588 [19.279 47.243 81.664] 1 28
+Damaged_type2 432 [22.753 47.979 69.133] 0 3
+Damaged_type3 540 [27.014 47.864 74.169] 0 11
+Undamaged_section 540 [29.703 49.668 71.154] 0 1
+by strike [34.40813712 44.00382022 48.82234252 52.35956552 63.06711466]
+Damaged_type1/heavy_position15_28th_jan.xlsx 2 34.41 1
+Damaged_type1/heavy_position16_28th_jan.xlsx 2 35.53 0
+Damaged_type3/reduc_position1_27th_jan.xlsx 1 35.6 0
+4 hits 175 channels 2100 pre quantiles [13.27652053 31.62247893 36.80640574 42.50131697 47.94586927 53.8324217
+ 75.66502916] under10/20/30 0 15 131 electrical median 54.957686979894994
+Damaged_type1 588 [13.277 41.31  75.665] 12 56
+Damaged_type2 432 [16.737 42.02  63.193] 3 13
+Damaged_type3 540 [21.28  42.109 68.158] 0 48
+Undamaged_section 540 [24.404 43.698 65.21 ] 0 14
+by strike [28.39942627 38.07092322 42.94168327 46.44186156 57.06848844]
+Damaged_type1/heavy_position15_28th_jan.xlsx 2 28.4 3
+Damaged_type1/heavy_position16_28th_jan.xlsx 2 29.59 2
+Damaged_type3/reduc_position1_27th_jan.xlsx 1 29.63 0
