@@ -1,0 +1,8 @@
+206 bytes 497172800-497238335/497238336
+Impact members span 65738837
+206 bytes 0-65738836/497238336
+shapes (3, 6, 2048) sigma physical 6.298692051183522e-08 4.209488982327818e-07
+0 {'test': 26, 'hit': 4, 'direction': '+y', 'nodes': '29|6|7', 'refs': '2|5|7|8', 'med_db': np.float64(13.284935928808952), 'fourier_error': np.float64(2.0327039191660734e-16), 'max_force_error': np.float64(8.673617379884035e-19), 'max_y_error': np.float64(1.1102230246251565e-16), 'max_sigma_PC': np.float64(0.5389587636261005)}
+1 {'test': 9, 'hit': 3, 'direction': '+x', 'nodes': '29|22|23', 'refs': '2|5|7|8', 'med_db': np.float64(15.058328498002925), 'fourier_error': np.float64(1.8609176670481067e-16), 'max_force_error': np.float64(8.673617379884035e-19), 'max_y_error': np.float64(2.250803710079907e-16), 'max_sigma_PC': np.float64(0.5401482728530477)}
+2 {'test': 15, 'hit': 5, 'direction': '+x', 'nodes': '29|16|17', 'refs': '2|3|4|6|8', 'med_db': np.float64(17.769381179760856), 'fourier_error': np.float64(1.8611255691691256e-16), 'max_force_error': np.float64(1.734723475976807e-18), 'max_y_error': np.float64(2.220446049250313e-16), 'max_sigma_PC': np.float64(0.5433534660439394)}
+Cache OK 2833570 1.9345401132780492e-07
