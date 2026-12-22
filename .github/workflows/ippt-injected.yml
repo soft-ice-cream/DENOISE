@@ -1,0 +1,58 @@
+name: IPPT injected
+on: workflow_dispatch
+permissions:
+  contents: write
+  actions: read
+defaults:
+  run:
+    shell: bash
+jobs:
+  measure:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    env:
+      OPENBLAS_NUM_THREADS: '1'
+      OMP_NUM_THREADS: '1'
+      PYTHONPATH: .:src:scripts
+      MPLBACKEND: Agg
+      UPSTREAM_SHA: "39881c8918f98c7e3a17051be782f8b1a1c577c4"
+      UPSTREAM_RUN: "51018085327"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            scripts
+            outputs/ippt/predict
+            outputs/ippt/injected
+          fetch-depth: 1
+      - run: git pull --ff-only origin main
+      - uses: actions/download-artifact@v4
+        with:
+          path: cache
+          pattern: predictions-*
+          merge-multiple: true
+          run-id: ${{ env.UPSTREAM_RUN }}
+          github-token: ${{ github.token }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          mkdir -p outputs/ippt/injected
+          echo "$GITHUB_SHA $GITHUB_RUN_ID" > outputs/ippt/injected/source.txt
+          python -m pip install -q numpy==2.2.6 scipy==1.15.3 matplotlib==3.10.3 PyWavelets==1.8.0 PyYAML==6.0.2 vmdpy==0.2
+          python -m pip freeze > outputs/ippt/injected/versions.txt
+          python -u scripts/ippt_injected.py 2>&1 | tee outputs/ippt/injected/run.log
+          python -u scripts/ippt_charts.py
+      - if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add --sparse outputs/ippt/injected
+          git diff --cached --quiet && exit 0
+          git commit -m "Archive IPPT injected $GITHUB_RUN_ID"
+          git pull --rebase origin main
+          git push origin HEAD:main
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ippt-injected
+          path: outputs/ippt/injected/
