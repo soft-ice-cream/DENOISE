@@ -1,0 +1,17 @@
+full generator check {'changed': 1, 'max_abs': np.float64(2.9103830456733704e-11), 'relative': np.float64(8.367333177278776e-12)}
+parents 4 elapsed 14.4
+parents 8 elapsed 28.65
+parents 12 elapsed 43.4
+parents 16 elapsed 57.98
+parents 20 elapsed 72.55
+parents 24 elapsed 87.38
+parents 28 elapsed 102.68
+parents 32 elapsed 117.59
+parents 36 elapsed 132.42
+parents 40 elapsed 147.53
+parents 44 elapsed 162.73
+parents 48 elapsed 177.94
+parents 52 elapsed 193.22
+parents 56 elapsed 208.56
+parents 60 elapsed 224.94
+parents 64 elapsed 241.23
