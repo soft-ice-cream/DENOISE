@@ -1,0 +1,29 @@
+https://info.ippt.gov.pl/~ljank/benchmark/unmodified.7z 6153ab27b2805c8852848bf2f52af37e6c6e5c9b094d0ebd13aadb8759aadd0f 142865032
+
+7-Zip 23.01 (x64) : Copyright (c) 1999-2023 Igor Pavlov : 2023-06-20
+ 64-bit locale=C.UTF-8 Threads:2 OPEN_MAX:65536
+
+Scanning the drive for archives:
+1 file, 142865032 bytes (137 MiB)
+
+Extracting archive: /home/runner/work/_temp/raw.7z
+--
+Path = /home/runner/work/_temp/raw.7z
+Type = 7z
+Physical Size = 142865032
+Headers Size = 7379
+Method = LZMA:27
+Solid = +
+Blocks = 1
+
+Everything is Ok
+
+Folders: 1
+Files: 1386
+Size:       1498742784
+Compressed: 142865032
+Traceback (most recent call last):
+  File "/home/runner/work/DENOISE/DENOISE/scripts/ippt_predict.py", line 56, in <module>
+    assert all(map(ref,ids)) and ids[0][0]!=ids[1][0]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError
