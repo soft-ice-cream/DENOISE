@@ -86,7 +86,7 @@ for group,state in enumerate(['D3','D1']):
             a,b=[y['raw'][j]/F[j] for j in ref]
             spread=np.linalg.norm(a-b)/(.5*(np.linalg.norm(a)+np.linalg.norm(b)))
             key=f'{state}_h{i+1}_{hi}'
-            base=dict(state=state,hit=i+1,upper_hz=hi)
+            base=dict(state=state,strike=i+1,upper_hz=hi)
             modes={m:ident(key+'_'+m,h,f) for m,h in dict(H,H1=ref1).items()}
             rr=modes['H1']
             curves[key+'_freq']=f
