@@ -1,0 +1,15 @@
+{
+ "script": "1def361e97a66ea5d2f3052815ccfd1d1a83f597c391b33d70d5df491b36b71a",
+ "source": "4fca5d072bd61b0874e61260a97b4e80e60797a4fd23b5d8cf30c3d1211f1311",
+ "examples": 5,
+ "nfe": 0,
+ "files": {
+  "P1_strong_loss.png": "2cdf9ffea40ab958af47aca364834fb3d8fbe84d14544834985448790c7b2f1d",
+  "CC_strong_gain.png": "65c3c841248cc241dfe499cddc722cb835f45d5417ee1d4ce2778d1322add704",
+  "P1_strong_gain.png": "4215e7d4ef7533bdd96e74f7a615656df35073754b1eeb1ef8e16525d3809a9e",
+  "P1_pair_gain.png": "e4c758e73a34950b25be759cd226d13065de9a027e08820970031eb1ae77451c",
+  "P1_pair_loss.png": "888214e3df8328324d9590895028ad5865460f7725d24d87041bad24548aaddc",
+  "candidates.csv": "d21313ab27d3d62eb4699b92cb9bc41f2cc354ce944e82349b978bdb732ee5d5",
+  "cases.csv": "d40ef19a7163ba35e4c6d3ee5451ef47adbd385e3c13b3aca2bff96b30474167"
+ }
+}
