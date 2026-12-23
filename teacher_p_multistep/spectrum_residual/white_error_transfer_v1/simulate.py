@@ -235,7 +235,7 @@ def simulate(n,rep,dst):
     np.savez_compressed(dst/'white.npz',u=u,wo=wo,wp=wp,old_axis=old_axis,**axes)
     assert tr.weight_hash(net)==c.SHA and all(p.grad is None for p in net.parameters())
     cls=[Path(__file__),here/'PROTOCOL.md',Path(c.__file__),Path(lb.__file__),Path(tr.__file__),Path(m.mech.__file__),Path(m.rd.__file__),Path(m.arc.__file__),Path(ex.__file__)]
-    m.done(dst,**meta,protocol=m.sha(here/'PROTOCOL.md'),calls=dict(bill),spectrum=n,rep=rep,parents=16,
+    m.done(dst,**meta,protocol=m.sha(here/'PROTOCOL.md'),calls=dict(bill),spectrum=n,rep=rep,geometries=16,
            files_used={str(q.relative_to(m.base)):m.sha(q) for q in cls},frozen=sha,alpha=alpha,
            packed=check,null_error=nulltest,old_null_error=olderr,tests=c.testmath(),tilt=confirm_tilt(),superposition=rel,updates=0,
            elapsed=time.time()-tic)

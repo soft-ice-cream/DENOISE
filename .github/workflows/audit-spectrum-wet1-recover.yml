@@ -1,0 +1,63 @@
+name: Spectrum paired wet1-recover
+on: workflow_dispatch
+permissions:
+  contents: write
+  actions: read
+defaults:
+  run:
+    shell: bash
+env:
+  A: teacher_p_multistep/spectrum_residual/white_error_transfer_v1
+  PYTHONPATH: .:teacher_p_multistep/spectrum_residual
+  OPENBLAS_CORETYPE: Haswell
+  OMP_NUM_THREADS: 1
+  OPENBLAS_NUM_THREADS: 1
+  MKL_NUM_THREADS: 1
+  MPLBACKEND: Agg
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    env:
+      PART: summary
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 5
+          sparse-checkout: |
+            teacher_p
+            teacher_p_multistep
+      - run: git pull --ff-only origin main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: wet1-test-*
+          run-id: 51303959356
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          path: incoming
+      - run: |
+          git show "0520094a6e62e067fcde78bf73f5b8562dd7e30f:$A/simulate.py" > "$A/sim_source.original"
+          for t in D0 D1 D2 D3 L0 L1 L2 L3; do
+            test ! -e "$A/artifacts/$t"
+            test -f "incoming/wet1-test-$t/waves.npz"
+          done
+          test ! -e "$A/artifacts/$PART"
+          mkdir -p "$A/artifacts/$PART"
+          echo "$GITHUB_SHA $GITHUB_RUN_ID" > "$A/artifacts/$PART/source.txt"
+          python -m pip install -q torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -q numpy==2.2.6 scipy==1.15.3 matplotlib==3.10.3
+          export PYTHONPATH="$PWD/teacher_p_multistep/spectrum_residual/frozen_audit_v1:$PWD:$PWD/teacher_p_multistep/spectrum_residual"
+          for t in D0 D1 D2 D3 L0 L1 L2 L3; do cp -r "incoming/wet1-test-$t" "$A/artifacts/$t"; done
+          cd "$A"
+          for t in D0 D1 D2 D3 L0 L1 L2 L3; do python -u recover.py "$t"; done
+          python -u aggregate.py 2>&1 | tee "artifacts/$PART/console.log"
+          test -f "artifacts/$PART/OK.json"
+      - run: |
+          git add --sparse -f "$A/artifacts"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Recover saved arrays without re-running networks and verify paired Score metrics and archive conversion sensitivity curves $GITHUB_RUN_ID"
+          git pull --ff-only origin main
+          git push origin HEAD:main
