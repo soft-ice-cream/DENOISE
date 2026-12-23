@@ -1,0 +1,44 @@
+{
+  "auto": [
+    {
+      "prefix": "libscipy_openblas",
+      "architecture": "Haswell",
+      "version": "0.3.29",
+      "num_threads": 1
+    },
+    {
+      "prefix": "libscipy_openblas",
+      "architecture": "Haswell",
+      "version": "0.3.28",
+      "num_threads": 1
+    }
+  ],
+  "Haswell": [
+    {
+      "prefix": "libscipy_openblas",
+      "architecture": "Haswell",
+      "version": "0.3.29",
+      "num_threads": 1
+    },
+    {
+      "prefix": "libscipy_openblas",
+      "architecture": "Haswell",
+      "version": "0.3.28",
+      "num_threads": 1
+    }
+  ],
+  "Sandybridge": [
+    {
+      "prefix": "libscipy_openblas",
+      "architecture": "Sandybridge",
+      "version": "0.3.29",
+      "num_threads": 1
+    },
+    {
+      "prefix": "libscipy_openblas",
+      "architecture": "Sandybridge",
+      "version": "0.3.28",
+      "num_threads": 1
+    }
+  ]
+}
