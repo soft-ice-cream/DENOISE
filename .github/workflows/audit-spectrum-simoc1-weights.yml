@@ -16,7 +16,7 @@ env:
 jobs:
   run:
     runs-on: ubuntu-24.04
-    timeout-minutes: 46
+    timeout-minutes: 12
     env:
       PART: training
     steps:
@@ -32,34 +32,6 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: '3.11'
-      - uses: actions/download-artifact@v4
-        with:
-          pattern: simoc1-views-*
-          run-id: 51372814849
-          github-token: ${{ secrets.GITHUB_TOKEN }}
-          path: stage_training
-      - run: |
-          mkdir -p "$A/artifacts"
-          for p in stage_training/simoc1-views-*; do
-            tag=${p##*/simoc1-views-}
-            test ! -e "$A/artifacts/$tag"
-            test -f "$p/OK.json"
-            cp -r "$p" "$A/artifacts/$tag"
-          done
-      - uses: actions/download-artifact@v4
-        with:
-          pattern: simoc1-fit-*
-          run-id: 51373601809
-          github-token: ${{ secrets.GITHUB_TOKEN }}
-          path: stage_weights
-      - run: |
-          mkdir -p "$A/artifacts"
-          for p in stage_weights/simoc1-fit-*; do
-            tag=${p##*/simoc1-fit-}
-            test ! -e "$A/artifacts/$tag"
-            test -f "$p/OK.json"
-            cp -r "$p" "$A/artifacts/$tag"
-          done
       - run: |
           test ! -e "$A/artifacts/$PART"
           mkdir -p "$A/artifacts/$PART"
@@ -68,11 +40,11 @@ jobs:
           python -m pip install -q numpy==2.2.6 scipy==1.15.3 threadpoolctl==3.6.0
           export PYTHONPATH="$PWD/teacher_p_multistep/spectrum_residual/p1_simo_validation_v1:$PWD/teacher_p_multistep/spectrum_residual/frozen_audit_v1:$PWD:$PWD/teacher_p_multistep/spectrum_residual"
           cd "$A"
-          python -u assemble.py 2>&1 | tee "artifacts/$PART/console.log"
+          python -u reconcile.py 2>&1 | tee "artifacts/$PART/console.log"
           test -f "artifacts/$PART/OK.json"
       - run: |
           git pull --ff-only origin main
-          git add --sparse -f "$A/artifacts/$PART" "$A/artifacts/R" "$A/artifacts/S" "$A/artifacts/J" "$A/artifacts/JW" "$A/artifacts/J0"
+          git add --sparse -f "$A/artifacts/$PART" 
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git commit -m "Archive SIMO color transfer weights $GITHUB_RUN_ID"
