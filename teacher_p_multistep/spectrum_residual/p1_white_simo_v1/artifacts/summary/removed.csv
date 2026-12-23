@@ -1,0 +1,5 @@
+old,new,old_trials,new_trials,old_parents,new_parents,added,removed,upper,below_1pct
+raw-W,P1-W,0,0,0,0,0,0,0.0095604623041242,True
+raw-C,P1-C,0,0,0,0,0,0,0.0095604623041242,True
+raw-C,raw-W,0,0,0,0,0,0,0.0095604623041242,True
+P1-C,P1-W,0,0,0,0,0,0,0.0095604623041242,True
