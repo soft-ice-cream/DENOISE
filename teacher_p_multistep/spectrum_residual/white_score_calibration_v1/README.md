@@ -4,7 +4,7 @@
 
 ## 复现
 
-研究文件位于 DENOISE 主分支。冻结 [Teacher P](../../teacher_p/README.md) 的 [C EMA 和两组物理头](../../teacher_p/manifest.json)，前向含全部预条件和修正。模型的参数及缓冲指纹为 `63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f`。复用原[机械生成器](../mechanical.py)、[历史谱模板校验](../conditional_langevin_v2/frozen.py)与[傅里叶算子](../white_transfer_v1/transfer.py)。程序用 GitHub Actions，检出后先快进同步。Python 3.11、NumPy 2.2.6、SciPy 1.15.3、Matplotlib 3.10.3、PyTorch CPU 2.6.0，单线程，MATH 注意力。模型 eval、FP32，输入导数用自动微分，模拟、解析求解和统计用 FP64。白噪声生成在 FP64 完成，教师入口按原 API 取 FP32，解析参考和残差使用同一个舍入前观测，因此包含这一微小推理舍入影响。
+研究文件位于 DENOISE 主分支。冻结 [Teacher P](../../../teacher_p/README.md) 的 [C EMA 和两组物理头](../../../teacher_p/manifest.json)，前向含全部预条件和修正。模型的参数及缓冲指纹为 `63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f`。复用原[机械生成器](../mechanical.py)、[历史谱模板校验](../conditional_langevin_v2/frozen.py)与[傅里叶算子](../white_transfer_v1/transfer.py)。程序用 GitHub Actions，检出后先快进同步。Python 3.11、NumPy 2.2.6、SciPy 1.15.3、Matplotlib 3.10.3、PyTorch CPU 2.6.0，单线程，MATH 注意力。模型 eval、FP32，输入导数用自动微分，模拟、解析求解和统计用 FP64。白噪声生成在 FP64 完成，教师入口按原 API 取 FP32，解析参考和残差使用同一个舍入前观测，因此包含这一微小推理舍入影响。
 
 | 步骤 | 代码 | 工作流 |
 |---|---|---|
