@@ -1,0 +1,123 @@
+{
+ "teacher": "63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f",
+ "teacher_assets": {
+  "C_checkpoint": {
+   "file": "weights/C-original.pt",
+   "sha256": "7c6da332386eb1d807f6c82bf6e216f85d9c0df040189d613e9976d0e9205961",
+   "bytes": 4507730,
+   "source": "unconditional_score/experiments/mechanical_score_tail_coverage_dsm/acceleration_transfer/dense_modal_pilot/models/control/last.pt",
+   "updates": 400
+  },
+  "physical_input_checkpoint": {
+   "file": "weights/physical-input.pt",
+   "sha256": "1bd32d32a92c205df376ddd222dc25c7e1db1d9fb3b37fa00460322b3dc5d125",
+   "bytes": 101198,
+   "source": "unconditional_score/experiments/mechanical_score_tail_coverage_dsm/acceleration_transfer/modal_research_program/spectral_matched_atoms/models/physical/last.pt",
+   "updates": 768
+  },
+  "physical_synthesis_checkpoint": {
+   "file": "weights/physical-synthesis.pt",
+   "sha256": "136b4bb2c84e9a854596cb5a704012cd8d2165ef04bc11c577bd42a51459cf5f",
+   "bytes": 58858,
+   "source": "unconditional_score/experiments/mechanical_score_tail_coverage_dsm/acceleration_transfer/modal_research_program/spectral_dictionary_synthesis/models/physical/last.pt",
+   "updates": 768
+  },
+  "template_file": {
+   "file": "weights/TEMPLATES.npz",
+   "sha256": "d282a73f7dfc4f993db243246d86864fd357f563dbb1d9058e8a06a632a1ebf9",
+   "bytes": 42402663,
+   "source": "unconditional_score/experiments/mechanical_score_tail_coverage_dsm/acceleration_transfer/modal_research_program/spectral_matched_atoms/TEMPLATES.npz"
+  },
+  "backbone_definition": {
+   "file": "backbone.py",
+   "sha256": "ffa8e663eb486103339b022990f521990f15c4027b01d590b3121876fd5c6b0a",
+   "bytes": 6653,
+   "source": "unconditional_score/diagnostics/input_bypass_full_validation/backbone_definition.py"
+  },
+  "C_ema": {
+   "file": "weights/C-ema.pt",
+   "sha256": "bb1149b1357bae0cc61cbf143e1798d2af7a1c1bcbe6e9e29e42b11aae58f559",
+   "bytes": 1066570,
+   "source_sha256": "7c6da332386eb1d807f6c82bf6e216f85d9c0df040189d613e9976d0e9205961",
+   "state_sha256": "7631a7596da732c8ce922ac7d511f7d310b98b533a074a7cc95ee971586ad511"
+  }
+ },
+ "teacher_nfe": 7680,
+ "gate": 2.464171281629222,
+ "parameters": 5707,
+ "seeds": [
+  2026122117,
+  2026122118,
+  2026122119
+ ],
+ "init": {
+  "0": "e9ff3cc5b46af34cf94a242b4fc0fe67ee56655bb94a8777c75861a62f4e9066",
+  "1": "a58280f98c187b17096bed4ac97f82ef46cf55f15ba280384bef23874977c001",
+  "2": "6035efaeb930feeb8d27698e991891ecb3c6abe29f024f34d7579e2520f24975"
+ },
+ "checkpoints": [
+  {
+   "path": "weights_0256.pt",
+   "sha256": "b7c599e7ef08bb84cd598df0d8d00a4eb13cab04f2945c95e5ae566ccae1738c",
+   "step": 256,
+   "seen": 3072,
+   "hashes": {
+    "AS0": "34cecc2faf2e895dfb7898007783ac7cf83c9ee4aaa338b9aee36e39efd8df35",
+    "AF0": "3d0f81e30d4b9b2ad9f2b3c53916be54a8a5ae9fb5f2687f0fc324bcf9383f01",
+    "BS0": "d9e09dd2c63de6a4bf3dabdbfa3fa4ce87c0819e8000a7d7f3d3951e0261d38e",
+    "BF0": "ce3b937a64481e2541e240a96faeefad091d4c317bf80f3238dfef27a8a22481",
+    "AS1": "5a568517e70e04b96cf58129234b410cd4d04e23a21576a3a21b8d0b0a6ffc4f",
+    "AF1": "887e1e70fcb03c6438b3d5146f935c6ad2644c20004ca6bffb8d61ddbb8fef5a",
+    "BS1": "be27f1d3f7a55227794f0d57a9c6b38283b3f86ba3684be80f08f33722a1cd44",
+    "BF1": "853c0926459cb3c1e8f1aaf83730652e5d5a13207ba609e6d8ad6f5c9f430fb8",
+    "AS2": "73d35a6f71e67d6bb3fd417cc5ffa73de979006e0ba3e1042ebe4bc5708f1d1e",
+    "AF2": "43b064a0906ea402f44a2d12a320a6a36d30d4736d88205ea4042c5059553943",
+    "BS2": "dc9cc673d477c131cfd523e3e6e9a7a8b6e9bdcafc463d69a1b79b6de5606adf",
+    "BF2": "4204169a74db841d035b82329ab1ae975344367146de82de36b9790053f5ffe5"
+   }
+  },
+  {
+   "path": "weights_0512.pt",
+   "sha256": "28a6193c4018206eb5432ed5bd81e8ed9801b61b6689f645cf4099c02a88a1d2",
+   "step": 512,
+   "seen": 6144,
+   "hashes": {
+    "AS0": "2f27f9c4225241e60416e94233f710d623e8315caa0b0b41687232714590a58a",
+    "AF0": "72cbd7c155e5b5c880bdcea357d923d8d9be511dcfb4f0ffb1cc3efac223603f",
+    "BS0": "1d8caf1eb10a40d0949b4e8f6bf2b18f1fca10535d394c8e7ef4f0595eba75ca",
+    "BF0": "dd66803344eebe9169ff08654d49f91c16f14d3d6f0c881770d556d4803d693b",
+    "AS1": "ccb6b879e590626af042e0f3a329bc09bdd506cff967b3b8d633fc3ab07107a0",
+    "AF1": "a42de2c8cc70db584c31f110d380b3907441883a59af65d0a88b72b8245e0c25",
+    "BS1": "34a24ba396073175a829db3b062f4a8e9193f31b46e25cb5340ce1dc92782dc9",
+    "BF1": "9274b0ab927c2461bd1db742e8c5bf4b725cd407a5520b039fba4a2af4ece095",
+    "AS2": "bb4818fba236a3778dd652758d431d153e3e9b92d02f5413bb09d4d098eca32d",
+    "AF2": "79e91ef7f12b577502eedd0f1242863f56036155da3dfc3db4edd1cba2c0e145",
+    "BS2": "60ee1de79584ef6346f23dddb5caa752905fd71f4e4433ca9a353d973dea2524",
+    "BF2": "ebdba35b3376ffd415e40cb670eff90b2ecfbd730c69b6ab485d29070666aaa1"
+   }
+  }
+ ],
+ "source": {
+  "fit.py": "d7b481f3cd512193d979a10697d02d99f836398e256c1981f792df56819a2332",
+  "prepare.py": "90bcf014b762bf37d5e03c24c9be2c52de7a2019517619ca4443b3dea2ce3db0",
+  "PROTOCOL.md": "2157fc9d1ad19a8bf0ecc8b40881656856939df5e1591e1aa91cace01ca68d54",
+  "experiment.py": "bd004b32a2511cbd0d179033981cae3cc356ab18ff51c988eaacd8a39353f641",
+  "train.py": "ad8af3331ed457c1bed83ab77618fb8cba0c31a3be3ebedb616a0ec8e5c341dd",
+  "mechanical.py": "3f5d39ccda14047a0d56ab2e3c123eaa2829ab86bdf3f23c670684aa87613ccd",
+  "templates.json": "2dbf17577bd0f7b137a7e479581775b0ea18602acfcadb62a9505ca0127132d7",
+  "training.csv": "61a94536c25d6544d297dfee913432a2b166e2244f983f9f7389b1b8ee6b5fcb",
+  "train_parents.json": "b217b5e675bf86afa33819787a62fde9ef1b5072cbb06cba2e62cc749a75211f",
+  "test_parents.json": "2b29c5a0a9aca52ca90bfefc756559e8186158a9bab37bfe7bc37783c786fbe5"
+ },
+ "data_seed": 2026122117,
+ "clean": "6a005e89e392b74ec540ea5387a20da21a7e6e49779d85ee1df39f980774a598",
+ "old_batches_equal": 512,
+ "replaced": 1536,
+ "torch": "2.6.0+cpu",
+ "numpy": "2.2.6",
+ "files": {
+  "match_auto.json": "ab438c6ee901e7a066944101a1605fe028341dc42c43b590d72762e44dbdef49",
+  "design.csv": "6719780308fce18a2ccc4da7e9039d78db0600d05781d2ef0ee48e28560f4ec2",
+  "training.csv": "d86786985365891bd0fe82e4085fbcbeadb7bc5c582cf2f17789ea8bbcec17ca"
+ }
+}
