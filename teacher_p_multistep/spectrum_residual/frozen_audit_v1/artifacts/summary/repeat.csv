@@ -1,0 +1,9 @@
+part,noise,max_abs,max_rel_to_error,exact,rms,count
+ID0,W,0.0,0.0,True,0.0,0
+ID0,M,0.0,0.0,True,0.0,0
+ID0,D,0.0,0.0,True,0.0,0
+ID0,L,0.0,0.0,True,0.0,0
+ID1,W,0.0,0.0,True,0.0,0
+ID1,M,0.0,0.0,True,0.0,0
+ID1,D,0.0,0.0,True,0.0,0
+ID1,L,0.0,0.0,True,0.0,0
