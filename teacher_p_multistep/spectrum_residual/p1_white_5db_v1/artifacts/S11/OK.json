@@ -1,0 +1,31 @@
+{
+ "source": {
+  "five.py": "926a3737f4584fbba062cc6775f35fd09b842d8d42a916ea737b904b0d6f6062",
+  "dbio.py": "a8e16ff2fec95a019ef8068c4f440add1f74303bb31adb1b75730f6333f2d77f",
+  "PROTOCOL.md": "a7656f7263ab9bde7c1a76f092761b50122eeb987f58e20d47376ab97c59d77b"
+ },
+ "reference": "f2bb48339c86d9b07a948b9649e5035b4ba014a8435c4e589b12b951790b0ca5",
+ "white": "08168f59e0850c4e28b2f64f4abbddb8ce059760532932be7d2f6cc763411c20",
+ "nfe": 176,
+ "teacher": "63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f",
+ "updates": 0,
+ "checks": {
+  "den_err": 1.7763568394002505e-15,
+  "num_err": 7.188694084447889e-15,
+  "noisy_joint_error": 6.772360450213455e-15
+ },
+ "records": 128,
+ "parents": 32,
+ "limits": [
+  0.003000000026077032,
+  1.0
+ ],
+ "files": {
+  "chains.jsonl.gz": "0f55b8ccf3409f8af0af2bb95d03f6cc12e5b1a3bd0d05d7807b9787a8e880c7",
+  "matched.csv": "df2af04688dc9a9e9c2b31ef53291e52375fa067907dbdc51b52e440b07101db",
+  "predictions.npz": "1f559970a257267c344753fd2d4a1ce152a70195b3258d8c7ee39610800b749e",
+  "records.csv": "2335551d12231e88ddda860b176186f1beba3cc8fd47d513b1a1afc64ba29b56",
+  "snr.csv": "8360def4c8dc61ddb0ef4df2b57ba98c11e3caade1e976ecf41dba6d833b5920",
+  "source.txt": "759b0f359a79a248918a9c2944bf95b1ac13c57bfe070940c1a6730ee59293d2"
+ }
+}
