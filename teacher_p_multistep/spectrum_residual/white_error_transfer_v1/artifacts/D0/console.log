@@ -1,0 +1,9 @@
+Background control, old and corrected 0.0049564990761830074 4.247713292215849e-13
+network and conditional simulation D 0 {'center': 32, 'iid': 3072, 'marginal': 32, 'white': 33792} 349.87
+Traceback (most recent call last):
+  File "/home/runner/work/DENOISE/DENOISE/teacher_p_multistep/spectrum_residual/white_error_transfer_v1/simulate.py", line 245, in <module>
+    with torch.inference_mode():simulate(tag[0],int(tag[1]),out/tag)
+                                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/DENOISE/DENOISE/teacher_p_multistep/spectrum_residual/white_error_transfer_v1/simulate.py", line 238, in simulate
+    m.done(dst,**meta,protocol=m.sha(here/'PROTOCOL.md'),calls=dict(bill),spectrum=n,rep=rep,parents=16,
+TypeError: modal.done() got multiple values for keyword argument 'parents'

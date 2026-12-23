@@ -1,0 +1,75 @@
+{
+ "teacher": "63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f",
+ "source": "668343f1fd1567ae33ae8084c8d6c555ed2dfdd400647e067ed7ab79d0c98ad6",
+ "sigma": 0.07143107801675797,
+ "sd": 0.03300713445683594,
+ "code": "8dfaf92c61932778a269ef9caad6b9ea3d90d90a08f50d577716ec6f0fcd8ea7",
+ "parents": "2b29c5a0a9aca52ca90bfefc756559e8186158a9bab37bfe7bc37783c786fbe5",
+ "law": "3f5d39ccda14047a0d56ab2e3c123eaa2829ab86bdf3f23c670684aa87613ccd",
+ "heads": "28a6193c4018206eb5432ed5bd81e8ed9801b61b6689f645cf4099c02a88a1d2",
+ "head_seeds": [
+  2026122117,
+  2026122118,
+  2026122119
+ ],
+ "protocol": "e73373772d2191ffcbae72f856a9e7db447cff2cc54ddf3a5b522db6f5fa5b8a",
+ "calls": {
+  "center": 32,
+  "iid": 3072,
+  "marginal": 32,
+  "white": 33792
+ },
+ "spectrum": "D",
+ "rep": 1,
+ "geometries": 16,
+ "files_used": {
+  "white_error_transfer_v1/simulate.py": "079f6498795059b48221fef55b3f1c9900719b1ea2947c660bb896b38a57fbda",
+  "white_error_transfer_v1/PROTOCOL.md": "e73373772d2191ffcbae72f856a9e7db447cff2cc54ddf3a5b522db6f5fa5b8a",
+  "white_score_calibration_v1/common.py": "8dfaf92c61932778a269ef9caad6b9ea3d90d90a08f50d577716ec6f0fcd8ea7",
+  "low_frequency_calibration_v1/lowband.py": "ba37d98cd3ac10e0baea0592bff5d5c98b6d04b2b2997ea3a20cb812a2119291",
+  "train.py": "ad8af3331ed457c1bed83ab77618fb8cba0c31a3be3ebedb616a0ec8e5c341dd",
+  "mechanical.py": "3f5d39ccda14047a0d56ab2e3c123eaa2829ab86bdf3f23c670684aa87613ccd",
+  "reader.py": "3193e28de163f2e64842473621d8f224e555bd4c49a75ec4b6a13c0f6ca058ba",
+  "stable.py": "bc60745a2125b13a13dbab6ae79f601b77e1ee34b8d5054f3929c5fa1f1ae8f0",
+  "frozen_audit_v1/experiment.py": "bd004b32a2511cbd0d179033981cae3cc356ab18ff51c988eaacd8a39353f641",
+  "white_error_transfer_v1/recover.py": "360c2f28420587b4ebb6c7b2b445dc68443404b648a6496e80eef0662d48bf49"
+ },
+ "frozen": "65f6656add8e9c057c3939141ab47f004ffb2dd1aa0edd57229b37e09ccefc49",
+ "alpha": 0.04315737326846334,
+ "packed": 1.687538997430238e-14,
+ "null_error": 7.65609797781508e-13,
+ "old_null_error": 0.00495649896927286,
+ "tests": [
+  {
+   "mean": 9.43689570931383e-16,
+   "weights": 1.4432899320127035e-15,
+   "score_fd": 1.8115411393182512e-09
+  },
+  {
+   "mean": 3.58046925441613e-15,
+   "weights": 3.0808688933348094e-15,
+   "score_fd": 8.472952117699606e-09
+  }
+ ],
+ "tilt": {
+  "white": 3.2862601528904634e-14,
+  "colour": 7.771561172376096e-15
+ },
+ "superposition": 2.9443331589617144e-08,
+ "updates": 0,
+ "origin": "0520094a6e62e067fcde78bf73f5b8562dd7e30f",
+ "origin_code": "c6b9b64db651e325151c61041c371bebe6584cd3d48e852c964555c558e82650",
+ "recovery_nfe": 0,
+ "log": "74eab0dacf22dbc1247089066d5363824829ac4ab93ce60812bda2634cdabc79",
+ "run": 51303959356,
+ "network_seconds": 530.8,
+ "files": {
+  "waves.npz": "3cf82ed2b325c8955b6c6d638959872c6dd8b08c29ee944a5ea1a93c132690a4",
+  "terms.csv": "4d893404334c0aa5b4db0cd68e01548c20ab86d6f102e5eb659642fbf7defd7f",
+  "metrics.csv": "6dabcb171e4f22d8a3e55ec3baf2a79b63350ad3d762765e8685449f106c4509",
+  "bias.csv": "2c5f64d74f9e774d6f570999581205fb253636aead3c591a828bbc77a57f9d1a",
+  "white.npz": "516f66c0584838185053b7485b3a60de6179d60aba1ffb1b5422975144b8f3a5",
+  "truth.json": "c868509925b28ad3d5a9ccce22c0ee6c22ae9c24f0363a76365a521a9df09741",
+  "white.csv": "9178384268bf6933a45a665a55387e656b3de65d6ea9f197590e105b9625e141"
+ }
+}

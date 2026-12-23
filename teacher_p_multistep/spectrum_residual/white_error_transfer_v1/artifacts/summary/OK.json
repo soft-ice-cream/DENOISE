@@ -1,0 +1,74 @@
+{
+ "source": {
+  "D0": "78b48b81af9d2b6518a6925785a86f7c340a7b974013e22daf8969fb40037185",
+  "L0": "46eb1690764b44646409adf75eded11b5703aa3c53d7e11238d6c381fb527f76",
+  "D1": "1f5574e163b548a165ec7e3845cd89d7ae07018c024677ac79291990885b511e",
+  "L1": "f5f9801e50804a2e423939308e7a0afed3811773d88c69ae197e95efd1b54db5",
+  "D2": "632631ad35c05c734838fecc4c234560f3e9ea8aa5ed55a93260b890314ba48f",
+  "L2": "cd27b68a7e0ee30c36b118f9c4714b3c5a65888cd5f051d3929dbda638b766a6",
+  "D3": "2b7faed5901c70c971d2a5096885259cc6a734c4da06def4087417198dbd9501",
+  "L3": "483810515229a8c19111fc19cf654f50406599a051c3ebe8395b1623c5390702"
+ },
+ "proof": {
+  "teacher": "63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f",
+  "heads": "28a6193c4018206eb5432ed5bd81e8ed9801b61b6689f645cf4099c02a88a1d2",
+  "protocol": "e73373772d2191ffcbae72f856a9e7db447cff2cc54ddf3a5b522db6f5fa5b8a",
+  "head_seeds": [
+   2026122117,
+   2026122118,
+   2026122119
+  ],
+  "frozen": "65f6656add8e9c057c3939141ab47f004ffb2dd1aa0edd57229b37e09ccefc49",
+  "files_used": {
+   "white_error_transfer_v1/simulate.py": "079f6498795059b48221fef55b3f1c9900719b1ea2947c660bb896b38a57fbda",
+   "white_error_transfer_v1/PROTOCOL.md": "e73373772d2191ffcbae72f856a9e7db447cff2cc54ddf3a5b522db6f5fa5b8a",
+   "white_score_calibration_v1/common.py": "8dfaf92c61932778a269ef9caad6b9ea3d90d90a08f50d577716ec6f0fcd8ea7",
+   "low_frequency_calibration_v1/lowband.py": "ba37d98cd3ac10e0baea0592bff5d5c98b6d04b2b2997ea3a20cb812a2119291",
+   "train.py": "ad8af3331ed457c1bed83ab77618fb8cba0c31a3be3ebedb616a0ec8e5c341dd",
+   "mechanical.py": "3f5d39ccda14047a0d56ab2e3c123eaa2829ab86bdf3f23c670684aa87613ccd",
+   "reader.py": "3193e28de163f2e64842473621d8f224e555bd4c49a75ec4b6a13c0f6ca058ba",
+   "stable.py": "bc60745a2125b13a13dbab6ae79f601b77e1ee34b8d5054f3929c5fa1f1ae8f0",
+   "frozen_audit_v1/experiment.py": "bd004b32a2511cbd0d179033981cae3cc356ab18ff51c988eaacd8a39353f641",
+   "white_error_transfer_v1/recover.py": "360c2f28420587b4ebb6c7b2b445dc68443404b648a6496e80eef0662d48bf49"
+  }
+ },
+ "calls": {
+  "center": 256,
+  "iid": 24576,
+  "marginal": 256,
+  "white": 270336
+ },
+ "checks": {
+  "original_null": 0.010744944778468324,
+  "packed": 2.55351295663786e-13,
+  "null": 3.3226754680981685e-12,
+  "superposition": 2.9443331589617144e-08,
+  "tilt": 3.2862601528904634e-14,
+  "dense": 8.472952117699606e-09,
+  "recalc": 2.0355895788415346e-16,
+  "paired_fd_hz": 2.5579538487363607e-13,
+  "paired_alpha": 3.375077994860476e-13,
+  "paired_isolated_peak": 1.0946799022804043e-13,
+  "paired_clean": 3.90881771394902e-13,
+  "paired_noise": 4.3076653355456074e-14,
+  "tilt_decomposition": 4.391459255698865e-16
+ },
+ "code": "9be63964f970804aa773b7b2785365645273d9c241f2a95f386ba607bdfb5195",
+ "seed": 271803,
+ "draws": 10000,
+ "observations": 256,
+ "training": 0,
+ "files": {
+  "terms.csv": "024ab2eafdf1ee39bceb99d86cd669a7c517ae5735f0de05732cc4d0e0ff2da8",
+  "metrics.csv": "9264f8238d976e44956986321c8c3f53fb60136cfa5fd8da74bf13f044316cb6",
+  "tilt_summary.csv": "99115e3a7c105db1e07dee5268dcc6299dae1401a85c48cf647bbf943ec9c289",
+  "pairs.csv": "3e40bd6b8926e4d893b2a24488038cc471ef651c9577fce08bfea593e5facfd8",
+  "templates.csv": "fbff9513f472cbbbea9e6fd46210377e91d872c83a78b0941b16176d62ecff9d",
+  "bias.csv": "0c5662361e7b6062ecd18f94e6ee0606c34dfb86b5eff3e9aff02254bc7460b7",
+  "methods.png": "ac8289937d38a23c50a38187ed15e4f7aacc6410ef7749bf14d4cde0f9a6714a",
+  "sensitivity.png": "c7af7b6d399b0162e70508df9add5062397a8c1f0ca024258cecda0233e3906a",
+  "tables.json": "1b235ef0f5104dba02c32b9a046b44bbf157a4dba781cbf99b58c3b8e05088b3",
+  "white.csv": "2fe66d7f46d6ce7ec786567d9737fde5e2a8e76a3664d543e2249d2e18f9c7fc",
+  "tilt_decomposition.csv": "453fdba750444c55685bd606c735ec07b1797abcd62db14cb26ceb6ed436c5de"
+ }
+}
