@@ -41,11 +41,16 @@ def directions(B,k,t):
     _,_,V=np.linalg.svd(B,full_matrices=False)
     axis=V[0]
     A=filt(B,k-t)
+    # Keep the original constraint, but also eliminate actual K-weighted sufficient statistics.
+    A0=A.copy()
+    A=np.vstack([A0/k.max(),filt(B,1-t/k)])
     _,s,V=np.linalg.svd(A,full_matrices=False)
     Q=V[s>1.e-13*s[0]]
     w=rng.normal(size=N);u=norm(w-(w@Q.T)@Q)
     assert np.linalg.norm(A@u)<1.e-10
-    return dict(low=norm(filt(w,(f>0)&(f<10))),high=norm(filt(w,(f>=160)&(f<=220))),axis=axis,null=u)
+    _,s0,V0=np.linalg.svd(A0,full_matrices=False)
+    Q0=V0[s0>1.e-13*s0[0]]
+    return norm(w-(w@Q0.T)@Q0),dict(low=norm(filt(w,(f>0)&(f<10))),high=norm(filt(w,(f>=160)&(f<=220))),axis=axis,null=u)
 def fast(op):
     # Same likelihood factors as common.Oracle, packed for BLAS.
     u,v,_=zip(*op.parts)
@@ -118,6 +123,7 @@ def assess(waves,truth,x,y,k,exact):
 def simulate(n,rep,dst):
     tic=time.time()
     net,k,meta=c.init(n)
+    confirm_tilt()
     ps,B,rel=c.template_bank()
     co,sha=lb.frozen()
     assert sha=='65f6656add8e9c057c3939141ab47f004ffb2dd1aa0edd57229b37e09ccefc49'
@@ -160,6 +166,13 @@ def simulate(n,rep,dst):
     for a,v in [('OO',wo),('P25',.75*wo+.25*wp),('P50',(wp+wo)/2),('P75',.75*wp+.25*wo),('PP',wp),('CC',wp-alpha*lb.low(u)),('GG',G(u))]:
         chk[a]=sq((v-wo)/s)
     m.table(dst/'white.csv',[dict(i=i,**{k0:q[i] for k0,q in chk.items()}) for i in range(32)])
+    old_axis,axes=directions(A,k,t)
+    def null_err(v):
+        return float(max(abs(color(y+filt(v*sg*magnitude*np.sqrt(N)/s,k-t))-exact).max()
+                        for sg in (-1,1) for magnitude in [.01,.03,.05,.10,.20,.40]))
+    olderr=null_err(old_axis);newerr=null_err(axes['null'])
+    print('Background control, old and corrected',olderr,newerr,flush=True)
+    assert newerr<1e-8
     # Same random stream, readouts and starting state for all conditional recursions.
     rate=np.exp(-.5)
     def run(fn,also=None):
@@ -184,7 +197,7 @@ def simulate(n,rep,dst):
         waves['P'+str(int(100*a))]=run(lambda z:(1-a)*O(z)+a*P(z))[0]
     print('network and conditional simulation',n,rep,dict(bill),round(time.time()-tic,2),flush=True)
     # Constant bias b in white score tilts the white density. Exact coloured output is D_K(y+Rb)+tb.
-    axes=directions(A,k,t);stress=[];nulltest=0.
+    stress=[];nulltest=0.
     for axis,v in axes.items():
         for a in [.01,.03,.05,.10,.20,.40]:
             for sign in [-1,1]:
@@ -219,12 +232,12 @@ def simulate(n,rep,dst):
         for i in range(32):dec.append(dict(i=i,method=end,**{k0:w[i] for k0,w in v.items()}))
     m.table(dst/'terms.csv',dec)
     np.savez_compressed(dst/'waves.npz',x=x,k=k,post=resp,**waves)
-    np.savez_compressed(dst/'white.npz',u=u,wo=wo,wp=wp,**axes)
+    np.savez_compressed(dst/'white.npz',u=u,wo=wo,wp=wp,old_axis=old_axis,**axes)
     assert tr.weight_hash(net)==c.SHA and all(p.grad is None for p in net.parameters())
     cls=[Path(__file__),here/'PROTOCOL.md',Path(c.__file__),Path(lb.__file__),Path(tr.__file__),Path(m.mech.__file__),Path(m.rd.__file__),Path(m.arc.__file__),Path(ex.__file__)]
     m.done(dst,**meta,protocol=m.sha(here/'PROTOCOL.md'),calls=dict(bill),spectrum=n,rep=rep,parents=16,
            files_used={str(q.relative_to(m.base)):m.sha(q) for q in cls},frozen=sha,alpha=alpha,
-           packed=check,null_error=nulltest,tests=c.testmath(),tilt=confirm_tilt(),superposition=rel,updates=0,
+           packed=check,null_error=nulltest,old_null_error=olderr,tests=c.testmath(),tilt=confirm_tilt(),superposition=rel,updates=0,
            elapsed=time.time()-tic)
     print('done',n,rep,round(time.time()-tic,2))
 if __name__=='__main__':
