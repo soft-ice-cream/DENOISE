@@ -57,7 +57,7 @@ for n in names:
             if b not in ('all','cal','below'):assert np.max(abs(t-v))<1e-9
         white.append(r)
 m.table(s/'white.csv',white)
-rs=[];mf=[]
+rs=[];mf=[];identities=[]
 for n in 'DL':
     for rep in '01':
         for j in range(4):
@@ -72,9 +72,37 @@ for n in 'DL':
             z=np.load(out/key/'waves.npz')
             assert z['ids'].tolist()==ids[sl] and np.array_equal(z['x'],x[sl])
             pp=m.read(out/key/'parents.json')
-            assert all(i['geometry']==k['geometry'] and i['clean']==k['clean'] for i,k in zip(pp,ps[sl],strict=True))
+            for i,k in zip(pp,ps[sl],strict=True):
+                # Retain exact hashes and compare every serialized physical quantity, even when hashes agree.
+                row=dict(shard=key,id=i['id'],geometry=i['geometry'],white_geometry=k['geometry'],
+                         same_geometry=int(i['geometry']==k['geometry']),clean=i['clean'],white_clean=k['clean'])
+                assert set(i)==set(k) and i['clean']==k['clean']
+                for field in i:
+                    if field in ('f_hz','fd_hz','alpha','zeta','mpc','residue','impulse','direct_normalized','isolated_h_peak'):
+                        r,t=(np.asarray(v[field]) for v in (i,k))
+                        assert r.shape==t.shape
+                        row[field]=float(np.max(abs(r-t)))
+                        assert np.allclose(r,t,atol=1e-10,rtol=1e-10), (key,i['id'],field,row[field])
+                    elif field not in ('geometry','shape_real','shape_imag'):assert i[field]==k[field],(i['id'],field)
+                # Each eigenvector column has arbitrary complex phase. Test invariant shape.
+                u,v=(np.array(t['shape_real'])+1j*np.array(t['shape_imag']) for t in (i,k))
+                phase=np.sum(v.conj()*u,axis=0)
+                row['raw_shape']=float(abs(u-v).max())
+                row['shape_aligned']=float(abs(u-v*(phase/abs(phase))).max())
+                assert row['shape_aligned']<1e-9
+                def weak(t):
+                    h=np.array(t['isolated_h_peak'])
+                    return h<=.2*h.max()
+                assert np.array_equal(weak(i),weak(k))
+                assert np.array_equal(np.diff(i['fd_hz'])<=4,np.diff(k['fd_hz'])<=4)
+                identities.append(row)
             rs.extend(m.rows(out/('s'+key)/'records.csv'))
             mf.extend(m.rows(out/('s'+key)/'matches.csv'))
+assert len(identities)==512
+m.table(s/'identity.csv',identities)
+check['nonidentical_geometry_hashes']=sum(1-r['same_geometry'] for r in identities)
+for field in ('f_hz','fd_hz','impulse','alpha','zeta','residue','isolated_h_peak','raw_shape','shape_aligned'):
+    check['max_diff_'+field]=max(r[field] for r in identities)
 assert count==dict(white=5120,center=512,transitions=196608)
 assert len(rs)==6*512 and len(mf)==512
 methods=['raw','P1','OO','OC','CO','CC']
