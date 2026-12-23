@@ -1,0 +1,27 @@
+{
+ "source": {
+  "simulate.py": "e465552f66a96bfd7da042b91a92655c255700098159905aa90f6f0b0d9bbb48",
+  "evaluate.py": "db597c9d5dea476c9ac2a6acb72e9e8bd0ac07d9865dfdf8eef06509250b1adc",
+  "simio.py": "6794972880b241afa44d65128370c8e28a24a8bb3cb848c0b6809649bb4fa18e",
+  "PROTOCOL.md": "98acba5237a99c05adb7e7ddc930d9f1fbfe1a4964e2d55966dc4283f842c5d2",
+  "joint.py": "07d9a47f399849b08feed7c3d5c98201e30ed13781efebbfb00053c704025e2e"
+ },
+ "nfe": 640,
+ "updates": 0,
+ "checks": {
+  "den_err": 1.7763568394002505e-15,
+  "num_err": 7.188694084447889e-15,
+  "noisy_joint_error": 6.772360450213455e-15
+ },
+ "records": 1848,
+ "parents": 56,
+ "files": {
+  "chains.jsonl.gz": "4452d04e345ccae138472fcc228570ccd8fa50c0acd944f7b12e8d7c7b9c9bc2",
+  "frozen.json": "26ea13c6bb5ded94334291246df6ff482e0aeebbd869a32e592905e5a58501cf",
+  "matched.csv": "fa32dd8ffe90b350de6abd65687dd19b623da33e71cdc5a381dfc067b0b5a60d",
+  "parents.json": "198ddc393eee89fcd3faaa972969a400beb5144ec506f9684c2ebfb68e4059de",
+  "records.csv": "1104b8e1f95fe1a9db8b12571ac15c03fccaa2951aff1494bc3a79ca8e3b2574",
+  "source.txt": "52904874679d47a669812bb6764920c444630d23ceafecb039b90f35ba790d45",
+  "waves.npz": "b5079325e851738b2e9f9339ffc7796a3c65afb72bd2f419650e5fbe29d8e447"
+ }
+}

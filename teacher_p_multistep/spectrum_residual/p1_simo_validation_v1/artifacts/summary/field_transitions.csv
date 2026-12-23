@@ -1,0 +1,17 @@
+site,rule,target,nref,raw,pred,lost,added,kept,neither
+ETH,flat,frequency,29,26,23,3,0,23,3
+ETH,flat,mac80,29,20,15,7,2,13,7
+ETH,force,frequency,29,26,23,3,0,23,3
+ETH,force,mac80,29,20,15,7,2,13,7
+ETH,pre,frequency,29,16,17,0,1,16,12
+ETH,pre,mac80,29,11,8,5,2,6,16
+IPPT,flat,frequency,321,280,280,0,0,280,41
+IPPT,flat,mac80,321,227,229,1,3,226,91
+IPPT,force,frequency,321,272,272,0,0,272,49
+IPPT,force,mac80,321,201,205,3,7,198,113
+MANDI,flat,frequency,90,79,73,7,1,72,10
+MANDI,flat,mac80,90,64,61,6,3,58,23
+MANDI,force,frequency,90,75,72,4,1,71,14
+MANDI,force,mac80,90,61,59,4,2,57,27
+MANDI,pre,frequency,90,51,53,3,5,48,34
+MANDI,pre,mac80,90,36,38,3,5,33,49

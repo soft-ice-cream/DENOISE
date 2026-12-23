@@ -1,0 +1,27 @@
+{
+ "nfe": 640,
+ "teacher": "63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f",
+ "updates": 0,
+ "split": 272201,
+ "hist": 3696,
+ "psd": {
+  "D": {
+   "source": "668343f1fd1567ae33ae8084c8d6c555ed2dfdd400647e067ed7ab79d0c98ad6",
+   "sigma": 0.07143107801675797
+  },
+  "L": {
+   "source": "22f01452c0b18c74a46fc7a635e3670d8046f4718492245a49522a31d5820822",
+   "sigma": 0.07143107801675797
+  }
+ },
+ "source": {
+  "simulate.py": "e465552f66a96bfd7da042b91a92655c255700098159905aa90f6f0b0d9bbb48",
+  "evaluate.py": "db597c9d5dea476c9ac2a6acb72e9e8bd0ac07d9865dfdf8eef06509250b1adc",
+  "simio.py": "6794972880b241afa44d65128370c8e28a24a8bb3cb848c0b6809649bb4fa18e",
+  "PROTOCOL.md": "98acba5237a99c05adb7e7ddc930d9f1fbfe1a4964e2d55966dc4283f842c5d2",
+  "joint.py": "07d9a47f399849b08feed7c3d5c98201e30ed13781efebbfb00053c704025e2e"
+ },
+ "waves": "0c73d140e87429376e5f8737a26dd322cf6e5a0053bce3747bc80c44b2ba6a9a",
+ "parents": "976aec6f98bedbae08d511a966245c7adf868ee74ae47e526b1d8c52d79df88c",
+ "max_closure": 2.464482740891412e-16
+}
