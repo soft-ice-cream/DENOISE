@@ -1,0 +1,25 @@
+{
+ "parents": 64,
+ "replicas": 2,
+ "n_boot": 10000,
+ "seed": 271430,
+ "valid": [
+  "D",
+  "L",
+  "HF",
+  "COMB",
+  "W"
+ ],
+ "rows": 156,
+ "comparisons": 2964,
+ "max_identity_gap": 0.0,
+ "files": {
+  "pairs.csv": "708e482d0450f634ef0c1aa30b5d732c9570d9adb15431c1bff4fbe2d5588e9e",
+  "by_stratum.csv": "1966d4c4b9f0e8750bf9954b805ba83e25dd09d22d6b5e9ac7aebce7104bae71",
+  "main.csv": "a9d96fc7b46630bd16f50c01ec547c217034e7e59c477af31d4a8536229c2354",
+  "audit.csv": "9f11838b200d504fff9247c680ca03277c4578ecf73d4d49914240e214675505",
+  "paired.png": "fb0715ca328d39f524126bb49bf35238cc8f9c853757487d5e778977f3b821db",
+  "compute.csv": "3929505c5490b543fc925613053393710c24e703a11e51b0ca0c7405764ac735",
+  "by_parent.csv": "c967a2817249e58c6d9cab3e72190673350d195f823b37ea582d61a55e91b3bf"
+ }
+}

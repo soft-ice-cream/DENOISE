@@ -1,0 +1,17 @@
+{
+ "unsupported": false,
+ "rows": 2176,
+ "fits": 1088,
+ "train": "3cb31c4fd378bc11e0ef35295b42ae925cac40c780676e504b7cd8ab6105458d",
+ "inputs": {
+  "frozen_audit_v1/artifacts/ID1/L_fix.npz": "c96b26e83511d882e433bee0ba23e0a4d4665e999f2c8d295184e4538c0685d6",
+  "train_v2/artifacts/old1/L_fix.npz": "c1c707c4dc619d62e6d5e513b6389e7e19390053cb5c55c1465d07e2a6dd0f55",
+  "white_transfer_v1/artifacts/L1/outputs.npz": "e23bffdd05e3f920e483a635d22e92b027402e135a137f04a51b31dcb02b58ba"
+ },
+ "reader": "87c2e71fb7eed5eb546c6db2a1f94b0f69f0982cda76597901eddf430c63e750",
+ "seconds": 125.25675392150879,
+ "files": {
+  "metrics.csv": "d1bedfc6e540cc74d3b2816732ca40abaa28e73d7ccf8b1a74d4507efb909bb5",
+  "linear.npz": "404361738991f866fa436857e060e060d25d09a4462ae8b0735eb5842da0a90e"
+ }
+}
