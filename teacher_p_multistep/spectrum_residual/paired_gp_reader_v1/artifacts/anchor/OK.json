@@ -1,0 +1,39 @@
+{
+ "cost": 9216,
+ "source": {
+  "AD0": "0155f85bd7bc5731d212841acc809db0cc9ca04a284e4106f35ed84e06ce5381",
+  "AD1": "acba84536a22fa7deceba93068a1051f8b4b9c1439dcb2ae4062ff28e411b000",
+  "AD2": "dc230243e5e6457f31be719d54adc915761980960ad70fe00d62b7073de57efa",
+  "AD3": "9d19befa148d032d95a3fb727f88736c230774a93a79ad8619d7c28be63c428b",
+  "AL0": "f2779e4b23fdce8378bd43ff81849db30f34e1dc4597f8836eb6a4018e7c1263",
+  "AL1": "3e360823363301df2e7a99c42cefacb87c4468f13c2098d3c29b4b3fa216922b",
+  "AL2": "cf1472d2066474ab12e8a6cc97c3d17a0bc1c714fa1faef3bbae8000540ea6ab",
+  "AL3": "4c3d6bfd67ac337ecad97df019d627374d29fd7e9b04bdd3b39e2e1744eab599"
+ },
+ "gate": {
+  "method": "GP256_8",
+  "primary": true,
+  "tests": [
+   false,
+   false,
+   false
+  ],
+  "passed": false,
+  "f1_diff": [
+   -0.17452434718059717,
+   -0.26554871506531663,
+   -0.08308890328421578
+  ]
+ },
+ "code": "0a069d484b1d610165f1a42061f27132ddbe48450c7ffac0cd7ad98cdf094742",
+ "seed": 271902,
+ "files": {
+  "brief.json": "ae6d8cc3696cfbc707a72af0511b71711cc3f6111a5ce7dd564deaf4053bc994",
+  "checks.csv": "bc627bd5db12957665fca1b2616dcda4b2bb044c1103f11b9a230613c95e59d1",
+  "paired.csv": "6072cc94f8100f8414c187fcaaa5503f907c371344b9d1ed5f43681d91be04ea",
+  "records.csv": "d008df2153f2ff95fdba0be50c96867d8c094d1c5a683731fb349f06de6d9d50",
+  "metrics.csv": "80a568679068e8707d79b83033f6ebc8e881b813a3eb562bef7afb4d48c389a0",
+  "templates.csv": "322f530c0f2ca23b7e0d2f3037b93649e5ffeecf3b5895998817fb06c0520c71",
+  "comparison.png": "e1a83053b0bac14c4c28fd8dfd29087fb39ba8e5fe3a77ca9649e06e961efe09"
+ }
+}

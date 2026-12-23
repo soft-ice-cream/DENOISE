@@ -1,0 +1,94 @@
+{
+ "teacher": "63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f",
+ "src": "78b48b81af9d2b6518a6925785a86f7c340a7b974013e22daf8969fb40037185",
+ "panel": "6a005e89e392b74ec540ea5387a20da21a7e6e49779d85ee1df39f980774a598",
+ "train_file": "3cb31c4fd378bc11e0ef35295b42ae925cac40c780676e504b7cd8ab6105458d",
+ "script": "5d4242f17a0825600184990a391a5d2ac90068a4f2e6a9db966501b7932ea912",
+ "spec": "D",
+ "rep": 0,
+ "stats": [
+  {
+   "rank": 128,
+   "label": "GP",
+   "scale": 0.03300713445683594,
+   "identity": 1.0658141036401503e-14,
+   "rms_correction": 0.0,
+   "retained": 0.9793838280780348,
+   "mc8": 1.6589196896268766e-05,
+   "seconds": 3.7870724201202393
+  },
+  {
+   "rank": 128,
+   "label": "Floor",
+   "scale": 0.03682102789010339,
+   "identity": 1.1546319456101628e-14,
+   "rms_correction": 0.0008782125063646646,
+   "retained": 0.9793838280780348,
+   "mc8": 1.4291173360797498e-05,
+   "seconds": 3.8084137439727783
+  },
+  {
+   "rank": 256,
+   "label": "GP",
+   "scale": 0.03300713445683594,
+   "identity": 1.1546319456101628e-14,
+   "rms_correction": 0.0,
+   "retained": 0.9982866447314162,
+   "mc8": 2.8341232402933946e-05,
+   "seconds": 3.9706249237060547
+  },
+  {
+   "rank": 256,
+   "label": "Floor",
+   "scale": 0.03682102789010339,
+   "identity": 1.687538997430238e-14,
+   "rms_correction": 0.0009727146797487698,
+   "retained": 0.9982866447314162,
+   "mc8": 2.396776205586694e-05,
+   "seconds": 3.8388888835906982
+  }
+ ],
+ "nfe": 1152,
+ "update": 0,
+ "control": [
+  1.111610803405938e-14,
+  8.43769498715119e-15,
+  2.275957200481571e-15,
+  6.661338147750939e-16,
+  0.0,
+  0.0,
+  0.0
+ ],
+ "cov": [
+  {
+   "rank": 128,
+   "retained": 0.9793838280780348,
+   "coverage": 0.7948021677661646,
+   "true_rank": 128
+  },
+  {
+   "rank": 256,
+   "retained": 0.9982866447314162,
+   "coverage": 0.8991017914080901,
+   "true_rank": 152
+  },
+  {
+   "rank": 512,
+   "retained": 1.0,
+   "coverage": 0.9825076634986546,
+   "true_rank": 152
+  }
+ ],
+ "rankA": 152,
+ "posterior_shift": 7.721629282466632e-09,
+ "floor": 0.001355788094883772,
+ "changed": 42,
+ "changed_inband": 42,
+ "elapsed": 77.43453812599182,
+ "files": {
+  "spectrum.json": "61d95a52b90573e3acd9f8bd436c91c2bdaa9bc70c92287eceb92183ce3e9b44",
+  "predictions.npz": "db49026614113f6690d20e9d990c1e4642743dc1015199d02f815e5593d2163d",
+  "new.csv": "0c988b8ff9a6825af39010e45220abca05faf8e3514de5ee0d6ddb2060c5fda6",
+  "base.csv": "b55e92eb4d013606b6e39f53e46de1b753ba3e129288361cbf1361584a8c882e"
+ }
+}
