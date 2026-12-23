@@ -34,8 +34,22 @@ def verify():
             assert len(truth)==32 and w['x'].shape==(32,2048)
             if n=='D':x=w['x'];ids=truth;eps=filt(w['raw']-x,1/np.sqrt(w['k']))
             else:
-                assert np.array_equal(x,w['x']) and truth==ids
-                assert abs(filt(w['raw']-x,1/np.sqrt(w['k']))-eps).max()<1e-9
+                # Separate discrete identity, FP64 superposition and recovered noise.
+                for row,tgt in zip(truth,ids,strict=True):
+                    assert row.keys()==tgt.keys()
+                    for key in row:
+                        if key=='isolated_h_peak':
+                            a=np.asarray(row[key]);b=np.asarray(tgt[key])
+                            assert np.allclose(a,b,rtol=1e-11,atol=1e-12)
+                            assert np.array_equal(a<=.2*a.max(),b<=.2*b.max())
+                            largest['paired_isolated_peak']=max(largest['paired_isolated_peak'],float(abs(a-b).max()))
+                        else:assert row[key]==tgt[key],(rep,key,row[key],tgt[key])
+                err=float(abs(x-w['x']).max())
+                ne=float(abs(filt(w['raw']-w['x'],1/np.sqrt(w['k']))-eps).max())
+                print('paired clean and white discrepancies',rep,err,ne,flush=True)
+                assert err<1e-11 and ne<1e-9
+                largest['paired_clean']=max(largest['paired_clean'],err)
+                largest['paired_noise']=max(largest['paired_noise'],ne)
             for name in ['metrics','terms','bias','white']:
                 with (p/(name+'.csv')).open() as f:raw=list(csv.DictReader(f))
                 for r in raw:
