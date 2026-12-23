@@ -1,0 +1,6 @@
+S00 D {'min': np.float64(0.21352131516700587), 'max': np.float64(5.6533336336829105), 'trace': np.float64(1.0), 'shape_digest': 'fe91f02bde5f4ce212752a58ffb58d131158239defaeaf79ee382d11555b9ce9', 'old_delta': 0.0} 2150 35.981118486000014
+S00 L {'min': np.float64(0.12909688433963282), 'max': np.float64(11.81803849261299), 'trace': np.float64(1.0000000000000002), 'shape_digest': '0aaee1b06cce9bc44877d2eac68a72c3000344536a2ec5acbfb4b68773aecfe3', 'old_delta': 0.0} 4300 70.90323056299997
+assessed 8 144
+assessed 16 288
+assessed 24 432
+assessed 32 576

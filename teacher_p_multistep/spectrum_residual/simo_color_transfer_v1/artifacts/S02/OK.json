@@ -1,0 +1,55 @@
+{
+ "source": {
+  "simo_color_transfer_v1/protocol.md": "9531d33acf4594095faff1f50944daf0f63928ba8d8e11280abb47ba7fd80c1f",
+  "simo_color_transfer_v1/dev.py": "e0337aaaf6921deed25f9239c9d7bed135a9ee8ae77760130086a7e976c1efa0",
+  "simo_color_transfer_v1/crio.py": "af87fb54f40a1195ddde034a57356776e533a2ffd6125d3f5b86350c1c1a4ea2",
+  "simo_color_transfer_v1/methods.py": "44aa2f7a8b039f92dc29b197c2d7ffeebb1e58bd16cbbce9859465532b32e88b",
+  "p1_simo_validation_v1/joint.py": "07d9a47f399849b08feed7c3d5c98201e30ed13781efebbfb00053c704025e2e",
+  "mechanical.py": "3f5d39ccda14047a0d56ab2e3c123eaa2829ab86bdf3f23c670684aa87613ccd",
+  "stable.py": "bc60745a2125b13a13dbab6ae79f601b77e1ee34b8d5054f3929c5fa1f1ae8f0",
+  "reader.py": "3193e28de163f2e64842473621d8f224e555bd4c49a75ec4b6a13c0f6ca058ba",
+  "train.py": "ad8af3331ed457c1bed83ab77618fb8cba0c31a3be3ebedb616a0ec8e5c341dd",
+  "infer.py": "5fad505239db51044c97678ea4830f9d0b46e2941e01113270a8bd86ad9dd897",
+  "templates.json": "2dbf17577bd0f7b137a7e479581775b0ea18602acfcadb62a9505ca0127132d7"
+ },
+ "reference": {
+  "p1_simo_validation_v1/artifacts/S02": "5b12e66e41d7e1dabff4ddaed252cde5daca314f5e32731e4e08517600f22308",
+  "p1_white_5db_v1/artifacts/S02": "e31da21a8473a766fff678ba64f01a8417c83ae3db78e55e0596d6126d688e47"
+ },
+ "nfe": 4400,
+ "teacher": "63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f",
+ "bs": "28a6193c4018206eb5432ed5bd81e8ed9801b61b6689f645cf4099c02a88a1d2",
+ "updates": 0,
+ "checks": {
+  "den_err": 1.7763568394002505e-15,
+  "num_err": 7.188694084447889e-15,
+  "noisy_joint_error": 6.772360450213455e-15
+ },
+ "records": 576,
+ "parents": 32,
+ "spectra": {
+  "D": {
+   "min": 0.21352131516700587,
+   "max": 5.6533336336829105,
+   "trace": 1.0,
+   "shape_digest": "fe91f02bde5f4ce212752a58ffb58d131158239defaeaf79ee382d11555b9ce9",
+   "old_delta": 0.0
+  },
+  "L": {
+   "min": 0.12909688433963282,
+   "max": 11.81803849261299,
+   "trace": 1.0000000000000002,
+   "shape_digest": "0aaee1b06cce9bc44877d2eac68a72c3000344536a2ec5acbfb4b68773aecfe3",
+   "old_delta": 0.0
+  }
+ },
+ "wall": 188.03518517700002,
+ "files": {
+  "digests.json": "97c1f8ebdd37df47ca2739210022ec0053e8df459f7d30bd0ea819c53343a6d5",
+  "examples.npz": "78aff97abcc72a65a500d82d02b69bbb29af835d5a446eaebed05fb3437f726c",
+  "matched.csv": "407a1db950ccc6d9f91aad0013fe71804bfa1890c5283254190bdce948c2e855",
+  "records.csv": "26bc15e27459a4dbd0f90ab7798e683ef30f6716ab1e869d4d21663d1b797168",
+  "routes.csv": "2451a6bc81773a7250bea679f5b624c122397f657e3a8e460e148ff6d8b9f83d",
+  "source.txt": "45c7fedef3c95fe22d85a421d9f748365c676984e2a86b626f0d8f4614a44c9c"
+ }
+}
