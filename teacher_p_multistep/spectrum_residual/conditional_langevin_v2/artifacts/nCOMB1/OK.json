@@ -1,0 +1,44 @@
+{
+ "files_in": {
+  "frozen_audit_v1/artifacts/COMB1/COMB_fix.npz": "8e595f713a67be9d443fb190d1df8e1f888237075d3f80c793b8019ca4aaaf67",
+  "white_transfer_v1/artifacts/COMB1/outputs.npz": "15b248eae08f5ecdb6bec0c51a4b3579c433d6367c580c5977dc7ecb43b7b60b",
+  "white_transfer_v1/artifacts/COMB1/chain0.npz": "f43215c344899ea6a6fff08e11c715026e86f83fcc5e01a224bacf6ee00e9009",
+  "run01/infer/waves_D_0.npz": "ff8a5c9baeb7d75370626a4895bd09c142716a6adbf96c1962488a725c273912",
+  "white_transfer_v1/artifacts/vCOMB1/metrics.csv": "efbe0eb36c462c7ca668470ce8f3c2cbeb2701b82dd8bd8840517e22801aed24",
+  "frozen_audit_v1/modal.py": "87c2e71fb7eed5eb546c6db2a1f94b0f69f0982cda76597901eddf430c63e750",
+  "reader.py": "3193e28de163f2e64842473621d8f224e555bd4c49a75ec4b6a13c0f6ca058ba",
+  "stable.py": "bc60745a2125b13a13dbab6ae79f601b77e1ee34b8d5054f3929c5fa1f1ae8f0"
+ },
+ "seed": [
+  271422,
+  4,
+  1,
+  0
+ ],
+ "init_defect": 1.807581861967833e-15,
+ "cache_max": 0.0,
+ "cache_rms": 0.0,
+ "teacher": "63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f",
+ "NFE": 18432,
+ "elapsed": 290.11975465700004,
+ "cols": {
+  "original": [
+   0,
+   1,
+   2,
+   3
+  ],
+  "warm": [
+   4,
+   1,
+   5,
+   3
+  ]
+ },
+ "files": {
+  "path.csv": "655c4c4ef6f06d75b70e68babf3ce509f67e80a50cb15fcb443b027789a84ae3",
+  "means.npz": "a875c1b6a772c565d5a6820b219d98f162be46227aa053a80afccc4b4b041596",
+  "paired.npz": "1697ca7bc51ec20f6f28903029c554c59b872166a53e233f86add1ebe1fa5ede",
+  "mc.csv": "a94a8daf0ca55eaae3afb8405ff6e54b96fa895a1ce7ee8cf82e06e397bea735"
+ }
+}
