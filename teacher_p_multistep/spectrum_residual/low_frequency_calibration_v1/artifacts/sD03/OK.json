@@ -1,0 +1,11 @@
+{
+ "rows": 192,
+ "paired": "9b34aa0089648bd990542dbace78098b1b01c2c9ec6035a02b75b9be1c239cc0",
+ "NFE": 0,
+ "max_frf_gap": 4.116263550249621e-16,
+ "files": {
+  "matches.csv": "10237a16a49cebd7aafe34d7f7fa4ee5b0b61d1a56fac93f9d2ee05911213b79",
+  "events.csv": "40f75ee153dc9f56c09eeea4357aca8e05a29158f96acc4b42f0695f5f0fa001",
+  "records.csv": "b293d110f9807caa50ce30cdfe7fc0819b716ca7bd7a0175aa4cbfc46c027c2c"
+ }
+}
