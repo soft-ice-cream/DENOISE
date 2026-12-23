@@ -38,7 +38,16 @@ def verify():
                 for row,tgt in zip(truth,ids,strict=True):
                     assert row.keys()==tgt.keys()
                     for key in row:
-                        if key=='isolated_h_peak':
+                        if key in ('fd_hz','alpha'):
+                            a=np.asarray(row[key]);b=np.asarray(tgt[key])
+                            gap=float(abs(a-b).max())
+                            print('pole check',rep,row['id'],key,gap,flush=True)
+                            assert gap<1e-9
+                            if key=='fd_hz':
+                                assert np.array_equal(np.diff(a)<=4.,np.diff(b)<=4.)
+                                assert np.array_equal(np.rint(a*4),np.rint(b*4))
+                            largest['paired_'+key]=max(largest['paired_'+key],gap)
+                        elif key=='isolated_h_peak':
                             a=np.asarray(row[key]);b=np.asarray(tgt[key])
                             assert np.allclose(a,b,rtol=1e-11,atol=1e-12)
                             assert np.array_equal(a<=.2*a.max(),b<=.2*b.max())

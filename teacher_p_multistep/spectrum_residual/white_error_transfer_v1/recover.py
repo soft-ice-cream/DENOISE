@@ -31,6 +31,11 @@ def recover(tag):
     ps,B,rel=c.template_bank()
     z=np.load(folder/'waves.npz');w=np.load(folder/'white.npz')
     x,truth=sim.draw(ps,B,rep)
+    for row,tgt in zip(m.read(folder/'truth.json'),truth,strict=True):
+        for key in ('id','stratum','template','impulse','hidden_index'):assert row[key]==tgt[key]
+        assert np.array_equal(row['loading'],tgt['loading'])
+        for key in ('fd_hz','alpha','isolated_h_peak'):
+            assert np.allclose(row[key],tgt[key],rtol=1e-11,atol=1e-10)
     assert np.allclose(x,z['x'],atol=1e-11,rtol=1e-10) and np.array_equal(k,z['k'])
     x=z['x']
     y=x+c.filt(np.random.default_rng([271801,2,rep]).standard_normal(x.shape),np.sqrt(k))
