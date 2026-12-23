@@ -1,0 +1,11 @@
+{
+ "score_check": 0.0,
+ "evals": 0,
+ "paired_bootstrap": 10000,
+ "seed": 271460,
+ "files": {
+  "change.csv": "3363dbcb939270ee374437289df0165c80c3deb1140054604cbe9753e19d3510",
+  "by_record.csv": "7ec7265c049b9ab40760831748c18e5abfbc167ea400d8b44602f3b918fb5764",
+  "levels.csv": "f65071b1f8cf1bba01efc68184bb3ca9ca4839771acae58bf304feab1f617667"
+ }
+}
