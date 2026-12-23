@@ -1,0 +1,22 @@
+[
+ {
+  "user_api": "blas",
+  "internal_api": "openblas",
+  "num_threads": 1,
+  "prefix": "libscipy_openblas",
+  "filepath": "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/numpy.libs/libscipy_openblas64_-56d6093b.so",
+  "version": "0.3.29",
+  "threading_layer": "pthreads",
+  "architecture": "Haswell"
+ },
+ {
+  "user_api": "blas",
+  "internal_api": "openblas",
+  "num_threads": 1,
+  "prefix": "libscipy_openblas",
+  "filepath": "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/scipy.libs/libscipy_openblas-68440149.so",
+  "version": "0.3.28",
+  "threading_layer": "pthreads",
+  "architecture": "Haswell"
+ }
+]

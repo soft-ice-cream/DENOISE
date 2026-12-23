@@ -1,0 +1,27 @@
+{
+ "code": {
+  "generate.py": "b86baebffcb142d338123d8af1363201594a2b8f61e60f821841e88d90ef402c",
+  "score.py": "8c3581f975bc3cab9ef640e0f0c5c4d1335d27bdefe80b611b346da5085cf5c9",
+  "common_w.py": "52074e7008e0d43827cfdfc55f035f34095aa4db1bbbacca557e84323248d09f",
+  "PROTOCOL.md": "4b9a557585183d0a1850860d9049a4af873b6b923c0ee80896f3a51cb772d2a7",
+  "size.py": "2c42bd9c6cd6da18a3e0ecfe0d679ee2c791541a51cbebf232ef6847a6073c4b"
+ },
+ "part": "C13",
+ "teacher": "63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f",
+ "nfe": 512,
+ "updates": 0,
+ "split": 272102,
+ "files": {
+  "blas_H.json": "119092401b65aa020e558a47db8a5a72b0ecf782910a95f417e62f07503808a2",
+  "blas_S.json": "2cc367512cfff3dbfa134d89532dd52365d4a3d235c7e7ac5701c6044a3905d2",
+  "chains_H.jsonl.gz": "ad935e5bb4f756586a2f9ca8d8e7be7ede0ee141cfd4ca64ba26133d11d74ebf",
+  "chains_S.jsonl.gz": "7cf206049c42dbe31c6d8e9c9913d79022691a0895940b4de1a8fff17338ef1c",
+  "freeze.json": "0e0d22515287c19f4a376d61dee52c3f91120f87b546e1e5b02317de3c1c6f27",
+  "observations.npz": "26beb044810d2eb9eaf3bcb8afd0cd901071558b93d2abe9c8ac9e233be62d38",
+  "parents.json": "d871855ed245881d2dc6bec9ca7746c9c5b1b297346f29b9cc5f7a0064790c0b",
+  "psd.csv": "a7d73bc286ddfe3a1f155ef58b51d351022e15bed16faaa5cf5a998020bccb71",
+  "scores_H.csv": "a700552751e0f97aad4f0853426bba7c4fd948ba3293c0b37a4a467bde7efdaa",
+  "scores_S.csv": "371701d838d58874ebdcc425bb817351238171d8a6b083e0e58135391e3cbfb0",
+  "source.txt": "9985ca3a8cdb53e2682db9b58ee175062493043066e9f40d58546b33870e7896"
+ }
+}

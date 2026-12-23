@@ -1,0 +1,41 @@
+{
+ "teacher": "63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f",
+ "source": "827286ffa350e642e43f277dfcfb918f429ba92a",
+ "split": 272102,
+ "code": {
+  "generate.py": "b86baebffcb142d338123d8af1363201594a2b8f61e60f821841e88d90ef402c",
+  "score.py": "8c3581f975bc3cab9ef640e0f0c5c4d1335d27bdefe80b611b346da5085cf5c9",
+  "common_w.py": "52074e7008e0d43827cfdfc55f035f34095aa4db1bbbacca557e84323248d09f",
+  "PROTOCOL.md": "4b9a557585183d0a1850860d9049a4af873b6b923c0ee80896f3a51cb772d2a7",
+  "size.py": "2c42bd9c6cd6da18a3e0ecfe0d679ee2c791541a51cbebf232ef6847a6073c4b"
+ },
+ "part": "C03",
+ "records": 512,
+ "nfe": 512,
+ "updates": 0,
+ "history_count": 1648,
+ "spectra": {
+  "D": {
+   "source": "668343f1fd1567ae33ae8084c8d6c555ed2dfdd400647e067ed7ab79d0c98ad6",
+   "sigma": 0.07143107801675797,
+   "shape": "e3d08578d52fb9a77a612c6fbf743d2c024918b318e00c93a61a6f12143a48d6"
+  },
+  "L": {
+   "source": "22f01452c0b18c74a46fc7a635e3670d8046f4718492245a49522a31d5820822",
+   "sigma": 0.07143107801675797,
+   "shape": "211c4ae82a4749785689d42421775a03b99ae25af60d3b698a0cacbd8764efd6"
+  }
+ },
+ "meta": {
+  "teacher": "63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f",
+  "source": "668343f1fd1567ae33ae8084c8d6c555ed2dfdd400647e067ed7ab79d0c98ad6",
+  "sigma": 0.07143107801675797,
+  "sd": 0.03300713445683594,
+  "code": "8dfaf92c61932778a269ef9caad6b9ea3d90d90a08f50d577716ec6f0fcd8ea7",
+  "parents": "2b29c5a0a9aca52ca90bfefc756559e8186158a9bab37bfe7bc37783c786fbe5",
+  "law": "3f5d39ccda14047a0d56ab2e3c123eaa2829ab86bdf3f23c670684aa87613ccd"
+ },
+ "parents": "83984a24bc77988bd836bbf7b96d90b12fb04045689441434fd04783a61f9936",
+ "waves": "bbbe83072fb6686ddbb819834e93df7958bc52b5c790e99971095db2ce2bbf59",
+ "design": "07382c6f2eb6b87cad0fc1a03a78657f8d13466a73e85b3b4ab08913291c5e2c"
+}
