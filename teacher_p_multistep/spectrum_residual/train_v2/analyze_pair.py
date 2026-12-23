@@ -49,10 +49,19 @@ for part in ['old','high','more','side']:
         nfe+=q['head_nfe'];checks+=q['reader_check'];nfits+=q['nfits']
         source[z.name]=m.sha(z/'OK.json')
         for r in m.rows(z/'metrics.csv'):add(r)
-for part in ['ID','HF','LF','PINK','COMB','REAL']:
-    for rep in ['0','1']:
-        for r in m.rows(m.out/(part+rep)/'metrics.csv'):
-            if r['method'] in base and (r['level']=='fix' or part=='HF'):add(r)
+reuse=0;reader_delta=[]
+for z in sorted(dst.glob('*/reader_delta.csv')):
+    reuse+=m.read(z.parent/'OK.json')['head_nfe_reused']
+    reader_delta.extend(m.rows(z))
+assert len(reader_delta)==13*128*2*5
+diagnostics=[]
+for n,l,k,lab in sorted(set((r['noise'],r['level'],r['method'],r['reader']) for r in reader_delta)):
+    tmp=[r for r in reader_delta if (r['noise'],r['level'],r['method'],r['reader'])==(n,l,k,lab)]
+    assert len(tmp)==128
+    diagnostics.append(dict(noise=n,level=l,method=k,reader=lab,changed=sum(abs(float(v['f1']))>1e-12 for v in tmp),
+       hits=sum(float(v['hits']) for v in tmp),extras=sum(float(v['extras']) for v in tmp),delta_f1=np.mean([float(v['f1']) for v in tmp]),
+       max_mse=max(abs(float(v['mse'])) for v in tmp),max_frf=max(abs(float(v['frf'])) for v in tmp)))
+m.table(d/'reader_sensitivity.csv',diagnostics)
 assert nfe==13*128*12 and checks==13*128*2 and len(routes)==13
 assert len(db)==13*2*9
 def vec(n,l,r,k,seed=None):
@@ -171,7 +180,7 @@ for ax,n in zip(axes,['HF','DL']):
 fig.suptitle('Expanded minus original training spectra   |   below zero is better',fontsize=13)
 fig.savefig(d/'bands.png');plt.close(fig)
 params={k:fit[k] for k in ['teacher','seeds','clean','data_seed','old_batches_equal','teacher_nfe','replaced','parameters','gate']}
-params.update(head_eval=nfe,teacher_eval=0,readouts_checked=checks,fit_count=nfits,inputs=source,checkpoints=[{k:z[k] for k in ['path','sha256','step','seen']} for z in fit['checkpoints']],
+params.update(head_eval=nfe,reused=reuse,teacher_eval=0,readouts_checked=checks,fit_count=nfits,inputs=source,checkpoints=[{k:z[k] for k in ['path','sha256','step','seen']} for z in fit['checkpoints']],
                training_averages=gstat,bootstrap_reps=10000,seed=[2026122117,111],trial_code=m.sha(Path(__file__)))
 m.save(d/'compute.json',params)
 m.done(d,**params)
