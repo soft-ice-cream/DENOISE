@@ -43,6 +43,11 @@ jobs:
           cd "$A"
           python -u injection.py 2>&1 | tee "artifacts/$PART/console.log"
           test -f "artifacts/$PART/OK.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: simo-white-field
+          path: teacher_p_multistep/spectrum_residual/p1_white_simo_v1/artifacts/field
       - run: |
           git pull --ff-only origin main
           git add --sparse -f "$A"/artifacts/field

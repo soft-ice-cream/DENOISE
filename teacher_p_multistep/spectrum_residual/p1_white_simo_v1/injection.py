@@ -79,9 +79,10 @@ def summ(records):
                 assert x['group']==y['group']
                 m,n=({i:s for i,*s in json.loads(e['params'])} for e in [x,y])
                 shared.extend([m[j]+n[j] for j in sorted(set(m)&set(n))])
-            z.update(dict(zip(['df_in','dzpp_in','mac_in','df_out','dzpp_out','mac_out'],np.mean(shared,axis=0))))
+            z['nshared']=len(shared)
+            z.update(dict(zip(['df_in','dzpp_in','mac_in','df_out','dzpp_out','mac_out'],np.mean(shared,axis=0) if shared else [None]*6)))
             ps.append(z);per.append(dict(site=site,ref=ref,snr=db,rep=rep,**z))
-        total.append(dict(site=site,ref=ref,snr=db,**{k:np.mean([t[k] for t in ps]) for k in ps[0]},
+        total.append(dict(site=site,ref=ref,snr=db,**{k:(np.mean([t[k] for t in ps]) if all(t[k] is not None for t in ps) else None) for k in ps[0]},
            joint_positive=sum(t['delta_joint']>0 for t in ps),min_delta=min(t['delta_joint'] for t in ps),max_delta=max(t['delta_joint'] for t in ps)))
     tab(D/'streams.csv',per);tab(D/'comparison.csv',total)
 
