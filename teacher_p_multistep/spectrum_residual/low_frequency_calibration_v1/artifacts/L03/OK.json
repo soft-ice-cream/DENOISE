@@ -1,0 +1,46 @@
+{
+ "teacher": "63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f",
+ "source": "22f01452c0b18c74a46fc7a635e3670d8046f4718492245a49522a31d5820822",
+ "sigma": 0.07143107801675797,
+ "sd": 0.025665225529978842,
+ "code": "8dfaf92c61932778a269ef9caad6b9ea3d90d90a08f50d577716ec6f0fcd8ea7",
+ "parents": "2b29c5a0a9aca52ca90bfefc756559e8186158a9bab37bfe7bc37783c786fbe5",
+ "law": "3f5d39ccda14047a0d56ab2e3c123eaa2829ab86bdf3f23c670684aa87613ccd",
+ "alpha": 0.06835311725908227,
+ "obs": [
+  271605,
+  2,
+  0
+ ],
+ "stream": [
+  271606,
+  2,
+  0
+ ],
+ "checks": [
+  {
+   "drift": "O",
+   "drift_error": 0.0,
+   "readout_error": 8.881784197001252e-16,
+   "leakage": 1.40835206945822e-18
+  },
+  {
+   "drift": "C",
+   "drift_error": 8.881784197001252e-16,
+   "readout_error": 1.7763568394002505e-15,
+   "leakage": 1.823496087925094e-18
+  }
+ ],
+ "frozen": "65f6656add8e9c057c3939141ab47f004ffb2dd1aa0edd57229b37e09ccefc49",
+ "calls": {
+  "center": 32,
+  "transitions": 12288
+ },
+ "files": {
+  "waves.npz": "f377e0e3709e9d7f836a9334d5896ecdd10a8329bdbdd7366d8099099ccaefd9",
+  "checks.csv": "241bbec115fb116794410a852983cb0410258551fc711aff9e17cc0f1eccbfba",
+  "trace.csv": "fc65db5ee8dd91d0befd117935ffa58140a59ff7a9dac75bf8aa342ff89358f2",
+  "parents.json": "6a549f14f446b1e96bffe7f1bd2ba79361cff1d1ca3a091bbd8f121f9280d214",
+  "chains.npz": "b1fdee825e070463e86c54449730a1261a0b0699905d5e7c29de6ff81b5e65f0"
+ }
+}

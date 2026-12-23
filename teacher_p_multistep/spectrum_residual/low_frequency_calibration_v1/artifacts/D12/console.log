@@ -1,0 +1,1 @@
+Finished D12 0.04315737326846334 [{'drift': 'O', 'drift_error': 0.0, 'readout_error': 1.7763568394002505e-15, 'leakage': 3.7118986843422214e-18}, {'drift': 'C', 'drift_error': 1.7763568394002505e-15, 'readout_error': 1.7763568394002505e-15, 'leakage': 3.4446809298964515e-18}]

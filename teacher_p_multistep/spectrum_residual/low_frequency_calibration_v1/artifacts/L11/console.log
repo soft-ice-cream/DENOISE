@@ -1,0 +1,1 @@
+Finished L11 0.06835311725908227 [{'drift': 'O', 'drift_error': 0.0, 'readout_error': 1.7763568394002505e-15, 'leakage': 4.431822384219067e-18}, {'drift': 'C', 'drift_error': 3.552713678800501e-15, 'readout_error': 3.552713678800501e-15, 'leakage': 4.6538694149117e-18}]
