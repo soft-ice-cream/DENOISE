@@ -1,0 +1,39 @@
+{
+ "weights": "28a6193c4018206eb5432ed5bd81e8ed9801b61b6689f645cf4099c02a88a1d2",
+ "inputs": {
+  "COMB0/COMB_fix.npz": "f808ea2935121690f1252a890a44f328f53155015ffb8464ecb1a60de0e50c6e",
+  "COMB0/metrics.csv": "2594a8fe7aff2abd3c52db200bf7a6ffe9d2334cbd6e030b8e721870944366f6",
+  "PINK0/PINK_fix.npz": "47de4277929d2b954acd02e8a6bae7df513524ed25e2a24677df6bea6cc268fb",
+  "PINK0/metrics.csv": "89360fb9274240d23b6c9889a3657b732e0b2a805984c8ded2c19663c19acb2b",
+  "LF0/LF_fix.npz": "14c91df762dbcb46a36b6a9a117e39ac72eaf2df1ba3d3bd0e78fb4d06e78258",
+  "LF0/metrics.csv": "2e8f8cffb36c187343d2b993f55ab19b8fc99839301cd869c8306187fcde92c9"
+ },
+ "teacher_nfe": 0,
+ "head_nfe": 2304,
+ "head_nfe_reused": 768,
+ "reader_check": 384,
+ "nfits": 3456,
+ "rows": 6528,
+ "cases": [
+  [
+   "COMB",
+   "fix"
+  ],
+  [
+   "PINK",
+   "fix"
+  ],
+  [
+   "LF",
+   "fix"
+  ]
+ ],
+ "code": "94c3778949944cbcc1229f0499470c1f361e7e88359457e86bab7bcecb1f6acd",
+ "files": {
+  "LF_fix.npz": "432c9387023bce8bbac641e28bd3fd7eaf54a9fc922d19961c915a9c8c660924",
+  "PINK_fix.npz": "94d014c4317afbe19927b1975aa15639161b8b8c084798b338a2886acc260906",
+  "reader_delta.csv": "a4c6019d489974edf35461c268556535e11a0501c007036c47cea66bdf73fff1",
+  "metrics.csv": "46f02ff7017929319981774acbc78396f7ee7ba054397030e9dd7dde157fc09a",
+  "COMB_fix.npz": "b5766c39c9ff3be2c7a5caed0997778aed1e3b693a64d9ac60c4bc1b0fc931d4"
+ }
+}

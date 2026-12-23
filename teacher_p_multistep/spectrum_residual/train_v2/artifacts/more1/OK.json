@@ -1,0 +1,38 @@
+{
+ "weights": "28a6193c4018206eb5432ed5bd81e8ed9801b61b6689f645cf4099c02a88a1d2",
+ "inputs": {
+  "HF1/HF_10.npz": "52f0542a8031178e22f25bbe5d5991db77c3399960c4260913bf280b8f03a639",
+  "HF1/metrics.csv": "be850bcd85ba6c547714871ce3a0a92c45f9c6d7a2ceb255a323d29bff531fa7",
+  "HF1/HF_15.npz": "b2b0bce16cfd8a08303b07e2bc5c820b900f7dee6579381ad2721fb605b71842",
+  "REAL1/REAL_fix.npz": "4dc7272d8fa06676f80909ffedd37a56d328e6293cbd479e71fc18f9599d9060",
+  "REAL1/metrics.csv": "a3cb5091096fcf346bbc29773d4ce09300759a498bf4607d277c4376a5610b3d"
+ },
+ "teacher_nfe": 0,
+ "head_nfe": 2304,
+ "head_nfe_reused": 2304,
+ "reader_check": 384,
+ "nfits": 3400,
+ "rows": 6528,
+ "cases": [
+  [
+   "HF",
+   "10"
+  ],
+  [
+   "HF",
+   "15"
+  ],
+  [
+   "REAL",
+   "fix"
+  ]
+ ],
+ "code": "94c3778949944cbcc1229f0499470c1f361e7e88359457e86bab7bcecb1f6acd",
+ "files": {
+  "reader_delta.csv": "19c5b38994cf92c032e931720ed93ef7566dc436764e44dd88f46daaa38daa28",
+  "metrics.csv": "f3f1e2e2a3a936fc36f911bea8cf5f5e808fff040f70b2fb11808ed5c8eba237",
+  "HF_15.npz": "605eebacca83f83d351c09464beff56cdb81c84764ddc8d12cd03f8259acec9e",
+  "HF_10.npz": "c951032de1abbbb0531d73a0af8cbaf9958476e84332f33e23c218b632acb796",
+  "REAL_fix.npz": "19286f46ad78ed8a105b9eb49c69606ed879602465fa70716f5ab30b0134db9a"
+ }
+}
