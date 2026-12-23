@@ -1,0 +1,41 @@
+name: Spectrum paired cl3-split
+on: workflow_dispatch
+permissions:
+  contents: write
+defaults:
+  run:
+    shell: bash
+env:
+  A: teacher_p_multistep/spectrum_residual/conditional_langevin_time_v3
+  PYTHONPATH: .:teacher_p_multistep/spectrum_residual
+  OPENBLAS_CORETYPE: Haswell
+  OMP_NUM_THREADS: 1
+  OPENBLAS_NUM_THREADS: 1
+  MKL_NUM_THREADS: 1
+  MPLBACKEND: Agg
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            teacher_p_multistep
+            teacher_p
+      - run: git pull --ff-only origin main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          test ! -e "$A/artifacts/split"
+          python -m pip install -q numpy==2.2.6 scipy==1.15.3 matplotlib==3.10.3
+          export PYTHONPATH="$PWD/teacher_p_multistep/spectrum_residual/frozen_audit_v1:$PWD:$PWD/teacher_p_multistep/spectrum_residual"
+          python "$A/split.py"
+          test -f "$A/artifacts/split/OK.json"
+          git add --sparse -f "$A/artifacts/split"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Archive time experiment error decomposition $GITHUB_RUN_ID"
+          git pull --ff-only origin main
+          git push origin HEAD:main
