@@ -1,0 +1,31 @@
+{
+ "source": {
+  "simo_color_transfer_v1/phaseB.md": "961324d136156e89bd087788a7b43577c456d624883aecfde6bd02b09f6d043c",
+  "simo_color_transfer_v1/physical.py": "803d6d4c4ea4b1d6f8205f1c1b3afc643e478746509727e0f13547859ae2c1f9",
+  "simo_color_transfer_v1/views.py": "ac789944748a9b91fea6ef52e155520eaf2422eb2df674933ada3d421c0d0607",
+  "simo_color_transfer_v1/crio.py": "af87fb54f40a1195ddde034a57356776e533a2ffd6125d3f5b86350c1c1a4ea2",
+  "simo_color_transfer_v1/methods.py": "44aa2f7a8b039f92dc29b197c2d7ffeebb1e58bd16cbbce9859465532b32e88b",
+  "p1_simo_validation_v1/joint.py": "07d9a47f399849b08feed7c3d5c98201e30ed13781efebbfb00053c704025e2e",
+  "mechanical.py": "3f5d39ccda14047a0d56ab2e3c123eaa2829ab86bdf3f23c670684aa87613ccd",
+  "stable.py": "bc60745a2125b13a13dbab6ae79f601b77e1ee34b8d5054f3929c5fa1f1ae8f0",
+  "reader.py": "3193e28de163f2e64842473621d8f224e555bd4c49a75ec4b6a13c0f6ca058ba",
+  "train.py": "ad8af3331ed457c1bed83ab77618fb8cba0c31a3be3ebedb616a0ec8e5c341dd",
+  "infer.py": "5fad505239db51044c97678ea4830f9d0b46e2941e01113270a8bd86ad9dd897",
+  "templates.json": "2dbf17577bd0f7b137a7e479581775b0ea18602acfcadb62a9505ca0127132d7"
+ },
+ "teacher": "63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f",
+ "nfe": 1408,
+ "updates": 0,
+ "split": 273101,
+ "parents": 128,
+ "seed": 273111,
+ "files": {
+  "parents.json": "741301ed34e9950507d4cdaa15e0f34e54203c733d71203f6de958389371626d",
+  "source.txt": "f1c509a843bf8afee869bb5239c55a84363171fcd8dfc1019342cac51e0b01a0",
+  "view0.npz": "c147ca6506db097379b0dc665759c3395ff835063bd2a45491ad7c4f54a17cff",
+  "view1.npz": "13064b503239488080c95b7eedc4b34a2d45c8b34725d8793b07eecb78585bda",
+  "view2.npz": "c80d6642b91919bb6ffa5d44e20df557887e73a24a96de08050f6808ca315cc7",
+  "view3.npz": "99ce0fc1c63d7fb2a6e0540308968bd1682f4f3996bfb6aa16b61af84c45b755",
+  "views.csv": "87dba28229d12c468610647a8d851d1ee5bb77565af7221314687743154a5ac0"
+ }
+}
