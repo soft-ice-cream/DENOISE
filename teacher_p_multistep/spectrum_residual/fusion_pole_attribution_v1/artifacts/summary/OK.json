@@ -1,0 +1,24 @@
+{
+ "code": "109ba4cfc1fe16abccbce49db2262221364f63c5f049d64be31444f70c222c5e",
+ "parents": 512,
+ "methods": 3,
+ "raw_observations": 2048,
+ "mode_instances": 9728,
+ "pairs": 976,
+ "seed": 271705,
+ "nfe": 0,
+ "files": {
+  "detail.csv": "b35c11484a4501bc49bf0f9fa8ed7d998993de7f206535710ef539f357780771",
+  "attribution.csv": "3026abffdd1a3eb7aea4d4ac1fd3a6627878397ac808a764f071c63ca47c5516",
+  "member_diagnosis.csv": "79be9a3baef9bdbf681667ff23a648dfdbc24e00b1caf3949010316dbe82a23a",
+  "intervals.csv": "b6f953deb07ea4164bf6ea92cd98f716d590f8fe2e8c3a3dcd3214c653df7c67",
+  "totals.csv": "62446c68b18fd6e08028ee6460d5b86800e4968dd6dd51f93abd4b3a69e70ae1",
+  "comparisons.csv": "6c6d1faa59ea64955baeb9dd254d5cb86c1f18c60926d2b092d3ba02b3001c3e",
+  "parents.csv": "809605c7a55a932bc08177989c563add43fbf6de11b2bc160e3cebc482f3d2cc",
+  "paired.png": "13097fbc739ec59ff3f1cc99e5eeb858717da8d24ccf7c8cabc5f1c55f737bbf",
+  "digest.json": "ce1f20cc575599ac5c0abcfec8179a036acbcdfef42a7c626c72c4ca78dcdf16",
+  "subtypes.json": "0202c5047bbe15178f24f7f488d59db491b03a93f17605efb9aef68447151ce0",
+  "attribution.png": "da43e9b75c818f0e3a7b15d0ffcee156c3a67352a39318c7e768ab48fce229ac",
+  "flips.csv": "21e8e58f6c8fa2c1e8488e6ac43efd352a7478254b637338dca7774e31d5d779"
+ }
+}

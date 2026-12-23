@@ -1,0 +1,610 @@
+{
+ "P1/pair/all": {
+  "fragment": [
+   0,
+   2
+  ],
+  "matching": [
+   1,
+   0
+  ],
+  "no_root": [
+   0,
+   1
+  ],
+  "path_damp": [
+   2,
+   1
+  ],
+  "path_multiple": [
+   1,
+   5
+  ],
+  "path_residue": [
+   2,
+   1
+  ],
+  "representative": [
+   0,
+   1
+  ],
+  "run3": [
+   16,
+   6
+  ],
+  "run4": [
+   34,
+   11
+  ],
+  "run5": [
+   5,
+   2
+  ]
+ },
+ "P1/pair/3": {
+  "fragment": [
+   0,
+   1
+  ],
+  "matching": [
+   1,
+   0
+  ],
+  "no_root": [
+   0,
+   1
+  ],
+  "path_damp": [
+   1,
+   0
+  ],
+  "path_multiple": [
+   1,
+   3
+  ],
+  "path_residue": [
+   1,
+   1
+  ],
+  "run3": [
+   10,
+   3
+  ],
+  "run4": [
+   21,
+   6
+  ],
+  "run5": [
+   5,
+   1
+  ]
+ },
+ "P1/pair/4": {
+  "path_damp": [
+   1,
+   1
+  ],
+  "path_residue": [
+   1,
+   0
+  ],
+  "run3": [
+   6,
+   3
+  ],
+  "run4": [
+   6,
+   4
+  ],
+  "run5": [
+   0,
+   1
+  ]
+ },
+ "P1/weak/all": {
+  "fragment": [
+   7,
+   19
+  ],
+  "matching": [
+   1,
+   1
+  ],
+  "no_root": [
+   2,
+   2
+  ],
+  "path_damp": [
+   7,
+   12
+  ],
+  "path_multiple": [
+   11,
+   44
+  ],
+  "path_residue": [
+   7,
+   19
+  ],
+  "path_residue_damp": [
+   3,
+   7
+  ],
+  "representative": [
+   1,
+   2
+  ],
+  "run3": [
+   36,
+   65
+  ],
+  "run4": [
+   58,
+   39
+  ],
+  "run5": [
+   17,
+   28
+  ]
+ },
+ "P1/weak/3": {
+  "fragment": [
+   0,
+   2
+  ],
+  "matching": [
+   1,
+   1
+  ],
+  "no_root": [
+   0,
+   1
+  ],
+  "path_damp": [
+   1,
+   0
+  ],
+  "path_multiple": [
+   2,
+   3
+  ],
+  "path_residue": [
+   1,
+   1
+  ],
+  "path_residue_damp": [
+   0,
+   2
+  ],
+  "representative": [
+   0,
+   1
+  ],
+  "run3": [
+   9,
+   8
+  ],
+  "run4": [
+   18,
+   6
+  ],
+  "run5": [
+   7,
+   8
+  ]
+ },
+ "P1/weak/4": {
+  "fragment": [
+   2,
+   13
+  ],
+  "no_root": [
+   1,
+   1
+  ],
+  "path_damp": [
+   3,
+   10
+  ],
+  "path_multiple": [
+   6,
+   32
+  ],
+  "path_residue": [
+   5,
+   15
+  ],
+  "path_residue_damp": [
+   3,
+   3
+  ],
+  "representative": [
+   1,
+   1
+  ],
+  "run3": [
+   22,
+   46
+  ],
+  "run4": [
+   29,
+   26
+  ],
+  "run5": [
+   6,
+   17
+  ]
+ },
+ "P1/strong/all": {
+  "fragment": [
+   2,
+   4
+  ],
+  "no_root": [
+   1,
+   0
+  ],
+  "path_damp": [
+   3,
+   2
+  ],
+  "path_multiple": [
+   2,
+   5
+  ],
+  "path_residue": [
+   4,
+   2
+  ],
+  "path_residue_damp": [
+   0,
+   1
+  ],
+  "representative": [
+   1,
+   1
+  ],
+  "run3": [
+   38,
+   9
+  ],
+  "run4": [
+   54,
+   23
+  ],
+  "run5": [
+   5,
+   5
+  ]
+ },
+ "P1/strong/3": {
+  "fragment": [
+   0,
+   2
+  ],
+  "path_damp": [
+   0,
+   1
+  ],
+  "path_multiple": [
+   0,
+   2
+  ],
+  "representative": [
+   1,
+   0
+  ],
+  "run3": [
+   12,
+   1
+  ],
+  "run4": [
+   22,
+   5
+  ],
+  "run5": [
+   1,
+   1
+  ]
+ },
+ "P1/strong/4": {
+  "no_root": [
+   1,
+   0
+  ],
+  "path_damp": [
+   3,
+   0
+  ],
+  "path_multiple": [
+   1,
+   1
+  ],
+  "path_residue_damp": [
+   0,
+   1
+  ],
+  "run3": [
+   5,
+   7
+  ],
+  "run4": [
+   9,
+   12
+  ],
+  "run5": [
+   2,
+   2
+  ]
+ },
+ "CC/pair/all": {
+  "matching": [
+   2,
+   0
+  ],
+  "path_multiple": [
+   2,
+   0
+  ],
+  "path_residue": [
+   0,
+   6
+  ],
+  "path_residue_damp": [
+   0,
+   1
+  ],
+  "run3": [
+   5,
+   30
+  ],
+  "run4": [
+   14,
+   29
+  ],
+  "run5": [
+   1,
+   12
+  ]
+ },
+ "CC/pair/3": {
+  "matching": [
+   2,
+   0
+  ],
+  "path_residue": [
+   0,
+   4
+  ],
+  "path_residue_damp": [
+   0,
+   1
+  ],
+  "run3": [
+   1,
+   15
+  ],
+  "run4": [
+   6,
+   21
+  ],
+  "run5": [
+   1,
+   9
+  ]
+ },
+ "CC/pair/4": {
+  "path_multiple": [
+   2,
+   0
+  ],
+  "run3": [
+   4,
+   2
+  ],
+  "run4": [
+   6,
+   3
+  ],
+  "run5": [
+   0,
+   2
+  ]
+ },
+ "CC/weak/all": {
+  "fragment": [
+   1,
+   0
+  ],
+  "matching": [
+   3,
+   3
+  ],
+  "no_root": [
+   1,
+   0
+  ],
+  "path_damp": [
+   8,
+   2
+  ],
+  "path_freq": [
+   1,
+   0
+  ],
+  "path_multiple": [
+   17,
+   2
+  ],
+  "path_residue": [
+   4,
+   3
+  ],
+  "path_residue_damp": [
+   3,
+   1
+  ],
+  "run3": [
+   40,
+   31
+  ],
+  "run4": [
+   59,
+   48
+  ],
+  "run5": [
+   27,
+   43
+  ]
+ },
+ "CC/weak/3": {
+  "matching": [
+   3,
+   3
+  ],
+  "path_damp": [
+   2,
+   0
+  ],
+  "path_multiple": [
+   3,
+   0
+  ],
+  "path_residue": [
+   0,
+   2
+  ],
+  "path_residue_damp": [
+   1,
+   1
+  ],
+  "run3": [
+   8,
+   11
+  ],
+  "run4": [
+   10,
+   17
+  ],
+  "run5": [
+   6,
+   14
+  ]
+ },
+ "CC/weak/4": {
+  "fragment": [
+   1,
+   0
+  ],
+  "path_damp": [
+   5,
+   0
+  ],
+  "path_multiple": [
+   9,
+   2
+  ],
+  "path_residue": [
+   3,
+   1
+  ],
+  "path_residue_damp": [
+   2,
+   0
+  ],
+  "run3": [
+   27,
+   16
+  ],
+  "run4": [
+   39,
+   17
+  ],
+  "run5": [
+   14,
+   19
+  ]
+ },
+ "CC/strong/all": {
+  "no_root": [
+   1,
+   0
+  ],
+  "path_damp": [
+   4,
+   0
+  ],
+  "path_multiple": [
+   6,
+   0
+  ],
+  "path_residue": [
+   5,
+   6
+  ],
+  "path_residue_damp": [
+   0,
+   1
+  ],
+  "run3": [
+   11,
+   38
+  ],
+  "run4": [
+   35,
+   77
+  ],
+  "run5": [
+   4,
+   7
+  ]
+ },
+ "CC/strong/3": {
+  "path_multiple": [
+   1,
+   0
+  ],
+  "path_residue": [
+   0,
+   3
+  ],
+  "run3": [
+   1,
+   11
+  ],
+  "run4": [
+   12,
+   28
+  ],
+  "run5": [
+   0,
+   6
+  ]
+ },
+ "CC/strong/4": {
+  "path_damp": [
+   3,
+   0
+  ],
+  "path_multiple": [
+   5,
+   0
+  ],
+  "path_residue": [
+   2,
+   0
+  ],
+  "run3": [
+   2,
+   5
+  ],
+  "run4": [
+   11,
+   15
+  ],
+  "run5": [
+   2,
+   1
+  ]
+ }
+}
