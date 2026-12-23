@@ -1,0 +1,18 @@
+{
+ "checks": {
+  "D0": 0,
+  "D1": 0,
+  "L0": 0,
+  "L1": 0,
+  "HF0": 0,
+  "HF1": 0,
+  "COMB0": 0,
+  "COMB1": 0
+ },
+ "NFE": 0,
+ "files": {
+  "summary.json": "dd589a6194f30bb71bc9b17fe624c4fbdfc8de6756f75cc43b53d9b57c67faad",
+  "matched_reports.csv": "e90255be45e17125b35ff8baeaa1ed11733f627a9e4db93e8468f38ee38bfd25",
+  "truth_changes.csv": "71b16a81e1bd782220a74f842c8dd97a4e7004eee91b8eb36198863cd3d4005b"
+ }
+}

@@ -1,0 +1,782 @@
+{
+ "DL": {
+  "P1": {
+   "hits": 785,
+   "weak_hit": 210,
+   "strong_hit": 575,
+   "extras": 17,
+   "reported": 802,
+   "r11_extras": 12
+  },
+  "L": {
+   "hits": 811,
+   "weak_hit": 245,
+   "strong_hit": 566,
+   "extras": 100,
+   "reported": 911,
+   "r11_extras": 94
+  },
+  "targets": {
+   "weak": {
+    "gain": 51,
+    "lost": 16,
+    "gain_other_rep": 39,
+    "gain_other_rep_also_new": 24,
+    "lost_other_rep_also_lost": 6,
+    "gained_chain_counts": {
+     "3": 11,
+     "2": 8,
+     "4": 27,
+     "1": 4,
+     "0": 1
+    },
+    "P1_both": 91,
+    "L_both": 110
+   },
+   "strong": {
+    "gain": 16,
+    "lost": 25,
+    "gain_other_rep": 9,
+    "gain_other_rep_also_new": 2,
+    "lost_other_rep_also_lost": 10,
+    "gained_chain_counts": {
+     "1": 1,
+     "4": 11,
+     "2": 1,
+     "3": 3
+    },
+    "P1_both": 282,
+    "L_both": 272
+   }
+  },
+  "added": 90,
+  "removed": 7,
+  "kept": 10,
+  "groups": {
+   "far": 64,
+   "competition": 14,
+   "edge": 9,
+   "near_1_3": 3
+  },
+  "chain_counts": {
+   "2": 36,
+   "0": 7,
+   "1": 30,
+   "3": 9,
+   "4": 8
+  },
+  "freq_bins": {
+   "10": 61,
+   "40": 7,
+   "110": 3,
+   "60": 2,
+   "20": 5,
+   "200": 1,
+   "120": 2,
+   "80": 1,
+   "30": 4,
+   "100": 1,
+   "70": 1,
+   "140": 1,
+   "210": 1
+  },
+  "margin_median": 2.9325829974433724,
+  "top_repeats": [
+   [
+    13,
+    13
+   ],
+   [
+    12,
+    12
+   ],
+   [
+    14,
+    11
+   ],
+   [
+    11,
+    8
+   ],
+   [
+    10,
+    6
+   ],
+   [
+    15,
+    4
+   ],
+   [
+    18,
+    3
+   ],
+   [
+    33,
+    3
+   ]
+  ],
+  "local_worse": 23,
+  "single": {
+   "0": {
+    "hits": 806,
+    "weak_hit": 240,
+    "strong_hit": 566,
+    "extras": 106,
+    "reported": 912
+   },
+   "1": {
+    "hits": 800,
+    "weak_hit": 233,
+    "strong_hit": 567,
+    "extras": 52,
+    "reported": 852
+   },
+   "2": {
+    "hits": 814,
+    "weak_hit": 239,
+    "strong_hit": 575,
+    "extras": 107,
+    "reported": 921
+   },
+   "3": {
+    "hits": 793,
+    "weak_hit": 234,
+    "strong_hit": 559,
+    "extras": 50,
+    "reported": 843
+   }
+  },
+  "on_gridline": 0,
+  "top_decile": 71,
+  "high": 2,
+  "clean": 0,
+  "obs": 2,
+  "R11_report": 83,
+  "other_unfired": 11,
+  "other_rep_extra": 16,
+  "other_rep_report": 19,
+  "from_y": 106,
+  "from_p1": 55
+ },
+ "D": {
+  "P1": {
+   "hits": 391,
+   "weak_hit": 104,
+   "strong_hit": 287,
+   "extras": 5,
+   "reported": 396,
+   "r11_extras": 5
+  },
+  "L": {
+   "hits": 406,
+   "weak_hit": 122,
+   "strong_hit": 284,
+   "extras": 37,
+   "reported": 443,
+   "r11_extras": 33
+  },
+  "targets": {
+   "weak": {
+    "gain": 27,
+    "lost": 9,
+    "gain_other_rep": 22,
+    "gain_other_rep_also_new": 14,
+    "lost_other_rep_also_lost": 2,
+    "gained_chain_counts": {
+     "3": 5,
+     "2": 5,
+     "4": 14,
+     "1": 3
+    },
+    "P1_both": 45,
+    "L_both": 56
+   },
+   "strong": {
+    "gain": 9,
+    "lost": 12,
+    "gain_other_rep": 5,
+    "gain_other_rep_also_new": 2,
+    "lost_other_rep_also_lost": 6,
+    "gained_chain_counts": {
+     "1": 1,
+     "4": 6,
+     "2": 1,
+     "3": 1
+    },
+    "P1_both": 141,
+    "L_both": 137
+   }
+  },
+  "added": 34,
+  "removed": 2,
+  "kept": 3,
+  "groups": {
+   "far": 22,
+   "competition": 7,
+   "edge": 4,
+   "near_1_3": 1
+  },
+  "chain_counts": {
+   "2": 15,
+   "0": 5,
+   "1": 8,
+   "3": 5,
+   "4": 1
+  },
+  "freq_bins": {
+   "10": 25,
+   "40": 2,
+   "110": 2,
+   "60": 1,
+   "20": 2,
+   "200": 1,
+   "120": 1
+  },
+  "margin_median": 2.933293903732369,
+  "top_repeats": [
+   [
+    14,
+    6
+   ],
+   [
+    11,
+    6
+   ],
+   [
+    12,
+    4
+   ],
+   [
+    13,
+    3
+   ],
+   [
+    10,
+    2
+   ],
+   [
+    17,
+    1
+   ],
+   [
+    18,
+    1
+   ],
+   [
+    42,
+    1
+   ]
+  ],
+  "local_worse": 4,
+  "single": {
+   "0": {
+    "hits": 401,
+    "weak_hit": 121,
+    "strong_hit": 280,
+    "extras": 39,
+    "reported": 440
+   },
+   "1": {
+    "hits": 406,
+    "weak_hit": 116,
+    "strong_hit": 290,
+    "extras": 19,
+    "reported": 425
+   },
+   "2": {
+    "hits": 406,
+    "weak_hit": 118,
+    "strong_hit": 288,
+    "extras": 39,
+    "reported": 445
+   },
+   "3": {
+    "hits": 393,
+    "weak_hit": 116,
+    "strong_hit": 277,
+    "extras": 15,
+    "reported": 408
+   }
+  },
+  "on_gridline": 0,
+  "top_decile": 27,
+  "high": 1,
+  "clean": 0,
+  "obs": 1,
+  "R11_report": 31,
+  "other_unfired": 3,
+  "other_rep_extra": 9,
+  "other_rep_report": 10,
+  "from_y": 41,
+  "from_p1": 16
+ },
+ "L": {
+  "P1": {
+   "hits": 394,
+   "weak_hit": 106,
+   "strong_hit": 288,
+   "extras": 12,
+   "reported": 406,
+   "r11_extras": 7
+  },
+  "L": {
+   "hits": 405,
+   "weak_hit": 123,
+   "strong_hit": 282,
+   "extras": 63,
+   "reported": 468,
+   "r11_extras": 61
+  },
+  "targets": {
+   "weak": {
+    "gain": 24,
+    "lost": 7,
+    "gain_other_rep": 17,
+    "gain_other_rep_also_new": 10,
+    "lost_other_rep_also_lost": 4,
+    "gained_chain_counts": {
+     "3": 6,
+     "4": 13,
+     "0": 1,
+     "1": 1,
+     "2": 3
+    },
+    "P1_both": 46,
+    "L_both": 54
+   },
+   "strong": {
+    "gain": 7,
+    "lost": 13,
+    "gain_other_rep": 4,
+    "gain_other_rep_also_new": 0,
+    "lost_other_rep_also_lost": 4,
+    "gained_chain_counts": {
+     "4": 5,
+     "3": 2
+    },
+    "P1_both": 141,
+    "L_both": 135
+   }
+  },
+  "added": 56,
+  "removed": 5,
+  "kept": 7,
+  "groups": {
+   "far": 42,
+   "competition": 7,
+   "edge": 5,
+   "near_1_3": 2
+  },
+  "chain_counts": {
+   "1": 22,
+   "3": 4,
+   "2": 21,
+   "4": 7,
+   "0": 2
+  },
+  "freq_bins": {
+   "40": 5,
+   "10": 36,
+   "80": 1,
+   "20": 3,
+   "30": 4,
+   "100": 1,
+   "60": 1,
+   "70": 1,
+   "110": 1,
+   "140": 1,
+   "210": 1,
+   "120": 1
+  },
+  "margin_median": 2.9325829974433724,
+  "top_repeats": [
+   [
+    13,
+    10
+   ],
+   [
+    12,
+    8
+   ],
+   [
+    14,
+    5
+   ],
+   [
+    10,
+    4
+   ],
+   [
+    33,
+    3
+   ],
+   [
+    15,
+    3
+   ],
+   [
+    18,
+    2
+   ],
+   [
+    41,
+    2
+   ]
+  ],
+  "local_worse": 19,
+  "single": {
+   "0": {
+    "hits": 405,
+    "weak_hit": 119,
+    "strong_hit": 286,
+    "extras": 67,
+    "reported": 472
+   },
+   "1": {
+    "hits": 394,
+    "weak_hit": 117,
+    "strong_hit": 277,
+    "extras": 33,
+    "reported": 427
+   },
+   "2": {
+    "hits": 408,
+    "weak_hit": 121,
+    "strong_hit": 287,
+    "extras": 68,
+    "reported": 476
+   },
+   "3": {
+    "hits": 400,
+    "weak_hit": 118,
+    "strong_hit": 282,
+    "extras": 35,
+    "reported": 435
+   }
+  },
+  "on_gridline": 0,
+  "top_decile": 44,
+  "high": 1,
+  "clean": 0,
+  "obs": 1,
+  "R11_report": 52,
+  "other_unfired": 8,
+  "other_rep_extra": 7,
+  "other_rep_report": 9,
+  "from_y": 65,
+  "from_p1": 39
+ },
+ "HF": {
+  "P1": {
+   "hits": 392,
+   "weak_hit": 105,
+   "strong_hit": 287,
+   "extras": 9,
+   "reported": 401,
+   "r11_extras": 4
+  },
+  "L": {
+   "hits": 406,
+   "weak_hit": 125,
+   "strong_hit": 281,
+   "extras": 47,
+   "reported": 453,
+   "r11_extras": 46
+  },
+  "targets": {
+   "weak": {
+    "gain": 26,
+    "lost": 6,
+    "gain_other_rep": 18,
+    "gain_other_rep_also_new": 12,
+    "lost_other_rep_also_lost": 4,
+    "gained_chain_counts": {
+     "4": 16,
+     "3": 6,
+     "2": 3,
+     "1": 1
+    },
+    "P1_both": 48,
+    "L_both": 56
+   },
+   "strong": {
+    "gain": 3,
+    "lost": 9,
+    "gain_other_rep": 1,
+    "gain_other_rep_also_new": 0,
+    "lost_other_rep_also_lost": 2,
+    "gained_chain_counts": {
+     "4": 1,
+     "2": 1,
+     "3": 1
+    },
+    "P1_both": 142,
+    "L_both": 137
+   }
+  },
+  "added": 41,
+  "removed": 3,
+  "kept": 6,
+  "groups": {
+   "far": 28,
+   "competition": 8,
+   "near_1_3": 5
+  },
+  "chain_counts": {
+   "1": 26,
+   "0": 6,
+   "2": 6,
+   "4": 1,
+   "3": 2
+  },
+  "freq_bins": {
+   "130": 5,
+   "150": 3,
+   "200": 4,
+   "160": 5,
+   "170": 3,
+   "70": 1,
+   "120": 2,
+   "210": 6,
+   "110": 2,
+   "140": 4,
+   "190": 3,
+   "180": 2,
+   "80": 1
+  },
+  "margin_median": 1.9641518724721259,
+  "top_repeats": [
+   [
+    211,
+    3
+   ],
+   [
+    130,
+    2
+   ],
+   [
+    165,
+    2
+   ],
+   [
+    142,
+    2
+   ],
+   [
+    196,
+    2
+   ],
+   [
+    149,
+    2
+   ],
+   [
+    159,
+    1
+   ],
+   [
+    208,
+    1
+   ]
+  ],
+  "local_worse": 35,
+  "single": {
+   "0": {
+    "hits": 404,
+    "weak_hit": 125,
+    "strong_hit": 279,
+    "extras": 63,
+    "reported": 467
+   },
+   "1": {
+    "hits": 385,
+    "weak_hit": 116,
+    "strong_hit": 269,
+    "extras": 10,
+    "reported": 395
+   },
+   "2": {
+    "hits": 407,
+    "weak_hit": 125,
+    "strong_hit": 282,
+    "extras": 60,
+    "reported": 467
+   },
+   "3": {
+    "hits": 392,
+    "weak_hit": 122,
+    "strong_hit": 270,
+    "extras": 11,
+    "reported": 403
+   }
+  },
+  "on_gridline": 1,
+  "top_decile": 10,
+  "high": 23,
+  "clean": 0,
+  "obs": 1,
+  "R11_report": 35,
+  "other_unfired": 6,
+  "other_rep_extra": 0,
+  "other_rep_report": 1,
+  "from_y": 42,
+  "from_p1": 6
+ },
+ "COMB": {
+  "P1": {
+   "hits": 391,
+   "weak_hit": 105,
+   "strong_hit": 286,
+   "extras": 58,
+   "reported": 449,
+   "r11_extras": 55
+  },
+  "L": {
+   "hits": 413,
+   "weak_hit": 126,
+   "strong_hit": 287,
+   "extras": 79,
+   "reported": 492,
+   "r11_extras": 78
+  },
+  "targets": {
+   "weak": {
+    "gain": 31,
+    "lost": 10,
+    "gain_other_rep": 22,
+    "gain_other_rep_also_new": 14,
+    "lost_other_rep_also_lost": 4,
+    "gained_chain_counts": {
+     "2": 6,
+     "4": 14,
+     "1": 3,
+     "3": 7,
+     "0": 1
+    },
+    "P1_both": 46,
+    "L_both": 57
+   },
+   "strong": {
+    "gain": 5,
+    "lost": 4,
+    "gain_other_rep": 4,
+    "gain_other_rep_also_new": 2,
+    "lost_other_rep_also_lost": 0,
+    "gained_chain_counts": {
+     "2": 1,
+     "4": 3,
+     "3": 1
+    },
+    "P1_both": 141,
+    "L_both": 141
+   }
+  },
+  "added": 56,
+  "removed": 35,
+  "kept": 23,
+  "groups": {
+   "far": 45,
+   "competition": 8,
+   "edge": 2,
+   "near_1_3": 1
+  },
+  "chain_counts": {
+   "2": 15,
+   "1": 22,
+   "3": 7,
+   "0": 4,
+   "4": 8
+  },
+  "freq_bins": {
+   "50": 12,
+   "10": 19,
+   "100": 1,
+   "140": 5,
+   "20": 3,
+   "40": 8,
+   "90": 2,
+   "200": 2,
+   "150": 1,
+   "60": 1,
+   "30": 1,
+   "120": 1
+  },
+  "margin_median": 2.939474255737033,
+  "top_repeats": [
+   [
+    50,
+    15
+   ],
+   [
+    11,
+    5
+   ],
+   [
+    149,
+    4
+   ],
+   [
+    51,
+    4
+   ],
+   [
+    17,
+    3
+   ],
+   [
+    150,
+    2
+   ],
+   [
+    14,
+    2
+   ],
+   [
+    10,
+    2
+   ]
+  ],
+  "local_worse": 16,
+  "single": {
+   "0": {
+    "hits": 408,
+    "weak_hit": 123,
+    "strong_hit": 285,
+    "extras": 87,
+    "reported": 495
+   },
+   "1": {
+    "hits": 400,
+    "weak_hit": 117,
+    "strong_hit": 283,
+    "extras": 43,
+    "reported": 443
+   },
+   "2": {
+    "hits": 412,
+    "weak_hit": 125,
+    "strong_hit": 287,
+    "extras": 87,
+    "reported": 499
+   },
+   "3": {
+    "hits": 410,
+    "weak_hit": 125,
+    "strong_hit": 285,
+    "extras": 35,
+    "reported": 445
+   }
+  },
+  "on_gridline": 28,
+  "top_decile": 49,
+  "high": 2,
+  "clean": 0,
+  "obs": 3,
+  "R11_report": 53,
+  "other_unfired": 24,
+  "other_rep_extra": 12,
+  "other_rep_report": 14,
+  "from_y": 68,
+  "from_p1": 37
+ }
+}
