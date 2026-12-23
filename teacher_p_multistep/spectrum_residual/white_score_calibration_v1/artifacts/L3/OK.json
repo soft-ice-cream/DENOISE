@@ -1,0 +1,46 @@
+{
+ "teacher": "63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f",
+ "source": "22f01452c0b18c74a46fc7a635e3670d8046f4718492245a49522a31d5820822",
+ "sigma": 0.07143107801675797,
+ "sd": 0.025665225529978842,
+ "code": "8dfaf92c61932778a269ef9caad6b9ea3d90d90a08f50d577716ec6f0fcd8ea7",
+ "parents": "2b29c5a0a9aca52ca90bfefc756559e8186158a9bab37bfe7bc37783c786fbe5",
+ "law": "3f5d39ccda14047a0d56ab2e3c123eaa2829ab86bdf3f23c670684aa87613ccd",
+ "observations": 271509,
+ "innovations": [
+  271510,
+  2
+ ],
+ "iid": [
+  271512,
+  2,
+  3
+ ],
+ "gap": 2.168404344971009e-19,
+ "tests": [
+  {
+   "mean": 9.43689570931383e-16,
+   "weights": 1.4432899320127035e-15,
+   "score_fd": 1.8115411393182512e-09
+  },
+  {
+   "mean": 3.58046925441613e-15,
+   "weights": 3.0808688933348094e-15,
+   "score_fd": 8.472952117699606e-09
+  }
+ ],
+ "superposition": 2.9443331589617144e-08,
+ "bank_hash": "2f7232dce995f5d2c223f1e0b9d32573c14eef22dd71688ec84588cf5cb58843",
+ "calls": {
+  "center": 16,
+  "drift": 3072,
+  "readout": 1536,
+  "exact_z_probe": 64
+ },
+ "files": {
+  "scores.csv": "f919f976417c1360c6780df9b28f48cbbf17fcb1595f64c8072abf7d97bf6a0b",
+  "paths.npz": "95174f9d4427721a177bfabe92e6bb1c6e3f1e1e38c25b0705ba22104cf93a08",
+  "trace.csv": "e0fe6c5afc4528262d1c93a61411cf5b9a4e02d247cdd22e9c3c9f6eb8f86328",
+  "decomposition.csv": "88101af3e70e3a4faf97f2d643485ceddeb462bb7c1fc7d18055ea8cc336c398"
+ }
+}
