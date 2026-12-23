@@ -1,0 +1,14 @@
+{
+ "nfe": 0,
+ "rows": 16384,
+ "fits": 3136,
+ "R00_delta": 0.0,
+ "legacy": {
+  "cache.py": "90858453f429acf126d24b10426f2f7996410cdf3625a7ad2cc441857fe94fce",
+  "blind.py": "fc9c7da7c598bbebde8dc2d4f1f325f1b57fe11594d05980553c1d26ec0325f8"
+ },
+ "files": {
+  "replay.csv": "678bcf40bd7c4752e8eb66978e0aed1336cf943576c003ab4c4e28cac7bed4b4",
+  "focus.json": "bba3355161765b4caba47c77bea92e0e37e519bf3ccbfa3b3ed2060f837c9ad8"
+ }
+}
