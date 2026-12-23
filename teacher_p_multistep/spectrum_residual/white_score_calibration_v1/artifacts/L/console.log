@@ -1,0 +1,2 @@
+white control L 0.025665225529978842
+Finished L Counter({'jvp': 1728, 'rayleigh_fd': 384, 'white_continuous': 256, 'white_mix': 256, 'vjp': 192, 'center_difference': 128, 'jac_input': 64}) [{'mean': 9.43689570931383e-16, 'weights': 1.4432899320127035e-15, 'score_fd': 1.8115411393182512e-09}, {'mean': 2.1510571102112408e-15, 'weights': 2.1094237467877974e-15, 'score_fd': 8.472959223126963e-09}] 2.9443331589617144e-08

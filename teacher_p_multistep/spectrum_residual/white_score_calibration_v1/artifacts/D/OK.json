@@ -1,0 +1,43 @@
+{
+ "teacher": "63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f",
+ "source": "668343f1fd1567ae33ae8084c8d6c555ed2dfdd400647e067ed7ab79d0c98ad6",
+ "sigma": 0.07143107801675797,
+ "sd": 0.03300713445683594,
+ "code": "8dfaf92c61932778a269ef9caad6b9ea3d90d90a08f50d577716ec6f0fcd8ea7",
+ "parents": "2b29c5a0a9aca52ca90bfefc756559e8186158a9bab37bfe7bc37783c786fbe5",
+ "law": "3f5d39ccda14047a0d56ab2e3c123eaa2829ab86bdf3f23c670684aa87613ccd",
+ "seed": 271503,
+ "geometry": 271505,
+ "mixture": 271506,
+ "loadings": 271507,
+ "check": [
+  {
+   "mean": 9.43689570931383e-16,
+   "weights": 1.4432899320127035e-15,
+   "score_fd": 1.8115411393182512e-09
+  },
+  {
+   "mean": 3.58046925441613e-15,
+   "weights": 3.0808688933348094e-15,
+   "score_fd": 8.472952117699606e-09
+  }
+ ],
+ "superposition": 2.9443331589617144e-08,
+ "calls": {
+  "white_continuous": 256,
+  "jac_input": 64,
+  "center_difference": 128,
+  "jvp": 1728,
+  "vjp": 192,
+  "rayleigh_fd": 384,
+  "white_mix": 256
+ },
+ "files": {
+  "continuous.npz": "0e5bcf829ed350fef60bd9f9997f8538fc30962e469fbea4cf76df3503801049",
+  "white.csv": "e51ededb448f13fa106d59158047e6ad51839a1b20aa7a1c91d55f3625d6b656",
+  "mix.npz": "b62282fbfb227328fee19b2e9e4d89a378b408551e9d552f7b7281e7210bce0a",
+  "parents.json": "3223ae5664ca4f7a9cbf6bddea248ada1dfbc75c5eab0e5d3f801e1f3c771e85",
+  "jacobian.csv": "5eed802433dbed96df8eb74d2e9a194aa3b0df7eb0d338bc4e8989263c045c35",
+  "geometries.json": "8d99ccbcc74f13f704a25410ec8338d9ad6758a4bec90546506d3a1769865704"
+ }
+}

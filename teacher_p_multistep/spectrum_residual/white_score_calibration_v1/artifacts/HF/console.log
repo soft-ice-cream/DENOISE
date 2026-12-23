@@ -1,0 +1,2 @@
+white control HF 0.020150306508280137
+Finished HF Counter({'jvp': 1728, 'rayleigh_fd': 384, 'white_continuous': 256, 'white_mix': 256, 'vjp': 192, 'center_difference': 128, 'jac_input': 64}) [{'mean': 9.43689570931383e-16, 'weights': 1.4432899320127035e-15, 'score_fd': 1.8115411393182512e-09}, {'mean': 3.58046925441613e-15, 'weights': 3.0808688933348094e-15, 'score_fd': 8.472952117699606e-09}] 2.9443331589617144e-08
