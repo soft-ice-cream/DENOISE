@@ -1,0 +1,21 @@
+{
+ "nfe": 120,
+ "updates": 0,
+ "code": "bd188a3d405bdfedf54e926ab7fb340159b2f5a4c0ca8bae4266102f8c4d1af4",
+ "base": "d1062e1a42f931bfcf9856061e54a62fa5754cee0543f135d69faf4d5ddd4e93",
+ "seed": 272502,
+ "files": {
+  "brief.json": "c585ed66df4d21cbefbe56ac9959b5c0831fb0687c69371d4b2393e18f9f0114",
+  "comparison.csv": "d20d0184f2e73e4dba81467822141f37728b8c459b426805a917ddb8718be0ad",
+  "matched.csv": "eed2c6e3dd4eabab7e113e3e2e999a63f3c9174118e176d335f19c3178f2b224",
+  "one_Full1.png": "ee5764a5e012bd0699806f79c80cfbbd017fececa14d266eeda6a622bdb9567e",
+  "one_clean.png": "e15b73c6199a11249e34b25b3fa037dec2cb4eccb2eea7cf19aa3253fae2bfb2",
+  "one_noisy.png": "e1cb0c24a6e15fb89e6a7297adafab78b8b7f0be1ae63051a151c034d30f247c",
+  "pooled_Full1.png": "5b6910e8de616d3b8ebf4e4dac7ce0da7a4d25758536eeed9170d9bcd173e74e",
+  "pooled_clean.png": "10c36d8ecf57abd2661810af395352052a724ec5a0c0990c01f76788ec321655",
+  "pooled_noisy.png": "6ac9baf1847677de1fda725c118a39e8f7259d3bdaa8e5feff0d492985243b03",
+  "signals.npz": "bc8aa4d80cf5f3cdee7115f32364ea3342cb8a2bf4bcb2448c7a4de17d01c498",
+  "source.txt": "550b819030e6c1d579a1391cae2ff2a1393b0772c7cc73f49f6e8ad7060d67c1",
+  "trials.csv": "7088f64e1a0747d91b26b6fd86447b16dc10245cf473277164e4deb734a008eb"
+ }
+}
