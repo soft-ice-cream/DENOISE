@@ -1,0 +1,47 @@
+{
+ "source": {
+  "frozen_audit_v1/artifacts/ID1/L_fix.npz": "c96b26e83511d882e433bee0ba23e0a4d4665e999f2c8d295184e4538c0685d6",
+  "white_transfer_v1/artifacts/L1/outputs.npz": "e23bffdd05e3f920e483a635d22e92b027402e135a137f04a51b31dcb02b58ba",
+  "white_transfer_v1/artifacts/L1/chain0.npz": "18a6f14be55f1721acfad7db6206a369fcdb75326b64f132136aacf406453ee1",
+  "run01/infer/waves_D_0.npz": "ff8a5c9baeb7d75370626a4895bd09c142716a6adbf96c1962488a725c273912",
+  "white_transfer_v1/artifacts/vL1/metrics.csv": "d1bedfc6e540cc74d3b2816732ca40abaa28e73d7ccf8b1a74d4507efb909bb5",
+  "frozen_audit_v1/modal.py": "87c2e71fb7eed5eb546c6db2a1f94b0f69f0982cda76597901eddf430c63e750",
+  "reader.py": "3193e28de163f2e64842473621d8f224e555bd4c49a75ec4b6a13c0f6ca058ba",
+  "stable.py": "bc60745a2125b13a13dbab6ae79f601b77e1ee34b8d5054f3929c5fa1f1ae8f0",
+  "conditional_langevin_v2/artifacts/nL1/paired.npz": "1826e09cba5c527819348042be897a95d9f55f678adf90ce3142db3aea803ee4",
+  "conditional_langevin_v2/artifacts/nL1/means.npz": "5933724f0f21b1d0168615c8f25de0d6f75d5f60547b6d8c4b3e49dd47247dfc"
+ },
+ "code": "ba92ff3ee4258afd1fe690c6d5c8f0de9c80085175316ee56d6ef629c34046ee",
+ "teacher": "63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f",
+ "checks": {
+  "means": {
+   "peak": 3.327926001439607e-07,
+   "rms": 2.0858495780505093e-08
+  },
+  "mixed": {
+   "peak": 1.9123156835831878e-07,
+   "rms": 1.4231033107028399e-08
+  },
+  "warm": {
+   "peak": 1.8378098776139495e-07,
+   "rms": 1.4107276052005302e-08
+  }
+ },
+ "seed": [
+  271422,
+  2,
+  1,
+  0
+ ],
+ "seconds": 383.88010185099995,
+ "evals": 36864,
+ "replayed": 9216,
+ "extra": 27648,
+ "files": {
+  "waves.npz": "77f5dec5e676e54339049cb8efd1882524afad7cdc002bea960e6f28bca2f773",
+  "numbers.csv": "bd1ab3b89efd5ec6045489447fddac0706caef362db49dcb19f18dd912f1dc03",
+  "diagnostics.npz": "14391ac3737385d4b4a68372f8c506d2f0e42b8f7792e001e6ebb89eec07089d",
+  "replay.json": "7c6e7558faec4a1d27d5f2ecdf0565b4c8bb241e72cc00c4af36398a10660605",
+  "resume.npz": "1214fd8a098b3d17164d507f9e01fb6379446ccade249f68a76bc894f3c3bd4d"
+ }
+}

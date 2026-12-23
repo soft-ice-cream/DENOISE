@@ -1,0 +1,47 @@
+{
+ "source": {
+  "frozen_audit_v1/artifacts/HF1/HF_fix.npz": "e7b9507765c285b771a176c607c9a36fd7cd336d9aedc05baf8dc51ef802762f",
+  "white_transfer_v1/artifacts/HF1/outputs.npz": "223fa2d75820c06adbe5b27203c473ab0d1ac1df091fbe50d6c9e21f45e7abdc",
+  "white_transfer_v1/artifacts/HF1/chain0.npz": "d41140579c7a2a159e73ab775a06e079aae6b117730dfab6ae3741ce57b87e22",
+  "run01/infer/waves_D_0.npz": "ff8a5c9baeb7d75370626a4895bd09c142716a6adbf96c1962488a725c273912",
+  "white_transfer_v1/artifacts/vHF1/metrics.csv": "56155b8c53e3c27ea154ee33a1437db404b4050fa30e88d9f8b89ad3c333215b",
+  "frozen_audit_v1/modal.py": "87c2e71fb7eed5eb546c6db2a1f94b0f69f0982cda76597901eddf430c63e750",
+  "reader.py": "3193e28de163f2e64842473621d8f224e555bd4c49a75ec4b6a13c0f6ca058ba",
+  "stable.py": "bc60745a2125b13a13dbab6ae79f601b77e1ee34b8d5054f3929c5fa1f1ae8f0",
+  "conditional_langevin_v2/artifacts/nHF1/paired.npz": "9b7bd01aca638c3b5f92fc33e9c199be2c98c3fa639970d8fed7a1595dfde98c",
+  "conditional_langevin_v2/artifacts/nHF1/means.npz": "ab84e3dc8eda30188dd553b500313ec384a72fa5c1a6fd2137a665c6741b5e20"
+ },
+ "code": "ba92ff3ee4258afd1fe690c6d5c8f0de9c80085175316ee56d6ef629c34046ee",
+ "teacher": "63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f",
+ "checks": {
+  "means": {
+   "peak": 5.960464468657278e-07,
+   "rms": 2.7352660566503875e-08
+  },
+  "mixed": {
+   "peak": 2.183951437750853e-07,
+   "rms": 1.747767307529102e-08
+  },
+  "warm": {
+   "peak": 2.086162571579564e-07,
+   "rms": 1.628625006234079e-08
+  }
+ },
+ "seed": [
+  271422,
+  3,
+  1,
+  0
+ ],
+ "seconds": 333.64820732,
+ "evals": 36864,
+ "replayed": 9216,
+ "extra": 27648,
+ "files": {
+  "waves.npz": "92604bc797bece071a891e4c5ceb1b1b7bcf036b42d8736135c8deee17bcaeb1",
+  "resume.npz": "19598587461b3819a4026eb4095a5adeedf0ea7834e1b127237e6cfa1d1a782d",
+  "numbers.csv": "9f5599cc00c8fb15aeea8c33edcd99b73f43f8a3a70fc32b9dca12eda01737c3",
+  "diagnostics.npz": "64413076455e35cdb389eb52182b05e6a75607202d831ae8e9b4153ea3485d74",
+  "replay.json": "b184a466db6bd2440350f82b21fb9cca2e8e5ada3f7cc4bfcba087a8f2eec17e"
+ }
+}

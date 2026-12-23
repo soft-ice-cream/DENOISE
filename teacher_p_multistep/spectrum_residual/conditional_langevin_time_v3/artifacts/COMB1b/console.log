@@ -1,0 +1,3 @@
+Finished COMB1b 48 120.24 {'means': {'peak': np.float64(0.0), 'rms': np.float64(0.0)}, 'mixed': {'peak': np.float64(0.0), 'rms': np.float64(0.0)}, 'warm': {'peak': np.float64(0.0), 'rms': np.float64(0.0)}}
+Finished COMB1b 96 236.4 {'means': {'peak': np.float64(0.0), 'rms': np.float64(0.0)}, 'mixed': {'peak': np.float64(0.0), 'rms': np.float64(0.0)}, 'warm': {'peak': np.float64(0.0), 'rms': np.float64(0.0)}}
+Finished COMB1b 192 469.71 {'means': {'peak': np.float64(0.0), 'rms': np.float64(0.0)}, 'mixed': {'peak': np.float64(0.0), 'rms': np.float64(0.0)}, 'warm': {'peak': np.float64(0.0), 'rms': np.float64(0.0)}}

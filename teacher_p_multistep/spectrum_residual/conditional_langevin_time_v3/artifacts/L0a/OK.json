@@ -1,0 +1,47 @@
+{
+ "source": {
+  "frozen_audit_v1/artifacts/ID0/L_fix.npz": "22f01452c0b18c74a46fc7a635e3670d8046f4718492245a49522a31d5820822",
+  "white_transfer_v1/artifacts/L0/outputs.npz": "8c0c029c44dbd1d5aa4ab5f845e201fcf414696c6e3aa69e1daf7b09b3cbaeb3",
+  "white_transfer_v1/artifacts/L0/chain0.npz": "14626e617eaad635249661498e50985bd603352b1a89b0d5ffad6d649d6f906a",
+  "run01/infer/waves_D_0.npz": "ff8a5c9baeb7d75370626a4895bd09c142716a6adbf96c1962488a725c273912",
+  "white_transfer_v1/artifacts/vL0/metrics.csv": "6b2ed0ade9e14b16cf2f5c17d9ed6165cf4e8d02616d6b11f1e6e353afc2c609",
+  "frozen_audit_v1/modal.py": "87c2e71fb7eed5eb546c6db2a1f94b0f69f0982cda76597901eddf430c63e750",
+  "reader.py": "3193e28de163f2e64842473621d8f224e555bd4c49a75ec4b6a13c0f6ca058ba",
+  "stable.py": "bc60745a2125b13a13dbab6ae79f601b77e1ee34b8d5054f3929c5fa1f1ae8f0",
+  "conditional_langevin_v2/artifacts/nL0/paired.npz": "abfc5eecaa0cba36ce483a133ccdff8d9279b328f764b1f05066f7312b54b1f2",
+  "conditional_langevin_v2/artifacts/nL0/means.npz": "07ebf2c22211c2da6a11832a98608b4296d3967aef89a694947b6aa899cd54b3"
+ },
+ "code": "ba92ff3ee4258afd1fe690c6d5c8f0de9c80085175316ee56d6ef629c34046ee",
+ "teacher": "63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f",
+ "checks": {
+  "means": {
+   "peak": 2.225240073983059e-06,
+   "rms": 8.812426798353025e-08
+  },
+  "mixed": {
+   "peak": 8.742014578899671e-07,
+   "rms": 4.173547551208641e-08
+  },
+  "warm": {
+   "peak": 9.338061026653577e-07,
+   "rms": 4.921887888465718e-08
+  }
+ },
+ "seed": [
+  271422,
+  2,
+  0,
+  0
+ ],
+ "seconds": 396.689136976,
+ "evals": 36864,
+ "replayed": 9216,
+ "extra": 27648,
+ "files": {
+  "waves.npz": "7dcd9a6730ce8394fcdc9a093fa56d0b57f2c4eff424603bdae448373eccac66",
+  "numbers.csv": "732e88dce1ec46978f6ec5a4dcebe5d6b624e4fe5547871a7bb5348ca734fe50",
+  "diagnostics.npz": "410c9c791a6e317bfdc59282f470316bfa40d35952205356d93fe57c876cc528",
+  "replay.json": "172a1a6d9d014ac07b2b53c7775d764e6d99df3413c9dc7b2138f3a2c3a840ae",
+  "resume.npz": "a21c52098f12360956e97123916c49a09d42f700960155bb3f8808f1ae372cea"
+ }
+}

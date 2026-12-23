@@ -1,0 +1,47 @@
+{
+ "source": {
+  "frozen_audit_v1/artifacts/ID1/D_fix.npz": "dc5c04e4b2b4c9749d647f06d5613d1595f077eccd21a6ad2aa2dc66eb89f125",
+  "white_transfer_v1/artifacts/D1/outputs.npz": "010b67ace870ca6a23b75c19202fe28db7a85914c7963e5f17180403422ad605",
+  "white_transfer_v1/artifacts/D1/chain0.npz": "cc44a55bde361c8fa0f410ab048ebf7e9b9125f956a3b54df88dcdb54220aa0b",
+  "run01/infer/waves_D_0.npz": "ff8a5c9baeb7d75370626a4895bd09c142716a6adbf96c1962488a725c273912",
+  "white_transfer_v1/artifacts/vD1/metrics.csv": "4d42c46a670f5fc254d1173c7e18aa129a5ddd4fc30f77b0a5bde73ac2fd892a",
+  "frozen_audit_v1/modal.py": "87c2e71fb7eed5eb546c6db2a1f94b0f69f0982cda76597901eddf430c63e750",
+  "reader.py": "3193e28de163f2e64842473621d8f224e555bd4c49a75ec4b6a13c0f6ca058ba",
+  "stable.py": "bc60745a2125b13a13dbab6ae79f601b77e1ee34b8d5054f3929c5fa1f1ae8f0",
+  "conditional_langevin_v2/artifacts/nD1/paired.npz": "0e275d6ca1424d2dd431b0f4c3bd07897584edbc30eb2499e8230f99de8463a1",
+  "conditional_langevin_v2/artifacts/nD1/means.npz": "7079251764c3c872254af795e79fc78d43c9e098589b18868597d170d6a6d1d9"
+ },
+ "code": "ba92ff3ee4258afd1fe690c6d5c8f0de9c80085175316ee56d6ef629c34046ee",
+ "teacher": "63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f",
+ "checks": {
+  "means": {
+   "peak": 2.1855036447249176e-07,
+   "rms": 1.6871646169209668e-08
+  },
+  "mixed": {
+   "peak": 1.0679165507454513e-07,
+   "rms": 1.1473153240690543e-08
+  },
+  "warm": {
+   "peak": 8.940696716308594e-08,
+   "rms": 1.1743730915676091e-08
+  }
+ },
+ "seed": [
+  271422,
+  1,
+  1,
+  0
+ ],
+ "seconds": 378.769177169,
+ "evals": 36864,
+ "replayed": 9216,
+ "extra": 27648,
+ "files": {
+  "waves.npz": "1aef217f27dc97dff0c255a87f8b3b3e89d879efe0f81170f53db64f2610dac6",
+  "numbers.csv": "3af6b339c5b0d95a283ea8ac0c97f39dffc946f5371958daf2e0b03116981a7a",
+  "diagnostics.npz": "01da76e4d833c0cfa9f3552ce2fe5797a7aa95e72b7e4d89ab6459b7ed9fbb91",
+  "replay.json": "1f8e2187641f3b343006bcecd0a8e98b3ebe70ed2284996a9be3b98a56f64588",
+  "resume.npz": "52a26c82652c401cfc510c9a18c147ebf751b04c362ec187da38a463b89ce13b"
+ }
+}

@@ -1,0 +1,3 @@
+Finished HF0a 48 97.87 {'means': {'peak': np.float64(0.0), 'rms': np.float64(0.0)}, 'mixed': {'peak': np.float64(0.0), 'rms': np.float64(0.0)}, 'warm': {'peak': np.float64(0.0), 'rms': np.float64(0.0)}}
+Finished HF0a 96 191.99 {'means': {'peak': np.float64(0.0), 'rms': np.float64(0.0)}, 'mixed': {'peak': np.float64(0.0), 'rms': np.float64(0.0)}, 'warm': {'peak': np.float64(0.0), 'rms': np.float64(0.0)}}
+Finished HF0a 192 378.2 {'means': {'peak': np.float64(0.0), 'rms': np.float64(0.0)}, 'mixed': {'peak': np.float64(0.0), 'rms': np.float64(0.0)}, 'warm': {'peak': np.float64(0.0), 'rms': np.float64(0.0)}}
