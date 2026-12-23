@@ -1,0 +1,86 @@
+name: Spectrum paired cl3-eval
+on: workflow_dispatch
+permissions:
+  contents: write
+defaults:
+  run:
+    shell: bash
+env:
+  A: teacher_p_multistep/spectrum_residual/conditional_langevin_time_v3
+  PYTHONPATH: .:teacher_p_multistep/spectrum_residual
+  OPENBLAS_CORETYPE: Haswell
+  OMP_NUM_THREADS: 1
+  OPENBLAS_NUM_THREADS: 1
+  MKL_NUM_THREADS: 1
+  MPLBACKEND: Agg
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [sD0a, sD0b, sD1a, sD1b, sL0a, sL0b, sL1a, sL1b, sHF0a, sHF0b, sHF1a, sHF1b, sCOMB0a, sCOMB0b, sCOMB1a, sCOMB1b]
+    env:
+      PART: ${{ matrix.part }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            teacher_p
+            teacher_p_multistep
+      - run: git pull --ff-only origin main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          test ! -e "$A/artifacts/$PART"
+          mkdir -p "$A/artifacts/$PART"
+          echo "$GITHUB_SHA $GITHUB_RUN_ID" > "$A/artifacts/$PART/source.txt"
+          python -m pip install -q numpy==2.2.6 scipy==1.15.3 matplotlib==3.10.3
+          export PYTHONPATH="$PWD/teacher_p_multistep/spectrum_residual/frozen_audit_v1:$PWD:$PWD/teacher_p_multistep/spectrum_residual"
+          cd "$A"
+          python -u evaluate.py "$PART" 2>&1 | tee "artifacts/$PART/console.log"
+          test -f "artifacts/$PART/OK.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: cl3-eval-${{ matrix.part }}
+          path: teacher_p_multistep/spectrum_residual/conditional_langevin_time_v3/artifacts/${{ matrix.part }}
+          retention-days: 14
+  publish:
+    runs-on: ubuntu-24.04
+    needs: run
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            teacher_p_multistep
+            teacher_p
+      - run: git pull --ff-only origin main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: cl3-eval-*
+          path: incoming
+      - run: |
+          mkdir -p "$A/artifacts"
+          for part in sD0a sD0b sD1a sD1b sL0a sL0b sL1a sL1b sHF0a sHF0b sHF1a sHF1b sCOMB0a sCOMB0b sCOMB1a sCOMB1b; do
+            test -f "incoming/cl3-eval-$part/OK.json"
+            test ! -e "$A/artifacts/$part"
+            cp -r "incoming/cl3-eval-$part" "$A/artifacts/$part"
+            git add --sparse -f "$A/artifacts/$part"
+          done
+          python3 -m venv "$RUNNER_TEMP/summary-env"
+          source "$RUNNER_TEMP/summary-env/bin/activate"
+          python -m pip install -q numpy==2.2.6 scipy==1.15.3 matplotlib==3.10.3
+          export PYTHONPATH="$PWD/teacher_p_multistep/spectrum_residual/frozen_audit_v1:$PWD:$PWD/teacher_p_multistep/spectrum_residual"
+          python "$A/aggregate.py"
+          git add --sparse -f "$A/artifacts/summary"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Archive Langevin time eval results $GITHUB_RUN_ID"
+          git pull --rebase origin main
+          git push origin HEAD:main
