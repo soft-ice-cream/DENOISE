@@ -1,0 +1,12 @@
+{
+ "updates": 0,
+ "nfe": 0,
+ "trace_checks": 7776,
+ "comparison_rows": 24,
+ "code": "db1a52ddc9e5a1a93412931110fd50121334c76eae169df0ed02a47e101fb4e3",
+ "files": {
+  "measured.png": "30012a3c900e14a914a8d690c009cb2fde0f993fc2133bbfbb1df4001d3c19c6",
+  "source.txt": "3d9f8194fae44443213dc8972daf634c9636b04edcefac17af12c8346466951e",
+  "waveform.csv": "a9e092ccd21bbab8171e20d77e6eb4deaf58c45a003ea6671fa3a8a6b5c306f3"
+ }
+}
