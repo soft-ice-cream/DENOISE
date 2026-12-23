@@ -1,0 +1,11 @@
+{
+ "source": "833026b98070a443fbb0d164e542179a6af381ec",
+ "code": "e41dba6894b58afbc1d2b41f700e0562d7e28b8ce04af46050b6ac7775e5b888",
+ "reader": 5.071567770038975,
+ "replay_diff": 0,
+ "nfe": 0,
+ "files": {
+  "swap.csv": "a83b89297e0da8c82f6afa8a5fb31d66490b473e37792d00a2bd97280ec19f28",
+  "events.csv": "c6cd8bf46cb3e51f4ebc5813b3505b32a1b641fb9bbf81b5ffc800d75efc490e"
+ }
+}
