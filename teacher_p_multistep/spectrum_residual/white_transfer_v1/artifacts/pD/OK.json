@@ -1,0 +1,14 @@
+{
+ "rows": 4,
+ "seed": 271425,
+ "levels": 3,
+ "forward_samples": 36,
+ "jvp_samples": 596,
+ "vjp_samples": 12,
+ "inputs": "668343f1fd1567ae33ae8084c8d6c555ed2dfdd400647e067ed7ab79d0c98ad6",
+ "white": "b64fd9c4531a01c9209a03d27cd40c582fbe557752604c02babae9bd7a2397eb",
+ "selection": "first parent per stratum, original replica zero",
+ "files": {
+  "probe.csv": "f6fa050ec8514efed2270364b896d1b1ae071096cdfb8d9c17fe4a92831485f2"
+ }
+}
