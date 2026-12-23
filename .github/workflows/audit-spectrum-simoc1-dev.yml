@@ -29,6 +29,7 @@ jobs:
           sparse-checkout: |
             teacher_p
             teacher_p_multistep/spectrum_residual/simo_color_transfer_v1
+            teacher_p_multistep/covariance_pilot/modal_readout_pair
             teacher_p_multistep/spectrum_residual/p1_simo_validation_v1
             teacher_p_multistep/spectrum_residual/p1_white_5db_v1
             teacher_p_multistep/spectrum_residual/train_v2/artifacts/fit
