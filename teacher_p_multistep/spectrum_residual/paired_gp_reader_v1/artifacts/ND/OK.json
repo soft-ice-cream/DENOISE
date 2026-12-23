@@ -1,0 +1,16 @@
+{
+ "script": "68e33b69f8bfd43fe7697e91d56e4618f9aee92fbfea3c8686494c10e610d697",
+ "freeze": "01afe4a791cd4e1e0a680a3c668f54c271cae40918c5ccd1eb1291c1492e41e9",
+ "calibration": "65f6656add8e9c057c3939141ab47f004ffb2dd1aa0edd57229b37e09ccefc49",
+ "teacher": "63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f",
+ "split": 271911,
+ "nfe": 6176,
+ "spectrum": "D",
+ "observations": 32,
+ "updates": 0,
+ "err": 6.206335383118183e-17,
+ "files": {
+  "parents.json": "e1c54e30e189f8f949e56b2578079a9cab528fcdc356e964434cd17e0e83e2db",
+  "control.npz": "aa88688376ddb3ab6065432057205ea9bbb02993ccab1e580f2d75eef1ed376f"
+ }
+}

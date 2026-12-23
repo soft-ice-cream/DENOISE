@@ -1,0 +1,20 @@
+{
+ "strict_threshold": 0.5087154961370594,
+ "cal_records": {
+  "negative": 128,
+  "cal": 2048
+ },
+ "n_positive_entries": 961,
+ "n_safe": 285,
+ "first_veto": {
+  "gain": 0.5087154961370594,
+  "phase": "cal",
+  "arm": "P1",
+  "id": "271701-1-010",
+  "noise": "D1",
+  "extra": 1,
+  "falsewin": 0,
+  "hits": 0
+ },
+ "code": "47c354efd1e927440a19a28b8e3aa74d62d74dad30d00db7a105e0b3219827f9"
+}

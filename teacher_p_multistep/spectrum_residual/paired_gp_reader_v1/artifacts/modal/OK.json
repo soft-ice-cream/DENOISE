@@ -1,0 +1,121 @@
+{
+ "steps": [
+  "R00",
+  "W",
+  "S",
+  "J",
+  "H"
+ ],
+ "cost": 0,
+ "extra_control_nfe": 12352,
+ "seed": 271915,
+ "source": {
+  "ND": "b094761d63ad25fa66654eae12947282ce0cb5fcb0d2637905eeefe241d9c475",
+  "NL": "b76117728baf71d177cec5d3943e98c8ef38af77de53452a78794af8887a522e",
+  "BHN": "94c2e1b861a1d929a17a687776b4d886e4dd0f6d31052868cb2f1673df327e33",
+  "BH10": "30d3b28f53acf2796d7bb59f07a530ba36a2cfc6131fedd5c56b1c71fa9f60ba",
+  "BH11": "2bf81b2bf109f872ec1fe090e42192adb98d2fc2b3543847773f34954a4d136e",
+  "BH20": "c08b37ec0482b3927827d5e34601bc4eecadb7353818b2966226d524f962b69b",
+  "BH21": "7ad60886c8b6aa4e0224c64cfc3d2543b234acd5a0fdafae092ef43fce593a18",
+  "BH30": "2aa91e91416a124e26904b771d8198afc52263e1fafd2596be7e7f2eb4020c11",
+  "BH31": "0248be24d674edafa92c67a3371bfa71e13a304216dc517207c23ae182904fdd",
+  "BH40": "67b9000e4c644d3cba2746ffc99bec08b6a0bb25c8446fc1a0ed709d230474cf",
+  "BH41": "a3559d1738539bad5f91961ed42a01c9f8d5584e81fd39efdb33d2318f9285e8",
+  "BSN": "1c215c4f539048bedb872caa8909e94afe1dd995875231c5a4b3873e0aeff1f8",
+  "BS10": "c842159ca0c2699970609bf6d6e7e93ce7a42f85d5c11f51237e379c806128a9",
+  "BS11": "831d05fcca3243150ea88fbfde10270ff71f8e408da26e6802fb44d2015c9533",
+  "BS20": "9e8d78862e7f3fc78d0873cb690c1ee522617a21ae91b6afddc647f0c304637c",
+  "BS21": "6b000d65d1d29e79aff13e7d469316a1b493dc0b2de6148c758d0e321fa84be9",
+  "BS30": "37412659d2da092042a25f926edb425a86bc7bdd226f3cca7863ce97cfe6b6a2",
+  "BS31": "c759a2b8853bfe3759a2ee7c4583bc8245d67ae6ccedbd296eb372e82cfa496c",
+  "BS40": "8fe5e5f17091401b4b90c0c95ada37f606ae4f5203f46e529b8c4e4e5df887cf",
+  "BS41": "cb0f3e20f6cf5a9a2105bf1c833be7258389172e2928a0d0c2b3ba3efa182f0b"
+ },
+ "script": "47c354efd1e927440a19a28b8e3aa74d62d74dad30d00db7a105e0b3219827f9",
+ "gates": {
+  "H": {
+   "recovery": {
+    "strong_hit": {
+     "gap": 24,
+     "same": -3.958333333333333,
+     "fixed": -15.041666666666668
+    },
+    "near_pairs_both": {
+     "gap": 4,
+     "same": -2.25,
+     "fixed": -19.75
+    }
+   },
+   "extra": {
+    "H": -3,
+    "R00": -55
+   },
+   "negative": {
+    "P1": {
+     "extras": 0,
+     "falsewin": 0
+    },
+    "F": {
+     "extras": 0,
+     "falsewin": 0
+    }
+   },
+   "tests": [
+    false,
+    false,
+    true,
+    true,
+    true
+   ],
+   "passed": false
+  },
+  "S": {
+   "recovery": {
+    "strong_hit": {
+     "gap": 24,
+     "same": -3.958333333333333,
+     "fixed": -15.041666666666668
+    },
+    "near_pairs_both": {
+     "gap": 5,
+     "same": -1.6,
+     "fixed": -15.600000000000001
+    }
+   },
+   "extra": {
+    "H": -3,
+    "R00": -54
+   },
+   "negative": {
+    "P1": {
+     "extras": 0,
+     "falsewin": 0
+    },
+    "F": {
+     "extras": 0,
+     "falsewin": 0
+    }
+   },
+   "tests": [
+    false,
+    false,
+    true,
+    true,
+    true
+   ],
+   "passed": false
+  }
+ },
+ "files": {
+  "scores.csv": "2dc996ffac46ba5b1471ce7e7775f083fa8642206fa5ef4b1ff9bad78cb6cb79",
+  "brief.json": "6f15db9788294eec7d97bf7c160936f697f7e007bc8052fc96c4ff8da3ef63ff",
+  "paired.csv": "a14dcd95dc3bf831ed54ce1b898e20011df2af341f828e2a07002d075da3e534",
+  "threshold.json": "7381105a71e8ad92f6c71e15035ff26d1f3c0f93ae6f6249edfe2f05108704eb",
+  "metrics.csv": "e26063db4eb14cad088e7a8aa664ea18407d26f822c920c9eb3f076336d357b8",
+  "split.csv": "0ae7d8ea995f49da8f4bd676de90866b021c2bc165cf136a398199c8dbe61ecd",
+  "slices.csv": "32558298d4738d31564d0e31f431733860c4cbed7a68667ecca48f5803da9ed3",
+  "threshold_path.csv": "9ced0829ec1390eb4e5076b5436432e3daec3bad16520bc84f66fe8499730899",
+  "platform.csv": "d1ecc83fa06f5ff85e2a6381ec06be3535753361898ae4dfe6ec77d550884992",
+  "comparison.png": "a4105d3934ccde5bd72a7718c1a1d5a3591eced57b1b9b75ad9a31d7371a8fa0"
+ }
+}

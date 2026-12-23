@@ -1,0 +1,40 @@
+{
+  "inputs": {
+    "P20": "7d2026fb9ac87b8c3eae4991ea7a1f755921b228dc8e133fd69276d921798476",
+    "P21": "56e901552e4bc43f2831ed84e1e193ec0145086acbefd6239e3f9f1d9a253975"
+  },
+  "code": "505cde556fc8db06bbd46563bbcae5f689103c2028506e6a5ad4f532a22debd7",
+  "runner": "c72ff06855fb0974a60f36e6bd2004143d266992162c507e6a7845e8ece8d671",
+  "blas": [
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "filepath": "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/numpy.libs/libscipy_openblas64_-56d6093b.so",
+      "version": "0.3.29",
+      "threading_layer": "pthreads",
+      "architecture": "Haswell"
+    },
+    {
+      "user_api": "blas",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "prefix": "libscipy_openblas",
+      "filepath": "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/scipy.libs/libscipy_openblas-68440149.so",
+      "version": "0.3.28",
+      "threading_layer": "pthreads",
+      "architecture": "Haswell"
+    }
+  ],
+  "ref": "2d162a07df2a51ecb60c7b4a3c138b0fb6d387f47fe5bc82c284a98ebdbc5425",
+  "n": 256,
+  "err": 6.826071539197117e-13,
+  "core": "Haswell",
+  "nfe": 0,
+  "updates": 0,
+  "seconds": 109.59048461914062,
+  "files": {
+    "chains.jsonl.gz": "e0a8a4778f5c77ae07e64418994dc4c1c85965bdf1847cd897815175630d21a0"
+  }
+}
