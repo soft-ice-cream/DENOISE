@@ -1,0 +1,79 @@
+{
+ "source": {
+  "simo_color_transfer_v1/phaseB.md": "961324d136156e89bd087788a7b43577c456d624883aecfde6bd02b09f6d043c",
+  "simo_color_transfer_v1/physical.py": "803d6d4c4ea4b1d6f8205f1c1b3afc643e478746509727e0f13547859ae2c1f9",
+  "simo_color_transfer_v1/views.py": "ac789944748a9b91fea6ef52e155520eaf2422eb2df674933ada3d421c0d0607",
+  "simo_color_transfer_v1/calibrator.py": "2d4e7d4ecbb1afe8ed5ee7b608ee2f69bbb77b7e7121bb1dec457ae89aa605ae",
+  "simo_color_transfer_v1/fit_residual.py": "fb18be94c2a20b7fdc69983df650a005cff11ad3d6a11c58755c6d72e1644316",
+  "simo_color_transfer_v1/crio.py": "af87fb54f40a1195ddde034a57356776e533a2ffd6125d3f5b86350c1c1a4ea2",
+  "simo_color_transfer_v1/methods.py": "44aa2f7a8b039f92dc29b197c2d7ffeebb1e58bd16cbbce9859465532b32e88b",
+  "p1_simo_validation_v1/joint.py": "07d9a47f399849b08feed7c3d5c98201e30ed13781efebbfb00053c704025e2e",
+  "mechanical.py": "3f5d39ccda14047a0d56ab2e3c123eaa2829ab86bdf3f23c670684aa87613ccd",
+  "stable.py": "bc60745a2125b13a13dbab6ae79f601b77e1ee34b8d5054f3929c5fa1f1ae8f0",
+  "reader.py": "3193e28de163f2e64842473621d8f224e555bd4c49a75ec4b6a13c0f6ca058ba",
+  "train.py": "ad8af3331ed457c1bed83ab77618fb8cba0c31a3be3ebedb616a0ec8e5c341dd",
+  "infer.py": "5fad505239db51044c97678ea4830f9d0b46e2941e01113270a8bd86ad9dd897",
+  "templates.json": "2dbf17577bd0f7b137a7e479581775b0ea18602acfcadb62a9505ca0127132d7"
+ },
+ "teacher": "63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f",
+ "arm": "S",
+ "init": "5a998b3ab20cb62774be43ef6a68aeb31407e5af98512ddccce44e8e27f9488f",
+ "parameters": 22388,
+ "tests": [
+  {
+   "white_identity": true,
+   "permutation_error": 0.0,
+   "padding_error": 0.0,
+   "solo_leak": 0.0
+  },
+  {
+   "white_identity": true,
+   "permutation_error": 0.0,
+   "padding_error": 0.0,
+   "solo_leak": 0.0
+  },
+  {
+   "white_identity": true,
+   "permutation_error": 0.0,
+   "padding_error": 0.0,
+   "solo_leak": 0.0
+  }
+ ],
+ "seed": 273114,
+ "order_seed": 273115,
+ "train_split": 273101,
+ "shards": {
+  "T00": "a13bfbb7b4f3f9aa1fa590d332123cbcf567e8c9803a475a1bfc5d054f39692f",
+  "T01": "439974873181f16484b1545087e3b0974c612af022d96361ee225d478fec6a22",
+  "T02": "91a6610968e7e798d116a1c4f20dc214ecac838c44bd05edb3b2fe14d50c04ce",
+  "T03": "ee70ab06aac4460de89ef6f012a4e6ae2205deb308c0e701a945e786369e3f3e",
+  "T04": "de2bfa3ef240b600726fd7702e5e6db5df43ffb1d89d87d1075e9194c7fd8cd5",
+  "T05": "6807572b209cec7b33affd4f42f86d607e86ae5201d848c83b52bf2beb615a2f",
+  "T06": "eff7596cfa6a709e12f082272ee3d898679908b27af51a73e3bcaeb837251b45",
+  "T07": "6461e8e60cc9ed0a7be4a930c93f779bf42189f17df2a5c63ec62f850564803b"
+ },
+ "updates": 1024,
+ "order_sha": "4988482e19b1795a8777c98a35f1a4936295d7ab0f4210cd9c44927f1750a7ea",
+ "checkpoints": [
+  {
+   "file": "weights_0512.pt",
+   "step": 512,
+   "sha": "b6664c50e828877967a5f000628fe92c6bc6b5c108098048e4dc72ccbf3f1411",
+   "weight_digest": "a52a391f5c60e1782f99ebb0f9573ff18cb2b95449c0834d8ff950a127dc371f"
+  },
+  {
+   "file": "weights_1024.pt",
+   "step": 1024,
+   "sha": "6b0d71e0d16e471c9ad4c8ebc183066f6107f6c4bcd4424e9cdc27e3f471deae",
+   "weight_digest": "2ab6f83ffa6f05d365d6f5f516b9edba23864441a80277bd0f31251be23a120a"
+  }
+ ],
+ "teacher_updates": 0,
+ "wall": 237.908349548,
+ "files": {
+  "source.txt": "534f6f2380a7390873da2d605879c48bdded99285237fdacb3f8540176c6c33b",
+  "training.csv": "286715beec4ebef1b3045a82125105e13ca96771f43ad961f8474518807d5175",
+  "weights_0512.pt": "b6664c50e828877967a5f000628fe92c6bc6b5c108098048e4dc72ccbf3f1411",
+  "weights_1024.pt": "6b0d71e0d16e471c9ad4c8ebc183066f6107f6c4bcd4424e9cdc27e3f471deae"
+ }
+}
