@@ -93,8 +93,8 @@ def summarize_dev():
             for e in l:
                 k=(e['id'],e['spectrum'])
                 r=hit[k+('P1',)];v=hit[k+(arm,)]
-                m=r.keys()&v.keys()
-                both.extend([[float(c[i][u]) for c in [r,v] for u in ('df','dzpp','mac')] for i in m])
+                shared=r.keys()&v.keys()
+                both.extend([[float(c[i][u]) for c in [r,v] for u in ('df','dzpp','mac')] for i in shared])
                 diff.append((len(v.keys()-r.keys()),len(r.keys()-v.keys())))
             if both:
                 common.append(dict(group=g,arm=arm,shared=len(both),added=sum(x[0] for x in diff),lost=sum(x[1] for x in diff),
