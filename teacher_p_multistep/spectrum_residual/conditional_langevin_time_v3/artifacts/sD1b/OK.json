@@ -1,0 +1,23 @@
+{
+ "rows": 704,
+ "files_in": {
+  "frozen_audit_v1/artifacts/ID1/D_fix.npz": "dc5c04e4b2b4c9749d647f06d5613d1595f077eccd21a6ad2aa2dc66eb89f125",
+  "white_transfer_v1/artifacts/D1/outputs.npz": "010b67ace870ca6a23b75c19202fe28db7a85914c7963e5f17180403422ad605",
+  "white_transfer_v1/artifacts/D1/chain0.npz": "cc44a55bde361c8fa0f410ab048ebf7e9b9125f956a3b54df88dcdb54220aa0b",
+  "run01/infer/waves_D_0.npz": "ff8a5c9baeb7d75370626a4895bd09c142716a6adbf96c1962488a725c273912",
+  "white_transfer_v1/artifacts/vD1/metrics.csv": "4d42c46a670f5fc254d1173c7e18aa129a5ddd4fc30f77b0a5bde73ac2fd892a",
+  "frozen_audit_v1/modal.py": "87c2e71fb7eed5eb546c6db2a1f94b0f69f0982cda76597901eddf430c63e750",
+  "reader.py": "3193e28de163f2e64842473621d8f224e555bd4c49a75ec4b6a13c0f6ca058ba",
+  "stable.py": "bc60745a2125b13a13dbab6ae79f601b77e1ee34b8d5054f3929c5fa1f1ae8f0"
+ },
+ "paired": "1aef217f27dc97dff0c255a87f8b3b3e89d879efe0f81170f53db64f2610dac6",
+ "bs": "cbe40ea12def6f29afbf9e99b603478fad74af0f5304bb2b6ee25a6dfb73f420",
+ "replay_diff": 140,
+ "replay_r00_f1": 3,
+ "NFE": 0,
+ "files": {
+  "records.csv": "0563735e2151f82ceeb2674e504d6fe3dc80679c3d67960142cac927a285a1f7",
+  "mismatch.csv": "a45db137aafeff8871263e7536c889960d363c3d81a97c1761496d0a6afd21cf",
+  "events.csv": "457ae5b88e168424c70a7388d4e2978a2ab0febf3d11ab80edd3856fa1574aaa"
+ }
+}

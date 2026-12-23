@@ -1,0 +1,22 @@
+{
+ "rows": 704,
+ "files_in": {
+  "frozen_audit_v1/artifacts/HF0/HF_fix.npz": "949acbb0011169dc0b8c385607126c823b44d0c2bb25e32bc81b6fab33e490ac",
+  "white_transfer_v1/artifacts/HF0/outputs.npz": "6657a8f563e073cb52724136117ed409562cfb58103d5a3122638bfae48bf859",
+  "white_transfer_v1/artifacts/HF0/chain0.npz": "47259cc12207ce37a49073c3212ee28961abe53a6e4918a5f23e297fc13c3c70",
+  "run01/infer/waves_D_0.npz": "ff8a5c9baeb7d75370626a4895bd09c142716a6adbf96c1962488a725c273912",
+  "white_transfer_v1/artifacts/vHF0/metrics.csv": "ad9d72f12377e17ac313bf1ba460aa3bb63620329fbeb4f07e5ccc500ca10837",
+  "frozen_audit_v1/modal.py": "87c2e71fb7eed5eb546c6db2a1f94b0f69f0982cda76597901eddf430c63e750",
+  "reader.py": "3193e28de163f2e64842473621d8f224e555bd4c49a75ec4b6a13c0f6ca058ba",
+  "stable.py": "bc60745a2125b13a13dbab6ae79f601b77e1ee34b8d5054f3929c5fa1f1ae8f0"
+ },
+ "paired": "9dadb80c9c737cc887f0df1dcdd4108a7e109097c457a9dd8d0358147d0889fb",
+ "bs": "0311553921052ffb92980cfbe7e508107c1bb4136de83af8b5b79e8ca2e07076",
+ "replay_diff": 0,
+ "replay_r00_f1": 0,
+ "NFE": 0,
+ "files": {
+  "events.csv": "5309b64a13671504e707c2708705c1106f2cd7919a13274cd0257f627fc6fc71",
+  "records.csv": "9c029a88534b570132ded1be716b1e05200bc798b827a2c756f5efc86c956faf"
+ }
+}
