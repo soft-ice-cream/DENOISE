@@ -1,0 +1,89 @@
+name: Spectrum audit resume
+on: workflow_dispatch
+permissions:
+  contents: write
+  actions: read
+defaults:
+  run:
+    shell: bash
+env:
+  A: teacher_p_multistep/spectrum_residual/frozen_audit_v1
+  PYTHONPATH: .:teacher_p_multistep/spectrum_residual
+  OMP_NUM_THREADS: 1
+  OPENBLAS_NUM_THREADS: 1
+  MKL_NUM_THREADS: 1
+  MPLBACKEND: Agg
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [ID0,ID1]
+    env:
+      PART: ${{ matrix.part }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            teacher_p
+            teacher_p_multistep
+      - run: git pull --ff-only origin main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          test ! -e "$A/artifacts/$PART/OK.json"
+          mkdir -p "$A/artifacts/$PART"
+          echo "$GITHUB_SHA $GITHUB_RUN_ID" > "$A/artifacts/$PART/source.txt"
+          python -m pip install -q numpy==2.2.6 scipy==1.15.3 matplotlib==3.10.3
+          python -m pip install -q torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          export PYTHONPATH="$PWD:$PWD/teacher_p_multistep/spectrum_residual"
+          cd "$A"
+          python -u experiment.py "$PART" 2>&1 | tee "artifacts/$PART/console.log"
+          test -f "artifacts/$PART/OK.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: resume-${{ matrix.part }}
+          path: teacher_p_multistep/spectrum_residual/frozen_audit_v1/artifacts/${{ matrix.part }}
+          retention-days: 14
+  publish:
+    runs-on: ubuntu-24.04
+    needs: run
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            teacher_p_multistep/spectrum_residual
+      - run: git pull --ff-only origin main
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: resume-*
+          path: incoming
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 51231210211
+          github-token: ${{ github.token }}
+          pattern: panel-*
+          path: previous
+      - run: |
+          mkdir -p "$A/artifacts"
+          for part in HF0 HF1 LF0 LF1 COMB0 COMB1 PINK0 PINK1 REAL0 REAL1; do
+            test -f "previous/panel-$part/OK.json"
+            test ! -e "$A/artifacts/$part"
+            cp -r "previous/panel-$part" "$A/artifacts/$part"
+            git add --sparse "$A/artifacts/$part"
+          done
+          for part in ID0 ID1; do
+            test -f "incoming/resume-$part/OK.json"
+            test ! -e "$A/artifacts/$part"
+            cp -r "incoming/resume-$part" "$A/artifacts/$part"
+            git add --sparse "$A/artifacts/$part"
+          done
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Archive Stage A resume results $GITHUB_RUN_ID"
+          git pull --rebase origin main
+          git push origin HEAD:main

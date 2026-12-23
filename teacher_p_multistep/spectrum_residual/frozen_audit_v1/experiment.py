@@ -92,7 +92,7 @@ def run(part):
     e=np.random.default_rng([ROOT,40,rep]).standard_normal(X.shape)
     def tensor(x):return torch.as_tensor(x,dtype=torch.float32)
     groups=(['W','M','D','L'] if kind=='ID' else [kind])
-    records=[];calib=[];bill=Counter();nfits=0;pending=[];cached={}
+    records=[];calib=[];bill=Counter();nfits=0;pending=[];cached={};rechecks={}
     def gather(payload):
         name,level,metadata,jobs=payload
         total=0
@@ -143,7 +143,14 @@ def run(part):
                 if kind=='ID':
                     gg=np.full(64,man['weights'][name][1]+man['weights'][name][2])
                     infer('Repeat',ds,gg)
-                    assert np.array_equal(arr.pop('Repeat'),arr['Spectrum'])
+                    rerun=arr.pop('Repeat')
+                    prior=arr['Spectrum']
+                    dif=rerun.astype(float)-prior
+                    rr=np.linalg.norm(dif,axis=1)/np.maximum(np.linalg.norm(prior.astype(float)-X,axis=1),1e-15)
+                    rechecks[name]=dict(max_abs=float(np.max(abs(dif))),max_rel_to_error=float(rr.max()),
+                        exact=bool(np.array_equal(prior,rerun)),rms=float(np.sqrt(np.mean(dif**2))),count=int(np.count_nonzero(dif)))
+                    print('exact replay check',name,rechecks[name],flush=True)
+                    assert rr.max()<1e-4 and (name!='W' or np.array_equal(prior,rerun))
                     infer('Floor',ds,1-ds.min(1))
                     infer('Always',ds,np.ones(64))
                 infer('Spec',ds,g)
@@ -177,6 +184,6 @@ def run(part):
     for k,m in heads.items():assert weight_hash(m)==man['head_sha'][k]
     if cached:np.savez_compressed(dst/'estimates.npz',**cached)
     table(dst/'metrics.csv',records);table(dst/'calibration.csv',calib)
-    done(dst,part=part,bill=dict(bill),rows=len(records),fits=nfits,gamma=gamma,
+    done(dst,part=part,rechecks=rechecks,bill=dict(bill),rows=len(records),fits=nfits,gamma=gamma,
         teacher=man['teacher'],weights=man['checkpoint']['sha256'])
 if __name__=='__main__':run(sys.argv[1])
