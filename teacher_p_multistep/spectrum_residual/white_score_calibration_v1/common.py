@@ -32,7 +32,11 @@ def init(n):
     base=m.out/('ID0' if n in ['W','D','L'] else n+'0')
     ref=chk(base/(n+'_fix.npz'))
     q=np.load(ref)
-    assert q['ids'].tolist()==[p['id'] for p in parents]
+    trace=m.base/'white_transfer_v1'/'artifacts'/(n+'0')
+    assert m.sha(ref)==m.read(trace/'OK.json')['source']
+    archive=np.load(chk(trace/'outputs.npz'))
+    assert archive['ids'].tolist()==[p['id'] for p in parents]
+    assert len(set(q['sigma']))==1 and q['raw'].shape==(len(parents),N)
     sigma=float(q['sigma'][0]);k=q['d'].astype(float)*sigma**2
     sd=np.sqrt(k.min())
     assert k.shape==(1025,) and sd>=.003 and abs(np.r_[k,k[1:-1]].mean()/sigma**2-1)<1e-6
