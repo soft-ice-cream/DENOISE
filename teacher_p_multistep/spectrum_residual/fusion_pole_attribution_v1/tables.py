@@ -35,6 +35,12 @@ def read():
         info['checked'][t]=z['events']
         assert sum(pos(c['keep']) for c in cc)==z['events']
         for name,table in [('modes',ms),('pairs',ps)]:
+            if name=='pairs' and not (p/'pairs.csv').exists():
+                # m.table deliberately omits a file with zero rows. Verify no eligible pair from modes.
+                assert 'pairs.csv' not in z['files']
+                assert not any(pos(v['near']) for k,entries in ms.items() if k[1]==t for v in entries.values())
+                info.setdefault('empty_pairs',[]).append(t)
+                continue
             for r in m.rows(p/(name+'.csv')):
                 q=makekey(r);assert r['method'] not in table[q]
                 table[q][r['method']]=r
