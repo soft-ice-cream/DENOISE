@@ -1,0 +1,13 @@
+{
+ "reader_calls": 0,
+ "nfe": 0,
+ "source": "1b8e81aee6cf61592267992993c9c62c31307c4abd5e38c075ea9c0b5a2354d4",
+ "code": "6a8789807063cd76135f804fbb042ccdd29a56b8d36d980d8f9d43d6ed0236b7",
+ "files": {
+  "pairs.csv": "c64de9da6d5fcddf73ed803f39942357e41ed5a2049d0d6f3d26ba807aef2d2b",
+  "stats.csv": "c0001320a0553c482d8ef98c75aba9dcd471df4add749ca54a1de8b52a2babd8",
+  "spectrum_summary.csv": "2ed345b9e24664a2d8e190e330111fcd5d440afb5f1e9c3e8fd82f5ae20501fa",
+  "spectrum.csv": "0ffafa2ed2fb086b025108afc83d9214ed0abfd3ad0d886793691dc50266fce0",
+  "metrics.csv": "c13af43bf619ebd1dd53db63b57c5c9fa1a51b87830e2607c06649806b5a4852"
+ }
+}
