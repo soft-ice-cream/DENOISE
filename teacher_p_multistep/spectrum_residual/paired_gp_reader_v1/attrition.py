@@ -42,6 +42,10 @@ assert len(allrows)==10240
 tab(d/'records.csv',allrows)
 M=matrix(64,271915);result=[];keys=list(allrows[0])[5:]
 def vec(g,k):return np.array([a[k] for a in g]).reshape(256,4).mean(1)
+for group in pool.values():
+    group.sort(key=lambda u:(u['tier'],u['parent'],u['noise']))
+    assert all(len({s['tier'] for s in group[i:i+256]})==1 for i in range(0,1024,256))
+    assert all({s['noise'] for s in group[i:i+4]}=={'D0','D1','L0','L1'} for i in range(0,1024,4))
 for (wave,rule),data in pool.items():
     orig=pool[wave,'R00']
     assert len(data)==1024 and all(a['parent']==b['parent'] and a['noise']==b['noise'] for a,b in zip(data,orig))
