@@ -1,0 +1,40 @@
+{
+ "checks": [
+  [
+   1,
+   1,
+   1.9194158309821495e-12,
+   1.0
+  ],
+  [
+   9,
+   1,
+   3.1069816660869135e-12,
+   1.0
+  ],
+  [
+   9,
+   4,
+   2.433608869978343e-12,
+   1.0
+  ]
+ ],
+ "nfe": 0,
+ "updates": 0,
+ "measurements": {
+  "ippt/predict": "ac017da65856ae4b2f76f4491f1d32cd8b17cd76b5a34cdd077960550802c142",
+  "mandi/pilot": "a84cd3d0378e4f254a11ae02d03dd9e60a251783aff23683f0d11346fa306512",
+  "eth_frame/whole": "9f06ab18d57a252905076029a0318138f55617159150ddd085f6a24ce22cbb11"
+ },
+ "program": "a0f244a9e7e12bb217aeea994999a1c2bb26eb06cee6f19db342a0b4e83ca517",
+ "identifier": "e3eed604754c22e6cf1104c3157ca3ce95339e5cab6165a030c8c12df23c408b",
+ "files": {
+  "brief.json": "e02a9388425f5b05b50c1b5d076349c92722d368aec17de42d020580a2ce048b",
+  "matched.csv": "3b4fa9ad6e20a66a85d655404d676b3ede356b5715762e48631236390f8c2b3d",
+  "modes.csv": "290577e035d1892b798c3d0adca712454113e90d68a424de7803fd34908ebb54",
+  "shapes.npz": "2770db28a4a3f425fea61afb8fae5458b7815a5732a3837d2b8d7ce939f6ba3f",
+  "summary.csv": "860e860156ae1d112fd8e44c41e99a56b450e0ca1de0edc7d42c0b71687f908a",
+  "trials.csv": "28b6ffe84779d5834ed69242813a26303e8159c503ebee447dc21f1f5cef590a",
+  "weights.npz": "bba35d7a252942127ec254d7be388f657f5f4a00c411e339a7fcd3adf0f41881"
+ }
+}
