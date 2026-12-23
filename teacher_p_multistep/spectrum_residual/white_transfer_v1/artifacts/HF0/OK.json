@@ -1,0 +1,40 @@
+{
+ "teacher": "63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f",
+ "source": "949acbb0011169dc0b8c385607126c823b44d0c2bb25e32bc81b6fab33e490ac",
+ "tag": "HF0",
+ "seed": [
+  271422,
+  3,
+  0
+ ],
+ "std": [
+  0.020150306508280137,
+  0.09451331521170978
+ ],
+ "P1_max": 3.814697265625e-06,
+ "P1_rms": 1.2238053256541703e-07,
+ "torch": "2.6.0+cpu",
+ "cond": 22.0,
+ "J_with_checks_seconds": 42.60906800800001,
+ "chain_seconds": 141.64638928300002,
+ "bill": {
+  "replay": 64,
+  "forward_J": 64,
+  "JVP": 1152,
+  "VJP": 64,
+  "fd": 384,
+  "low": 64,
+  "chain": 12288,
+  "sensitivity": 3072
+ },
+ "seconds": 222.342890701,
+ "unsupported": false,
+ "files": {
+  "sensitivity.csv": "415073e1a2159c6d4887bb5ed66d3a54763febe9cb9ca2916580f80c3f49d1a2",
+  "chain0.npz": "47259cc12207ce37a49073c3212ee28961abe53a6e4918a5f23e297fc13c3c70",
+  "diagnostics.csv": "a19cc212fe7e5bbc2356ecccda0ec20f544d4a167f7562a569114661fefd87a8",
+  "chain2.npz": "8f00ab01b34ae0315f164712efeee2c3c7290c81c3d30a2ccf8dcd9595d5e7b5",
+  "outputs.npz": "6657a8f563e073cb52724136117ed409562cfb58103d5a3122638bfae48bf859",
+  "chain1.npz": "9203e98f45c2e4942a8d89a350ef9e95c7ee4dc1a0f6b76cf4b1f3b5aef5b210"
+ }
+}

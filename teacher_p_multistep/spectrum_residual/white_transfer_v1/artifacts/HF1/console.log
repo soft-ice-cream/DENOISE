@@ -1,0 +1,4 @@
+HF1 63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f 0.020150306508280137 0.09451331521170978 1.9073486328125e-06
+JVP complete HF1 0.1256235752666783 Counter({'JVP': 1152, 'fd': 384, 'replay': 64, 'forward_J': 64, 'VJP': 64})
+Langevin main HF1 Counter({'chain': 12288, 'JVP': 1152, 'fd': 384, 'replay': 64, 'forward_J': 64, 'VJP': 64, 'low': 64})
+Finished HF1 Counter({'chain': 12288, 'sensitivity': 3072, 'JVP': 1152, 'fd': 384, 'replay': 64, 'forward_J': 64, 'VJP': 64, 'low': 64}) 290.619468686

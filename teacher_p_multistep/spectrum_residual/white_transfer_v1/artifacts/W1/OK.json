@@ -1,0 +1,27 @@
+{
+ "teacher": "63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f",
+ "source": "50d81157eb492a1c89605c54f3f4567b18470a8ba7266d0c8b0d0804653d2f2e",
+ "tag": "W1",
+ "seed": [
+  271422,
+  0,
+  1
+ ],
+ "std": [
+  0.07143107801675797,
+  0.07143107801675797
+ ],
+ "P1_max": 3.814697265625e-06,
+ "P1_rms": 1.2461025930578267e-07,
+ "torch": "2.6.0+cpu",
+ "cond": 1.0,
+ "bill": {
+  "replay": 64,
+  "white_identity": 64
+ },
+ "seconds": 1.6825040740000077,
+ "unsupported": false,
+ "files": {
+  "outputs.npz": "b704d8a45f97096130bfc37ee75e7812f391f12d3c594b9591ebde48d152aa3e"
+ }
+}

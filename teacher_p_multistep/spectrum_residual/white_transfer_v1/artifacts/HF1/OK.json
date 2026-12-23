@@ -1,0 +1,40 @@
+{
+ "teacher": "63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f",
+ "source": "e7b9507765c285b771a176c607c9a36fd7cd336d9aedc05baf8dc51ef802762f",
+ "tag": "HF1",
+ "seed": [
+  271422,
+  3,
+  1
+ ],
+ "std": [
+  0.020150306508280137,
+  0.09451331521170978
+ ],
+ "P1_max": 1.9073486328125e-06,
+ "P1_rms": 1.1778477962415899e-07,
+ "torch": "2.6.0+cpu",
+ "cond": 22.0,
+ "J_with_checks_seconds": 47.55047139899999,
+ "chain_seconds": 192.08172267300003,
+ "bill": {
+  "replay": 64,
+  "forward_J": 64,
+  "JVP": 1152,
+  "VJP": 64,
+  "fd": 384,
+  "low": 64,
+  "chain": 12288,
+  "sensitivity": 3072
+ },
+ "seconds": 290.61380991100003,
+ "unsupported": false,
+ "files": {
+  "sensitivity.csv": "58c8bc087ac6637f5c3fae1e690947e633421f3c2ca1fa71b3139c0d8939ed94",
+  "chain1.npz": "686030325b57c2031dcbc4bb3ade292db67e74be49abcd2587afa7b0a8536738",
+  "outputs.npz": "223fa2d75820c06adbe5b27203c473ab0d1ac1df091fbe50d6c9e21f45e7abdc",
+  "chain2.npz": "5b941614d0c793e8618c5143a8a759d1e5ceb856c74ac6feb316f851ed23712c",
+  "chain0.npz": "d41140579c7a2a159e73ab775a06e079aae6b117730dfab6ae3741ce57b87e22",
+  "diagnostics.csv": "b10c05edb80b248c1dcc205e6a621d380e4b2f3a7db3b57bfbe6dc439d213aa6"
+ }
+}

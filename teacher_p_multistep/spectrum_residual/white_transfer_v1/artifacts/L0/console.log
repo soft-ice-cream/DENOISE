@@ -1,0 +1,4 @@
+L0 63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f 0.025665225529978842 0.24556128905691266 0.0
+JVP complete L0 0.643122371323799 Counter({'JVP': 1152, 'fd': 384, 'replay': 64, 'forward_J': 64, 'VJP': 64})
+Langevin main L0 Counter({'chain': 12288, 'JVP': 1152, 'fd': 384, 'replay': 64, 'forward_J': 64, 'VJP': 64, 'low': 64})
+Finished L0 Counter({'chain': 12288, 'sensitivity': 3072, 'JVP': 1152, 'fd': 384, 'replay': 64, 'forward_J': 64, 'VJP': 64, 'low': 64}) 226.48646928800002

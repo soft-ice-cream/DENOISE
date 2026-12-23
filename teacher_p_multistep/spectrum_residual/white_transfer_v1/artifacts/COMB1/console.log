@@ -1,0 +1,4 @@
+COMB1 63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f 0.028156497702925522 0.280733051036686 1.9073486328125e-06
+JVP complete COMB1 0.6143567570273281 Counter({'JVP': 1152, 'fd': 384, 'replay': 64, 'forward_J': 64, 'VJP': 64})
+Langevin main COMB1 Counter({'chain': 12288, 'JVP': 1152, 'fd': 384, 'replay': 64, 'forward_J': 64, 'VJP': 64, 'low': 64})
+Finished COMB1 Counter({'chain': 12288, 'sensitivity': 3072, 'JVP': 1152, 'fd': 384, 'replay': 64, 'forward_J': 64, 'VJP': 64, 'low': 64}) 294.30111403499996
