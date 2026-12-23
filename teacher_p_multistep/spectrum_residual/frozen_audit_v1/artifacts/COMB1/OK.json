@@ -1,0 +1,23 @@
+{
+ "part": "COMB1",
+ "bill": {
+  "P1": 306,
+  "P4C": 4768,
+  "head": 896
+ },
+ "rows": 7424,
+ "fits": 2112,
+ "gamma": 2.464171281629222,
+ "teacher": "63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f",
+ "weights": "fb8c7f5dbf320b14816ac1587fcb3d3986303441625350a5997bcb1cbc3f9f39",
+ "files": {
+  "estimates.npz": "2c1d1a85cb66451e19e4901c77488e6fbc408df67137a957a2295ee14360e48f",
+  "COMB_0.npz": "7d6f798b48a5c77ee506c472a30558c6af94024d969dd76242ab4161f8ccfd7b",
+  "metrics.csv": "b93d6f8054c03649508d0d9b67d01f133cac0af63f490e25ea3884d657a2d2bc",
+  "COMB_10.npz": "91fb785c0e466bdbb2712c0a3ea7248c590caf3c0b6284af4c1605a2f80221a0",
+  "COMB_5.npz": "ea77862ae4b7bee6a8dde0e8ca158c252a2cb462a7be4dc7196e6a0562a3cfea",
+  "COMB_fix.npz": "8e595f713a67be9d443fb190d1df8e1f888237075d3f80c793b8019ca4aaaf67",
+  "COMB_15.npz": "12e3271f217cd13bd568db59c6b2b733095cc15f67df9f759ab0d8e88aae0be2",
+  "calibration.csv": "25886cc518c0b04b15a14ca112d79c5db1edfc1a2624314addd35b4de0ed8e77"
+ }
+}

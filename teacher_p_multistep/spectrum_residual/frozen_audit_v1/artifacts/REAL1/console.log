@@ -1,0 +1,4 @@
+shape= REAL_fix NFE  Counter({'P4C': 1024, 'head': 128, 'P1': 64}) elapsed 15.46
+shape= REAL_10 NFE  Counter({'P4C': 1984, 'head': 256, 'P1': 126}) elapsed 47.63
+Finished ('REAL', 'fix') 384 59.14
+Finished ('REAL', '10') 758 91.67

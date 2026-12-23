@@ -1,0 +1,12 @@
+exact replay check W {'max_abs': 0.0, 'max_rel_to_error': 0.0, 'exact': True, 'rms': 0.0, 'count': 0}
+shape= W_fix NFE  Counter({'head': 576}) elapsed 0.57
+exact replay check M {'max_abs': 0.0, 'max_rel_to_error': 0.0, 'exact': True, 'rms': 0.0, 'count': 0}
+shape= M_fix NFE  Counter({'head': 896}) elapsed 1.56
+exact replay check D {'max_abs': 0.0, 'max_rel_to_error': 0.0, 'exact': True, 'rms': 0.0, 'count': 0}
+shape= D_fix NFE  Counter({'head': 1472}) elapsed 2.64
+exact replay check L {'max_abs': 0.0, 'max_rel_to_error': 0.0, 'exact': True, 'rms': 0.0, 'count': 0}
+shape= L_fix NFE  Counter({'head': 2048}) elapsed 4.25
+Finished ('W', 'fix') 576 52.74
+Finished ('M', 'fix') 1216 109.3
+Finished ('D', 'fix') 2048 183.93
+Finished ('L', 'fix') 2880 258.46

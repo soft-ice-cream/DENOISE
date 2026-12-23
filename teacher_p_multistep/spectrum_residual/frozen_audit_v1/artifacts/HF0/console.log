@@ -1,0 +1,10 @@
+shape= HF_fix NFE  Counter({'P4C': 1024, 'head': 384, 'P1': 64}) elapsed 14.85
+shape= HF_0 NFE  Counter({'P4C': 1936, 'head': 512, 'P1': 121}) elapsed 44.54
+shape= HF_5 NFE  Counter({'P4C': 2896, 'head': 640, 'P1': 181}) elapsed 74.77
+shape= HF_10 NFE  Counter({'P4C': 3856, 'head': 768, 'P1': 243}) elapsed 106.43
+shape= HF_15 NFE  Counter({'P4C': 4768, 'head': 896, 'P1': 306}) elapsed 135.32
+Finished ('HF', 'fix') 640 135.33
+Finished ('HF', '0') 996 139.6
+Finished ('HF', '5') 1364 171.42
+Finished ('HF', '10') 1738 204.08
+Finished ('HF', '15') 2112 236.57

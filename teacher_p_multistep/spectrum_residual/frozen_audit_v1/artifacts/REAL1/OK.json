@@ -1,0 +1,18 @@
+{
+ "part": "REAL1",
+ "bill": {
+  "P1": 126,
+  "P4C": 1984,
+  "head": 256
+ },
+ "rows": 2560,
+ "fits": 758,
+ "gamma": 2.464171281629222,
+ "teacher": "63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f",
+ "weights": "fb8c7f5dbf320b14816ac1587fcb3d3986303441625350a5997bcb1cbc3f9f39",
+ "files": {
+  "REAL_10.npz": "5f4173eaf95919835bb2845225394303c7cf3997754c9e6dad812dae60c99b5c",
+  "metrics.csv": "a3cb5091096fcf346bbc29773d4ce09300759a498bf4607d277c4376a5610b3d",
+  "REAL_fix.npz": "4dc7272d8fa06676f80909ffedd37a56d328e6293cbd479e71fc18f9599d9060"
+ }
+}

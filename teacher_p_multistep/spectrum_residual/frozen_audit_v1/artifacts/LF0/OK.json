@@ -1,0 +1,23 @@
+{
+ "part": "LF0",
+ "bill": {
+  "P1": 306,
+  "P4C": 4768,
+  "head": 896
+ },
+ "rows": 7424,
+ "fits": 2112,
+ "gamma": 2.464171281629222,
+ "teacher": "63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f",
+ "weights": "fb8c7f5dbf320b14816ac1587fcb3d3986303441625350a5997bcb1cbc3f9f39",
+ "files": {
+  "LF_0.npz": "b768bb1b37dc0e100769d2d1afbec3b85fd5fa97da16a8e6b5bde0b663cdd0e5",
+  "LF_fix.npz": "14c91df762dbcb46a36b6a9a117e39ac72eaf2df1ba3d3bd0e78fb4d06e78258",
+  "estimates.npz": "2056af7a3b817d03331e867a14ef272b20122548653a69e7c3a1525545b63de0",
+  "LF_5.npz": "eb9575fea2c66b69827997f76eee7d612c71f2323731fe7fc8410a4d4159297a",
+  "metrics.csv": "2e8f8cffb36c187343d2b993f55ab19b8fc99839301cd869c8306187fcde92c9",
+  "LF_15.npz": "f6b18e40b87e1b30b9157ae5a5ae8c9bbdb0ac8c15f87485639a8f84733729c6",
+  "LF_10.npz": "7a41ae24f68aa629506950f5d3ac0059658bea75d020a41067086a82539e2e96",
+  "calibration.csv": "8f0a2c1eeabe94e0b59885e3fc8296a4855ac19e7b0b1912a2192d65f1c8e11a"
+ }
+}

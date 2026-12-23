@@ -1,0 +1,50 @@
+{
+ "part": "ID1",
+ "rechecks": {
+  "W": {
+   "max_abs": 0.0,
+   "max_rel_to_error": 0.0,
+   "exact": true,
+   "rms": 0.0,
+   "count": 0
+  },
+  "M": {
+   "max_abs": 0.0,
+   "max_rel_to_error": 0.0,
+   "exact": true,
+   "rms": 0.0,
+   "count": 0
+  },
+  "D": {
+   "max_abs": 0.0,
+   "max_rel_to_error": 0.0,
+   "exact": true,
+   "rms": 0.0,
+   "count": 0
+  },
+  "L": {
+   "max_abs": 0.0,
+   "max_rel_to_error": 0.0,
+   "exact": true,
+   "rms": 0.0,
+   "count": 0
+  }
+ },
+ "bill": {
+  "head": 2048
+ },
+ "rows": 12288,
+ "fits": 2880,
+ "gamma": 2.464171281629222,
+ "teacher": "63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f",
+ "weights": "fb8c7f5dbf320b14816ac1587fcb3d3986303441625350a5997bcb1cbc3f9f39",
+ "files": {
+  "metrics.csv": "1ff9b86b01b775ad2d45b6bfa2251e9fc3ad742a73957063fb2cf0305121a8ed",
+  "L_fix.npz": "c96b26e83511d882e433bee0ba23e0a4d4665e999f2c8d295184e4538c0685d6",
+  "estimates.npz": "1b4ee079afdaf2c864b50aa09728e035f7b697498ca18067725b953ee64036b6",
+  "calibration.csv": "0f28f8ab194117e6d337862c9fb8fa7af3f2606517058d0492d680b72ff5b363",
+  "M_fix.npz": "6cf3fcd7dd81ac69ed89559ab90bdcbfc51d3f90f1d1c37f92f36dc078543da4",
+  "D_fix.npz": "dc5c04e4b2b4c9749d647f06d5613d1595f077eccd21a6ad2aa2dc66eb89f125",
+  "W_fix.npz": "50d81157eb492a1c89605c54f3f4567b18470a8ba7266d0c8b0d0804653d2f2e"
+ }
+}

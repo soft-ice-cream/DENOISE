@@ -1,0 +1,10 @@
+shape= PINK_fix NFE  Counter({'P4C': 1024, 'head': 384, 'P1': 64}) elapsed 15.87
+shape= PINK_0 NFE  Counter({'P4C': 1936, 'head': 512, 'P1': 121}) elapsed 50.09
+shape= PINK_5 NFE  Counter({'P4C': 2896, 'head': 640, 'P1': 181}) elapsed 84.17
+shape= PINK_10 NFE  Counter({'P4C': 3856, 'head': 768, 'P1': 243}) elapsed 117.41
+shape= PINK_15 NFE  Counter({'P4C': 4768, 'head': 896, 'P1': 306}) elapsed 148.73
+Finished ('PINK', 'fix') 640 148.76
+Finished ('PINK', '0') 996 166.36
+Finished ('PINK', '5') 1364 206.28
+Finished ('PINK', '10') 1738 246.27
+Finished ('PINK', '15') 2112 287.18

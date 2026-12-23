@@ -1,0 +1,23 @@
+{
+ "part": "PINK0",
+ "bill": {
+  "P1": 306,
+  "P4C": 4768,
+  "head": 896
+ },
+ "rows": 7424,
+ "fits": 2112,
+ "gamma": 2.464171281629222,
+ "teacher": "63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f",
+ "weights": "fb8c7f5dbf320b14816ac1587fcb3d3986303441625350a5997bcb1cbc3f9f39",
+ "files": {
+  "PINK_0.npz": "1bfb8cd1afaef7603692e12956dcfc26104d9b85ae6c2bf61782bf1acb663eeb",
+  "PINK_10.npz": "ceeb5dc3a90890d45ef3f2416350570db10cb7fc570eb75cf5ec1cec67f88493",
+  "PINK_5.npz": "b1735c5bc8e63616741fa65a7d5d1d23aa0a1bc28712d1669191392cc2ac5872",
+  "estimates.npz": "ed3eb414c04a8b99c02586573dbfd3d6c5877678b0ddc0d3a11b3cf40eb9cdb2",
+  "PINK_fix.npz": "47de4277929d2b954acd02e8a6bae7df513524ed25e2a24677df6bea6cc268fb",
+  "metrics.csv": "89360fb9274240d23b6c9889a3657b732e0b2a805984c8ded2c19663c19acb2b",
+  "PINK_15.npz": "6c9da1159628d60d415e0abee7e96a6af7b1a8196d43aed8cc044eaaa759176e",
+  "calibration.csv": "3b9ea70263b80747076aaf5c8badbbdc25e71f7f4b4e8b8ba6c97ca5020a43ff"
+ }
+}

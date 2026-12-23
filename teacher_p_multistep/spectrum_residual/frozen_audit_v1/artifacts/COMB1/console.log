@@ -1,0 +1,10 @@
+shape= COMB_fix NFE  Counter({'P4C': 1024, 'head': 384, 'P1': 64}) elapsed 11.44
+shape= COMB_0 NFE  Counter({'P4C': 1936, 'head': 512, 'P1': 121}) elapsed 34.16
+shape= COMB_5 NFE  Counter({'P4C': 2896, 'head': 640, 'P1': 181}) elapsed 56.46
+shape= COMB_10 NFE  Counter({'P4C': 3856, 'head': 768, 'P1': 243}) elapsed 79.92
+shape= COMB_15 NFE  Counter({'P4C': 4768, 'head': 896, 'P1': 306}) elapsed 101.31
+Finished ('COMB', 'fix') 640 101.32
+Finished ('COMB', '0') 996 109.2
+Finished ('COMB', '5') 1364 134.34
+Finished ('COMB', '10') 1738 160.36
+Finished ('COMB', '15') 2112 184.51

@@ -1,0 +1,23 @@
+{
+ "part": "HF1",
+ "bill": {
+  "P1": 306,
+  "P4C": 4768,
+  "head": 896
+ },
+ "rows": 7424,
+ "fits": 2112,
+ "gamma": 2.464171281629222,
+ "teacher": "63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f",
+ "weights": "fb8c7f5dbf320b14816ac1587fcb3d3986303441625350a5997bcb1cbc3f9f39",
+ "files": {
+  "HF_5.npz": "1b255429545d1b537f311cf58840eaf2bd4cf705b8c25882fbe30e82ea3ca46c",
+  "HF_0.npz": "540e35f3c52e251d718c88a7a0727e9522c34331f097b877a85f76867058696e",
+  "estimates.npz": "e11e498226bc332758e579cd1e6ffa0f6984c82ebadbb80651546df2fe33e632",
+  "HF_fix.npz": "e7b9507765c285b771a176c607c9a36fd7cd336d9aedc05baf8dc51ef802762f",
+  "metrics.csv": "be850bcd85ba6c547714871ce3a0a92c45f9c6d7a2ceb255a323d29bff531fa7",
+  "HF_15.npz": "b2b0bce16cfd8a08303b07e2bc5c820b900f7dee6579381ad2721fb605b71842",
+  "HF_10.npz": "52f0542a8031178e22f25bbe5d5991db77c3399960c4260913bf280b8f03a639",
+  "calibration.csv": "4688454ccebe5e9a3c53ac5ef7669ee075c8514fa3b574f773cdbc12c5a71f6f"
+ }
+}
