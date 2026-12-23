@@ -1,0 +1,100 @@
+name: Spectrum independent p1w-confirm
+on: workflow_dispatch
+permissions:
+  contents: write
+  actions: read
+defaults:
+  run:
+    shell: bash
+env:
+  A: teacher_p_multistep/spectrum_residual/p1_weight_validation_v1
+  OPENBLAS_CORETYPE: Haswell
+  OMP_NUM_THREADS: 1
+  OPENBLAS_NUM_THREADS: 1
+  MKL_NUM_THREADS: 1
+  MPLBACKEND: Agg
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 42
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [C00, C01, C02, C03, C04, C05, C06, C07, C08, C09, C10, C11, C12, C13, C14, C15]
+    env:
+      PART: ${{ matrix.part }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            teacher_p
+            teacher_p_multistep
+      - run: git pull --ff-only origin main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          test ! -e "$A/artifacts/$PART"
+          mkdir -p "$A/artifacts/$PART"
+          echo "$GITHUB_SHA $GITHUB_RUN_ID" > "$A/artifacts/$PART/source.txt"
+          python -m pip install -q torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -q numpy==2.2.6 scipy==1.15.3 threadpoolctl==3.6.0
+          export PYTHONPATH="$PWD/teacher_p_multistep/spectrum_residual/frozen_audit_v1:$PWD:$PWD/teacher_p_multistep/spectrum_residual"
+          cd "$A"
+          echo "07382c6f2eb6b87cad0fc1a03a78657f8d13466a73e85b3b4ab08913291c5e2c  artifacts/DEV/design.json" | sha256sum -c -
+          python -u generate.py "$PART"
+          OPENBLAS_CORETYPE=Haswell python -u score.py "$PART" H
+          OPENBLAS_CORETYPE=Sandybridge python -u score.py "$PART" S
+          python -u size.py "$PART" 2>&1 | tee "artifacts/$PART/console.log"
+          test -f "artifacts/$PART/OK.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: p1w-${{ env.PART }}
+          path: teacher_p_multistep/spectrum_residual/p1_weight_validation_v1/artifacts/${{ env.PART }}
+          if-no-files-found: error
+
+  publish:
+    needs: run
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      PART: summary
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            teacher_p
+            teacher_p_multistep
+      - run: git pull --ff-only origin main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: p1w-C*
+          path: staged_positive
+      - run: |
+          mkdir -p "$A/artifacts"
+          for path in staged_positive/p1w-*; do
+            tag=${path##*/p1w-}
+            test ! -e "$A/artifacts/$tag"
+            test -f "$path/OK.json"
+            cp -r "$path" "$A/artifacts/$tag"
+          done
+      - run: |
+          test ! -e "$A/artifacts/$PART"
+          mkdir -p "$A/artifacts/$PART"
+          echo "$GITHUB_SHA $GITHUB_RUN_ID" > "$A/artifacts/$PART/source.txt"
+          python -m pip install -q numpy==2.2.6 scipy==1.15.3 matplotlib==3.10.3
+          export PYTHONPATH="$PWD/teacher_p_multistep/spectrum_residual/frozen_audit_v1:$PWD:$PWD/teacher_p_multistep/spectrum_residual"
+          cd "$A"
+          python -u summarize.py 2>&1 | tee "artifacts/$PART/console.log"
+          test -f "artifacts/$PART/OK.json"
+      - run: |
+          git pull --ff-only origin main
+          git add --sparse -f "$A"/artifacts/C* "$A"/artifacts/summary
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Archive verified new P1 paired FRF weight results $GITHUB_RUN_ID"
+          git push origin HEAD:main
