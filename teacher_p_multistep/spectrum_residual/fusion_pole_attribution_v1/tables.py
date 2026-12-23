@@ -162,7 +162,7 @@ def stats(items):
     assert Counter(t for t,p in ids)=={k:128 for k in '1234'}
     # Shared multiplicities for each simulated parent across methods, modes and paired endpoints.
     weights=np.hstack([rng.multinomial(128,np.ones(128)/128,10000) for _ in range(4)]).astype(float)
-    metrics=['n','delta','roots','chains','screen','matching','gain','loss','ref_root','F_root','ref_chains','F_chains','ref_report','F_report','ref_hit','F_hit']
+    metrics=['n','delta','roots','chains','screen','matching','gain','loss','ref_roots','F_roots','ref_chains','F_chains','ref_report','F_report','ref_hit','F_hit']
     tbl=[];parents=[]
     for ref in ['P1','CC']:
         for kind in ['strong','pair','weak']:
