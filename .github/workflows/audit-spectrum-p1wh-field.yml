@@ -1,0 +1,52 @@
+name: Spectrum independent p1wh-field
+on: workflow_dispatch
+permissions:
+  contents: write
+  actions: read
+defaults:
+  run:
+    shell: bash
+env:
+  A: teacher_p_multistep/spectrum_residual/p1_white_simo_v1
+  OPENBLAS_CORETYPE: Haswell
+  OMP_NUM_THREADS: 1
+  OPENBLAS_NUM_THREADS: 1
+  MKL_NUM_THREADS: 1
+  MPLBACKEND: Agg
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    env:
+      PART: field
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            scripts
+            outputs/ippt/predict
+            outputs/mandi/pilot
+            teacher_p
+            teacher_p_multistep/spectrum_residual/p1_white_simo_v1
+            teacher_p_multistep/spectrum_residual/p1_simo_validation_v1
+      - run: git pull --ff-only origin main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          test ! -e "$A/artifacts/$PART"
+          mkdir -p "$A/artifacts/$PART"
+          echo "$GITHUB_SHA $GITHUB_RUN_ID" > "$A/artifacts/$PART/source.txt"
+          python -m pip install -q torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -q numpy==2.2.6 scipy==1.15.3 matplotlib==3.10.3
+          export PYTHONPATH="$PWD/teacher_p_multistep/spectrum_residual/p1_simo_validation_v1:$PWD/scripts:$PWD"
+          cd "$A"
+          python -u injection.py 2>&1 | tee "artifacts/$PART/console.log"
+          test -f "artifacts/$PART/OK.json"
+      - run: |
+          git pull --ff-only origin main
+          git add --sparse -f "$A"/artifacts/field
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Archive replicated white noise stress on IPPT and IIT Mandi $GITHUB_RUN_ID"
+          git push origin HEAD:main
