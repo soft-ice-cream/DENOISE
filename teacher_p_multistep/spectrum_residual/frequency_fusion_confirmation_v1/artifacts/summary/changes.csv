@@ -1,0 +1,7 @@
+noise,method,changed_all,new_all,lost_all,changed_high,new_high,lost_high,changed_low,new_low,lost_low,changed_weak,new_weak,lost_weak,changed_strong,new_strong,lost_strong
+D,F-P1,227,145,126,216,138,117,16,7,9,169,120,76,70,25,50
+D,F-CC,219,149,107,182,146,63,43,3,40,134,82,70,94,67,37
+L,F-P1,229,145,134,213,140,119,19,5,14,156,118,74,78,27,60
+L,F-CC,200,113,123,161,104,85,42,8,34,129,51,94,80,62,29
+DL,F-P1,456,290,260,429,278,236,35,12,23,325,238,150,148,52,110
+DL,F-CC,419,262,230,343,250,148,85,11,74,263,133,164,174,129,66
