@@ -25,7 +25,9 @@ def train_pair(part):
     torch.manual_seed(ROOT)
     teacher=t.load_model('cpu')
     assert weight_hash(teacher)==man['teacher_sha']
-    X,ps=t.panel(21,128)
+    X=np.load(dst/'verified.npy')
+    ps=m.read(m.ref/'train_parents.json')
+    assert all(digest(x)==p['clean'] for x,p in zip(X,ps,strict=True))
     assert len(ps)==512 and digest(X)==man['train_clean']
     for k in ['id','geometry','clean']:
         assert not {p[k] for p in ps}.intersection({p[k] for p in parents})
@@ -103,7 +105,7 @@ def train_pair(part):
     assert weight_hash(teacher)==man['teacher_sha'] and all(z.grad is None for z in teacher.parameters())
     m.done(dst,teacher=man['teacher_sha'],teacher_assets=man['teacher_assets'],teacher_nfe=7680,gate=float(ex.gamma),
           parameters=sum(p.numel() for p in h.parameters()),seeds=seeds,init=init,checkpoints=saved,source={p.name:m.sha(p) for p in [
-           folder/'fit.py',folder/'PROTOCOL.md',m.here/'experiment.py',m.base/'train.py',m.base/'mechanical.py',m.base/'templates.json',
+           folder/'fit.py',folder/'prepare.py',folder/'PROTOCOL.md',m.here/'experiment.py',m.base/'train.py',m.base/'mechanical.py',m.base/'templates.json',
            m.ref/'training.csv',m.ref/'train_parents.json',m.src/'test_parents.json']},
           data_seed=ROOT,clean=digest(X),old_batches_equal=len(rows),replaced=1536,torch=torch.__version__,numpy=np.__version__)
 if __name__=='__main__':train_pair(sys.argv[1])

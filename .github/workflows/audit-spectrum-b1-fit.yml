@@ -40,7 +40,7 @@ jobs:
           python -m pip install -q torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
           export PYTHONPATH="$PWD/teacher_p_multistep/spectrum_residual/frozen_audit_v1:$PWD:$PWD/teacher_p_multistep/spectrum_residual"
           cd "$A"
-          python -u fit.py "$PART" 2>&1 | tee "artifacts/$PART/console.log"
+          python -u prepare.py "$PART" 2>&1 | tee "artifacts/$PART/console.log"
           test -f "artifacts/$PART/OK.json"
       - uses: actions/upload-artifact@v4
         if: always()
