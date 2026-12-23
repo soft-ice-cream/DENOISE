@@ -1,0 +1,13 @@
+{
+ "source": "61ca6fd1bb071f153c4c513f0d18f8662a6ed5b6ff38317fd135e8c9a7b73a6a",
+ "code": "257cc92dd690a71380eda30d9f49369644f49cef81fdb247fb0b1cf985a18956",
+ "reader": 5.071567770038975,
+ "records": 512,
+ "max_frf_check": 6.516843085818138e-16,
+ "nfe": 0,
+ "files": {
+  "records.csv": "3d5185fe55f98d6bbdf6ba165d9670a2a7736713d365c51dccf294b6486a4844",
+  "changes.csv": "b9187f6878cede4db753978ad418ca7fd160586d56cacb4a2fc139a53d30d0a3",
+  "events.csv": "e72e28fa69420b6114e72216e5ac0255abcce9b2e6a21d9571efc6f544cb41a3"
+ }
+}
