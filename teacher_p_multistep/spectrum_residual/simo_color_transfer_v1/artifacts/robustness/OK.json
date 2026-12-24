@@ -1,0 +1,30 @@
+{
+ "selection": "5829f32161b137e6148e45e069d2a9d02ec36ae0bbd017ba938d3748be5abad2",
+ "inputs": {
+  "X00": "f99e05e4081edfb1be2b511fe066dbcdc5991ccdc1090565a0687bc8fc54ca1d",
+  "X01": "78e5ce9f7adb84e3765a03c1175887f6fd0cfd15f4980fb057f99e2f6d000a5a",
+  "X02": "78b0b113baaa7bddfa23dc2e33c508b1167b7dab1ab837faa10e403bfbeb5771",
+  "X03": "537a518b66a94585796bc99c835c23e84922e2d5864d3afafa1b5a330f7238f7",
+  "X04": "9dd9aaa110d4aa126583bccb105cb4b3865b5118770888fcbd604f486b1f1ee0",
+  "X05": "c2e5dcb265f1fcd89cb39274d172a4de671f728947b82aa0558f1843184f5997",
+  "X06": "dafad11d95f41e5ef3fccdff19da13dc70dc721803275390e860581a8bb8414d",
+  "X07": "5d8e31406d5c3a1fb912e81afce3c281bad4f2ade72e683117ce090380fc8150"
+ },
+ "code": "e2400143fc36ce4ee157883f479013543ad7099c71e78818df9b1789cb082d74",
+ "choice": "J",
+ "nfe": 16480,
+ "updates": 0,
+ "positive": 128,
+ "negative": 128,
+ "records": 11648,
+ "seed": 273119,
+ "files": {
+  "contrasts.csv": "02486d63c6fa6090b41aba9822447a000f4b4fa8c6983afd74e3d9ae8f33ade6",
+  "inputs.csv": "f17149c36dd883b1769fef4b0008223f0e5ad327df4f8b9dcdc09db39bea44a3",
+  "omitted.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570",
+  "removed.csv": "b299fc1a5b246458d69abe2b0b888ac8ee98ec863844566b17994074d1e47eb5",
+  "sensitivity.csv": "d98dce28576c4bcd041a2cffeb42071371c114ca5ca0ede069f44a8b4c92867d",
+  "source.txt": "2d001ae60e8d83d9be78c124b5d5e186fb70248e5bc82e67a66a96c153f6efda",
+  "summary.csv": "ad9c07293573979fcbcb9a2240790c5cfb6aee4ed5ebbfaf9425f71abc494a7a"
+ }
+}
