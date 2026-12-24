@@ -2,8 +2,6 @@
 
 [判定](DECISION.md) · [数学和误差定位](EVIDENCE.md) · [实测全表](FIELD.md) · [各路复数数据与分开的频响图](artifacts/gbfig/GALLERY.md) · [计算复核](RUNS.md)
 
-> 本文保留同谱研究原始结果。不同测点噪声谱不同时，见[新的独立确认](heterogeneous/RESULTS_REPORT.md)和[推理接口](heterogeneous/README.md)。各批独立列出。
-
 > 本页为同谱阶段。后续加入了不同传感器谱、延迟共源和实际长记录。最新结论见[进展简报](PROGRESS.md)和[最终判定](DECISION.md)。[异谱仿真](heterogeneous/RESULTS_REPORT.md) · [固定各半](heterogeneous/FUSION_RESULTS.md) · [单锤自适应](heterogeneous/SPLIT_RESULTS.md) · [白教师误差分析](heterogeneous/MECHANISM.md)
 
 ## 结论先看
