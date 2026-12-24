@@ -1,0 +1,21 @@
+{
+ "nfe": 0,
+ "updates": 0,
+ "observations_added": 0,
+ "source": "089d36a370e79a464206f21a83d5b7808aaa49371645e4859fcc9f5d1f5ce532",
+ "references": {
+  "lab": "8c6fa30d1614050a1e611f1f84aeec29abb9a72c6288de1d36c3f2ea4463b286",
+  "figures": "2eaee6d8a0c4b52934ef52dc6f40d45baf2d5be8d9dffbf5b97f0952d190fdb3",
+  "confirmation": "e99e16a4d2927e376b1c0bcd45335b43987e9c391a76bbfc9d0c6b0e75e55713",
+  "robustness": "5abb358a6ea766530b5677c8e2097023c0aabec6e4e5970026e01035031b1aeb"
+ },
+ "files": {
+  "average.csv": "0371964823f2a91960d2042ee41485b58b83bcaa1a3a1eaf39c9932e5d16da88",
+  "baseline.json": "7d3a3d7a54d6a9d235f5ecfe1de19f856861fdef617aa94e92a31805ea6a2823",
+  "inband.csv": "e2efbf92a3778040493f139631712b1cabb907da15505a4e6166c18a87252aaa",
+  "original.csv": "4c46ccc2c19c3f2d1d512d92ce350cb338807fa1a7d1d9581a7e26b2482fb437",
+  "secondary.csv": "7fc62a38a671c93ddbf79d4ef3d8f09e78cc785ff1a906fa7882d734809fca0c",
+  "source.txt": "d469d8bcc905f5de9d903c456092119cbff8d0761c61ac4396968a3a27b9b366",
+  "totals.csv": "bcb3a867e5feac39e07e9a7cf8128d94fedb4a297b3f2d25b7f4d73f053d5f09"
+ }
+}
