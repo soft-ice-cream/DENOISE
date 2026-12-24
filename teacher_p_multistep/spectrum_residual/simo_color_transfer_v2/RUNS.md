@@ -107,8 +107,45 @@ GitHub 工作流位于仓库根目录 [.github/workflows](../../../.github/workf
 - [固定输入随机性](heterogeneous/AUXILIARY.md)只再算辅助扰动后的网络输出。基础种子为 275011、275012。V00 的 4 个固定示例和 L00–L05 六个配置的原顺序首锤。每一原观测 16 次，3 种有色谱，每谱 0 和 5 dB，共 960 对随机扰动，没有改动原计分或重新辨识。
 - 固定融合的[首次统计](https://github.com/soft-ice-cream/DENOISE/actions/runs/51523341478)因静段误差字段缺失停止，修复后在 576 个桁架条件上重放静段种子，四类哈希全部对上，不增加前向。旧统计汇总的范围到 K/J 为止，[最终核验](heterogeneous/artifacts/releasecheck/audit.json)另外纳入 V/L 和随机性复核。二者不相加。
 
-## 最后复核
+## 少通道阶段的复核
 
 [执行代码](heterogeneous/release_check.py)从已交付的 174 个输入清单检查 1679 个带摘要的文件条目，核验现用白模型、物理头、模板和已有谱头。共 3136 个不同仿真父结构，ID、几何、完整干净波形、首通道哈希均无重复。本轮从同谱开发到随机性复核已交付的单路窗计算合计 1688603 个等价样本，训练更新 0。与原交付一致，未计入失败中断的计算。
 
 [源模型各组件](heterogeneous/artifacts/releasecheck/components.csv) · [所有结构摘要](heterogeneous/artifacts/releasecheck/population.csv) · [分组文件和校验](heterogeneous/artifacts/releasecheck/ledger.csv) · [各方法小表](heterogeneous/artifacts/releasecheck/scores.csv) · [差值小表](heterogeneous/artifacts/releasecheck/comparisons.csv)
+
+## 多测点 EMA 加测
+
+[总结果](heterogeneous/EMA_RESULTS.md) · [本阶段执行清单](heterogeneous/artifacts/emaclose/execution.csv) · [文件摘要](heterogeneous/artifacts/emaclose/manifest.csv) · [源文件 SHA-256](heterogeneous/artifacts/emaclose/code.json) · [计量口径](heterogeneous/artifacts/emaclose/counts.json)
+
+全部运行在 DENOISE 的标准托管 CPU 运行器。保留仓库根目录 teacher_p 中的白模型和 train_v2 的谱头，不曾开启训练。主测试和诊断另算，不能加在一起声称验证结构翻倍。六个桁架配置只作同试件跨锤一致性分析。与历史阶段合计，主验证另增 48 个仿真结构，风险诊断另用 48 个，工程控制另用 4 个。未把重复位置、锤次、频格或多测点记为独立样本。
+
+| 作业 | 入口归档 | 目的 | 单路窗等价前向 |
+|:---|---:|---:|---:|
+| [51537800857](https://github.com/soft-ice-cream/DENOISE/actions/runs/51537800857) | [readable](heterogeneous/artifacts/readable) | 按原 60 条波形频响重绘两种纵轴，共 120 张，每张只有一个方法 | 0 |
+| [51538509623](https://github.com/soft-ice-cream/DENOISE/actions/runs/51538509623) | [F00](heterogeneous/artifacts/F00) | F00–05 三折、四位置多参考和逐位置少锤 | 13824 |
+| [51539461797](https://github.com/soft-ice-cream/DENOISE/actions/runs/51539461797) | [emareal](heterogeneous/artifacts/emareal) | 汇总 H1 和留出参考锤 | 0 |
+| [51541402092](https://github.com/soft-ice-cream/DENOISE/actions/runs/51541402092) | [emadelta](heterogeneous/artifacts/emadelta) | 桁架联合 F1 的精确对称分解 | 0 |
+| [51539283408](https://github.com/soft-ice-cream/DENOISE/actions/runs/51539283408) | [emacheck](heterogeneous/artifacts/emacheck) | 梁板工程自检 9900–9903，含纯噪声与旋转 | 2016 |
+| [51540411130](https://github.com/soft-ice-cream/DENOISE/actions/runs/51540411130) | [E00](heterogeneous/artifacts/E00) | E00–11 多通道主评估，新父 0–47 | 354816 |
+| [51547399706](https://github.com/soft-ice-cream/DENOISE/actions/runs/51547399706) | [emaresults](heterogeneous/artifacts/emaresults) | 按结构分层配对区间和模态统计 | 0 |
+| [51541752082](https://github.com/soft-ice-cream/DENOISE/actions/runs/51541752082) | [emarisk](heterogeneous/artifacts/emarisk) | 未用于主评估的父 100–147，双流白模型与迁移检验 | 34272 |
+| [51544736487](https://github.com/soft-ice-cream/DENOISE/actions/runs/51544736487) | [emamoments](heterogeneous/artifacts/emamoments) | 已存方向的一阶矩和误差分解 | 0 |
+| [51543039927](https://github.com/soft-ice-cream/DENOISE/actions/runs/51543039927) | [O00](heterogeneous/artifacts/O00) | O00–05 桁架用新噪声检验双锤合并策略 | 69120 |
+| [51544603819](https://github.com/soft-ice-cream/DENOISE/actions/runs/51544603819) | [emapair](heterogeneous/artifacts/emapair) | 三条路径的共同参考及条件配对 | 0 |
+| [51547927372](https://github.com/soft-ice-cream/DENOISE/actions/runs/51547927372) | [emagallery](heterogeneous/artifacts/emagallery) | 从归档时序重建驱动点复 FRF 及分图 | 0 |
+| [51548358078](https://github.com/soft-ice-cream/DENOISE/actions/runs/51548358078) | [emaclose](heterogeneous/artifacts/emaclose) | 逐源、逐包、权重身份及统计分母复核 | 0 |
+
+新增 474048 个等价单路窗，优化器更新 0。MU 和 M 共用白模型，窗数只计一次。S 对完全平谱读取既有输出，未计重复前向。每项完整配置可从对应工作流的运行快照和 source.txt 追溯。数字种子和物理条件见 [梁板协议](heterogeneous/ARRAY_DESIGN.md)、[双流设计](heterogeneous/ARRAY_RISK_DESIGN.md)、[少锤](heterogeneous/FEW_HIT_DESIGN.md) 与 [双锤 GLS](heterogeneous/GLS_DESIGN.md)。
+
+### 故障处置与复算边界
+
+- [首次双锤汇总](https://github.com/soft-ice-cream/DENOISE/actions/runs/51544065151) 校验脚本时，稀疏检出缺少 scripts/ippt_plscf.py。已将该目录加入汇总检出，复用同一批 O00–05 源作业，没有重做机械计算。
+- 发布绘图代码时 main 已由独立风险测试推进，远端以 HTTP 422 拒绝非快进更新。核对未发生路径冲突后，依据新 main 建立普通后继提交，没有强推或改写原结果。
+- [首次梁板汇总](https://github.com/soft-ice-cream/DENOISE/actions/runs/51546126901) 在读取无噪记录时发现，源作业仅在 clean 行上对调了 spectrum 和 db 两个元数据位置。保留原 E00–E11 的 CSV 和 SHA-256。仅在读取时将 method=clean、spectrum=-1、db=native、n=1 识别为无噪参考。对带噪行单独断言谱名和档位。这两个标记不参与模态计算。修复后的汇总和图集复用 [原始矩阵作业](https://github.com/soft-ice-cream/DENOISE/actions/runs/51540411130) 的输出，没有重新生成试验数据。
+- 已有结果目录防覆盖。重现时选新的交付位置或以源提交在干净检出中复算，勿删除已发布结果。矩阵作业只上传专属分组，汇总交叉核对全部源码哈希。主面板统计还固定检查所属运行号，独立复现要显式指向重建的矩阵运行号。历史归档不依赖临时 Actions 下载期限。
+
+### 多测点配对复核文件
+
+[主面板统计](heterogeneous/artifacts/emaresults/summary.csv) · [核验记录](heterogeneous/artifacts/emaresults/verification.json) · [同极点与锤次对比](heterogeneous/artifacts/emaclose/paired_checks.csv) · [联合 F1 拆分](heterogeneous/artifacts/emaclose/f1_identity.csv) · [条件级明细](heterogeneous/artifacts/emaclose/components_by_condition.csv) · [汇总校验脚本](heterogeneous/ema_verify.py)
+
+主比较种子 275061。复核种子 275091，按相同分层再抽 4,000 次，另比较共同极点、方法独有配频、原始多锤和联合 F1 各分量。属于已知主结果后的描述性复核。核验了 33 个分组或单项的 418 个文件、35 个依赖源文件、144 份不同干净响应摘要，计 254 张图。三个计数的范围分别是上游结果清单、核验涉及的源码和仿真波形，未将它们解释成独立试件数。
