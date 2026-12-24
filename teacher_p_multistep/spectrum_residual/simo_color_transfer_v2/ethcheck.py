@@ -101,7 +101,7 @@ def panel(num):
         rest=[j for j in range(len(u)) if j!=i]
         other=(np.einsum('icf,if->cf',Y[rest],F[rest].conj())/np.sum(abs(F[rest])**2,axis=0)).T
         same=(Y[i]/F[i]).T
-        out.append((dict(case=k,test=test,hit=int(order[i]),primary=int(i==0),n=u[i].shape[1],channels=6,bins=len(idx)),
+        out.append((dict(case=k,test=test,strike=int(order[i]),primary=int(i==0),n=u[i].shape[1],channels=6,bins=len(idx)),
                     u[i],F[i],idx,freq,same,other))
     return out
 def check_old(num):
