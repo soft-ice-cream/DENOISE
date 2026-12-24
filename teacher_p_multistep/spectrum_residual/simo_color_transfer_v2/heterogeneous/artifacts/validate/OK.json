@@ -1,0 +1,16 @@
+{
+ "nfe": 48,
+ "updates": 0,
+ "source": "85e12151ae7be5e50e441a543deb2c61fc0b434d9626ae5ad6e999d3fd3b559e",
+ "prior": "e615147b79f85e8474e3b4434d61eed8fbb830694f4b216fcbf7d7f0c30331e9",
+ "files": {
+  "checks.json": "1211dad5ea91a54692903c8427a33bbb6832a2f2ec6a7a2e48f4fae9b14910a3",
+  "inputs.csv": "d25f60e0b810e3aa37d3819fd9b5b7d71bf04022ca2af66949c322be1b077bd6",
+  "interface.csv": "170525356a4c7129bc33963862ddb3a3ad0a08bfe0bfb8845930b914e8b510d2",
+  "ledger.csv": "3888185c481f5d360bc6267574c6ca966b737d4a41daf31c871754d8ed6e1b1e",
+  "mixed.png": "60383205fae1ef386bf1392ba4bf76b543a2c1cbfe2bf192abc4c67b0c5f58bc",
+  "shared_field.csv": "2c543acca80eef10fee38cdac2d712433b8164c4b531d928c6aa2c9605af4b95",
+  "source.txt": "0ef27672780f93a3698caf07c52a7e6f009660cc9f5343d4441f588d114e8a64",
+  "tradeoff.csv": "0a55db0419e7a92f980c72b3c7a134f4e3247bca3e333c2858c80f461629f158"
+ }
+}
