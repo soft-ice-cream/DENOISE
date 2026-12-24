@@ -1,5 +1,13 @@
 # 白噪声模型迁移到低信噪比多测点有色噪声 · 进展简报
 
+[多测点 EMA 加测](heterogeneous/EMA_RESULTS.md) · [驱动点 128 张分图](heterogeneous/artifacts/emagallery/GALLERY.md) · [桁架少锤](heterogeneous/FEW_HIT_RESULTS.md) · [两锤合并](heterogeneous/GLS_RESULTS.md) · [白模型偏差与噪声波动](heterogeneous/ARRAY_RISK_RESULTS.md)
+
+**新结论。** 给白模型提供投影后的真实扰动谱，对 17 路梁和 25 路板有效。单锤时，48 个结构有 44 个联合 F1 提高，新增的弱模态联合命中为净 109 次。仍漏掉 792/1,002 次弱模态机会。稀疏坐标替换降低了联合 F1，保留原稠密方案。
+
+现场证据存在限制。在原始信号仍有未知噪声的同一真实桁架上，加入人工扰动后，M 比直接做四参考辨识更容易复现留出锤的结果，却未超过同计算量白模型或联合经验维纳。两锤互谱加权降低了频响误差，模态得分低于先普通 H1 再去噪。实际重复只有三锤，不能用仿真换算实测节省次数。
+
+## 前期小通道数结果
+
 **本轮核心判断**　对同一锤和同一组通道，在白模型调用量固定时，让每个测点组合都使用自身噪声谱，确实能多找回一部分频率和振型同时正确的极点。对弱模态仍然漏掉大多数，针对一种结构有效的融合方式未能普遍奏效。
 
 ## 先看几个数字
@@ -23,7 +31,7 @@
 3. **为什么仍然漏弱峰。** Y 的弱配频召回由 23.73% 增至 31.27%。[将幅度、频率、对数衰减的三项局部信息差均限制在 0.5 dB 以内](heterogeneous/artifacts/precision/summary.csv)后，Y 和 K 的弱召回相对各自原始输入的净增仍比白噪声少 3.40 和 5.67 个百分点。尚不能将缺口分配给白网络、谱修正或最后的盲辨识。
 4. **直接与维纳各取一半。** 同一 IPPT 换新扰动，等权融合把联合 F1 从 41.95% 提至 46.36%。K 的联合 F1 却降至 75.14%，近频双命中率由 45.71% 降至 27.60%。暂不采用统一平均。
 
-## 最后一项独立对照也已完成
+## 早期融合的独立对照
 
 [冻结方案](heterogeneous/SPLIT.md) · [运行记录](https://github.com/soft-ice-cream/DENOISE/actions/runs/51526692843)
 
@@ -40,10 +48,10 @@
 
 **模型来源**　白入口为已有的 P1 单步模型，含物理输入与字典合成头。三个既有残差头已使用有色仿真监督，本次冻结并直接使用。精确平谱会令修正项归零，这是白色退化校验，不能证明白 Score 精确。
 
-**看一个具体例子。** [密集结构 274901-4-000 的独立分图](heterogeneous/artifacts/releasecheck/GALLERY.md)有三路加速度、七个仿真模态。在延迟共同源、0 dB 下，原始观测、MU、M 的复频响相对误差分别为 0.714、0.252、0.135，联合 F1 为 44.4%、54.5%、72.7%。同一记录中，经验维纳的相对误差 0.286，联合 F1 也有 72.7%。这展示了为什么要把两项指标分开看。四条记录在看结果前按结构层的首条指定，不替代全体统计。
+**看一个具体例子。** [密集结构 274901-4-000 的独立分图](heterogeneous/artifacts/readable/GALLERY.md)有三路加速度、七个仿真模态。在延迟共同源、0 dB 下，原始观测、MU、M 的复频响相对误差分别为 0.714、0.252、0.135，联合 F1 为 44.4%、54.5%、72.7%。同一记录中，经验维纳的相对误差 0.286，联合 F1 也有 72.7%。这展示了为什么要把两项指标分开看。四条记录在看结果前按结构层的首条指定，不替代全体统计。
 
 ## 检查原数据
 
 - [七组各方法、信噪比和噪声条件的小表](heterogeneous/artifacts/releasecheck/scores.csv) · [对照差值](heterogeneous/artifacts/releasecheck/comparisons.csv) · [计算来源](heterogeneous/artifacts/releasecheck/audit.json)
-- [四类仿真的独立频响图](heterogeneous/artifacts/releasecheck/GALLERY.md) · [多路复数频响](heterogeneous/artifacts/releasecheck/frequencies.npz) · [原时域数据](heterogeneous/artifacts/V00/examples.npz)
+- [四类仿真的独立频响图](heterogeneous/artifacts/readable/GALLERY.md) · [多路复数频响](heterogeneous/artifacts/releasecheck/frequencies.npz) · [原时域数据](heterogeneous/artifacts/V00/examples.npz)
 - [固定波形、只换辅助随机数的复核](heterogeneous/AUXILIARY_RESULTS.md)。在 10 条固定多测点记录上，输出相对参考频响范数的波动中位数为仿真 1.24%、桁架 2.43%。它们是 16 次重复的数值稳定性指标，没有增加独立结构数。

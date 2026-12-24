@@ -1,5 +1,13 @@
 # 白噪声模型向有色噪声迁移 · 多测点锤击
 
+[多测点 EMA 加测](heterogeneous/EMA_RESULTS.md) · [驱动点 128 张分图](heterogeneous/artifacts/emagallery/GALLERY.md) · [桁架少锤](heterogeneous/FEW_HIT_RESULTS.md) · [两锤合并](heterogeneous/GLS_RESULTS.md) · [白模型偏差与噪声波动](heterogeneous/ARRAY_RISK_RESULTS.md)
+
+**最新验证。** 48 个低信噪比仿真梁板中，单锤联合 F1 从直接辨识的 43.38% 提高到白模型 MU 的 74.56%，加入频谱修正 M 后达到 79.79%。按结构配对，M 相对 MU 的差为 +5.24 个百分点，95% 区间为 +4.36 至 +6.12 个百分点。实测桁架加噪后，四参考联合辨识的单锤 M 为 30.52%，MU 为 30.83%，联合经验维纳为 36.76%。这项试验以另一锤为参照，未获得真实模态参数。
+
+![有色噪声下的四阶梁和十一阶板](heterogeneous/artifacts/emaresults/array.png)
+
+## 前期少通道验证
+
 **要回答的问题**是同一锤击的多测点加速度加上 0、5 dB 的噪声后，把功率谱和互谱信息交给现有的白噪声模型，能否多保留真实的共同极点和振型。主指标用频率和振型同时匹配的 F1。识别器读取的是相应锤击力与多路去噪时程形成的复 FRF。仿真用机械模型的已知模态，实测看和其他锤击的一致性，两个口径不合并。
 
 **当前保留的方案**是 [M](heterogeneous/README.md)。它复用冻结的白模型 P1 和已有 BS 谱修正头。先将测点按正交坐标重新组合，对每条组合波形计算它实际对应的噪声谱，在正负两种极性下分别恢复，再换回传感器坐标平均。每通道每窗使用 8 个白模型样本等价量。已知噪声互谱可直接调用。能另录底噪时也提供 eM 接口。若只做一次白模型前向，BS 是低计算量对照。
@@ -17,7 +25,7 @@
 
 ![低信噪比多测点，七组分别计算的对照](heterogeneous/artifacts/splitstats/replication.png)
 
-[一页进展简报](PROGRESS.md) · [最新融合结果](heterogeneous/SPLIT_RESULTS.md) · [方法结论](DECISION.md)
+[一页进展简报](PROGRESS.md) · [早期融合结果](heterogeneous/SPLIT_RESULTS.md) · [方法结论](DECISION.md)
 
 **局限。** 白入口是含物理头的 P1，有色谱头此前已经用仿真有色噪声训练。本轮没有新增训练。联合 F1 的改进不意味着已得到精确有色 Score。低信噪比时，三个面板的弱模态配频召回仍只有约三分之一。IPPT 上自动融合有效果，未通过仿真中替换 M 的事前判据。
 
@@ -34,15 +42,15 @@
 | 幅度、频率、衰减局部信息相近的记录 | [弱模态剩余差距](heterogeneous/PRECISION_RESULTS.md) |
 | 用单锤观测自动决定维纳权重 | [预登记与理论](heterogeneous/SPLIT.md) · [新 384 父与 IPPT](heterogeneous/SPLIT_RESULTS.md) · [随机性复核](heterogeneous/AUXILIARY_RESULTS.md) |
 | ETH、IPPT 原桁架和 MANDI | [真实试件](FIELD.md) |
-| 原始、各路去噪及参考复频响分图 | [各路异谱、含延迟共源](heterogeneous/artifacts/releasecheck/GALLERY.md) · [同谱冻结案例](artifacts/gbfig/GALLERY.md) · [首轮案例](artifacts/gallery/GALLERY.md) |
+| 原始、各路去噪及参考复频响分图 | [各路异谱、含延迟共源](heterogeneous/artifacts/readable/GALLERY.md) · [同谱冻结案例](artifacts/gbfig/GALLERY.md) · [首轮案例](artifacts/gallery/GALLERY.md) |
 | 复现目录、运行编号、权重身份 | [运行记录](RUNS.md) · [白模型文件清单](../../../teacher_p/manifest.json) |
 | 全部同谱确认结构、估计差、噪声条件 | [结构](artifacts/gbstats/parents.json) · [统计](artifacts/gbstats/paired.csv) · [信噪比](artifacts/audit/noise.csv) |
 | 全部异谱确认数据 | [逐父](heterogeneous/artifacts/mixstats/paired_parents.csv) · [组间对照](heterogeneous/artifacts/mixstats/contrasts.csv) · [逐组归档](heterogeneous/artifacts/) |
 
-## 复现边界
+## 早期复现范围
 
 [最终核验](heterogeneous/artifacts/releasecheck/audit.json) · [七组简表](heterogeneous/artifacts/releasecheck/scores.csv) · [七组差值](heterogeneous/artifacts/releasecheck/comparisons.csv) · [核算脚本](heterogeneous/release_check.py)
 
-仿真开发 192 个机械父结构、首次检验 512 个、同谱再确认 768 个、异谱检验 768 个、固定融合另用 512 个、单锤自适应另用 384 个，共 3136 个。每阶段都固定了读出方法与允许的用途。额外同谱压力试验使用其中的 192 个父结构，不再计作新父。解析高斯混合控制、实测加噪和试件内重复均不计入该数。无训练更新，原有模型、权重和历史交付均保留。
+仿真开发 192 个机械父结构、首次检验 512 个、同谱再确认 768 个、异谱检验 768 个、固定融合另用 512 个、单锤自适应另用 384 个，早期共 3136 个。每阶段都固定了读出方法与允许的用途。额外同谱压力试验使用其中的 192 个父结构，不再计作新父。解析高斯混合控制、实测加噪和试件内重复均不计入该数。无训练更新，原有模型、权重和历史交付均保留。
 
 [同谱设计](GB_CONFIRM.md) · [不同测点不同谱](heterogeneous/PROTOCOL.md) · [原生全长](heterogeneous/ETH.md) · [图像方法启发的测点变换](ORIENTATION.md)
