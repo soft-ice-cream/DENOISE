@@ -1,0 +1,17 @@
+{
+ "nfe": 0,
+ "updates": 0,
+ "script": "2120060e455d85b251de5bc460a936abc0801efcb98e4a6e2e9bc951ec7b3219",
+ "paired_seed": 275091,
+ "paired_count": 10368,
+ "files": {
+  "code.json": "ec60ff4e4cfc690b17d6888c28ee9fd0897c8772ed82ed1cc89938a12fb7d7b4",
+  "components_by_condition.csv": "dc5fed879ce5a4ab436b9f33208946f97742e67aa2f914b8040243e25244ef2b",
+  "counts.json": "2d505f27db89441d87c92074ebe8a53434a02c82c6b5f544a43614e497c6e886",
+  "execution.csv": "9723d445b272a736fcee065522a1f192648f14b081d62914769af9b8aa3e8a56",
+  "f1_identity.csv": "ed9449ccbc412007bf6a30497d7e065c2dfa6d65bcd11e699e52234a144a980a",
+  "manifest.csv": "55040dc59d2b8c3f691d9350cba87d026fd8482036fbce7aa9d7b45f5e74b0dc",
+  "paired_checks.csv": "1f263a0fb2deb003337a3cf307e75968e5d97f5079cdda23cb1d89360bc12937",
+  "source.txt": "d5de69529cc7bf26b18f363aafc9a86ff27d2accd1d497ef1f3595ee3d5feb13"
+ }
+}
