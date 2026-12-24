@@ -1,0 +1,70 @@
+{
+ "bill": 17952,
+ "sources": {
+  "T00": "56e0d054eb1266496e5addfebeab86440d6a5ba3ffc5276776790feb62204d7d",
+  "T01": "b1a096cc74030fd274f38085f96c9f861b629020837b09e385beb9dece7b62e9",
+  "T02": "5eedd1b9b3abb96b39e818cce7549b50b81e24960faf81acf31a45391a5db231",
+  "T03": "06bf8805eb08ce11139ec3ab71a6d117dfcb55ad60376c3ecccdd12452e4d7af",
+  "T04": "f6d54dbc589bfedd16d8c4e4bfbe0baea84e367923a6f1e9ef11a4e2e05145fb",
+  "T05": "f07b0f47090157677e172085f07c4769e12747ab7f64a98c5356ffda9c520ffc",
+  "T06": "d4d3f1f302b8c10d518e6b5de31c6cf17cc3be6c153f182d35d835cc99a692eb",
+  "T07": "a1a7d0724e82ab7648f8f990d513039caba257b5edc7c2237c5037757655c3d4"
+ },
+ "source": {
+  "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/adapter.py": "a69d567527df4d2a9bc5abda2f1afaea2459866bcfac89350ffad52baff6a45a",
+  "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/PROTOCOL.md": "9f9e960b2cd8a9b32e3126d258217b6a9a06b6b68a88e06ab02df5dba162bc7a",
+  "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/BRIDGE.md": "52267682399c32f91785ca5e64e857613450ad7051a44664709b2392243eaca0",
+  "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/sim.py": "888ec082b244ac4f78cdc6d885c5abc559103da46f53e65b235a7041fa4a5e2f",
+  "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/transport.py": "49564005406078eadf1f35dabc2fe4e73a753a40d2a686ce05be4f6451a3d3c8",
+  "teacher_p_multistep/spectrum_residual/simo_color_transfer_v1/crio.py": "af87fb54f40a1195ddde034a57356776e533a2ffd6125d3f5b86350c1c1a4ea2",
+  "teacher_p_multistep/spectrum_residual/simo_color_transfer_v1/methods.py": "44aa2f7a8b039f92dc29b197c2d7ffeebb1e58bd16cbbce9859465532b32e88b",
+  "teacher_p_multistep/spectrum_residual/simo_color_transfer_v1/physical.py": "803d6d4c4ea4b1d6f8205f1c1b3afc643e478746509727e0f13547859ae2c1f9",
+  "teacher_p_multistep/spectrum_residual/simo_color_transfer_v1/views.py": "ac789944748a9b91fea6ef52e155520eaf2422eb2df674933ada3d421c0d0607",
+  "teacher_p_multistep/spectrum_residual/mechanical.py": "3f5d39ccda14047a0d56ab2e3c123eaa2829ab86bdf3f23c670684aa87613ccd",
+  "teacher_p_multistep/spectrum_residual/train.py": "ad8af3331ed457c1bed83ab77618fb8cba0c31a3be3ebedb616a0ec8e5c341dd",
+  "teacher_p_multistep/spectrum_residual/templates.json": "2dbf17577bd0f7b137a7e479581775b0ea18602acfcadb62a9505ca0127132d7",
+  "teacher_p_multistep/spectrum_residual/p1_simo_validation_v1/joint.py": "07d9a47f399849b08feed7c3d5c98201e30ed13781efebbfb00053c704025e2e",
+  "teacher_p_multistep/spectrum_residual/reader.py": "3193e28de163f2e64842473621d8f224e555bd4c49a75ec4b6a13c0f6ca058ba",
+  "teacher_p_multistep/spectrum_residual/stable.py": "bc60745a2125b13a13dbab6ae79f601b77e1ee34b8d5054f3929c5fa1f1ae8f0",
+  "teacher_p/model.py": "2ec60dfeb052f803d1f0e06e217c87333eceae7949d6aa4c4e617c6be189f0ca"
+ },
+ "teacher": "63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f",
+ "seed": 274111,
+ "split": 274101,
+ "parents": 192,
+ "arms": [
+  "BS",
+  "CE4",
+  "J_B",
+  "J_U",
+  "J_W",
+  "J_Z",
+  "T_B",
+  "T_U",
+  "T_W",
+  "T_Z",
+  "U",
+  "Wiener",
+  "Wjoint",
+  "raw"
+ ],
+ "cases": 1152,
+ "bootstrap": 5000,
+ "seed_bootstrap": 274151,
+ "analysis": "a41a6c905eda9ccdc2c82a979dc7eb3db4e0f0bcf77986fb44151fcde9078070",
+ "pairing": "5d9e671049cea0dffd651f1bad227a064b6b0f739f62a479469520f06f4553b5",
+ "extras": {
+  "transport_stats.py": "f97f8809e4c164b7d2aec80cef49b4d61d6cf6b606b5f7cc7462768f68e24653"
+ },
+ "files": {
+  "focus.csv": "c2cfab9e687d810d642b06a386721d87c09c405ddc81c6bea677c44d474b61cd",
+  "identity.csv": "d7af7ba90384b296e2747a22c70f658b195d1b3d0b87fe57a1702ead547d0472",
+  "noise.csv": "a79f4972b1682140d5ee4261d9e106d8d40bd6e7e66a8798919f087638b27110",
+  "paired_parents.csv": "aff02ba745adcacda06a2d88d6c81543b17149df02cb02616d5d2dd44dfc8c4c",
+  "parents.json": "d21d0fdb7a1ba7fd29f0944c6eaa2fc26f924fc6acb6daecc2ee0745ffcb869e",
+  "selection.json": "689fffefc7980661ab593278508704e04226e10b60877f9974d0297992f86600",
+  "shared.csv": "cbbfa936f4bc778bb07e19c3a9165ef313c82f6376da799761768613fa78924f",
+  "source.txt": "afd0137e3b686799dc0c6c09e84d34bcdd2221d770de63e74bc5e238ac765b83",
+  "statistics.csv": "4e71ac9446aa432775033e2b07ce221b9782228cc4e90cb279a7ea13b815569a"
+ }
+}
