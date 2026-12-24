@@ -1,0 +1,5 @@
+{
+ "voiced": "all paired modal statuses",
+ "metric": "shape_f1",
+ "max_residual": 2.220446049250313e-16
+}
