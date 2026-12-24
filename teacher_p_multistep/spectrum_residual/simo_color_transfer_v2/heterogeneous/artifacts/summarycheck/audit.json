@@ -1,0 +1,16 @@
+{
+  "overlap": {
+    "geometry": 0,
+    "id": 0,
+    "clean": 0,
+    "first_hash": 0
+  },
+  "parents": 2752,
+  "manifests": 152,
+  "entries": 1505,
+  "completed_samples": 1399835,
+  "before": 1063899,
+  "extra": 335936,
+  "excludes_aborted": true,
+  "source": "a2272e23124ddf4fefc39e6857f9526e12e69bd158c5808677ea49c90567d2ef"
+}

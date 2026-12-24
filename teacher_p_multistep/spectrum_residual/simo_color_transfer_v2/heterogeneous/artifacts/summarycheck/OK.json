@@ -1,0 +1,14 @@
+{
+  "nfe": 0,
+  "updates": 0,
+  "files": {
+    "scores.csv": "89eead46cdc366b76a994748b0121dcf7df41dcadf207a37a4d9605211121c78",
+    "ledger.csv": "a2272e23124ddf4fefc39e6857f9526e12e69bd158c5808677ea49c90567d2ef",
+    "source.txt": "9eb0d03db1d684cb8344e4e9565900953af484b266238eba3a2a8b1f40cced3a",
+    "audit.json": "bc85e263db6615b757485453940165110c1a9bd89133ef412f2930faba81fccc",
+    "mechanism.png": "88fac3c92b3cd40064701ecaaab3d1e5abbb0e9aad40416f56707c4c7a47bbea",
+    "matched.csv": "3c3a02d740c14b9cc7e4ffba0804527ffc38cd9c1d2fa56f3314bf32244fa64c",
+    "panels.png": "664de7e92429fa836ab06b6f8cce062e149cd437f2c4aa24f1106a9074dbe840"
+  },
+  "script": "58059dbc54023f5a540aab548918491276ff27499e7d9670454ab6e7a9f43c68"
+}
