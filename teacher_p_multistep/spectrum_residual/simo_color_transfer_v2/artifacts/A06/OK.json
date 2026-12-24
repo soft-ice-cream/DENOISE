@@ -1,0 +1,50 @@
+{
+ "cpu": "AVX512",
+ "nfe": 3960,
+ "updates": 0,
+ "teacher": "63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f",
+ "bs": "28a6193c4018206eb5432ed5bd81e8ed9801b61b6689f645cf4099c02a88a1d2",
+ "probe": 274131,
+ "source": {
+  "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/adapter.py": "a69d567527df4d2a9bc5abda2f1afaea2459866bcfac89350ffad52baff6a45a",
+  "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/PROTOCOL.md": "9f9e960b2cd8a9b32e3126d258217b6a9a06b6b68a88e06ab02df5dba162bc7a",
+  "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/sim.py": "888ec082b244ac4f78cdc6d885c5abc559103da46f53e65b235a7041fa4a5e2f",
+  "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/riskdev.py": "51e125185028c1201f4a271b20e328c264e87f3d4b77c26e215e9d50da420185",
+  "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/RISK.md": "3b3c7f45f6944dc3a4fa83aba1402b34b41c5021545dd72cb4934a8f35a29696",
+  "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/rho_estimator.py": "07c18996451ec7e4adc541e34f280bf399ac7b5eb6435a410207fcebd87c4027",
+  "teacher_p_multistep/spectrum_residual/simo_color_transfer_v1/crio.py": "af87fb54f40a1195ddde034a57356776e533a2ffd6125d3f5b86350c1c1a4ea2",
+  "teacher_p_multistep/spectrum_residual/simo_color_transfer_v1/methods.py": "44aa2f7a8b039f92dc29b197c2d7ffeebb1e58bd16cbbce9859465532b32e88b",
+  "teacher_p_multistep/spectrum_residual/simo_color_transfer_v1/physical.py": "803d6d4c4ea4b1d6f8205f1c1b3afc643e478746509727e0f13547859ae2c1f9",
+  "teacher_p_multistep/spectrum_residual/simo_color_transfer_v1/views.py": "ac789944748a9b91fea6ef52e155520eaf2422eb2df674933ada3d421c0d0607",
+  "teacher_p_multistep/spectrum_residual/mechanical.py": "3f5d39ccda14047a0d56ab2e3c123eaa2829ab86bdf3f23c670684aa87613ccd",
+  "teacher_p_multistep/spectrum_residual/train.py": "ad8af3331ed457c1bed83ab77618fb8cba0c31a3be3ebedb616a0ec8e5c341dd",
+  "teacher_p_multistep/spectrum_residual/templates.json": "2dbf17577bd0f7b137a7e479581775b0ea18602acfcadb62a9505ca0127132d7",
+  "teacher_p_multistep/spectrum_residual/p1_simo_validation_v1/joint.py": "07d9a47f399849b08feed7c3d5c98201e30ed13781efebbfb00053c704025e2e",
+  "teacher_p_multistep/spectrum_residual/reader.py": "3193e28de163f2e64842473621d8f224e555bd4c49a75ec4b6a13c0f6ca058ba",
+  "teacher_p_multistep/spectrum_residual/stable.py": "bc60745a2125b13a13dbab6ae79f601b77e1ee34b8d5054f3929c5fa1f1ae8f0",
+  "teacher_p/model.py": "2ec60dfeb052f803d1f0e06e217c87333eceae7949d6aa4c4e617c6be189f0ca"
+ },
+ "control": {
+  "A": 0.00015806577234408096,
+  "fit": -0.00026344295390680155,
+  "div": 0.29999999999999993,
+  "estimated": 0.5996311798645304,
+  "alpha": 0.0,
+  "hard": 0.0,
+  "half1": 0.0,
+  "half2": 0.0,
+  "div_se": 0.0,
+  "dir0": 0.29999999999999993,
+  "dir1": 0.29999999999999993
+ },
+ "parent": "7e7e439164c8f00dc22365f050686bb3949077298e71185291fe08824c83a1a0",
+ "files": {
+  "choices.csv": "93d9e2c139590440e5dedff93e3e9f20cc8fb24283d09db4102c343faac36644",
+  "differences.csv": "3d63007f58885c11439f116be2d7e4b33e397e433b5b1a29bc7d0fe6fc9fdeda",
+  "digests.csv": "0740f9ac4c20112d9178e215856c3db003d165576ebd3919396c19ef7a412ce5",
+  "matched.csv": "6ee7113c4d7c1afd520f3c00ed97b70dc2af3707b78e8da3069cb9105b307499",
+  "records.csv": "80ff1e109e53f4101937dad4b171e4eec2c4c909054d24c1438b357757635050",
+  "replay.csv": "a1611d498183324fa5a900d876d99bd667aaaa97535816dbd1b40d7988f2582f",
+  "source.txt": "fb261188fd9c0073a138d57b78c84a530d048de8a717c4876bdebf53d8ebeffe"
+ }
+}
