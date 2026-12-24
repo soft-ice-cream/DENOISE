@@ -1,0 +1,36 @@
+{
+ "nfe": 0,
+ "updates": 0,
+ "inputs": {
+  "outputs/eth_frame/whole/measurements.npz": "9f06ab18d57a252905076029a0318138f55617159150ddd085f6a24ce22cbb11",
+  "outputs/eth_frame/whole/source.json": "93e481f6e255e9115ca9828061a240814422c48ecdc95eb6b630e7b60e1c6b1d",
+  "outputs/eth_frame/whole/quality.csv": "84b283b4dafbcea9fe02136c5685404f2e6518ce53d785d576b5a6cd94d316d2",
+  "outputs/eth_frame/whole/simo/modal.csv": "0355bcd45044b0b3ed97bbdd812d116ca632ca831cae0cc8b146b821d666c014",
+  "outputs/eth_frame/whole/simo/frf.npz": "d89662bd0a26b374ee72da24175e7b6b2a5ed693f912c5c26dfb11c08de93a9e",
+  "scripts/eth_wholemodal.py": "044dd972f7e8f17749feab2286ef9a9fc2831efec149b5e5388974d1f0f9390f",
+  "scripts/ippt_plscf.py": "e3eed604754c22e6cf1104c3157ca3ce95339e5cab6165a030c8c12df23c408b"
+ },
+ "code": {
+  "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/adapter.py": "a69d567527df4d2a9bc5abda2f1afaea2459866bcfac89350ffad52baff6a45a",
+  "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/PROTOCOL.md": "9f9e960b2cd8a9b32e3126d258217b6a9a06b6b68a88e06ab02df5dba162bc7a",
+  "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/ethcheck.py": "c15971f6e3a8469557acf4a1ed50db2b99c30555fd45646620cb874de675366f",
+  "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/ETH.md": "f46970a5ea22b4a3ea615298378fae676ace9ab014511ab3b08283bfa7456b50",
+  "teacher_p_multistep/spectrum_residual/simo_color_transfer_v1/crio.py": "af87fb54f40a1195ddde034a57356776e533a2ffd6125d3f5b86350c1c1a4ea2",
+  "teacher_p_multistep/spectrum_residual/simo_color_transfer_v1/methods.py": "44aa2f7a8b039f92dc29b197c2d7ffeebb1e58bd16cbbce9859465532b32e88b",
+  "teacher_p_multistep/spectrum_residual/simo_color_transfer_v1/physical.py": "803d6d4c4ea4b1d6f8205f1c1b3afc643e478746509727e0f13547859ae2c1f9",
+  "teacher_p_multistep/spectrum_residual/simo_color_transfer_v1/views.py": "ac789944748a9b91fea6ef52e155520eaf2422eb2df674933ada3d421c0d0607",
+  "teacher_p_multistep/spectrum_residual/mechanical.py": "3f5d39ccda14047a0d56ab2e3c123eaa2829ab86bdf3f23c670684aa87613ccd",
+  "teacher_p_multistep/spectrum_residual/train.py": "ad8af3331ed457c1bed83ab77618fb8cba0c31a3be3ebedb616a0ec8e5c341dd",
+  "teacher_p_multistep/spectrum_residual/templates.json": "2dbf17577bd0f7b137a7e479581775b0ea18602acfcadb62a9505ca0127132d7",
+  "teacher_p_multistep/spectrum_residual/p1_simo_validation_v1/joint.py": "07d9a47f399849b08feed7c3d5c98201e30ed13781efebbfb00053c704025e2e",
+  "teacher_p_multistep/spectrum_residual/reader.py": "3193e28de163f2e64842473621d8f224e555bd4c49a75ec4b6a13c0f6ca058ba",
+  "teacher_p_multistep/spectrum_residual/stable.py": "bc60745a2125b13a13dbab6ae79f601b77e1ee34b8d5054f3929c5fa1f1ae8f0",
+  "teacher_p/model.py": "2ec60dfeb052f803d1f0e06e217c87333eceae7949d6aa4c4e617c6be189f0ca"
+ },
+ "files": {
+  "legacy.csv": "e047a0ef9876daf6084db7510c92c2c7ba9411e2cd36e2b1ac2c34dfabf9ae78",
+  "powers.csv": "e6830905ab7827e0aff77c708ae9c47e00e8243a67f7ebf33fc9f6c02e838dd9",
+  "source.txt": "1fd2ea1f6c11b90599186164fd83fbce9bfaa404ebbcd1daf012468b797c68b5",
+  "variance_test.csv": "b668548f7858806dc5cd8224814c32dff166f9b7e990b6267bc00f02971a597d"
+ }
+}
