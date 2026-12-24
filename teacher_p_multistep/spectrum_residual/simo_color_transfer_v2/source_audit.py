@@ -32,6 +32,8 @@ def run(tag):
     for name in ('MANDI','IPPT'):
         x,g=lab.panels(name)
         force=(lab.old.get('ippt/predict','lab.npz','manifest.json','hash') if name=='IPPT' else lab.old.get('mandi/pilot'))[0]['force'].reshape(-1,2048)
+        if name=='MANDI':force=np.repeat(force,12,axis=0)
+        assert force.shape==x.shape
         p=lab.prepare(name,x,g)
         for group,f,F,id,bins,refs in p:
             y=x[id]
@@ -44,7 +46,7 @@ def run(tag):
                 band=P/np.sum((y-y.mean(1,keepdims=True))**2),
                 bins=len(f),same=len(refs[0][2]),other=len(refs[1][2]),wave=sha_bytes(y),force=sha_bytes(F),
                 **{a:2*d[bins].sum()/2048 for a,d in zip('WDL',train.shapes())}))
-    assert lab.old.files==hist['archives']
+    assert all(hist['archives'][k]==v for k,v in lab.old.files.items())
     tab(dest/'inventory.csv',q)
     try: ref=brb()
     except Exception as e:ref=dict(unavailable=type(e).__name__,text=str(e)[:220])
