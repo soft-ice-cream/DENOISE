@@ -1,0 +1,60 @@
+name: Transfer SIMO v2 risksim
+on: workflow_dispatch
+permissions:
+  contents: read
+  actions: read
+defaults:
+  run:
+    shell: bash
+env:
+  A: teacher_p_multistep/spectrum_residual/simo_color_transfer_v2
+  OPENBLAS_CORETYPE: Haswell
+  OMP_NUM_THREADS: 1
+  OPENBLAS_NUM_THREADS: 1
+  MKL_NUM_THREADS: 1
+  MPLBACKEND: Agg
+  NPY_DISABLE_CPU_FEATURES: AVX512F,AVX512_SKX,AVX512_CLX,AVX512_CNL,AVX512_ICL
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 55
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [A00, A01, A02, A03, A04, A05, A06, A07]
+    env:
+      PART: ${{ matrix.part }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            teacher_p
+            teacher_p_multistep/spectrum_residual/train_v2/artifacts/fit
+            teacher_p_multistep/spectrum_residual/frozen_audit_v1
+            teacher_p_multistep/covariance_pilot/modal_readout_pair
+            teacher_p_multistep/spectrum_residual/p1_simo_validation_v1/artifacts/field
+            teacher_p_multistep/spectrum_residual/simo_color_transfer_v1/artifacts/selection
+            teacher_p_multistep/spectrum_residual/simo_color_transfer_v2
+            teacher_p_multistep/spectrum_residual/p1_simo_validation_v1/artifacts
+            teacher_p_multistep/spectrum_residual/run01
+      - run: git pull --ff-only origin main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          test ! -e "$A/artifacts/$PART"
+          mkdir -p "$A/artifacts/$PART"
+          echo "$GITHUB_SHA $GITHUB_RUN_ID $(git rev-parse HEAD)" > "$A/artifacts/$PART/source.txt"
+          python -m pip install -q torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -q numpy==2.2.6 scipy==1.15.3 threadpoolctl==3.6.0 
+          export PYTHONPATH="$PWD:$PWD/teacher_p_multistep/spectrum_residual/:$PWD/teacher_p_multistep/spectrum_residual/simo_color_transfer_v1:$PWD/teacher_p_multistep/spectrum_residual/p1_simo_validation_v1:$PWD/teacher_p_multistep/spectrum_residual/p1_white_simo_v1:$PWD/teacher_p_multistep/spectrum_residual/frozen_audit_v1:$PWD/scripts"
+          cd "$A"
+          python -u riskdev.py "$PART"  2>&1 | tee "artifacts/$PART/console.log"
+          test -f "artifacts/$PART/OK.json"
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: simoc2-risksim-${{ env.PART }}
+          path: teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/artifacts/${{ env.PART }}
+          if-no-files-found: error
+          retention-days: 7

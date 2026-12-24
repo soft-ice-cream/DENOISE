@@ -1,0 +1,58 @@
+name: Transfer SIMO v2 risklab
+on: workflow_dispatch
+permissions:
+  contents: write
+  actions: read
+defaults:
+  run:
+    shell: bash
+env:
+  A: teacher_p_multistep/spectrum_residual/simo_color_transfer_v2
+  OPENBLAS_CORETYPE: Haswell
+  OMP_NUM_THREADS: 1
+  OPENBLAS_NUM_THREADS: 1
+  MKL_NUM_THREADS: 1
+  MPLBACKEND: Agg
+  NPY_DISABLE_CPU_FEATURES: AVX512F,AVX512_SKX,AVX512_CLX,AVX512_CNL,AVX512_ICL
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 55
+    env:
+      PART: risklab
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            teacher_p
+            teacher_p_multistep/spectrum_residual/train_v2/artifacts/fit
+            teacher_p_multistep/spectrum_residual/frozen_audit_v1
+            teacher_p_multistep/covariance_pilot/modal_readout_pair
+            teacher_p_multistep/spectrum_residual/p1_simo_validation_v1/artifacts/field
+            teacher_p_multistep/spectrum_residual/simo_color_transfer_v1/artifacts/selection
+            teacher_p_multistep/spectrum_residual/simo_color_transfer_v2
+            teacher_p_multistep/spectrum_residual/p1_white_simo_v1/artifacts/field
+            scripts
+            outputs/ippt/predict
+            outputs/mandi/pilot
+      - run: git pull --ff-only origin main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          test ! -e "$A/artifacts/$PART"
+          mkdir -p "$A/artifacts/$PART"
+          echo "$GITHUB_SHA $GITHUB_RUN_ID $(git rev-parse HEAD)" > "$A/artifacts/$PART/source.txt"
+          python -m pip install -q torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -q numpy==2.2.6 scipy==1.15.3 threadpoolctl==3.6.0 
+          export PYTHONPATH="$PWD:$PWD/teacher_p_multistep/spectrum_residual/:$PWD/teacher_p_multistep/spectrum_residual/simo_color_transfer_v1:$PWD/teacher_p_multistep/spectrum_residual/p1_simo_validation_v1:$PWD/teacher_p_multistep/spectrum_residual/p1_white_simo_v1:$PWD/teacher_p_multistep/spectrum_residual/frozen_audit_v1:$PWD/scripts"
+          cd "$A"
+          python -u riskdev.py "$PART"  2>&1 | tee "artifacts/$PART/console.log"
+          test -f "artifacts/$PART/OK.json"
+      - run: |
+          git pull --ff-only origin main
+          git add --sparse -f "$A/artifacts/$PART" 
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Verify SIMO colored transfer v2 risklab $GITHUB_RUN_ID"
+          git push origin HEAD:main
