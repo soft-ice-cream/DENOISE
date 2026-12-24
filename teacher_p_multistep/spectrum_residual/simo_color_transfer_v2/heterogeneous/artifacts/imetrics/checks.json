@@ -1,0 +1,12 @@
+{
+ "impacts": 72,
+ "configurations": 6,
+ "channels": 3,
+ "observations": 576,
+ "trials": 13824,
+ "held_noise": 1152,
+ "selection_noise": 576,
+ "primary": 32832,
+ "auxiliary": 67392,
+ "updates": 0
+}

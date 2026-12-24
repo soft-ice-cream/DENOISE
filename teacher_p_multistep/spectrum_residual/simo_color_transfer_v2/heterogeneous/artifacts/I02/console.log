@@ -1,0 +1,13 @@
+M4 https://info.ippt.gov.pl/~ljank/benchmark/modified_M4.7z d0a6b82286cd93b67f94a585d9b3cb2ff51b4fc1c7cc587303eb14c35a46d786 36 ['M4_E1Z_S1Z_Test_1.txt', 'M4_E1Z_S1Z_Test_2.txt', 'M4_E1Z_S1Z_Test_3.txt']
+block I02 M4_E1Z_1 456 936
+block I02 M4_E1Z_2 912 1872
+block I02 M4_E1Z_3 1368 2808
+block I02 M4_E2Z_1 1824 3744
+block I02 M4_E2Z_2 2280 4680
+block I02 M4_E2Z_3 2736 5616
+block I02 M4_E3Z_1 3192 6552
+block I02 M4_E3Z_2 3648 7488
+block I02 M4_E3Z_3 4104 8424
+block I02 M4_E4Z_1 4560 9360
+block I02 M4_E4Z_2 5016 10296
+block I02 M4_E4Z_3 5472 11232
