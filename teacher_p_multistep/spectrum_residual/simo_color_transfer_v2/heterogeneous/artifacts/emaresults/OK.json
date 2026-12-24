@@ -1,0 +1,26 @@
+{
+ "nfe": 0,
+ "updates": 0,
+ "upstream_nfe": 354816,
+ "seed": 275061,
+ "script": "6a4f6e11b3b94414c431e31b1009708cfb891d05590e21995c2497b9546e0fbd",
+ "records": 12384,
+ "goals": 92880,
+ "files": {
+  "all_hits.png": "01022f2b9db0c086e12ed1e408c9f4da606aad575e75871ddb31a58cd0fddba2",
+  "array.png": "70185e4aa86f1b61503b87abbbc8873e60e5eb2f27f653b0d6274f0f12d12671",
+  "beam_hits.png": "465f52d667fb6d0e1bea59d73e243c59127d15c43d6ca9e6dfca632db1c8aad5",
+  "contrasts.csv": "d9dfaa21d5edfacddae45635276090cdb023c96d7a36ff29df384f34725e945a",
+  "coverage.csv": "ad6998abeaa2b2ba78ad6add84e486e8e6a83434934e23293b908d2b60818856",
+  "exposures.csv": "8aea761919d281901e8186f88237f60189947f5874200270eff502ad74251453",
+  "intervals.csv": "9daa3651b6ad2aa7b34fb47efd8495d167623e66ac43fc9cecd59d6ae06e3961",
+  "levels.csv": "132428ae3b53ba054b9e08f2730beb50fc98ae1a117e20f7abfa66fa8feca20f",
+  "matched.csv": "be7609ff66c1c21016183bc449570a5bf1c533685080fa3f46121633b949f64d",
+  "parents.csv": "6a660988bb9908d3b0458b521153e8ea0212dc8b9a4c9a962efaef86b898464e",
+  "plate_hits.png": "bc98f8096505271c8c3e288ef3d26c93e41ccd62276998106c30ad423032ef94",
+  "primary.csv": "04fe10f6ccc403c10eb8ccebd254659c54556dbc8320dde3e3848b69c5f84aaa",
+  "source.txt": "4ede918f0089eb1b8d4b4097d58a2d9c9b2ded508e0ffdc78c919260aff7f689",
+  "summary.csv": "e504faba424e9d799947de6eec31823966f65fe8f21cfbbf3b9f6891023556bc",
+  "verification.json": "ed527405dfc875b12c177f61cc3334b53c7d8e65ddaeba36929572ffa37bae43"
+ }
+}
