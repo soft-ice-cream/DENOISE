@@ -1,0 +1,30 @@
+{
+ "nfe": 0,
+ "updates": 0,
+ "seeds": [
+  274811,
+  274812
+ ],
+ "input_hashes": {
+  "mixstats": "8b2aad2d0dc50250189303ed354f93391f6365fd9640946d890d9ed88face6e8",
+  "combine": "0f5405958b14c28e51bec6c22e950f30775ac61504aec306bff3667e9b19884d",
+  "information": "dd3d0046df2f8dea0c2890ade456b0514ab77bf0adef29ad4acac17af46a6876"
+ },
+ "code": {
+  "local_precision.py": "a0ea87571974b22d14bad0db600ff9c6a8f5cef0a85b56bd733b71b3f88630c1",
+  "information.py": "1331d39144eb82d04ad3473cadb180c27c64761892f14f782dad936ea81629d4",
+  "fixture.py": "0d80cfc0b0f46d52778975f01f94740570e4035930c6e00b3d64310e45b1f461",
+  "LOCAL_PRECISION.md": "1afe93c61e5c8a9b5b8871b1f90dc7612d4463979df160791679a6aa38197ddb"
+ },
+ "files": {
+  "K_counts.csv": "8e77a5ad83ead8d3e97fba12e57674697ae64e3620e0f39b0cbdb6dcbb05df84",
+  "K_effects.csv": "18b4cd703aa68c9460ec80c11bd550e1d14d71bc85f27ce71f921df8ee651101",
+  "K_modes.csv": "3994cbb54bb7a4f619b4a9aa3edd5cc7d88d1b3d2a0121032d8a9a445bbf9a0a",
+  "Y_counts.csv": "05b0c550d94f153caf100d95db5dfea1562d65fd9bea7e03aedd57cedc16167e",
+  "Y_effects.csv": "029aef2b8340da7c806c015ad7a4655e6bc21e8b07ebc777d2851ebad878b7b9",
+  "Y_modes.csv": "1c085520611787f90ee1ecd6e34dbd19ae81fcf3a82af6795e2ce8b1b74a2ec9",
+  "checks.json": "e98a13a3ecf1338cd5aeae181567864dfdd770ec023b6258bbaa212b350f114a",
+  "source.txt": "b411d73edc3cc5db1640b62cc637a5227d1b7e3e05071968c78d8d6e990d1aa0",
+  "summary.csv": "2fc02a6c0d7fef0024a179c9929b6d6450f4412be61e31ce1e16bd738c7b52c8"
+ }
+}

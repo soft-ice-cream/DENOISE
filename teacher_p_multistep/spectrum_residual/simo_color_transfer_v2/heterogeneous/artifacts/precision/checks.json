@@ -1,0 +1,20 @@
+[
+ {
+  "panel": "Y",
+  "parents": 768,
+  "count": 22464,
+  "conditions": 3072,
+  "half_step_checks": 96,
+  "max_cond": 43572.29293280135,
+  "shift_db": 3.58716655523716e-06
+ },
+ {
+  "panel": "K",
+  "parents": 512,
+  "count": 14976,
+  "conditions": 2048,
+  "half_step_checks": 64,
+  "max_cond": 111062.4290069709,
+  "shift_db": 3.5309587970759955e-06
+ }
+]
