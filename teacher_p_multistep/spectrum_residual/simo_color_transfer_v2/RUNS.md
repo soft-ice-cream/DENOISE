@@ -73,3 +73,42 @@ GitHub 工作流位于仓库根目录 [.github/workflows](../../../.github/workf
 ## 不同测点不同谱
 
 这部分在上述主体冻结和审计后独立实现。另见[异谱方案](heterogeneous/PROTOCOL.md)、[全长实测协议](heterogeneous/ETH.md)和[独立结果](heterogeneous/RESULTS_REPORT.md)。其前向量与上表分列，不重复计数。
+
+| 内容 | Actions 运行号 | 首组或汇总示例 | 本轮完成的白模型等价量 |
+|:---|---:|---:|---:|
+| 预检和同谱退化 | [51512481639](https://github.com/soft-ice-cream/DENOISE/actions/runs/51512481639) | [mtest](heterogeneous/artifacts/mtest/OK.json) | 981 |
+| 异谱仿真 Y00–Y15 | [51512814378](https://github.com/soft-ice-cream/DENOISE/actions/runs/51512814378) | [Y00](heterogeneous/artifacts/Y00/OK.json) | 321024 |
+| Y 统计 | [51515509861](https://github.com/soft-ice-cream/DENOISE/actions/runs/51515509861) | [mixstats](heterogeneous/artifacts/mixstats/OK.json) | 0 |
+| ETH 全长 Z00–Z07 | [51513744268](https://github.com/soft-ice-cream/DENOISE/actions/runs/51513744268) | [Z00](heterogeneous/artifacts/Z00/OK.json) | 116736 |
+| Z 统计 | [51515572031](https://github.com/soft-ice-cream/DENOISE/actions/runs/51515572031) | [zstats](heterogeneous/artifacts/zstats/OK.json) | 0 |
+| 样本核对和接口重放 | [51515876046](https://github.com/soft-ice-cream/DENOISE/actions/runs/51515876046) | [validate](heterogeneous/artifacts/validate/OK.json) | 48 |
+| IPPT 源归档 | [51517729848](https://github.com/soft-ice-cream/DENOISE/actions/runs/51517729848) | [modified](heterogeneous/artifacts/modified/OK.json) | 0 |
+| 附加质量 I00–I05 和残差检验 | [51518233518](https://github.com/soft-ice-cream/DENOISE/actions/runs/51518233518) | [I00](heterogeneous/artifacts/I00/OK.json) | 100224 |
+| I 重新计数 | [51519527318](https://github.com/soft-ice-cream/DENOISE/actions/runs/51519527318) | [imetrics](heterogeneous/artifacts/imetrics/OK.json) | 0 |
+| 精确联合后验控制 | [51519579530](https://github.com/soft-ice-cream/DENOISE/actions/runs/51519579530) | [directions](heterogeneous/artifacts/directions/OK.json) | 27840 |
+| 同模态幅度信息 | [51522368700](https://github.com/soft-ice-cream/DENOISE/actions/runs/51522368700) | [information](heterogeneous/artifacts/information/OK.json) | 0 |
+| K00–07 固定融合和 J00–05 桁架 | [51520360060](https://github.com/soft-ice-cream/DENOISE/actions/runs/51520360060) | [K00](heterogeneous/artifacts/K00/OK.json) | 207872 |
+| K/J 配对核算 | [51524031171](https://github.com/soft-ice-cream/DENOISE/actions/runs/51524031171) | [combine](heterogeneous/artifacts/combine/OK.json) | 0 |
+| 截至 K/J 的哈希和父结构 | [51524444354](https://github.com/soft-ice-cream/DENOISE/actions/runs/51524444354) | [summarycheck](heterogeneous/artifacts/summarycheck/OK.json) | 0 |
+| 三项局部信息匹配 | [51524971576](https://github.com/soft-ice-cream/DENOISE/actions/runs/51524971576) | [precision](heterogeneous/artifacts/precision/OK.json) | 0 |
+| V00–11 和 L00–05 融合 | [51526692843](https://github.com/soft-ice-cream/DENOISE/actions/runs/51526692843) | [V00](heterogeneous/artifacts/V00/OK.json) | 244224 |
+| V/L 统计与配频分解 | [51528449357](https://github.com/soft-ice-cream/DENOISE/actions/runs/51528449357) | [splitstats](heterogeneous/artifacts/splitstats/OK.json) | 0 |
+| 固定输入辅助随机性 | [51529352617](https://github.com/soft-ice-cream/DENOISE/actions/runs/51529352617) | [auxcheck](heterogeneous/artifacts/auxcheck/OK.json) | 44544 |
+| 完整核验与小表 | [51532109159](https://github.com/soft-ice-cream/DENOISE/actions/runs/51532109159) | [releasecheck](heterogeneous/artifacts/releasecheck/OK.json) | 0 |
+
+### 异谱、机理和独立融合的种子
+
+- Y 组 768 父和 Z 组 ETH 16 锤采用[异谱协议](heterogeneous/PROTOCOL.md)及[全长协议](heterogeneous/ETH.md)。结构种子 274301。Y 的逐分组来源见[分组账本](heterogeneous/artifacts/validate/ledger.csv)，含预检后的统计项。核验 27 份历史清单，随后额外执行固定接口 48 个单通道样本等价量。
+- [附加质量桁架](heterogeneous/MODIFIED.md)固定 6 个配置、72 锤、216 条实测加速度与同锤力。已核对同锤输入哈希。[探针](heterogeneous/WHITE_RESIDUAL.md)的系数拟合和风险检验采用不同的噪声重复，不能将不同扰动重复当作不同试件。
+- [单方向替换](heterogeneous/DIRECTIONAL_ORACLE.md)使用 274501，三路机械状态共 36 项，比较精确联合与投影后验。[幅度信息分析](heterogeneous/EXPOSURE.md)沿用 Y 的全部原始输出，整父重抽种子 274511。[首次汇总](https://github.com/soft-ice-cream/DENOISE/actions/runs/51521667169)在少量父结构的分层抽样中因出现一次分母为零而停止。[复核](heterogeneous/artifacts/information/contrasts.csv)仅修改统计层空值处理，记录未定义次数，没有改抽样或再次执行网络。
+- [融合](heterogeneous/FUSION.md)用新仿真结构 274601，噪声 274611，静段 274613，整父重抽 274614。实测仍是同一批 IPPT 72 锤，新扰动 274621，独立静段 274623。K 仿真与 J 实测分别统计。各组脚本记录 SHA-256，合并核算另有指向每组的清单哈希。去噪记录只来自同一锤，不使用参考锤或标签。
+- 桁架、ETH、MANDI 的试验记录只在运行节点按来源约定读取，报告只按对应的仿真真值或实测参照解释。未把实测记录当成无任何本底噪声的真值。全部阶段没有更新或生成模型权重。
+- [局部信息](heterogeneous/LOCAL_PRECISION.md)沿用 768 和 512 两个仿真面板，重抽流 274811、274812，不重新执行模型。[新 384 父和 72 锤单次融合](heterogeneous/SPLIT.md)分别使用 274901 生成结构，274911、274921 生成噪声，辅助扰动种子 274919、274929。配对抽样种子 274914。V 和 L 已和原几组核对对应的结构或加噪观测身份。两次风险分拆计算同一锤的异号扰动，不能把两个符号当作独立观测。
+- [固定输入随机性](heterogeneous/AUXILIARY.md)只再算辅助扰动后的网络输出。基础种子为 275011、275012。V00 的 4 个固定示例和 L00–L05 六个配置的原顺序首锤。每一原观测 16 次，3 种有色谱，每谱 0 和 5 dB，共 960 对随机扰动，没有改动原计分或重新辨识。
+- 固定融合的[首次统计](https://github.com/soft-ice-cream/DENOISE/actions/runs/51523341478)因静段误差字段缺失停止，修复后在 576 个桁架条件上重放静段种子，四类哈希全部对上，不增加前向。旧统计汇总的范围到 K/J 为止，[最终核验](heterogeneous/artifacts/releasecheck/audit.json)另外纳入 V/L 和随机性复核。二者不相加。
+
+## 最后复核
+
+[执行代码](heterogeneous/release_check.py)从已交付的 174 个输入清单检查 1679 个带摘要的文件条目，核验现用白模型、物理头、模板和已有谱头。共 3136 个不同仿真父结构，ID、几何、完整干净波形、首通道哈希均无重复。本轮从同谱开发到随机性复核已交付的单路窗计算合计 1688603 个等价样本，训练更新 0。与原交付一致，未计入失败中断的计算。
+
+[源模型各组件](heterogeneous/artifacts/releasecheck/components.csv) · [所有结构摘要](heterogeneous/artifacts/releasecheck/population.csv) · [分组文件和校验](heterogeneous/artifacts/releasecheck/ledger.csv) · [各方法小表](heterogeneous/artifacts/releasecheck/scores.csv) · [差值小表](heterogeneous/artifacts/releasecheck/comparisons.csv)
