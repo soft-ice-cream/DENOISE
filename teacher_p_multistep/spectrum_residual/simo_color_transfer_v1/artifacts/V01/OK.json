@@ -1,0 +1,40 @@
+{
+ "source": {
+  "simo_color_transfer_v1/phaseB.md": "961324d136156e89bd087788a7b43577c456d624883aecfde6bd02b09f6d043c",
+  "simo_color_transfer_v1/physical.py": "803d6d4c4ea4b1d6f8205f1c1b3afc643e478746509727e0f13547859ae2c1f9",
+  "simo_color_transfer_v1/views.py": "ac789944748a9b91fea6ef52e155520eaf2422eb2df674933ada3d421c0d0607",
+  "simo_color_transfer_v1/panel.py": "8beea7d448dd9436fa6f02a26fca938b9a4c2a02f2eb03b38cdcae4aa20825c7",
+  "simo_color_transfer_v1/calibrator.py": "2d4e7d4ecbb1afe8ed5ee7b608ee2f69bbb77b7e7121bb1dec457ae89aa605ae",
+  "simo_color_transfer_v1/assemble.py": "6029c68fe91c0f669308dd16513aa21e4169c6c716fe3251a4364aae255edd4e",
+  "simo_color_transfer_v1/crio.py": "af87fb54f40a1195ddde034a57356776e533a2ffd6125d3f5b86350c1c1a4ea2",
+  "simo_color_transfer_v1/methods.py": "44aa2f7a8b039f92dc29b197c2d7ffeebb1e58bd16cbbce9859465532b32e88b",
+  "p1_simo_validation_v1/joint.py": "07d9a47f399849b08feed7c3d5c98201e30ed13781efebbfb00053c704025e2e",
+  "mechanical.py": "3f5d39ccda14047a0d56ab2e3c123eaa2829ab86bdf3f23c670684aa87613ccd",
+  "stable.py": "bc60745a2125b13a13dbab6ae79f601b77e1ee34b8d5054f3929c5fa1f1ae8f0",
+  "reader.py": "3193e28de163f2e64842473621d8f224e555bd4c49a75ec4b6a13c0f6ca058ba",
+  "train.py": "ad8af3331ed457c1bed83ab77618fb8cba0c31a3be3ebedb616a0ec8e5c341dd",
+  "infer.py": "5fad505239db51044c97678ea4830f9d0b46e2941e01113270a8bd86ad9dd897",
+  "templates.json": "2dbf17577bd0f7b137a7e479581775b0ea18602acfcadb62a9505ca0127132d7"
+ },
+ "seed": 273112,
+ "split": 273102,
+ "teacher": "63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f",
+ "nfe": 1408,
+ "bs": "28a6193c4018206eb5432ed5bd81e8ed9801b61b6689f645cf4099c02a88a1d2",
+ "updates": 0,
+ "records": 1408,
+ "fit": {
+  "R": "65d9e4f4bbce6ee97440479ad44cdcd2955c441f5329c1cd1f6830f17bf1e9d0",
+  "S": "d9e746721bdc6517f020e8669ae360aa536ea2309ca744b2a64c3ce67576232b",
+  "J": "a231ccc72839aa6e3a18c688b5ef4722c7c76ee4ebc862eba70e1a3763c17e22",
+  "JW": "09ceb89fb82a9b2c786db1a3d6548aa93d6d9de3aebc4552f2d21eb4da62d90b",
+  "J0": "7a6f93d5b940c742480f6613535c271d79bb876daa063a1f2c61201f9140d864"
+ },
+ "files": {
+  "digests.json": "a484c1a597a2e97e26fc8a56983b7605818e59728de348646db328421b3108f0",
+  "matched.csv": "67c0e635bc468f910472584f4dd93bad45adc412fa96ac1c3a5edf959dbba3b9",
+  "parents.json": "974613cd4fc39d47166de8b992c76353b74600877903dbc8bbba49cf4c095a7c",
+  "records.csv": "3d654fba5043df1157a5ab3bbee18541e2c23a70a698728534c09e14596685bb",
+  "source.txt": "dfd18e361be39f6670182c3f8cb34b63f14a633ae375bdc22f2b69d7a202b63f"
+ }
+}
