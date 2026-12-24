@@ -1,0 +1,23 @@
+{
+ "eligible": false,
+ "primary": {
+  "group": "all",
+  "parents": 512,
+  "events": 2048,
+  "method": "J",
+  "metric": "shape_f1",
+  "value": 0.7678162088394682,
+  "base": "U",
+  "base_value": 0.7794942558399018,
+  "delta": -0.011678047000433622,
+  "lo": -0.022591523722662134,
+  "hi": -0.0010541555146293573,
+  "source": "all",
+  "contrast": "J-U"
+ },
+ "active": 1986,
+ "seed": 273117,
+ "structures": 512,
+ "test_cols": 2048,
+ "white": 1024
+}
