@@ -1,0 +1,24 @@
+{
+ "max_disagreement": 1.970645868709653e-15,
+ "paired_comparisons": 450,
+ "parents": 512,
+ "records": 25600,
+ "active": [
+  {
+   "db": "0",
+   "count": 512,
+   "within": 487,
+   "below": 0,
+   "above": 25
+  },
+  {
+   "db": "5",
+   "count": 512,
+   "within": 506,
+   "below": 0,
+   "above": 6
+  }
+ ],
+ "unique_poles": 75401,
+ "reference": "U"
+}
