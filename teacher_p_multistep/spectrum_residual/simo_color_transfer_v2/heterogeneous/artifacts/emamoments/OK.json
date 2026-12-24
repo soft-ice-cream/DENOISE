@@ -1,0 +1,12 @@
+{
+ "nfe": 0,
+ "updates": 0,
+ "reference": "7a0d4b0929ae076708bee32a7a99b30b0937536c0126802127bf4242d21fc4be",
+ "script": "b7f2cf611bbcda090f5f15b9a3a3bd5e3e871d3f64621c9da500a81e738bf827",
+ "posthoc_seed": 275074,
+ "files": {
+  "components.csv": "457b7f297d2d857ca94f0f256c46a56cca22bfcf52711869a7ffe9f327282c07",
+  "moments.csv": "a30428a66218ac103df396c3356cb7e99635d10b6518439d3d60f7018ec54a05",
+  "source.txt": "6fcac32bc1d7ad78a4693d278c084e5a3d90234193e1914669d0481b9180b015"
+ }
+}
