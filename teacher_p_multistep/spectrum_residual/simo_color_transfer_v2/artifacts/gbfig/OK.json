@@ -1,0 +1,25 @@
+{
+ "nfe": 0,
+ "updates": 0,
+ "code": "722d60dc271e38df88638060f22d436522095b60916d80fedf0d661bec3140b6",
+ "sources": {
+  "Q00": "ee2a9794a563afc04cd20ef89313a89a2ce4474d1abae373dbfe7caabe90136e",
+  "gbstats": "777bc42d6ed99455fe6381bc3045991bd5afaf78c05787056e4476d2797f40c9",
+  "ethstats": "2da547d0849a4db1c14b65fa5de7fbdca88cb4efd9603bf3d4d158c2b73e0aa7",
+  "stressstats": "afa36f806903583e7fc953b32299b4515c48121889587a50a85662a193c94daa",
+  "ippt": "9116aead835ab7521896ca2cfd37d189d10fe801ba13b4792dbf80bf6f50b2f3",
+  "mhold": "2bab01ea294da347885b7da079d73d785318ba1aa8e19dd44ba83613c33fec60"
+ },
+ "frf_arrays": 268,
+ "frf_images": 196,
+ "files": {
+  "GALLERY.md": "eba5428eef98ec00d11eb0f282183ae6c28999964fb8fb44e6e5991bdc3be19f",
+  "complex_frf.npz": "09a0d70cbfcb52792959a377104a32456bc16956bd027d6f8a7d85eccede1ff2",
+  "frf.json": "87577760ef86c8aa3cae8670e59e6061deef06a201cde92bb60d85d0656ea1a6",
+  "index.csv": "c84f461976dfef808b2ad1fab0bdee2ec1d98f3b24ac69661c18e5ba051e79d2",
+  "locked.png": "c4f64c770133f58ecdc014d36926b93ea9919d7f295f5c99ab83a3da1346236d",
+  "measurement.png": "127c720f62078b8aeaf043213bc9f11ff6b63cf3dbeebbb010b38b0cc3859a4f",
+  "source.txt": "64c73c50a0adeb4ead11a983cf7def781c6e4eb1d0dc59cb732dc25f9d7d52e7",
+  "stress.png": "55f1dc1c3f211833f8a4f4a47c9a9ada48f77e000ae7bd356b72979e57dc6899"
+ }
+}
