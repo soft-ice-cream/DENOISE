@@ -39,3 +39,11 @@
 [新一批完整报告](heterogeneous/SPLIT_RESULTS.md) · [识别、噪声与计算约定](RUNS.md) · [最终取舍](DECISION.md)
 
 **模型来源**　白入口为已有的 P1 单步模型，含物理输入与字典合成头。三个既有残差头已使用有色仿真监督，本次冻结并直接使用。精确平谱会令修正项归零，这是白色退化校验，不能证明白 Score 精确。
+
+**看一个具体例子。** [密集结构 274901-4-000 的独立分图](heterogeneous/artifacts/releasecheck/GALLERY.md)有三路加速度、七个仿真模态。在延迟共同源、0 dB 下，原始观测、MU、M 的复频响相对误差分别为 0.714、0.252、0.135，联合 F1 为 44.4%、54.5%、72.7%。同一记录中，经验维纳的相对误差 0.286，联合 F1 也有 72.7%。这展示了为什么要把两项指标分开看。四条记录在看结果前按结构层的首条指定，不替代全体统计。
+
+## 检查原数据
+
+- [七组各方法、信噪比和噪声条件的小表](heterogeneous/artifacts/releasecheck/scores.csv) · [对照差值](heterogeneous/artifacts/releasecheck/comparisons.csv) · [计算来源](heterogeneous/artifacts/releasecheck/audit.json)
+- [四类仿真的独立频响图](heterogeneous/artifacts/releasecheck/GALLERY.md) · [多路复数频响](heterogeneous/artifacts/releasecheck/frequencies.npz) · [原时域数据](heterogeneous/artifacts/V00/examples.npz)
+- [固定波形、只换辅助随机数的复核](heterogeneous/AUXILIARY_RESULTS.md)。在 10 条固定多测点记录上，输出相对参考频响范数的波动中位数为仿真 1.24%、桁架 2.43%。它们是 16 次重复的数值稳定性指标，没有增加独立结构数。
