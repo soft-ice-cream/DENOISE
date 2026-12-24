@@ -1,0 +1,12 @@
+orientlab 0 band 0 W 10 576 120
+orientlab 0 band 0 D 10 1152 240
+orientlab 0 band 0 L 10 1728 360
+orientlab 0 band 5 W 10 2304 480
+orientlab 0 band 5 D 10 2880 600
+orientlab 0 band 5 L 10 3456 720
+orientlab 1 band 0 W 10 4032 840
+orientlab 1 band 0 D 10 4608 960
+orientlab 1 band 0 L 10 5184 1080
+orientlab 1 band 5 W 10 5760 1200
+orientlab 1 band 5 D 10 6336 1320
+orientlab 1 band 5 L 10 6912 1440
