@@ -1,0 +1,15 @@
+{
+ "source": "180667af82f5259092a83948c4fe467c2e48154aa27727339fabe43bc790a4f9",
+ "confirmation": "e99e16a4d2927e376b1c0bcd45335b43987e9c391a76bbfc9d0c6b0e75e55713",
+ "nfe": 0,
+ "updates": 0,
+ "files": {
+  "generic.csv": "96dbac0ce41207a34ae93dddd68d125340166f4764ce0595cc694589f4aeeb30",
+  "generic.json": "de587a9b8ad1f6644859b3f5149b006c6ba2c6b37a622f319953f1710295145e",
+  "generic.npz": "abfb4c5beb16df79fd71fc8fa083b4abb31f6937e4cdb5d207ddad24e7544620",
+  "native.csv": "046cf86052ed892d913f7f69371f8b56c689e031f0caaaa19cce9e93dde5f778",
+  "native.json": "87c9387d6a57181c3402b2faee150e3a4c2cc8fac06e7a9466c513a1e25ca844",
+  "native.npz": "8bb75d476514b7d21578ef200d7db9ad7578c3ea5e6853102cabd7582185f070",
+  "source.txt": "f9f0b25b9fa5a1bd9a769f72c43b4444730507b26d13a95d7a228658f1cab76d"
+ }
+}

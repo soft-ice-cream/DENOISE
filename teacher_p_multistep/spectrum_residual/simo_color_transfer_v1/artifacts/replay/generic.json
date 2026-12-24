@@ -1,0 +1,168 @@
+{
+ "cpu": {
+  "MMX": true,
+  "SSE": true,
+  "SSE2": true,
+  "SSE3": true,
+  "SSSE3": true,
+  "SSE41": true,
+  "POPCNT": true,
+  "SSE42": true,
+  "AVX": true,
+  "F16C": true,
+  "XOP": false,
+  "FMA4": false,
+  "FMA3": true,
+  "AVX2": true,
+  "AVX512F": false,
+  "AVX512CD": true,
+  "AVX512ER": false,
+  "AVX512PF": false,
+  "AVX5124FMAPS": false,
+  "AVX5124VNNIW": false,
+  "AVX512VPOPCNTDQ": true,
+  "AVX512VL": true,
+  "AVX512BW": true,
+  "AVX512DQ": true,
+  "AVX512VNNI": true,
+  "AVX512IFMA": true,
+  "AVX512VBMI": true,
+  "AVX512VBMI2": true,
+  "AVX512BITALG": true,
+  "AVX512FP16": false,
+  "AVX512_KNL": false,
+  "AVX512_KNM": false,
+  "AVX512_SKX": false,
+  "AVX512_CLX": false,
+  "AVX512_CNL": false,
+  "AVX512_ICL": false,
+  "AVX512_SPR": false,
+  "VSX": false,
+  "VSX2": false,
+  "VSX3": false,
+  "VSX4": false,
+  "VX": false,
+  "VXE": false,
+  "VXE2": false,
+  "NEON": false,
+  "NEON_FP16": false,
+  "NEON_VFPV4": false,
+  "ASIMD": false,
+  "FPHP": false,
+  "ASIMDHP": false,
+  "ASIMDDP": false,
+  "ASIMDFHM": false,
+  "SVE": false,
+  "RVV": false
+ },
+ "shards": [
+  {
+   "tag": "C00",
+   "geometry_misses": 0,
+   "clean_misses": 0,
+   "raw_matches": 6
+  },
+  {
+   "tag": "C01",
+   "geometry_misses": 13,
+   "clean_misses": 1,
+   "raw_matches": 0
+  },
+  {
+   "tag": "C02",
+   "geometry_misses": 0,
+   "clean_misses": 0,
+   "raw_matches": 6
+  },
+  {
+   "tag": "C03",
+   "geometry_misses": 0,
+   "clean_misses": 0,
+   "raw_matches": 6
+  },
+  {
+   "tag": "C04",
+   "geometry_misses": 4,
+   "clean_misses": 2,
+   "raw_matches": 0
+  },
+  {
+   "tag": "C05",
+   "geometry_misses": 9,
+   "clean_misses": 0,
+   "raw_matches": 6
+  },
+  {
+   "tag": "C06",
+   "geometry_misses": 3,
+   "clean_misses": 0,
+   "raw_matches": 6
+  },
+  {
+   "tag": "C07",
+   "geometry_misses": 0,
+   "clean_misses": 0,
+   "raw_matches": 6
+  },
+  {
+   "tag": "C08",
+   "geometry_misses": 5,
+   "clean_misses": 0,
+   "raw_matches": 6
+  },
+  {
+   "tag": "C09",
+   "geometry_misses": 5,
+   "clean_misses": 0,
+   "raw_matches": 6
+  },
+  {
+   "tag": "C10",
+   "geometry_misses": 4,
+   "clean_misses": 1,
+   "raw_matches": 0
+  },
+  {
+   "tag": "C11",
+   "geometry_misses": 10,
+   "clean_misses": 1,
+   "raw_matches": 0
+  },
+  {
+   "tag": "C12",
+   "geometry_misses": 6,
+   "clean_misses": 0,
+   "raw_matches": 6
+  },
+  {
+   "tag": "C13",
+   "geometry_misses": 10,
+   "clean_misses": 3,
+   "raw_matches": 0
+  },
+  {
+   "tag": "C14",
+   "geometry_misses": 6,
+   "clean_misses": 0,
+   "raw_matches": 6
+  },
+  {
+   "tag": "C15",
+   "geometry_misses": 6,
+   "clean_misses": 1,
+   "raw_matches": 0
+  }
+ ],
+ "valid": [
+  "C00",
+  "C02",
+  "C03",
+  "C05",
+  "C06",
+  "C07",
+  "C08",
+  "C09",
+  "C12",
+  "C14"
+ ]
+}
