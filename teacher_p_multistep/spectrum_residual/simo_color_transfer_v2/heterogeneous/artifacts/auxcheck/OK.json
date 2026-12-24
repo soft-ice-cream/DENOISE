@@ -1,0 +1,20 @@
+{
+ "nfe": 44544,
+ "updates": 0,
+ "teacher": "63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f",
+ "bs": "28a6193c4018206eb5432ed5bd81e8ed9801b61b6689f645cf4099c02a88a1d2",
+ "source": "f6522e121adf5d91c8c6e73a1000a5fb4bf0a17bc2dd2a1ac0a7be4cf3ebf31a",
+ "code": "54ca1077c780ef3a7ea3587ff74380390f4ed176bd7e767b20f47e3455c691d3",
+ "design": "976b54b8f035bdde8bef1bab67f28c5255682d1221b54e237d88ff64c6a1e027",
+ "reps": 16,
+ "keys": [
+  275011,
+  275012
+ ],
+ "files": {
+  "by_event.csv": "a0fe6924c984eb409a08d2cb7162754b9275fd4cb4355ea69c6c1353af761ffa",
+  "seeds.csv": "2f16852431e9d637ccf9b8df462e17f2f4477f705a7607d73deaad29a8cf0bc6",
+  "source.txt": "582edb31d5a222104af80446d4ec6bc77b09b8e24f0098d8c138d2c5764bf1fe",
+  "summary.csv": "19e8980439238baca5e2e25d57987de7d4c261dfa83e9ca307698f2b3e7ac3bb"
+ }
+}
