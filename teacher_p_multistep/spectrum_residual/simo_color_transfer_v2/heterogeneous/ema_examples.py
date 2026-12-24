@@ -7,7 +7,7 @@ import sys
 root=Path(__file__).resolve().parent/'artifacts'
 out=root/sys.argv[1];src=root/'E00'
 assert verify(src)['updates']==0 and verify(root/'emaresults')['records']==12384
-g=[r for r in rows(src/'metrics.csv') if int(r['n'])==1 and (r['spectrum']=='native' or (r['spectrum']=='R' and r['db']=='0'))]
+g=[r for r in rows(src/'metrics.csv') if int(r['n'])==1 and ((r['method'],r['spectrum'],r['db'])==('clean','-1','native') or (r['spectrum']=='R' and r['db']=='0'))]
 tech=['clean','raw','MU','M','SU','S','Wjoint','Wpool']
 captions=['Reference','Noisy','White, dense','Spectrum, dense','White, sparse','Spectrum, sparse','Joint Wiener','Pooled Wiener']
 colors=['#183f5f','#798996','#7153a0','#007862','#9c6392','#1a819e','#bd6119','#985348']

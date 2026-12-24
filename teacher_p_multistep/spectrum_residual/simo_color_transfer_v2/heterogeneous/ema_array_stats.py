@@ -18,7 +18,14 @@ quot={'weak':('weak_success','weak_n'),'strong':('strong_success','strong_n'),'c
 conditional=['fn_rel','dz_signed_pp','dzpp','dz_rel','mac','mpc','mode_mpc','dmpc','node_error',
     'nonnode_error','angle_deg','qcoef_rel','qcoef_amp','mass_valid','mass_rel']
 allstats=basic+list(quot)+conditional
-def key(p):return (int(p['id']),int(p['drive']),p['spectrum'],int(p['db']),p['method']+p['n'])
+def key(p):
+    # Frozen source 51540411130 passed sp,db instead of db,sp ONLY for the
+    # clean metadata. Neither variable enters inference or the modal fit.
+    if p['method']=='clean':
+        assert (p['spectrum'],p['db'],p['n'])==('-1','native','1')
+        return (int(p['id']),int(p['drive']),'native',-1,'clean1')
+    assert p['spectrum'] in ('W','Mx','R','Pink') and p['db'] in ('0','5')
+    return (int(p['id']),int(p['drive']),p['spectrum'],int(p['db']),p['method']+p['n'])
 def item(q):return q[:4]
 def validate():
     m={};s=defaultdict(dict);led=[];audit=[];bills={};source=None
@@ -66,7 +73,7 @@ def validate():
             assert sha_bytes(z[prefix+'clean'])==next(p['clean'] for p in audit if int(p['id'])==i and int(p['drive'])==j)
     save(out/'verification.json',dict(bills=bills,scores=len(m),truth_rows=sum(map(len,s.values())),
         physical_issues={k:max(fn(p[k]) for p in audit) for k in ('dynamic','moment','unit_error','time')},
-        nfe=sum(p['nfe'] for p in bills.values()),source=source,geometry=48,recordings=96,exposures=768))
+        nfe=sum(p['nfe'] for p in bills.values()),source=source,geometry=48,recordings=96,exposures=768,clean_metadata_normalized=96))
     tab(out/'exposures.csv',[dict(spectrum=q,db=db,average=np.mean(a),min=min(a),max=max(a))
         for q,db in product(('Mx','W','R','Pink'),(0,5))
         for a in [[fn(r['realized']) for r in led if r['spectrum']==q and int(r['db'])==db]]])
