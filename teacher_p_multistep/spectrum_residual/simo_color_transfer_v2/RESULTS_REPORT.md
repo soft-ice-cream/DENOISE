@@ -4,6 +4,8 @@
 
 > 本文保留同谱研究原始结果。不同测点噪声谱不同时，见[新的独立确认](heterogeneous/RESULTS_REPORT.md)和[推理接口](heterogeneous/README.md)。各批独立列出。
 
+> 本页为同谱阶段。后续加入了不同传感器谱、延迟共源和实际长记录。最新结论见[进展简报](PROGRESS.md)和[最终判定](DECISION.md)。[异谱仿真](heterogeneous/RESULTS_REPORT.md) · [固定各半](heterogeneous/FUSION_RESULTS.md) · [单锤自适应](heterogeneous/SPLIT_RESULTS.md) · [白教师误差分析](heterogeneous/MECHANISM.md)
+
 ## 结论先看
 
 **在预先锁定的低信噪比、多测点机械仿真中，迁移有效。** 将同一次锤击的测点按四组固定正交基做线性组合，分别以正负极性去噪，逆变换后平均。这个方法记为 GB。它沿用原白模型和原谱校正头，训练更新为零。每路使用 8 次白模型前向，比原谱校正多 7 次。没有假设新的时程服从原始信号先验，也没有把结果认定为精确有色 Score。
