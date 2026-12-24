@@ -17,7 +17,9 @@ def process(name):
             assert v['method'] not in e
             e[v['method']]=v
             e.update(id=v['id'],st=v['st'],rep=v['rep'],spectrum=v['spectrum'])
-    assert len(co)==768 and len(obs)==len({v['input'] for v in obs})==384
+    assert len(co)==768 and len(obs)==len({v['observation'] for v in obs})==384
+    for k in ('correlated','innovation','quiet','estimate_hash'):assert len({v[k] for v in obs})==384
+    assert len({v['known_hash'] for v in obs})==192
     assert all(len(g)==17 for g in co.values())
     vals=[];summary=[];details=[]
     for scene in ('novel','spatial'):
