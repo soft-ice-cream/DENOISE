@@ -39,6 +39,7 @@ jobs:
             teacher_p_multistep/spectrum_residual/simo_color_transfer_v2
             teacher_p_multistep/spectrum_residual/p1_simo_validation_v1/artifacts
             teacher_p_multistep/spectrum_residual/run01
+            scripts
       - run: git pull --ff-only origin main
       - uses: actions/setup-python@v5
         with:
