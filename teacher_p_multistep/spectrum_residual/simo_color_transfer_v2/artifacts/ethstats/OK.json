@@ -1,0 +1,23 @@
+{
+ "nfe": 0,
+ "updates": 0,
+ "bill": 46080,
+ "sources": {
+  "E00": "ec343a9f219e90efb021a52f11e99a13d394c35345517a1e98073a513df885d7",
+  "E01": "fb51d82ebefb72197f8fb7873797432f6b2aa850219875f99e378ca68a7256ae",
+  "E02": "df882f869b5a7bc9bc4f82ded2c529b5e627c7f3cdbdb6ac0347b8e640aee2f5"
+ },
+ "script": "a8f6984f3ae602c590fe8ac4c48e09d9001d3bc7c279da0ee7200c989a364623",
+ "tests": 3,
+ "hits": 16,
+ "channels": 6,
+ "seed": 274201,
+ "files": {
+  "differences.csv": "cb950a0a0834415b7be3d6e79f55b382e1ba059d947c246961fb6aa8614be53f",
+  "exposure.csv": "be20f1bdab5d573c1f15e8df177c3ee1c30afb4e4dedc23a0bcd719b1d499c74",
+  "focus.csv": "5df2152a0e3a65c070be1ac399b4730f74e65df2323210946d88af80eef62013",
+  "source.txt": "fbf0fea29e0bf358127e61b495e61dee57d492ff63580d96ed50fe418df3bd1a",
+  "summary.csv": "ffaa11e90cc8610c1d30056b7eb5ec6d22a0fdddd5a45c9faac9412e7b43dd35",
+  "unperturbed.csv": "0bcb17491c18de540770f86fd612c8c47bbff5c8bec68cd4be86d4c9ecb4bab4"
+ }
+}
