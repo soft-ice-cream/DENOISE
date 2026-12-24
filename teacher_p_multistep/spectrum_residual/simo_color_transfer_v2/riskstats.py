@@ -21,22 +21,24 @@ def choices(src):
 def collect(tag):
     d=data/tag;ledger={};nfe=0
     m,p,arms,co,hit,v=get_records('V',8)
-    metrics=[];allch=[]
+    metrics=[];allch=[];diffs=[];rep=[]
     for i in range(8):
         h=data/f'A{i:02d}';b=verify(h)
         ledger[h.name]=sha(h/'OK.json')
         assert b['parent']==m['sources'][f'V{i:02d}'] and b['teacher']==m['teacher']
         nfe+=b['nfe']
         allch.extend(rows(h/'choices.csv'))
+        diffs.extend(rows(h/'differences.csv'));rep.extend(rows(h/'replay.csv'))
         for t in rows(h/'records.csv'):
             k=t['id'],t['rep'],t['spectrum']
-            assert t['method'] not in co[k]
+            assert (t['method'] not in co[k]) == (t['method'] in ('S','H'))
             co[k][t['method']]=t
     assert len(allch)==len(co)==192*6
     for label,cat in [('pooled','DL'),('W','W'),('D','D'),('L','L')]:
         r=[u for u in co.values() if u['spectrum'] in cat]
         a,p=compare.paired(label,r,['raw','U','BS','WB','Wiener','S','H'],'BS',274151,B=5000)
         metrics+=a
+    tab(d/'differences.csv',diffs);tab(d/'replay.csv',rep)
     tab(d/'statistics.csv',metrics);tab(d/'focus.csv',shortview(metrics))
     tab(d/'diagnostics.csv',choices(allch))
     tab(d/'panel.csv',allch)
