@@ -1,0 +1,9 @@
+M2-M5 https://info.ippt.gov.pl/~ljank/benchmark/modified_M2-M5.7z ccba9fbed1c644cd2a8e15d25f1326c4af7dd834c8caf1e57f93e8448b3e6b4f 36 ['M2-M5_E1Z_S1Z_Test_1.txt', 'M2-M5_E1Z_S1Z_Test_2.txt', 'M2-M5_E1Z_S1Z_Test_3.txt']
+{'case': 'M2-M5', 'db': 0, 'spectrum': 'W'} 1440
+{'case': 'M2-M5', 'db': 0, 'spectrum': 'Mx'} 2880
+{'case': 'M2-M5', 'db': 0, 'spectrum': 'X'} 4320
+{'case': 'M2-M5', 'db': 0, 'spectrum': 'R'} 5760
+{'case': 'M2-M5', 'db': 5, 'spectrum': 'W'} 7200
+{'case': 'M2-M5', 'db': 5, 'spectrum': 'Mx'} 8640
+{'case': 'M2-M5', 'db': 5, 'spectrum': 'X'} 10080
+{'case': 'M2-M5', 'db': 5, 'spectrum': 'R'} 11520

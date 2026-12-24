@@ -1,0 +1,9 @@
+M3 https://info.ippt.gov.pl/~ljank/benchmark/modified_M3.7z 4e4dd37d605bd43b114047ee013cf2b57ba7f3f8fe477080b853bf152d122467 36 ['M3_E1Z_S1Z_Test_1.txt', 'M3_E1Z_S1Z_Test_2.txt', 'M3_E1Z_S1Z_Test_3.txt']
+{'case': 'M3', 'db': 0, 'spectrum': 'W'} 1440
+{'case': 'M3', 'db': 0, 'spectrum': 'Mx'} 2880
+{'case': 'M3', 'db': 0, 'spectrum': 'X'} 4320
+{'case': 'M3', 'db': 0, 'spectrum': 'R'} 5760
+{'case': 'M3', 'db': 5, 'spectrum': 'W'} 7200
+{'case': 'M3', 'db': 5, 'spectrum': 'Mx'} 8640
+{'case': 'M3', 'db': 5, 'spectrum': 'X'} 10080
+{'case': 'M3', 'db': 5, 'spectrum': 'R'} 11520

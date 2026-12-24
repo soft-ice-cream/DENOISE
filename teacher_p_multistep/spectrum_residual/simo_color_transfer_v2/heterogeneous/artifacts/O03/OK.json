@@ -1,0 +1,56 @@
+{
+ "source": {
+  "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/adapter.py": "a69d567527df4d2a9bc5abda2f1afaea2459866bcfac89350ffad52baff6a45a",
+  "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/PROTOCOL.md": "9f9e960b2cd8a9b32e3126d258217b6a9a06b6b68a88e06ab02df5dba162bc7a",
+  "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/orientation.py": "eaa97d17ff55d2b8a195846fe2eac95caf5a59f74dc5048636357e6c2c610fc7",
+  "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/fixture.py": "0d80cfc0b0f46d52778975f01f94740570e4035930c6e00b3d64310e45b1f461",
+  "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/marginal_noise.py": "d646b83e2a55a08bea0363b9990631568c7dd14d776e97a516827f4dc7e4e79e",
+  "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/structure_files.py": "a6912e448f47be990b1c681ad8aa9303e94733404caa4f90cd1e986161ed693e",
+  "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/truss.py": "40cfda47368d811a09ff2b7933fcafbf5b99a967625e8e9d8ffdcac5cbb16435",
+  "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/ema_ippt.py": "9cd529688861254e2638f4e9fd0ba08e01b5b03217400157f152293da13c9b6a",
+  "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/GLS_DESIGN.md": "3dd3269dadaf4d8f4e784eb846ebb111dee1089ebf2b419e31cf366ff516e607",
+  "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/ema_gls.py": "007a74cbc205e0aa1b54c0d884889c4bf6842a3d8c1fbad9a3744a7199ecda4b",
+  "scripts/ippt_plscf.py": "e3eed604754c22e6cf1104c3157ca3ce95339e5cab6165a030c8c12df23c408b",
+  "scripts/ippt_audit.py": "ad3a51b2b6a37f5f06e111c40d1036ae84c1bb9c136c6b8d493306e1d75f9300",
+  "teacher_p_multistep/spectrum_residual/simo_color_transfer_v1/crio.py": "af87fb54f40a1195ddde034a57356776e533a2ffd6125d3f5b86350c1c1a4ea2",
+  "teacher_p_multistep/spectrum_residual/simo_color_transfer_v1/methods.py": "44aa2f7a8b039f92dc29b197c2d7ffeebb1e58bd16cbbce9859465532b32e88b",
+  "teacher_p_multistep/spectrum_residual/simo_color_transfer_v1/physical.py": "803d6d4c4ea4b1d6f8205f1c1b3afc643e478746509727e0f13547859ae2c1f9",
+  "teacher_p_multistep/spectrum_residual/simo_color_transfer_v1/views.py": "ac789944748a9b91fea6ef52e155520eaf2422eb2df674933ada3d421c0d0607",
+  "teacher_p_multistep/spectrum_residual/mechanical.py": "3f5d39ccda14047a0d56ab2e3c123eaa2829ab86bdf3f23c670684aa87613ccd",
+  "teacher_p_multistep/spectrum_residual/train.py": "ad8af3331ed457c1bed83ab77618fb8cba0c31a3be3ebedb616a0ec8e5c341dd",
+  "teacher_p_multistep/spectrum_residual/templates.json": "2dbf17577bd0f7b137a7e479581775b0ea18602acfcadb62a9505ca0127132d7",
+  "teacher_p_multistep/spectrum_residual/p1_simo_validation_v1/joint.py": "07d9a47f399849b08feed7c3d5c98201e30ed13781efebbfb00053c704025e2e",
+  "teacher_p_multistep/spectrum_residual/reader.py": "3193e28de163f2e64842473621d8f224e555bd4c49a75ec4b6a13c0f6ca058ba",
+  "teacher_p_multistep/spectrum_residual/stable.py": "bc60745a2125b13a13dbab6ae79f601b77e1ee34b8d5054f3929c5fa1f1ae8f0",
+  "teacher_p/model.py": "2ec60dfeb052f803d1f0e06e217c87333eceae7949d6aa4c4e617c6be189f0ca"
+ },
+ "updates": 0,
+ "nfe": 11520,
+ "teacher": "63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f",
+ "bs": "28a6193c4018206eb5432ed5bd81e8ed9801b61b6689f645cf4099c02a88a1d2",
+ "case": "M2-M5",
+ "seed": 275081,
+ "control": [
+  {
+   "identity": 2.3714202776873033e-15,
+   "normal": 1.9022409341692088e-16,
+   "closure": 5.587867327698327e-16,
+   "min_psd": -1.525241082844707e-16,
+   "theory_ratio": 1.0
+  },
+  {
+   "identity": 9.603484111856796e-16,
+   "normal": 2.1971247760769642e-16,
+   "closure": 8.204507230158921e-16,
+   "min_psd": 1.9389904491563922e-05,
+   "theory_ratio": 0.7766795514037784
+  }
+ ],
+ "files": {
+  "algebra.csv": "ed3881ede5133bda465a8bf25798e11cddf07a7db82d16cb4d534bcd475997d3",
+  "exposure.csv": "01a11b399b8b2c81762ff3d82a950866a4d2da036d7189d998e5702005ff0ad4",
+  "links.csv": "d91eeb91afcab402042f6fb183b29908bc664c757b77507133436c4d58c88df8",
+  "scores.csv": "9fc152ae1423906d461002ba0b3299a70c492986c0e8489f1acdad491217f35b",
+  "source.txt": "b7f375206f1b04d4f08a19b7ca8cae6b3f6aa82bcc454a5532b2e779c798d15d"
+ }
+}
