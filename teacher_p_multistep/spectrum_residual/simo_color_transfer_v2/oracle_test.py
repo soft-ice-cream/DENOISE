@@ -16,7 +16,8 @@ class ExactWhite:
     def __init__(self,m):self.post=m
     def predict(self,x,s):
         assert np.all(s==ctrl.SIGMA)
-        return self.post(x)
+        # The sealed P1 interface and the BS head both exchange FP32 arrays.
+        return self.post(x).astype("f4")
 def px(X,W,ids):
     return np.stack([np.sum(X[I]*W[I])/(len(I)*N) for I in ids])
 def run(tag):
@@ -49,7 +50,7 @@ def run(tag):
             bill+=cost
             if letter=='W':assert np.max(abs(exact['U']-solo))<2.e-6
             tests[letter+str(db)]=dict(x=sha_bytes(X),y=sha_bytes(y),joint=sha_bytes(real),per_channel=sha_bytes(solo),
-                           posterior_max=weights.max(1).mean(),posterior_sum_error=max(abs(weights.sum(1)-1)))
+                           white_interface_max_abs=float(np.max(abs(white.post(y)-exact["U"]))),posterior_max=weights.max(1).mean(),posterior_sum_error=max(abs(weights.sum(1)-1)))
             for metric_name in ('time','score','frf'):
                 def inner1(a,b):
                     if metric_name=='time':return px(a,b,ids)/ctrl.SIGMA**2
