@@ -1,0 +1,26 @@
+{
+ "nfe": 0,
+ "upstream_nfe": 13824,
+ "updates": 0,
+ "source": "a84269159ca1dac38c44f8ba35b5ab9aa4c2c8b485d7590106abe670fc76768a",
+ "configurations": {
+  "M1": "db04d1c60a5afc014bd64964caf7bcc6e2f53caf155ff04fb5c45154344732f0",
+  "M3": "ce9c67182224e4b492883587adeac5d9fd20d7e645b8780c543662e654d2a9fa",
+  "M4": "e9e7846c2ea89a6cc69961dd0b7e5a8ee6456c6018f75939061588cc78ba11bd",
+  "M2-M5": "7d8e3f76702cf1ed587d1f79b91c7f03ecd8ec31b9e5549f7bf2a7adb57db6d1",
+  "M3-M4": "5235643299b42759870482adee00045cfd08cc011e70a641dd87f77d8791cecd",
+  "M3-M5": "d9da705642d8a46be5d01117e8d458b3890d5056f53969b58c86892740b8f0c0"
+ },
+ "equal_hashes": 1536,
+ "comparisons": 2304,
+ "max_abs_frf_difference": 2.8932982232277027e-08,
+ "folds": 5940,
+ "files": {
+  "color_config_deltas.csv": "0d4fe129cd416e04e59c39abbaa1ba2e495675a051476265592a1fdeed8bb978",
+  "configuration.csv": "3a90c8d35df2505da06987105d0f318de28659fda945fdf4e39f7d5477cd8488",
+  "contrasts.csv": "94edb1ab900da03afeccf94e93622d6ce2f638abed3a5f7ee7cd181519e0b7bb",
+  "few.png": "d2d877be5bfcf8ff840026e01f6256b3e256da6511bc031578d6167a7fdc74c4",
+  "means.csv": "c02965f8e6ad5f38577a6beba2db17d861bfe5d1ebaf618b7773e26d4f9b75af",
+  "source.txt": "59e113c1c8f961b474bc39d3aaeba6a8454e7fd7dcf9b676f8f37d5b39d1b64e"
+ }
+}
