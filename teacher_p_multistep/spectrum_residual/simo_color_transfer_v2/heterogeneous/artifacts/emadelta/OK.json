@@ -1,0 +1,14 @@
+{
+ "nfe": 0,
+ "updates": 0,
+ "comparisons": 8640,
+ "worst": 1.4210854715202004e-14,
+ "parent": "81d77d54f666ded583328e8e30208a312e08a596e8dbb6d1e40f32cdb3313b49",
+ "source": "e684c9d146469e9270459adf2e560a8f117fc328f0e70a31a3e7003fd7f90051",
+ "files": {
+  "by_hit.csv": "022e2942d1d7431d66114236a6fdae34e6d0877f15fd5c6ab6cfe50c0b2e15ca",
+  "components.csv": "ce440534662355fdb08194dcd362accb315da86a318eba86be1b131a29fc0a52",
+  "replay.csv": "404d3290604fb9e2f5db1df1f29ff89809a7ca1ff6e817f3524d596ac1615775",
+  "source.txt": "b16e1026b5f56d3922ccc83d2758f68414728add6c22a04e798f144280334b59"
+ }
+}
