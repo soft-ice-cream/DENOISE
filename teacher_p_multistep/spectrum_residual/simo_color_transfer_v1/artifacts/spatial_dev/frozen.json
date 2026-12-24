@@ -1,0 +1,30 @@
+{
+ "eligible": [],
+ "winner": null,
+ "guard": {
+  "Mean": {
+   "joint": false,
+   "weak": true,
+   "frf": true,
+   "extras": false
+  },
+  "Ray": {
+   "joint": false,
+   "weak": true,
+   "frf": true,
+   "extras": false
+  },
+  "Span": {
+   "joint": false,
+   "weak": true,
+   "frf": true,
+   "extras": false
+  }
+ },
+ "contrast": null,
+ "max_error": 2.564138137928218e-17,
+ "advance": false,
+ "seed": 273136,
+ "parents": 256,
+ "source": "8f49788e6ccb1dbe8afde500b6f4c1ba210e1d92fb9271398c3941bb1bf6d820"
+}
