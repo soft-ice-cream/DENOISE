@@ -1,0 +1,10 @@
+{
+ "manifests": 98,
+ "entries": 1176,
+ "source_files": 38,
+ "logged_completed_sample_equivalents": 625110,
+ "includes_derived_replay": true,
+ "excludes_aborted": true,
+ "teacher": "63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f",
+ "bs": "28a6193c4018206eb5432ed5bd81e8ed9801b61b6689f645cf4099c02a88a1d2"
+}

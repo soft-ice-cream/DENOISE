@@ -1,0 +1,17 @@
+{
+ "nfe": 0,
+ "updates": 0,
+ "script": "416f60c36dee6b954ac47b6d3a7113e1e1aa177d81e6de1f8a4ba4bcc3a32607",
+ "files": {
+  "audit.json": "fb93af1b6c7d622cd3d72e0063cdeb50d2ef07252ef1a6ce70c86c255f95b20d",
+  "base.csv": "9781cd61de84bd5c247e116c42013d00c8ef0223c7b51342b6b52209d1d2e462",
+  "bill.csv": "8420ac993fc2c4a1d313a38dd99f402061639e36ff778cf3b428a19bd10e2e39",
+  "field.csv": "c705d3d399e2c9e123b55179c8b356c7b1842a58806d8f474bc0e00530761baf",
+  "field_change.csv": "966588bf5b15116a6e0b64a8fd2b7ac14aa0ddc7be17ce1b4d6c3babbf60ba4f",
+  "field_risk.csv": "8b6daea56c8cd3da461172f67597b629570323bddb3c8f41292dbee96b9ee529",
+  "files.csv": "d1ee1d59bd17fb850c7e0bb2a3a8fd256c3b36cc9757c30a15cd98f12f8cdd24",
+  "noise.csv": "93cfe6415e4c57d92ca343c0163e95597f66b6f8b2caeec57939123c51c3f6ec",
+  "source.txt": "c059e0bebf4272b3724d9aa0bb4bf90c2ab964caa5073730debae0fa645db317",
+  "sources.json": "88caa6c1b7b0ac6838b5b84f6d3edea036f369eaddd1034f49037a8d0f346718"
+ }
+}
