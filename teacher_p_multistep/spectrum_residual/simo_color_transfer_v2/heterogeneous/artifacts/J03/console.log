@@ -1,0 +1,13 @@
+M2-M5 https://info.ippt.gov.pl/~ljank/benchmark/modified_M2-M5.7z ccba9fbed1c644cd2a8e15d25f1326c4af7dd834c8caf1e57f93e8448b3e6b4f 36 ['M2-M5_E1Z_S1Z_Test_1.txt', 'M2-M5_E1Z_S1Z_Test_2.txt', 'M2-M5_E1Z_S1Z_Test_3.txt']
+M2-M5 0 384
+M2-M5 1 768
+M2-M5 2 1152
+M2-M5 3 1536
+M2-M5 4 1920
+M2-M5 5 2304
+M2-M5 6 2688
+M2-M5 7 3072
+M2-M5 8 3456
+M2-M5 9 3840
+M2-M5 10 4224
+M2-M5 11 4608

@@ -1,0 +1,177 @@
+{
+ "criteria": {
+  "primary": false,
+  "weak": false,
+  "frf": false
+ },
+ "increment": false,
+ "effects": {
+  "shape_f1": {
+   "group": "pooled",
+   "method": "Mix",
+   "base": "M",
+   "metric": "shape_f1",
+   "delta": -0.038059828356638126,
+   "lo": -0.04798635335704058,
+   "hi": -0.02881744268337144,
+   "value": 0.7513969287665292,
+   "base_value": 0.7894567571231673
+  },
+  "f1": {
+   "group": "pooled",
+   "method": "Mix",
+   "base": "M",
+   "metric": "f1",
+   "delta": -0.051656531462475175,
+   "lo": -0.06137466424425814,
+   "hi": -0.042748225420045916,
+   "value": 0.7668854058459413,
+   "base_value": 0.8185419373084165
+  },
+  "weak": {
+   "group": "pooled",
+   "method": "Mix",
+   "base": "M",
+   "metric": "weak",
+   "delta": -0.09014675052410895,
+   "lo": -0.10257549518273316,
+   "hi": -0.07839523265400655,
+   "value": 0.22806229410002996,
+   "base_value": 0.3182090446241389
+  },
+  "strong": {
+   "group": "pooled",
+   "method": "Mix",
+   "base": "M",
+   "metric": "strong",
+   "delta": -0.04627621113521374,
+   "lo": -0.056768661821511184,
+   "hi": -0.03653609958294661,
+   "value": 0.9126295492889852,
+   "base_value": 0.958905760424199
+  },
+  "weak_joint": {
+   "group": "pooled",
+   "method": "Mix",
+   "base": "M",
+   "metric": "weak_joint",
+   "delta": -0.0744234800838576,
+   "lo": -0.08655991403319756,
+   "hi": -0.06283234138041208,
+   "value": 0.21892782270140768,
+   "base_value": 0.2933513027852653
+  },
+  "strong_joint": {
+   "group": "pooled",
+   "method": "Mix",
+   "base": "M",
+   "metric": "strong_joint",
+   "delta": -0.03856350927934438,
+   "lo": -0.05004656311958686,
+   "hi": -0.027797503439346383,
+   "value": 0.8962400578452643,
+   "base_value": 0.9348035671246087
+  },
+  "pairs": {
+   "group": "pooled",
+   "method": "Mix",
+   "base": "M",
+   "metric": "pairs",
+   "delta": -0.1811594202898552,
+   "lo": -0.2152522046406905,
+   "hi": -0.1484351913416075,
+   "value": 0.27596618357487923,
+   "base_value": 0.45712560386473444
+  },
+  "frf": {
+   "group": "pooled",
+   "method": "Mix",
+   "base": "M",
+   "metric": "frf",
+   "delta": 0.06247320838368334,
+   "lo": 0.06102794610879377,
+   "hi": 0.06389699863456735,
+   "value": 0.19498322407627114,
+   "base_value": 0.1325100156925878
+  },
+  "snr": {
+   "group": "pooled",
+   "method": "Mix",
+   "base": "M",
+   "metric": "snr",
+   "delta": -3.671250810880819,
+   "lo": -3.7367704752096285,
+   "hi": -3.60493501636585,
+   "value": 13.52300961931043,
+   "base_value": 17.19426043019125
+  },
+  "extras": {
+   "group": "pooled",
+   "method": "Mix",
+   "base": "M",
+   "metric": "extras",
+   "delta": -0.05501302083333335,
+   "lo": -0.06705729166666667,
+   "hi": -0.04329427083333334,
+   "value": 0.027669270833333322,
+   "base_value": 0.08268229166666667
+  },
+  "any_extra": {
+   "group": "pooled",
+   "method": "Mix",
+   "base": "M",
+   "metric": "any_extra",
+   "delta": -0.05208333333333332,
+   "lo": -0.06380208333333333,
+   "hi": -0.040690104166666664,
+   "value": 0.027669270833333322,
+   "base_value": 0.07975260416666664
+  },
+  "nmse": {
+   "group": "pooled",
+   "method": "Mix",
+   "base": "M",
+   "metric": "nmse",
+   "delta": 0.0278109421833167,
+   "lo": 0.02736915359555812,
+   "hi": 0.028252817792136377,
+   "value": 0.050866811577709704,
+   "base_value": 0.023055869394393004
+  },
+  "mse": {
+   "group": "pooled",
+   "method": "Mix",
+   "base": "M",
+   "metric": "mse",
+   "delta": 0.008697977094193194,
+   "lo": 0.006036099790133745,
+   "hi": 0.011861396029738737,
+   "value": 0.016248897277162277,
+   "base_value": 0.007550920182969083
+  },
+  "precision": {
+   "group": "pooled",
+   "method": "Mix",
+   "base": "M",
+   "metric": "precision",
+   "delta": 0.015316052670358071,
+   "lo": 0.01184365397974027,
+   "hi": 0.01890719729703471,
+   "value": 0.990741749264786,
+   "base_value": 0.9754256965944279
+  },
+  "recall": {
+   "group": "pooled",
+   "method": "Mix",
+   "base": "M",
+   "metric": "recall",
+   "delta": -0.06583867521367537,
+   "lo": -0.07396793409731355,
+   "hi": -0.05825887280281974,
+   "value": 0.6073717948717948,
+   "base_value": 0.6732104700854702
+  }
+ },
+ "wins": 138,
+ "losses": 262
+}
