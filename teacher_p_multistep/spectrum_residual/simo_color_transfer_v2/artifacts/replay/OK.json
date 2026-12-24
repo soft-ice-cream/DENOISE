@@ -1,0 +1,13 @@
+{
+ "program": "8be51ba0a3c24a64927a06eb3bd67322a4b95d40c7f24ce10d08b5aec1eb442a",
+ "physics": "a69d567527df4d2a9bc5abda2f1afaea2459866bcfac89350ffad52baff6a45a",
+ "risk": "07c18996451ec7e4adc541e34f280bf399ac7b5eb6435a410207fcebd87c4027",
+ "cpu": "AVX512",
+ "torch": "2.6.0+cpu",
+ "numpy": "2.2.6",
+ "updates": 0,
+ "files": {
+  "diff.csv": "be2a0541acb3808a68e3a612ccd839a2273107ffd96e845335566b18ff851bb4",
+  "source.txt": "6ac5ed49e2d242464addd44e5a91cb22eba3fe5fa1d193baa37029b49f1939eb"
+ }
+}
