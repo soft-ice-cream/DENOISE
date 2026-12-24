@@ -128,6 +128,32 @@ from crio import write_ok,save,TEACHER,root
 D=art
 ARMS=ARM
 SPECS=['W','Mx','X','R']
+def check_static(archive, case_index):
+    """Only the optional trace statistic was absent. Replay original quiet seeds, no stimulus or inference."""
+    import fixture as fx
+    W,T,L=fx.train.shapes()
+    a=4000+case_index
+    order=list(dict.fromkeys(t['impact'] for t in archive))
+    assert len(order)==12
+    for t in archive:
+        idx=order.index(t['impact'])
+        spec=t['spectrum'];db=int(t['db']);sd=np.float64(t['sd'])
+        v=np.random.default_rng([274312,a,idx,4401])
+        if spec=='W':d=np.ones((3,1025))
+        elif spec=='Mx':
+            d=np.array([T,L,T] if v.integers(2) else [L,T,L]);d=d[v.permutation(3)]
+        else:d=np.array([fx.unexpected(a,idx,j)[0] for j in range(3)])
+        rho=.55 if spec=='R' else 0.
+        w=np.random.default_rng([274623,a,idx,db]).normal(size=(8,4,fx.N))
+        quiet=sd*fx.draw(d,w,rho)
+        E=fx.estimate(quiet)
+        K=sd**2*fx.spectrum(d,rho)
+        keys=dict(diagonal=d,K=K,quiet=quiet,est=E)
+        bad=[k for k,u in keys.items() if t[k]!=fx.sha_bytes(u)]
+        # Never substitute an unverified cross-run replay for the original calibration.
+        t['unverified']='|'.join(bad)
+        t['rel']=np.linalg.norm(E-K)/np.linalg.norm(K) if not bad else None
+
 def panel_field(dest):
     main=[];trials=[];links=[];trace={};archives=[];totals=[0,0]
     for j,case in enumerate(CASES):
@@ -136,6 +162,7 @@ def panel_field(dest):
         assert q['teacher']==TEACHER and q['updates']==0 and q['case']==case and q['seed']==274621
         assert all(sha(root.parents[2]/k)==v for k,v in q['source'].items())
         t=rows(path/'exposure.csv')
+        check_static(t,j)
         old=art/f'I{j:02d}';verify(old)
         used=set(x['Y'] for k in ('exposure.csv','risk_inputs.csv') for x in rows(old/k))
         assert not set(x['Y'] for x in t)&used
@@ -230,7 +257,8 @@ def paired(dest,armsets,details,expose):
         g=[z for z in expose if z['spectrum']==s and z['db']==db]
         def vals(k):return np.array([float(t[k]) for t in g])
         noise.append(dict(spectrum=s,db=db,n=len(g),band=vals('band').mean(),full=vals('full').mean(),
-            low=np.percentile(vals('band'),5),high=np.percentile(vals('band'),95),relcsd=vals('rel').mean()))
+            low=np.percentile(vals('band'),5),high=np.percentile(vals('band'),95),unverified=sum(bool(z['unverified']) for z in g),\
+            relcsd=None if any(z['unverified'] for z in g) else vals('rel').mean()))
     tab(dest/'field_noise.csv',noise)
 
 
