@@ -1,0 +1,772 @@
+{
+ "archive": "6153ab27b2805c8852848bf2f52af37e6c6e5c9b094d0ebd13aadb8759aadd0f",
+ "script": "3035baac02de85ec4a1c501001b29b469f4c157d0e854a134b521870ee71313b",
+ "meta": "5bd4c22b60618bd0d047c3c4adf1d62be44b1d934919ada072fee4a748425fe8",
+ "selected": 1134,
+ "records": [
+  {
+   "point": "M1X",
+   "group": 1,
+   "hit": 1,
+   "outputs": 9,
+   "force": "afd3a25cecdf96882130bcd369bbdad9a569e2b26be4c7b93d7a32e07be0a646"
+  },
+  {
+   "point": "M1X",
+   "group": 1,
+   "hit": 2,
+   "outputs": 9,
+   "force": "e34ba149ebc303dd889cd50a78ff286906f662e1c5b48c6af2c1a5fae26b1e09"
+  },
+  {
+   "point": "M1X",
+   "group": 1,
+   "hit": 3,
+   "outputs": 9,
+   "force": "9148b76dace26eab729a734dcac815ebc0f0748b36e6986c2df7635300c3ca56"
+  },
+  {
+   "point": "M1X",
+   "group": 2,
+   "hit": 1,
+   "outputs": 12,
+   "force": "420ff73503d5ec07d0dc4843c5e6f6cc8b31b2e2cc0b7db7511a399f6b3956ef"
+  },
+  {
+   "point": "M1X",
+   "group": 2,
+   "hit": 2,
+   "outputs": 12,
+   "force": "d06dac8c637072c91f4f9c428ba4feee502323ee340e3db92e7a19646717571d"
+  },
+  {
+   "point": "M1X",
+   "group": 2,
+   "hit": 3,
+   "outputs": 12,
+   "force": "bd53d92c425eb52deb295477a5f36f066819b62b509c130afd20ad52d8a69b62"
+  },
+  {
+   "point": "M1Y",
+   "group": 1,
+   "hit": 1,
+   "outputs": 9,
+   "force": "079540945e9b1dd7191751754ebeafc5d575e9de2ba65da19915bd5d080a9400"
+  },
+  {
+   "point": "M1Y",
+   "group": 1,
+   "hit": 2,
+   "outputs": 9,
+   "force": "c94cebe2980ac04a6d2e167acdd9199c8d38ef36740ee9ac85a89f6f398269ad"
+  },
+  {
+   "point": "M1Y",
+   "group": 1,
+   "hit": 3,
+   "outputs": 9,
+   "force": "9cf6291a54f3df5b6710bf13058218d24c1c7da8854da41c198a119047998140"
+  },
+  {
+   "point": "M1Y",
+   "group": 2,
+   "hit": 1,
+   "outputs": 12,
+   "force": "4a4be721748c1850b198bc57bc4d0e6619793eae8249fac741a670ccb4b4a7b0"
+  },
+  {
+   "point": "M1Y",
+   "group": 2,
+   "hit": 2,
+   "outputs": 12,
+   "force": "cd56704485aade164eef9546cf5ccefa103b70afc132e546284c7843f2c6548f"
+  },
+  {
+   "point": "M1Y",
+   "group": 2,
+   "hit": 3,
+   "outputs": 12,
+   "force": "6e5ac8ce65fbaf45c941e6900835901bd0f9e6b399f1bea5b707a42bb1df4eae"
+  },
+  {
+   "point": "M1Z",
+   "group": 1,
+   "hit": 1,
+   "outputs": 9,
+   "force": "a59e1d075a015426b5b7272ed38262bc80e14022802b3ac4567d1b03300561b4"
+  },
+  {
+   "point": "M1Z",
+   "group": 1,
+   "hit": 2,
+   "outputs": 9,
+   "force": "557b9e0b10b0475f4361ead914d4d0f0e0f4d905a9f1c4655739b966bf306d6b"
+  },
+  {
+   "point": "M1Z",
+   "group": 1,
+   "hit": 3,
+   "outputs": 9,
+   "force": "529fcc4c33100a04b0cd096ea788c521aeed5cff9ac239b8e93f056eb0ef5257"
+  },
+  {
+   "point": "M1Z",
+   "group": 2,
+   "hit": 1,
+   "outputs": 12,
+   "force": "21239f980888320f2551883cad9c744576f08999f5bcb4793654be35e4ae770a"
+  },
+  {
+   "point": "M1Z",
+   "group": 2,
+   "hit": 2,
+   "outputs": 12,
+   "force": "ab29d94af3b8d1d0c1c7069b25f7032ffe299b12b1952f213f032695d2360fc8"
+  },
+  {
+   "point": "M1Z",
+   "group": 2,
+   "hit": 3,
+   "outputs": 12,
+   "force": "3b73879d48c2a533709bc91ae91aad65a643265f3e3a29aff7f58eebd29e2b77"
+  },
+  {
+   "point": "M2X",
+   "group": 1,
+   "hit": 1,
+   "outputs": 9,
+   "force": "b27493d8055faef92e015b4eb58355aa497de74ce9411273eb044d46fea8c1e5"
+  },
+  {
+   "point": "M2X",
+   "group": 1,
+   "hit": 2,
+   "outputs": 9,
+   "force": "faf23309cd802f4381b8cc6852377f1bff18e5d4b07a4d5aae1decc9e711ca3e"
+  },
+  {
+   "point": "M2X",
+   "group": 1,
+   "hit": 3,
+   "outputs": 9,
+   "force": "35e418473d898200218d2245722484d9a7539e680fb47fd341e3440fcff6014b"
+  },
+  {
+   "point": "M2X",
+   "group": 2,
+   "hit": 1,
+   "outputs": 12,
+   "force": "3f16cbd1c87999ddf7d1c7e54c481f4b4873e95110086743f325e47b87fc4c23"
+  },
+  {
+   "point": "M2X",
+   "group": 2,
+   "hit": 2,
+   "outputs": 12,
+   "force": "36f28de4f9ba4cb6ec94a4828d909ed9784a4d1b621cabb5d42f902116b2f642"
+  },
+  {
+   "point": "M2X",
+   "group": 2,
+   "hit": 3,
+   "outputs": 12,
+   "force": "849a4cd341c84cba78d329fa6f566e8022fd8505b231a6fc611b6dac4ee0f049"
+  },
+  {
+   "point": "M2Y",
+   "group": 1,
+   "hit": 1,
+   "outputs": 9,
+   "force": "1b0b27adf47ea68e6fc828f99ddb1948ec095d3a42058a493668c3365b81df1f"
+  },
+  {
+   "point": "M2Y",
+   "group": 1,
+   "hit": 2,
+   "outputs": 9,
+   "force": "c9f5c36e27366936295964a1d3499b6cc1c295718114e07ec3d97e4dc9449f3f"
+  },
+  {
+   "point": "M2Y",
+   "group": 1,
+   "hit": 3,
+   "outputs": 9,
+   "force": "51e79a3412b91019798c3051e95451075e0314062ffdbccaef3f7cd69f5a5d10"
+  },
+  {
+   "point": "M2Y",
+   "group": 2,
+   "hit": 1,
+   "outputs": 12,
+   "force": "f673b8b932382d6d08db3cb1fafdf694e39439e7ec6b4231a0861649743b97de"
+  },
+  {
+   "point": "M2Y",
+   "group": 2,
+   "hit": 2,
+   "outputs": 12,
+   "force": "caf595ba60b4afa215d2785ea18c341dca95a19d4b7cd5492910b5fd522fa0b9"
+  },
+  {
+   "point": "M2Y",
+   "group": 2,
+   "hit": 3,
+   "outputs": 12,
+   "force": "7958e8bbce4af0bd59b656c4b88d88893bf447b9fb09d5c6f4cc203e3d6e9d8d"
+  },
+  {
+   "point": "M2Z",
+   "group": 1,
+   "hit": 1,
+   "outputs": 9,
+   "force": "f6d59b8eadb3788d883eaf65f28bb3f1739c7dbda5aa1925d6e99f7bcf8932e7"
+  },
+  {
+   "point": "M2Z",
+   "group": 1,
+   "hit": 2,
+   "outputs": 9,
+   "force": "ce6f09986b9caabeb879b55bbfd5e4e89324a463c197a40061e329dee6046432"
+  },
+  {
+   "point": "M2Z",
+   "group": 1,
+   "hit": 3,
+   "outputs": 9,
+   "force": "ce3b4f680e8c218ed2384e04e46905e079bdc36779c10032f33b16b22a60c49f"
+  },
+  {
+   "point": "M2Z",
+   "group": 2,
+   "hit": 1,
+   "outputs": 12,
+   "force": "e99e80652dfe4c8bed6bb418ee58199607835b18c91105374b6a98fb3a04ef0c"
+  },
+  {
+   "point": "M2Z",
+   "group": 2,
+   "hit": 2,
+   "outputs": 12,
+   "force": "ed833fb219a8c9f23c37828f6e4040125c54319df739b3381817c9214330dcc4"
+  },
+  {
+   "point": "M2Z",
+   "group": 2,
+   "hit": 3,
+   "outputs": 12,
+   "force": "d44c5a3eac55b06c344458db499175dec0429fa9b1c67b2ff6c247671cd802d7"
+  },
+  {
+   "point": "M3X",
+   "group": 1,
+   "hit": 1,
+   "outputs": 9,
+   "force": "2e7544f12ae272ea02d19dda02b89583304ab573e55105cee4938d8a256d9fbf"
+  },
+  {
+   "point": "M3X",
+   "group": 1,
+   "hit": 2,
+   "outputs": 9,
+   "force": "0cd793e6d3e1496b5cbc0caacb40978c732a5a1ad3b888b11119a80d840ba4e9"
+  },
+  {
+   "point": "M3X",
+   "group": 1,
+   "hit": 3,
+   "outputs": 9,
+   "force": "5f7f2025814f75ef16487db050ff95019a0d8035b6c9211e7dd380b8fbe5baae"
+  },
+  {
+   "point": "M3X",
+   "group": 2,
+   "hit": 1,
+   "outputs": 12,
+   "force": "acc906ff2c81698da088d26de61a1921b3126b593b912880c80eae148974686f"
+  },
+  {
+   "point": "M3X",
+   "group": 2,
+   "hit": 2,
+   "outputs": 12,
+   "force": "08049f6b12f54131a1a4b2b1ad45c8225301f82fd79bc4d2a0b715f5cfe319a1"
+  },
+  {
+   "point": "M3X",
+   "group": 2,
+   "hit": 3,
+   "outputs": 12,
+   "force": "176acceb51305181f364cc98a256cc13412c815ef522da83a9ef69c7ce68b2db"
+  },
+  {
+   "point": "M3Y",
+   "group": 1,
+   "hit": 1,
+   "outputs": 9,
+   "force": "8eb4a4d51f9fc48201ca7d3f5aa7cb3043b9730e8db7cc379ea923aaaaeedc5f"
+  },
+  {
+   "point": "M3Y",
+   "group": 1,
+   "hit": 2,
+   "outputs": 9,
+   "force": "40b8f7695f154d925acbc59d61f687b9b93f173a9fb2f4f8ffd1647c95f024d3"
+  },
+  {
+   "point": "M3Y",
+   "group": 1,
+   "hit": 3,
+   "outputs": 9,
+   "force": "7864a1236f02e61fa8f390bb31a6e1c6c254a03acec7919884332f6f3053a3a6"
+  },
+  {
+   "point": "M3Y",
+   "group": 2,
+   "hit": 1,
+   "outputs": 12,
+   "force": "d011281429dd1a7d75f0dc830f6117c46ddb4a466f7f8b965ad7d89b41593dd2"
+  },
+  {
+   "point": "M3Y",
+   "group": 2,
+   "hit": 2,
+   "outputs": 12,
+   "force": "68a8cb2febf16401b968854bd93d19d0de2e4857df5a76ff7a489e4daa49dbd1"
+  },
+  {
+   "point": "M3Y",
+   "group": 2,
+   "hit": 3,
+   "outputs": 12,
+   "force": "1af8b34971802441d8408de671de17aabf9b4fbf7b31ee034217403a1ea1166f"
+  },
+  {
+   "point": "M3Z",
+   "group": 1,
+   "hit": 1,
+   "outputs": 9,
+   "force": "4d172d094c0c5645530b688ac9f44711cace5babb420f9e5d0510250b5f88880"
+  },
+  {
+   "point": "M3Z",
+   "group": 1,
+   "hit": 2,
+   "outputs": 9,
+   "force": "665cf63a94bb7a67a3057ff62eaf422f241bffcb7a2ceadeea47a889f674ce32"
+  },
+  {
+   "point": "M3Z",
+   "group": 1,
+   "hit": 3,
+   "outputs": 9,
+   "force": "dfcaad1625740005f4e3fba489719969b6642c6350687efe7a50e5035c6f5589"
+  },
+  {
+   "point": "M3Z",
+   "group": 2,
+   "hit": 1,
+   "outputs": 12,
+   "force": "14ec033fdac6c4d876d31d0a5878fc0322d95e730626bda15ebb53aad56cef0f"
+  },
+  {
+   "point": "M3Z",
+   "group": 2,
+   "hit": 2,
+   "outputs": 12,
+   "force": "fa9cb4ef9bf384c44edf3e51f24c0cdec7fd8affbd83701be2b78fc9a96eb8c3"
+  },
+  {
+   "point": "M3Z",
+   "group": 2,
+   "hit": 3,
+   "outputs": 12,
+   "force": "2990a2adab5e51324aa2ed249257692cabee44167bd15904fd3603b96232d741"
+  },
+  {
+   "point": "M4X",
+   "group": 1,
+   "hit": 1,
+   "outputs": 9,
+   "force": "ffd1013684d62eab0dcd7809b3b387cf5b1fb21891436e241d0653dafb0233ff"
+  },
+  {
+   "point": "M4X",
+   "group": 1,
+   "hit": 2,
+   "outputs": 9,
+   "force": "375a1507ed473dad506788d9aad1cf8daad699e329f1e42e95206deec1b8058e"
+  },
+  {
+   "point": "M4X",
+   "group": 1,
+   "hit": 3,
+   "outputs": 9,
+   "force": "a28afa2b70e542b5e96636a5d30030f61035a732adc30f8a6b9a4b52e4daf267"
+  },
+  {
+   "point": "M4X",
+   "group": 2,
+   "hit": 1,
+   "outputs": 12,
+   "force": "f14e7bf08c20d80716e9645bfa9f3c2bcde4f8712f3abe0cf82df46d5346c835"
+  },
+  {
+   "point": "M4X",
+   "group": 2,
+   "hit": 2,
+   "outputs": 12,
+   "force": "8d97af225ffea24716b03fc1980abd922292f3a77943217ca935f3bcf8814bb9"
+  },
+  {
+   "point": "M4X",
+   "group": 2,
+   "hit": 3,
+   "outputs": 12,
+   "force": "e1652b92571739cd0a23ff0228a8960ef23f028b04a46b199214d0369d3cd3be"
+  },
+  {
+   "point": "M4Y",
+   "group": 1,
+   "hit": 1,
+   "outputs": 9,
+   "force": "ee6ca51db97298066e1de15fcc7268c4949b020b74a68b6d113fca539eadc115"
+  },
+  {
+   "point": "M4Y",
+   "group": 1,
+   "hit": 2,
+   "outputs": 9,
+   "force": "b7359bced1473a28831aea32eb1ef8defa6d96c891252c4e9978a31167435526"
+  },
+  {
+   "point": "M4Y",
+   "group": 1,
+   "hit": 3,
+   "outputs": 9,
+   "force": "690c82b58289fccbdd15a3f36ac94100337e5f57220e84d2bef40b479ef2977b"
+  },
+  {
+   "point": "M4Y",
+   "group": 2,
+   "hit": 1,
+   "outputs": 12,
+   "force": "231b17bd3fb558f266d6115558d78ab6ba7adb5f9d1cf4a75bbf5e58bfc62619"
+  },
+  {
+   "point": "M4Y",
+   "group": 2,
+   "hit": 2,
+   "outputs": 12,
+   "force": "00fa1231e4f1478b15a64de750ff53f52c33e3f7e6beff2892ad9164dd039fcb"
+  },
+  {
+   "point": "M4Y",
+   "group": 2,
+   "hit": 3,
+   "outputs": 12,
+   "force": "00f7ede6ef6ed2af7d6731da9cf6a2e7be4f21d60036cdb47fca5fecc0aae015"
+  },
+  {
+   "point": "M4Z",
+   "group": 1,
+   "hit": 1,
+   "outputs": 9,
+   "force": "02b6fb10de819b77b9806dd214d80e35b4afc6f75dba016a26ea9482682cd567"
+  },
+  {
+   "point": "M4Z",
+   "group": 1,
+   "hit": 2,
+   "outputs": 9,
+   "force": "53432385c88c3fcbe84f6a93f14595c4bb4da6f9a91a3a48b3cf63f9b3ce4aa7"
+  },
+  {
+   "point": "M4Z",
+   "group": 1,
+   "hit": 3,
+   "outputs": 9,
+   "force": "d27f7afd58f5d713a83c3184064fca454450405c7d8c37bee4d1f437adce7078"
+  },
+  {
+   "point": "M4Z",
+   "group": 2,
+   "hit": 1,
+   "outputs": 12,
+   "force": "28bbebfcc637d89d35055f6fa7787612424bbb8c48c2f62038b87c245d06079d"
+  },
+  {
+   "point": "M4Z",
+   "group": 2,
+   "hit": 2,
+   "outputs": 12,
+   "force": "f2c667e4a8819c536b4060f43d0cea352efb523753cd0a83794ddbee99006a44"
+  },
+  {
+   "point": "M4Z",
+   "group": 2,
+   "hit": 3,
+   "outputs": 12,
+   "force": "78013507a7c34edebedc1e2eff11ee4527a6cb43035ccbc626fa235484cf5c4c"
+  },
+  {
+   "point": "M5X",
+   "group": 1,
+   "hit": 1,
+   "outputs": 9,
+   "force": "bdfbcd72840309818f32b73d2dc69b09eef97b2120000c3435ed98736c12ba83"
+  },
+  {
+   "point": "M5X",
+   "group": 1,
+   "hit": 2,
+   "outputs": 9,
+   "force": "68bcca5b23a37c245522bb011ad8b425587c867e066154295f312b531e64e2c9"
+  },
+  {
+   "point": "M5X",
+   "group": 1,
+   "hit": 3,
+   "outputs": 9,
+   "force": "5c327eeba8976a1e66c76f8daa0b80cffe5c747a02527fe09614cda5f1b06cac"
+  },
+  {
+   "point": "M5X",
+   "group": 2,
+   "hit": 1,
+   "outputs": 12,
+   "force": "f5736e2759af8b523d0c52e2cdd60bc548e17c260160071cfd36715d5ee8f95d"
+  },
+  {
+   "point": "M5X",
+   "group": 2,
+   "hit": 2,
+   "outputs": 12,
+   "force": "dd6e07600cdf0a395237efe1a0b051cd293cf9ad254683d6373d19df87f75080"
+  },
+  {
+   "point": "M5X",
+   "group": 2,
+   "hit": 3,
+   "outputs": 12,
+   "force": "d2d21c380229547ceff3607cc84a02ad9ba9b4139538767fba13a997ae8e15c4"
+  },
+  {
+   "point": "M5Y",
+   "group": 1,
+   "hit": 1,
+   "outputs": 9,
+   "force": "ced55c945825e271f94f039af02c021bd3b5b76a4e9c4d8f69e7c88f00c3124e"
+  },
+  {
+   "point": "M5Y",
+   "group": 1,
+   "hit": 2,
+   "outputs": 9,
+   "force": "d6c565583144bdd3cc76078935fb259c89b9b5dbc0415ca32d1fd68b24875f07"
+  },
+  {
+   "point": "M5Y",
+   "group": 1,
+   "hit": 3,
+   "outputs": 9,
+   "force": "f7e9365e5af588ab6bce51beeb7283797a52e7cf62643fc06b9178c1c9ef9b2a"
+  },
+  {
+   "point": "M5Y",
+   "group": 2,
+   "hit": 1,
+   "outputs": 12,
+   "force": "89ad1aeb674b7b9e39333ae4431dd4d4ec2851e86925d6937e3ee54e296d1a54"
+  },
+  {
+   "point": "M5Y",
+   "group": 2,
+   "hit": 2,
+   "outputs": 12,
+   "force": "fcf98011aeba4382a7cec99a4179010803f271ecaa16e21730e26c39832e3d92"
+  },
+  {
+   "point": "M5Y",
+   "group": 2,
+   "hit": 3,
+   "outputs": 12,
+   "force": "da31ca6fa25fd7d42c8768bb53e6437dd729b52b2b511f486e52cb182f22683a"
+  },
+  {
+   "point": "M5Z",
+   "group": 1,
+   "hit": 1,
+   "outputs": 9,
+   "force": "a6613e8764713d6bcae250ed124fe29f9160d5b8fbe962d79fa554a6aabaa004"
+  },
+  {
+   "point": "M5Z",
+   "group": 1,
+   "hit": 2,
+   "outputs": 9,
+   "force": "bb4e7a2580dcece317c5a260050ab4090274cd9900a64f9f72f44984af349921"
+  },
+  {
+   "point": "M5Z",
+   "group": 1,
+   "hit": 3,
+   "outputs": 9,
+   "force": "7623c88ad42c9cfe2ad6837ce39cfef0cb06d10bccc1daa766f3b5534f2071e2"
+  },
+  {
+   "point": "M5Z",
+   "group": 2,
+   "hit": 1,
+   "outputs": 12,
+   "force": "0a7ab933ad5640e83e1fa110d54a1e5ac026134f8b9c7f1a2d4e1ee4489c5604"
+  },
+  {
+   "point": "M5Z",
+   "group": 2,
+   "hit": 2,
+   "outputs": 12,
+   "force": "f4e443b2bb770e6141762d38fcebfea6f42d4e069a78934209a3577e1d6c0ad9"
+  },
+  {
+   "point": "M5Z",
+   "group": 2,
+   "hit": 3,
+   "outputs": 12,
+   "force": "73a2999b81ff0afa4f40ec4d8349fa1d38be2eeb79b7c9d8b9c6446f5d3c3abd"
+  },
+  {
+   "point": "M6X",
+   "group": 1,
+   "hit": 1,
+   "outputs": 9,
+   "force": "600dfdee8f58c504077bfa6da934431f56711202a235ebb670c64de473a89b9a"
+  },
+  {
+   "point": "M6X",
+   "group": 1,
+   "hit": 2,
+   "outputs": 9,
+   "force": "a02136b1ebfda22957b9153d34af7e17cbd279f945780529d86ece9180437cae"
+  },
+  {
+   "point": "M6X",
+   "group": 1,
+   "hit": 3,
+   "outputs": 9,
+   "force": "3ed0de66b3498bd80e3889c84e38ae9e0a9e81d5d52cec7b6370ec7ecdb8ec6b"
+  },
+  {
+   "point": "M6X",
+   "group": 2,
+   "hit": 1,
+   "outputs": 12,
+   "force": "4911409eef73dc8b14c3bfa1c014795de7bb2fe2cfd102b14f3997f63db75e06"
+  },
+  {
+   "point": "M6X",
+   "group": 2,
+   "hit": 2,
+   "outputs": 12,
+   "force": "57c00dc4f3a1f96b70374ec2c54a61747ff553ad53cc64830ad1fbda6a308d5a"
+  },
+  {
+   "point": "M6X",
+   "group": 2,
+   "hit": 3,
+   "outputs": 12,
+   "force": "b0fa337d04ad3321b23f29a339465dae62e02a7ffe832e7a8708bb29792358aa"
+  },
+  {
+   "point": "M6Y",
+   "group": 1,
+   "hit": 1,
+   "outputs": 9,
+   "force": "13ca548eb19e438313a1ea59c99ee8878c631bf88fc9a25572e4b5f40b3a5f4e"
+  },
+  {
+   "point": "M6Y",
+   "group": 1,
+   "hit": 2,
+   "outputs": 9,
+   "force": "7c6700047b4f3248ad1eb2bee7ad71c48bf64acead2fb33b2e39ff38db3a3578"
+  },
+  {
+   "point": "M6Y",
+   "group": 1,
+   "hit": 3,
+   "outputs": 9,
+   "force": "780d7c68353bfec98fccae25b2f89ef5eefa4a8e6747ebd75868d19f985bbe5e"
+  },
+  {
+   "point": "M6Y",
+   "group": 2,
+   "hit": 1,
+   "outputs": 12,
+   "force": "a386d433dcecfa1833a6e45dd0478ca8e4509a3079d6a439a4439e8c911e244e"
+  },
+  {
+   "point": "M6Y",
+   "group": 2,
+   "hit": 2,
+   "outputs": 12,
+   "force": "01f5d58945a2657bdbc8346e6bd5f88f4f4e6871d47e8d60c46594abb44edf61"
+  },
+  {
+   "point": "M6Y",
+   "group": 2,
+   "hit": 3,
+   "outputs": 12,
+   "force": "3410e16f98a9eb9ecfe63992bacda52fbb4c56321738bdb6e2ef0a242fa71c1f"
+  },
+  {
+   "point": "M6Z",
+   "group": 1,
+   "hit": 1,
+   "outputs": 9,
+   "force": "898cc3702f8ca6ee38472347f6562be3fa15c93ca602b0b0cd3cb990c3c4ba67"
+  },
+  {
+   "point": "M6Z",
+   "group": 1,
+   "hit": 2,
+   "outputs": 9,
+   "force": "f488f458ae71312723d3aebcf3685da7cd10a9d190cb412e5edc44dc87ca70cb"
+  },
+  {
+   "point": "M6Z",
+   "group": 1,
+   "hit": 3,
+   "outputs": 9,
+   "force": "ff603181a12c968c9e4b16b5e3bf6743a6b51a2cdbfaec93088de10fde2602e9"
+  },
+  {
+   "point": "M6Z",
+   "group": 2,
+   "hit": 1,
+   "outputs": 12,
+   "force": "24fd5000fee6c8ef04063695344409e5d06b725727c2c2e432a0a2b7d3549691"
+  },
+  {
+   "point": "M6Z",
+   "group": 2,
+   "hit": 2,
+   "outputs": 12,
+   "force": "ce98513e7275ee5738821fdce326bded345982ffa0eaa87564840ecaf9546517"
+  },
+  {
+   "point": "M6Z",
+   "group": 2,
+   "hit": 3,
+   "outputs": 12,
+   "force": "5d48086e85b2fc05abf96e97b1358544c4f1fcdb64d1e458c7137b33356f427a"
+  }
+ ],
+ "output": {
+  "position2.npz": "92df55091d1a065c26e2d0d8f28787e55cb7f0906811aca814488ff1553adaad",
+  "position4.npz": "e663c2c4e3829f4a5e1ccfbcbdd77ebed96f226222cdb1042670532314e71b7d",
+  "position3.npz": "985fd215c2aa9e4e3faa171991af781021de22165681e63407cd36c684b13004",
+  "position5.npz": "e9842ba3a0347e4ac485687fc7c225d946757335ce5b7999d342714139dc16aa",
+  "position6.npz": "2d344eddd0697bcaa71e391e9852cee492e78cb2be832f0708fdb70b4bbbb905",
+  "position1.npz": "11ba3ec8e4a8af2385b93bf0c5753ebab438df8a51ce35d3764b38a17885c10b"
+ }
+}
