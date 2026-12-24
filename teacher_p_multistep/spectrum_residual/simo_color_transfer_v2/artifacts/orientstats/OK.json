@@ -1,0 +1,66 @@
+{
+ "bill": 25344,
+ "sources": {
+  "G00": "8f42ebff9a9648a8f8a177398526e1cc615c21c4e52d835bb3ff213c2543f64e",
+  "G01": "7dee478686187621072f0efc5ce07c1f5ae38f9ddc2e7c6a5cadb8bada6ace03",
+  "G02": "1a4e4f5729068919217e624903c6db7628fcfad40f15199788be8f7722a979c8",
+  "G03": "08a5c959cab84c554ef16958af05075015ff37bceea577de7f2ad9f63f7bd4c7",
+  "G04": "149785d37954cf61b0641ff99c1e588f97ed5bef12f4221a94bae4fdffa2e759",
+  "G05": "92f30c83ad2dc3035cec95f39790caf7cb7b4ed5b156625c96b06e72ca5c6683",
+  "G06": "89f3ba9389807dd344e0fe3b31bd00168015ad0f1f4c7f854b1edde66855ae28",
+  "G07": "ce4a08b5ef942ad76464711a5990a6072075f440486247b091cd17ae0be3fcc7"
+ },
+ "source": {
+  "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/adapter.py": "a69d567527df4d2a9bc5abda2f1afaea2459866bcfac89350ffad52baff6a45a",
+  "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/PROTOCOL.md": "9f9e960b2cd8a9b32e3126d258217b6a9a06b6b68a88e06ab02df5dba162bc7a",
+  "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/ORIENTATION.md": "a31ab096f4ac8fab4f9671734e19405789bc3626f32a1e11ed4ebff4213c2da5",
+  "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/sim.py": "888ec082b244ac4f78cdc6d885c5abc559103da46f53e65b235a7041fa4a5e2f",
+  "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/orientation.py": "eaa97d17ff55d2b8a195846fe2eac95caf5a59f74dc5048636357e6c2c610fc7",
+  "teacher_p_multistep/spectrum_residual/simo_color_transfer_v1/crio.py": "af87fb54f40a1195ddde034a57356776e533a2ffd6125d3f5b86350c1c1a4ea2",
+  "teacher_p_multistep/spectrum_residual/simo_color_transfer_v1/methods.py": "44aa2f7a8b039f92dc29b197c2d7ffeebb1e58bd16cbbce9859465532b32e88b",
+  "teacher_p_multistep/spectrum_residual/simo_color_transfer_v1/physical.py": "803d6d4c4ea4b1d6f8205f1c1b3afc643e478746509727e0f13547859ae2c1f9",
+  "teacher_p_multistep/spectrum_residual/simo_color_transfer_v1/views.py": "ac789944748a9b91fea6ef52e155520eaf2422eb2df674933ada3d421c0d0607",
+  "teacher_p_multistep/spectrum_residual/mechanical.py": "3f5d39ccda14047a0d56ab2e3c123eaa2829ab86bdf3f23c670684aa87613ccd",
+  "teacher_p_multistep/spectrum_residual/train.py": "ad8af3331ed457c1bed83ab77618fb8cba0c31a3be3ebedb616a0ec8e5c341dd",
+  "teacher_p_multistep/spectrum_residual/templates.json": "2dbf17577bd0f7b137a7e479581775b0ea18602acfcadb62a9505ca0127132d7",
+  "teacher_p_multistep/spectrum_residual/p1_simo_validation_v1/joint.py": "07d9a47f399849b08feed7c3d5c98201e30ed13781efebbfb00053c704025e2e",
+  "teacher_p_multistep/spectrum_residual/reader.py": "3193e28de163f2e64842473621d8f224e555bd4c49a75ec4b6a13c0f6ca058ba",
+  "teacher_p_multistep/spectrum_residual/stable.py": "bc60745a2125b13a13dbab6ae79f601b77e1ee34b8d5054f3929c5fa1f1ae8f0",
+  "teacher_p/model.py": "2ec60dfeb052f803d1f0e06e217c87333eceae7949d6aa4c4e617c6be189f0ca"
+ },
+ "teacher": "63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f",
+ "seed": 274111,
+ "split": 274101,
+ "parents": 192,
+ "arms": [
+  "BS",
+  "GB",
+  "GU",
+  "GW",
+  "OB",
+  "OU",
+  "U",
+  "Wiener",
+  "Wjoint",
+  "raw"
+ ],
+ "cases": 1152,
+ "bootstrap": 5000,
+ "seed_bootstrap": 274151,
+ "analysis": "a41a6c905eda9ccdc2c82a979dc7eb3db4e0f0bcf77986fb44151fcde9078070",
+ "pairing": "5d9e671049cea0dffd651f1bad227a064b6b0f739f62a479469520f06f4553b5",
+ "extras": {
+  "orientation_stats.py": "fa6c9a1af0ceb1b413ae3127d0d1a527be4faaa94f3dd1e3af567be1631dfd74"
+ },
+ "files": {
+  "decision.json": "740c9fcb7ee6aa549654e584d0bd08c755f0c3108a77b0b14265002728e24690",
+  "focus.csv": "9c50e5049778f0d2962ec813de59aeb0882b74fc9ae8704656465f4f64a9e9e4",
+  "noise.csv": "a79f4972b1682140d5ee4261d9e106d8d40bd6e7e66a8798919f087638b27110",
+  "paired_parents.csv": "648a480ca35adcd1a79601523da22f323a743448828dada3a6fab35e5cfa3435",
+  "parents.json": "d21d0fdb7a1ba7fd29f0944c6eaa2fc26f924fc6acb6daecc2ee0745ffcb869e",
+  "shared.csv": "bb2da4b26a8360476545d8c2725f628ff79b0c119339ea2571ef21b08a7a07c5",
+  "sign.csv": "4f881bb4d87bfc7853d2edbb44823bc8fe1d6697b70a4750ce5e52f8847f8778",
+  "source.txt": "3231419776381f3d4c9cea39250d895e2bb1424f9775d3e9e7f0dd6e2ab4402a",
+  "statistics.csv": "d22675ba059a90326625d5acd4004bb9bc88e9b590cf58e71fb473af207d4b4d"
+ }
+}

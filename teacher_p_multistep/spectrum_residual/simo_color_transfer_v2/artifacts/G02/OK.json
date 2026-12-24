@@ -1,0 +1,38 @@
+{
+ "teacher": "63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f",
+ "bs": "28a6193c4018206eb5432ed5bd81e8ed9801b61b6689f645cf4099c02a88a1d2",
+ "nfe": 3168,
+ "updates": 0,
+ "parents": 24,
+ "split": 274101,
+ "seed": 274111,
+ "prior": "7b3d9fbb065bd216586df3148923547650a32eeb655fd1686ae02dc38d2d980b",
+ "code": {
+  "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/adapter.py": "a69d567527df4d2a9bc5abda2f1afaea2459866bcfac89350ffad52baff6a45a",
+  "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/PROTOCOL.md": "9f9e960b2cd8a9b32e3126d258217b6a9a06b6b68a88e06ab02df5dba162bc7a",
+  "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/ORIENTATION.md": "a31ab096f4ac8fab4f9671734e19405789bc3626f32a1e11ed4ebff4213c2da5",
+  "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/sim.py": "888ec082b244ac4f78cdc6d885c5abc559103da46f53e65b235a7041fa4a5e2f",
+  "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/orientation.py": "eaa97d17ff55d2b8a195846fe2eac95caf5a59f74dc5048636357e6c2c610fc7",
+  "teacher_p_multistep/spectrum_residual/simo_color_transfer_v1/crio.py": "af87fb54f40a1195ddde034a57356776e533a2ffd6125d3f5b86350c1c1a4ea2",
+  "teacher_p_multistep/spectrum_residual/simo_color_transfer_v1/methods.py": "44aa2f7a8b039f92dc29b197c2d7ffeebb1e58bd16cbbce9859465532b32e88b",
+  "teacher_p_multistep/spectrum_residual/simo_color_transfer_v1/physical.py": "803d6d4c4ea4b1d6f8205f1c1b3afc643e478746509727e0f13547859ae2c1f9",
+  "teacher_p_multistep/spectrum_residual/simo_color_transfer_v1/views.py": "ac789944748a9b91fea6ef52e155520eaf2422eb2df674933ada3d421c0d0607",
+  "teacher_p_multistep/spectrum_residual/mechanical.py": "3f5d39ccda14047a0d56ab2e3c123eaa2829ab86bdf3f23c670684aa87613ccd",
+  "teacher_p_multistep/spectrum_residual/train.py": "ad8af3331ed457c1bed83ab77618fb8cba0c31a3be3ebedb616a0ec8e5c341dd",
+  "teacher_p_multistep/spectrum_residual/templates.json": "2dbf17577bd0f7b137a7e479581775b0ea18602acfcadb62a9505ca0127132d7",
+  "teacher_p_multistep/spectrum_residual/p1_simo_validation_v1/joint.py": "07d9a47f399849b08feed7c3d5c98201e30ed13781efebbfb00053c704025e2e",
+  "teacher_p_multistep/spectrum_residual/reader.py": "3193e28de163f2e64842473621d8f224e555bd4c49a75ec4b6a13c0f6ca058ba",
+  "teacher_p_multistep/spectrum_residual/stable.py": "bc60745a2125b13a13dbab6ae79f601b77e1ee34b8d5054f3929c5fa1f1ae8f0",
+  "teacher_p/model.py": "2ec60dfeb052f803d1f0e06e217c87333eceae7949d6aa4c4e617c6be189f0ca"
+ },
+ "files": {
+  "digests.csv": "27e4311136f56d74774f877baab9bbc7573993ece21689e07172df7381f4f7c0",
+  "exposure.csv": "b4f97d13a36eae1115cf80f0e8db297a4e54527e9cd5e8bd5ba87dfb1239bfb0",
+  "matched.csv": "324d581240924e0775f0d8bcde5440a2e0c414bdb22eb3bcf45e79e82d7ccbcb",
+  "parents.json": "6fe19365d93a735d8672f41b2099830e88e5f32e6c4893478812bc7d9426e89b",
+  "records.csv": "792a03f66e54124818c03bba1050987ff694278857255efa45424c1737f4e7d5",
+  "rotations.json": "1bb758d32b7b246db2b1baa244f2443ca93734e9cd3d0619ca372026e573f7df",
+  "source.txt": "88c6aa678ac893e66e18789e3a5b770af879aa9f27e994e206dbf513b0f74ff7",
+  "symmetry.csv": "7721fc0b3cc54accf9d6044c78e3dc59b236973f3cea3cb68f75a2000fe09ee8"
+ }
+}
