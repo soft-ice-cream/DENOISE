@@ -64,10 +64,14 @@ def evaluate(array):
         assert abs(val-float(m['all',array][fld]))<1.e-10
 for a in ['raw1','MU1','M1','S1','SU1','Wjoint1','Wpool1','raw20']:evaluate(a)
 assert verify(D/'emagallery')['figures']==128
+from ema_recheck import audit
+audit(D,out)
+for fname in ['ema_verify.py','ema_recheck.py']:
+    seen[str((A/fname).relative_to(repo))]=sha(A/fname)
 tab(out/'manifest.csv',index);tab(out/'execution.csv',ledger)
 save(out/'code.json',seen)
 save(out/'counts.json',dict(tasks=len(ledger),files=len(index),sources=len(seen),windows=sum(r['windows'] for r in ledger),
    validated_parent_count=48,diagnostic_only_parents=48,probes_only=4,clean_identity_checks=len(set(obs)),
    network_updates=0,teacher=TEACHER,spectral=sorted(head),graphs=sum(p['file'].endswith('.png') for p in index),
    runs=dict(Counter(r['run'] for r in ledger))))
-write_ok(out,nfe=0,updates=0,script=sha(Path(__file__)))
+write_ok(out,nfe=0,updates=0,script=sha(Path(__file__)),paired_seed=275091,paired_count=10368)
