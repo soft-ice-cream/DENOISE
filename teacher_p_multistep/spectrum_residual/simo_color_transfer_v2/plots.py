@@ -32,7 +32,7 @@ def record(d,gallery,table,export,key,name,xx,B,bench,f,F,records,reference='cle
                 if not nm.startswith(token+'_'):continue
                 m=nm.split('_',1)[1]
                 z=fr(w)
-                n=next(t for t in records if t['spectrum']==sp and int(t.get('snr',t['rep']))==db and
+                n=next(t for t in records if t['spectrum']==sp and int(t['rep'] if other is None else t['snr'])==db and
                       t.get('arm',t.get('method'))==m and t.get('ref','same')=='same')
                 rr=np.linalg.norm(z-H)/np.linalg.norm(H)
                 assert abs(float(n['frf'])-rr)<1.e-8,(key,m,rr,n['frf'])
