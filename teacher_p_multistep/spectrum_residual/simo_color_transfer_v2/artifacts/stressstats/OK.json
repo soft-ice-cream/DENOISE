@@ -1,0 +1,21 @@
+{
+ "updates": 0,
+ "nfe": 0,
+ "bill": 33792,
+ "sources": {
+  "X00": "27d6bc1200b4aea761156ba8cf3e4229dabcef9b43de89c7b130dccd183cb881",
+  "X01": "a9ac9a893bb14680779146e91e315a3cf1fe96ed6f3703c6a6841e1b8d5e54e9",
+  "X02": "55358ad04f265fdaa9227ceb787700160af585da9137675b03d99f7abae16e99",
+  "X03": "29f68868c3084b131ac4913bc257fa62fab8874c520b34a9422c08a2e3b86919"
+ },
+ "script": "19215391a0976face902f5f1d337370c7ded124bffa9914866ae9c4e4f00ac13",
+ "bootstrap": 10000,
+ "parents": 192,
+ "files": {
+  "cases.csv": "e6310aa13986ba5644bc70731f4f629b658a6f7e261d49451afa82900f192f83",
+  "exposure.json": "4a8e4cac35b77acd69af1648e0c0e55df0370090101366e3b68ac978e6ec7be9",
+  "focus.csv": "0be146ce7e3bb1e9e911f75219c63e7c58e4a68624dd5b97bfabc668f436b5c7",
+  "source.txt": "874e56734ea31537518f0f41c87d3043dd3646f3d4f600fffea128918b628c4a",
+  "statistics.csv": "eb9feccd0d7ec07accfb4ce63b9fca3f2e85f651ef607e98fec280672b738c77"
+ }
+}
