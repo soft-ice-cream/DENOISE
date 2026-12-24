@@ -1,0 +1,18 @@
+{
+ "prior": {
+  "ippt/predict": "ac017da65856ae4b2f76f4491f1d32cd8b17cd76b5a34cdd077960550802c142",
+  "mandi/pilot": "a84cd3d0378e4f254a11ae02d03dd9e60a251783aff23683f0d11346fa306512"
+ },
+ "code": "1a3a51bb1b03446793df5ef7cc01b0a1e906f486c4933cff3211916252a979ec",
+ "synthetic_force_peak": 1,
+ "spectrum": "2dbf17577bd0f7b137a7e479581775b0ea18602acfcadb62a9505ca0127132d7",
+ "teacher": "63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f",
+ "bs": "28a6193c4018206eb5432ed5bd81e8ed9801b61b6689f645cf4099c02a88a1d2",
+ "nfe": 0,
+ "updates": 0,
+ "files": {
+  "brb.json": "8bdc00c18537325c2015d1f8054a998167c9c4ae015c9e5b1df96f1f155b71f0",
+  "inventory.csv": "463a219b79f6ddd2e388cdc492a7b79d6d813e726fab2c52a0e4205b41a33b31",
+  "source.txt": "6c7c72886fcb1716396073e4b7010ec7760f16acfcceb09f33ef092800f19473"
+ }
+}

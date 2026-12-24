@@ -1,0 +1,37 @@
+{
+ "shapes": {
+  "HIdata": {
+   "time": {
+    "shape": [
+     65536
+    ],
+    "lo": -0.01,
+    "hi": 5.109921875
+   },
+   "acc1": {
+    "shape": [
+     65536
+    ],
+    "lo": -376.0949401855469,
+    "hi": 415.2129821777344
+   },
+   "acc2": {
+    "shape": [
+     65536
+    ],
+    "lo": -304.02410888671875,
+    "hi": 635.1740112304688
+   },
+   "acc3": {
+    "shape": [
+     65536
+    ],
+    "lo": -577.584228515625,
+    "hi": 701.814697265625
+   },
+   "units": "s, m/s^2"
+  }
+ },
+ "sha": "26b014dac30ed69b0a97aa3bb62bfb240de83e679502c15782465cd60a339189",
+ "source": "https://raw.githubusercontent.com/mattiacenedese/BRBtesting/2d42d3a618206da58642674d3287ae34dfc7d5e5/HammerImpact.mat"
+}
