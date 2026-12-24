@@ -112,12 +112,15 @@ def summarize(d):
         v=np.zeros((768,len(inputs[0])),float)
         np.add.at(v,np.array([q['parent'] for q in g]),np.array(inputs,float))
         total=v.sum(0);boot=draws@v
-        assert np.min(boot[:,0])>0
+        assert total[0]>0 and np.min(boot[:,0])>=0
         return total,boot
     def metric(z,s,k,tot,b):
-        delta=tot[k]/tot[0];samples=b[:,k]/b[:,0]
-        l,h=np.quantile(samples,[.025,.975])
-        effects.append(dict(**z,metric=s,value=delta,lo=l,hi=h))
+        delta=tot[k]/tot[0]
+        missing=int((b[:,0]==0).sum())
+        # No resampling, dropping draws or treating undefined ratios as zero.
+        if missing: l,h=None,None
+        else: l,h=np.quantile(b[:,k]/b[:,0],[.025,.975])
+        effects.append(dict(**z,metric=s,value=delta,lo=l,hi=h,undefined_draws=missing))
         return delta
     z1={(v['id'],v['db']):v for v in joint if v['spectrum']=='W'}
     comp=[];counts=[]
