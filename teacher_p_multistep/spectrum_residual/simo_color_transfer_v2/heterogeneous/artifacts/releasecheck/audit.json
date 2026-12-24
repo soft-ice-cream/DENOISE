@@ -1,0 +1,24 @@
+{
+  "parent_count": 3136,
+  "distinct": {
+    "id": 3136,
+    "geometry": 3136,
+    "clean": 3136,
+    "first_hash": 3136
+  },
+  "counts_through_K_J": 1399835,
+  "V_L": 244224,
+  "repeat": 44544,
+  "total": 1688603,
+  "updates": 0,
+  "excluded": "aborted jobs",
+  "checked_prior_manifests": 174,
+  "files_with_digests": 1679,
+  "table_rows": 476,
+  "gallery": {
+    "images": 60,
+    "records": 56,
+    "max_error": 2.220446049250313e-16
+  },
+  "gallery_script": "e5ca51bb35008e79c210e511d86de2181458fc5c11d5aba26025657c7595e569"
+}
