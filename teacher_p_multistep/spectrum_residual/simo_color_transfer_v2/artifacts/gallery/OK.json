@@ -1,0 +1,18 @@
+{
+ "code": "2bf2713057956861fa9566a4a441f2685e3978603df77955eb3b655b9150f1be",
+ "nfe": 0,
+ "updates": 0,
+ "frf_arrays": 318,
+ "frf_images": 258,
+ "files": {
+  "GALLERY.md": "0cb45775e9bd859cebb7c21b006d5592e7adf0cbbc216070a3b0ca36fe4da072",
+  "complex_frf.npz": "edc4c6aa4da54a3b12d6870dda92566b30082583da06e0e494937b801bc5859b",
+  "field.png": "428a80a2d024b34a8dc4adbd7e076a8731f3a038170a0165e6c3455af04a14e4",
+  "field_plot.csv": "cd307bc36fbd979988790f90c103092caa6a2e72422d9429d7356d9579aa28db",
+  "frf.json": "abdf44a6feaf55977df078844ef42188a63e308d53aa186bb0744e8abcae4a40",
+  "index.csv": "beef486d8115a508c9370043d449dfcceb324d7f5687550d6a6db1ec73515788",
+  "paired.png": "72a369200edddcc48ccd798ba0f3cc90c388e7e5bfb3d843e8e0ca8556bc15a4",
+  "risk.png": "9116f204411d4199f4d8b77e1ccba01fe3ea42d8ab76cee6671d48da042d5e7e",
+  "source.txt": "496c028fa8ac9b77962477e31116c6f405edfa5c1b6df5e31cd5c98922ec4055"
+ }
+}
