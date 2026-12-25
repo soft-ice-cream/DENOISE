@@ -123,7 +123,13 @@ def fetch():
     assert s.groupby(idx).size().eq(13).all() and s.groupby(idx+['nominate']).pole_digest.nunique().eq(1).all()
     assert y.noise.nunique()==2016 and y.groupby(['panel','uid','db','spectrum','drive','hit']).CSD.nunique().eq(1).all()
     assert y.groupby('noise').batch.nunique().max()==1 and y.groupby('noise').size().eq(3).all()
-    assert sum(q['old'].get('rows',0) for q in saved.values())==594
+    # Nine methods, three spectra, three held-out hammer rotations per setup.
+    for pt in ['T','F']:
+        reproduced=s[(s.panel==pt)&(s.batch=='O')&(s.db==5)&s.method.isin(
+             ['CC','MC','MI','MU','Wjoint','M','M_W','M_raw','raw'])]
+        assert len(reproduced)==sites[pt]*3*3*9==saved[pt]['old']['rows']
+        assert (reproduced.groupby('spectrum').size()==sites[pt]*3*9).all()
+    assert sum(q['old'].get('rows',0) for q in saved.values())==1782
     check('f1',2*s.J/(s.P+s.R),s.f1)
     check('frequency',2*s.paired/(s.P+s.R),s.freq_f1)
     for name,base in [('CC_W','CC'),('CC_raw','CC'),('W_CC','Wjoint'),('MC_W','MC'),('M_W','M')]:
