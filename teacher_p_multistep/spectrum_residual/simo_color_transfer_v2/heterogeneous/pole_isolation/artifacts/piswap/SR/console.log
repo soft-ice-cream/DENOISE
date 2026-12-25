@@ -1,0 +1,28 @@
+M2-M5 https://info.ippt.gov.pl/~ljank/benchmark/modified_M2-M5.7z ccba9fbed1c644cd2a8e15d25f1326c4af7dd834c8caf1e57f93e8448b3e6b4f 36 ['M2-M5_E1Z_S1Z_Test_1.txt', 'M2-M5_E1Z_S1Z_Test_2.txt', 'M2-M5_E1Z_S1Z_Test_3.txt']
+M3-M4 https://info.ippt.gov.pl/~ljank/benchmark/modified_M3-M4.7z bce234f1d45b2a32bce49c1027c97c0db3aa1caf94f4674363cfa12b7231faf6 36 ['M3-M4_E1Z_S1Z_Test_1.txt', 'M3-M4_E1Z_S1Z_Test_2.txt', 'M3-M4_E1Z_S1Z_Test_3.txt']
+M3-M5 https://info.ippt.gov.pl/~ljank/benchmark/modified_M3-M5.7z 89d5e261a662e4611de44b1a0aa5392d0d90a5299061f909956234766c0b8f0c 36 ['M3-M5_E1Z_S1Z_Test_1.txt', 'M3-M5_E1Z_S1Z_Test_2.txt', 'M3-M5_E1Z_S1Z_Test_3.txt']
+done SR 2 26 1380 1.27
+done SR 0 24 1420 1.3
+done SR 3 27 2160 1.69
+done SR 1 25 2160 1.73
+done SR 0 28 2860 2.62
+done SR 2 30 2820 2.61
+done SR 3 31 4120 3.34
+done SR 1 29 4440 3.56
+done SR 0 32 4220 3.82
+done SR 2 34 4260 3.84
+done SR 0 36 5660 5.03
+done SR 2 38 5700 5.02
+done SR 3 35 6440 5.05
+done SR 1 33 6440 5.11
+done SR 0 40 7100 6.24
+done SR 2 42 7140 6.27
+done SR 3 39 8740 6.76
+done SR 1 37 8780 6.83
+done SR 0 44 8460 7.38
+done SR 2 46 8540 7.47
+done SR 3 43 10780 8.15
+done SR 1 41 11160 8.45
+done SR 3 47 12780 9.18
+done SR 1 45 13480 9.52
+VERIFIED SR {'tracks': 16128, 'controls': 576, 'swaps': 43260} 7065 25.05

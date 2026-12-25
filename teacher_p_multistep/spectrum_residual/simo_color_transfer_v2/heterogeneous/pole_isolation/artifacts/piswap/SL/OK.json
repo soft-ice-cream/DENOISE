@@ -1,0 +1,173 @@
+{
+  "updates": 0,
+  "nfe": 0,
+  "parents": 24,
+  "old": "d56da308132baf289527c708fb195019874af034",
+  "plan": "41c87c780f07401514512352b3027d639bbf004f",
+  "part": "SL",
+  "score": "89c504065e510809c6e13c59e542c8d34fee3802f927b6996ca6d14632619e67",
+  "cache": "9345974c0772d141d86ee1500dd279a7e0e6fba7aa628efdd46ed8db96f47401",
+  "cached_groups": 288,
+  "rows": {
+    "tracks": 16128,
+    "controls": 576,
+    "swaps": 43720
+  },
+  "workers": [
+    {
+      "piece": 0,
+      "parents": 6,
+      "items": {
+        "controls": 108,
+        "tracks": 3024,
+        "swaps": 8460
+      },
+      "errors": {
+        "continuous": 7.842419828784444e-16,
+        "oracle pole": 1.3160589783720738e-16,
+        "oracle residue": 0.0,
+        "mac_raw": 4.9611426078399745e-12,
+        "nomination": 4.707345624410664e-14,
+        "mac_MC": 1.9867885114877026e-11,
+        "mac_MI": 3.1129543387464764e-12,
+        "mac_MU": 3.0442315335221792e-12,
+        "mac_M": 2.2683410705326423e-11,
+        "mac_CC": 2.7524871271111806e-11,
+        "mac_Wjoint": 2.893019157568233e-12,
+        "true_vectors": 0.0,
+        "full_vectors": 0.0,
+        "pass_frf": 8.655090533160603e-12,
+        "pass_forecast": 4.656608432185294e-12,
+        "solver_R": 0.0,
+        "solver_fit": 0.0,
+        "pass_vectors": 6.549917776192041e-10,
+        "linear_identity": 5.138109248360099e-15,
+        "signed_identity": 1.9984014443252818e-15,
+        "isolated_at_truth": 5.052423433725298e-15
+      }
+    },
+    {
+      "piece": 1,
+      "parents": 6,
+      "items": {
+        "controls": 180,
+        "tracks": 5040,
+        "swaps": 13240
+      },
+      "errors": {
+        "continuous": 9.026044485628945e-16,
+        "oracle pole": 1.4107680918993819e-16,
+        "oracle residue": 0.0,
+        "mac_raw": 2.2311041902867146e-12,
+        "nomination": 4.7628567756419216e-14,
+        "mac_MC": 2.8727797918293163e-11,
+        "mac_MI": 1.474420585623193e-11,
+        "mac_MU": 4.55668835996903e-12,
+        "mac_M": 1.594419041239803e-11,
+        "mac_CC": 6.987416201198471e-11,
+        "mac_Wjoint": 7.012834757347264e-12,
+        "true_vectors": 0.0,
+        "full_vectors": 0.0,
+        "pass_frf": 2.3637758417294208e-12,
+        "pass_forecast": 1.2053413822599168e-12,
+        "solver_R": 1.3418063850460122e-13,
+        "solver_fit": 1.7153035554092786e-14,
+        "pass_vectors": 9.020313075426195e-10,
+        "linear_identity": 9.301411886344782e-15,
+        "signed_identity": 1.6106921286338284e-15,
+        "isolated_at_truth": 3.128758885498997e-15
+      }
+    },
+    {
+      "piece": 2,
+      "parents": 6,
+      "items": {
+        "controls": 108,
+        "tracks": 3024,
+        "swaps": 8640
+      },
+      "errors": {
+        "continuous": 8.884223316973178e-16,
+        "oracle pole": 1.3223841654446483e-16,
+        "oracle residue": 0.0,
+        "mac_raw": 8.167893444932517e-12,
+        "nomination": 4.707345624410664e-14,
+        "mac_MC": 4.75131045618582e-12,
+        "mac_MI": 1.911470981497132e-12,
+        "mac_MU": 3.530509218307998e-12,
+        "mac_M": 7.910005983546853e-12,
+        "mac_CC": 1.1873224625702505e-11,
+        "mac_Wjoint": 7.010148017627671e-11,
+        "true_vectors": 0.0,
+        "full_vectors": 0.0,
+        "pass_frf": 3.054057007290112e-12,
+        "pass_forecast": 2.1332102750903914e-12,
+        "solver_R": 0.0,
+        "solver_fit": 0.0,
+        "pass_vectors": 5.939656039262634e-10,
+        "linear_identity": 5.435012207160798e-15,
+        "signed_identity": 8.326672684688674e-16,
+        "isolated_at_truth": 6.639257620459197e-15
+      }
+    },
+    {
+      "piece": 3,
+      "parents": 6,
+      "items": {
+        "controls": 180,
+        "tracks": 5040,
+        "swaps": 13380
+      },
+      "errors": {
+        "continuous": 8.024468604300434e-16,
+        "oracle pole": 1.4127515158777699e-16,
+        "oracle residue": 0.0,
+        "mac_raw": 4.003147813236296e-11,
+        "nomination": 4.7628567756419216e-14,
+        "mac_MC": 3.774924817179226e-11,
+        "mac_MI": 1.2021383888338733e-11,
+        "mac_MU": 9.313549931277976e-12,
+        "mac_M": 3.483213717458966e-11,
+        "mac_CC": 1.907324298500157e-11,
+        "mac_Wjoint": 3.545574944752161e-11,
+        "true_vectors": 0.0,
+        "full_vectors": 0.0,
+        "pass_frf": 1.7754686609805503e-12,
+        "pass_forecast": 1.132399729542044e-12,
+        "solver_R": 0.0,
+        "solver_fit": 0.0,
+        "pass_vectors": 2.4950571323243623e-09,
+        "linear_identity": 7.114595291041566e-15,
+        "signed_identity": 1.3322676295501878e-15,
+        "isolated_at_truth": 3.0579733769475055e-15
+      }
+    }
+  ],
+  "fit_designs": 7134,
+  "matched": 2186,
+  "seconds": 24.46867561340332,
+  "code": {
+    "PROTOCOL.md": "20b705042af8a7f575dcf459296b5c9ed855e7f24a9a579978076f07fbe812fb",
+    "separate_poles.py": "9b5d1f991a97fa5dee89e0ee570d3e04f4f143b1c3f5835ebdc45b842befe80a",
+    "audit_archive.py": "501a2ea86ab6e7195681caa98adaf853e27ca7ebe080d1f8b2f1b3eec06a295d"
+  },
+  "files": {
+    "swaps2.csv.gz": "c341ef8c1e2304b0ca55515d71fee4358fad211e299520540dfffc1956798abf",
+    "swaps1.csv.gz": "832cd0e7ae72a07f2ad5833e104f8741d894279d05dcd0dfa7d28b529799e1e6",
+    "source.txt": "dcb4d9714923aad705a6b3e7df5884a5f0b8281776077faba01735004af588ac",
+    "controls0.csv.gz": "ba744c36d5f815ea5eb2f71ae3b57650767c57295e269c52e3365c631875d398",
+    "vectors3.npz": "837507d561c6c74fceec9a64494c3f5c7310171576d78e811a966a1f1ef1a075",
+    "swaps3.csv.gz": "8c34ad0cde2db98df5312157128b01f825ea1ab8baf76f4d7b5a481e9af0698f",
+    "controls3.csv.gz": "d505731db6fed1ed10acfdb0f7a3aa1860b316c6184acc3c8157ceb23a0dc8f1",
+    "controls1.csv.gz": "5c04ed2c5a2e6d1dce7916251e587b451589c48d9b44d28dac08d6394a21902c",
+    "tracks1.csv.gz": "aca2badf4cde6689c459efe0f8111ae69a15ab800367b5026ce9035e11a14554",
+    "swaps0.csv.gz": "a4203f5fa57443d8b66069fd225abb03beaf5e6b0e92a499f047fcd23cfff0b1",
+    "tracks0.csv.gz": "97b40017a68db1a8d77762d5c874c90d0bb27fc47fa3ad8ac38336be2492f45d",
+    "vectors2.npz": "88a2d4138a822232086dc2bff5241ff0d2f04be51635a4d9239073d5c67011c6",
+    "tracks2.csv.gz": "3efeb7a619028b98dac008f7d86be3800957487dbdfa92219b3a058a8fad9432",
+    "controls2.csv.gz": "b86c449db23de5d43ac79e37282c59ddad7a78ec8e7278558b4b3fd488413c23",
+    "vectors1.npz": "a23b4e3b5b6901d723fc3872aca70956ce768899b8d265124a01bed2625d8498",
+    "vectors0.npz": "8d8dd24da7870e3b215e0fb2118399cd9fdf92a7c923c83783c0817a46aba2ce",
+    "tracks3.csv.gz": "756bdc17befb25c19be469e85c726629571f0faca924d8220ac9e7de6c48fd40"
+  }
+}
