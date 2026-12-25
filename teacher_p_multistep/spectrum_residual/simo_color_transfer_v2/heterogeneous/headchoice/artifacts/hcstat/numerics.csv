@@ -1,0 +1,5 @@
+method,op,n,step,max_frequency_gap,changes,order,P,paired,pair_map,joint_map,max_delta
+MC,reverse,216,0,3.069544618484e-12,0,0,0,0,0,0,0
+MC,ulp,216,1.715708753947e-16,3.296918293927e-12,0,0,0,0,0,0,0
+MI,reverse,216,0,1.15960574476e-11,0,0,0,0,0,0,0
+MI,ulp,216,1.704527106201e-16,7.04858393874e-12,0,0,0,0,0,0,0

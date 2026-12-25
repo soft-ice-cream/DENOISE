@@ -1,0 +1,58 @@
+{
+ "code": {
+  "PROTOCOL.md": "40f6a9b57aa5a48d94169ad184559b70cc3969f2ae1556883db24f139bd9b4e4",
+  "verify_heads.py": "592d6e372cb097a4cfd7c925317f241e6caa21c1a5acdc56fe98b32d6cf8f3cd"
+ },
+ "files": {
+  "model_identity.csv": "9b2bafd8da7dce7d938af96efee94ead093966c2b46f1a5f0c0c7fcb212b2ced",
+  "source.txt": "9554db0d7d9c4ef6c16be61e7430ab383a1c9ce16cfb2e615341b0fe5149c609",
+  "verified.json": "7e7c3680f7d829615cafe5628eb12093ff0b87f7f50ec3bc98e8600c556131a2"
+ },
+ "heads": "28a6193c4018206eb5432ed5bd81e8ed9801b61b6689f645cf4099c02a88a1d2",
+ "nfe": 0,
+ "origin": "712d7c147f0403c9920714bd87e781e05ae26e5b",
+ "stages": {
+  "hcdev": {
+   "bytes": 34488215,
+   "files": 55,
+   "input": "ee8d295931cc22fc8a02e8b848c626009c5c6f48",
+   "nfe": 0,
+   "ok": "10d55ccdeae47c9e7f312c6c737e58a83ea228d21c96d493acc65c3dc1af64ff",
+   "run": "51789546139"
+  },
+  "hchold": {
+   "bytes": 3400452,
+   "files": 46,
+   "input": "96e08b8652172dca3b18120276c68acebf7adbc3",
+   "nfe": 0,
+   "ok": "79859768317f299797ea42051c7e495b03025b42811814e09668a15a2dc17540",
+   "run": "51790272224"
+  },
+  "hcinputs": {
+   "bytes": 773504,
+   "files": 4,
+   "input": "48d1da1ffdcc61b01c0f424b60d1e5144e40ba05",
+   "nfe": 66816,
+   "ok": "97564a4c092a579f57e06c5ae5bf2dbac5a785cd15b7960a5f6e02a427cb390d",
+   "run": "51787900013"
+  },
+  "hcplots": {
+   "bytes": 985260,
+   "files": 5,
+   "input": "bc21f98a4c493ac1845577fa7d44aeaf76ffe7c7",
+   "nfe": 0,
+   "ok": "b276a1a862dbb6073893b7dc232b668e5047816ec7ab0f3858c812de594dc4ea",
+   "run": "51791119829"
+  },
+  "hcstat": {
+   "bytes": 1062799,
+   "files": 32,
+   "input": "bc21f98a4c493ac1845577fa7d44aeaf76ffe7c7",
+   "nfe": 0,
+   "ok": "752f63b9f9e6c4f00e3d1a108d61380674db5af5c4031795671a18d53a137619",
+   "run": "51791119829"
+  }
+ },
+ "teacher": "63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f",
+ "updates": 0
+}
