@@ -65,7 +65,7 @@ def metrics(tag,signals,x,Ftime,bins,phys,book,mem):
                 original,series=blind[pr]
                 _,j0,_,y0=grade(ref,original,tol)
                 assert j0==idx and y0==yes
-                reasons=deficit(ref,ls,series,tol,idx,mac)
+                reasons=dict(deficit(ref,ls,series,tol,idx,mac,yes))
                 for j,item in enumerate(ls):
                     book['poles'].append(dict(anchor,method=m,candidate=j,fd=item['f'],zeta=item['z'],order=item['order'],
                         chain=item['chain'],length=item['orders'],amplitude=mag(R[j])))
