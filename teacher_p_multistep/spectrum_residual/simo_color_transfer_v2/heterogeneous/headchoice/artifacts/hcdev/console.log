@@ -1,0 +1,77 @@
+M1 https://info.ippt.gov.pl/~ljank/benchmark/modified_M1.7z 457692dffb0e0350a59fa84ccce27e46f1ed0750ed4eb083adb1b5fe611ada8d 36 ['M1_E1Z_S1Z_Test_1.txt', 'M1_E1Z_S1Z_Test_2.txt', 'M1_E1Z_S1Z_Test_3.txt']
+M3 https://info.ippt.gov.pl/~ljank/benchmark/modified_M3.7z 4e4dd37d605bd43b114047ee013cf2b57ba7f3f8fe477080b853bf152d122467 36 ['M3_E1Z_S1Z_Test_1.txt', 'M3_E1Z_S1Z_Test_2.txt', 'M3_E1Z_S1Z_Test_3.txt']
+M4 https://info.ippt.gov.pl/~ljank/benchmark/modified_M4.7z d0a6b82286cd93b67f94a585d9b3cb2ff51b4fc1c7cc587303eb14c35a46d786 36 ['M4_E1Z_S1Z_Test_1.txt', 'M4_E1Z_S1Z_Test_2.txt', 'M4_E1Z_S1Z_Test_3.txt']
+M2-M5 https://info.ippt.gov.pl/~ljank/benchmark/modified_M2-M5.7z ccba9fbed1c644cd2a8e15d25f1326c4af7dd834c8caf1e57f93e8448b3e6b4f 36 ['M2-M5_E1Z_S1Z_Test_1.txt', 'M2-M5_E1Z_S1Z_Test_2.txt', 'M2-M5_E1Z_S1Z_Test_3.txt']
+M3-M4 https://info.ippt.gov.pl/~ljank/benchmark/modified_M3-M4.7z bce234f1d45b2a32bce49c1027c97c0db3aa1caf94f4674363cfa12b7231faf6 36 ['M3-M4_E1Z_S1Z_Test_1.txt', 'M3-M4_E1Z_S1Z_Test_2.txt', 'M3-M4_E1Z_S1Z_Test_3.txt']
+M3-M5 https://info.ippt.gov.pl/~ljank/benchmark/modified_M3-M5.7z 89d5e261a662e4611de44b1a0aa5392d0d90a5299061f909956234766c0b8f0c 36 ['M3-M5_E1Z_S1Z_Test_1.txt', 'M3-M5_E1Z_S1Z_Test_2.txt', 'M3-M5_E1Z_S1Z_Test_3.txt']
+hcdev 1 S 3 12 1
+hcdev 2 S 0 12 1
+hcdev 3 S 1 12 1
+hcdev 1 S 7 24 1
+hcdev 2 S 4 24 1
+hcdev 3 S 5 24 1
+hcdev 2 S 8 36 2
+hcdev 3 S 9 36 2
+hcdev 2 S 12 48 2
+hcdev 3 S 13 48 2
+hcdev 3 S 17 60 3
+hcdev 3 S 21 72 4
+hcdev 0 T 0 387 25
+hcdev 0 S 2 399 26
+hcdev 0 S 6 411 27
+hcdev 1 T 1 411 27
+hcdev 0 S 10 423 27
+hcdev 1 S 11 423 27
+hcdev 2 T 2 435 28
+hcdev 0 S 14 435 28
+hcdev 1 S 15 435 28
+hcdev 2 S 16 447 28
+hcdev 0 S 18 447 28
+hcdev 1 S 19 447 29
+hcdev 2 S 20 459 29
+hcdev 0 S 22 459 29
+hcdev 1 S 23 459 29
+hcdev 2 S 24 471 29
+hcdev 3 T 3 459 29
+hcdev 0 S 26 471 29
+hcdev 1 S 27 471 30
+hcdev 2 S 28 483 30
+hcdev 3 S 25 471 30
+hcdev 0 S 30 483 30
+hcdev 1 S 31 483 30
+hcdev 3 S 29 483 30
+hcdev 2 S 32 495 30
+hcdev 1 S 35 495 31
+hcdev 2 S 36 507 31
+hcdev 3 S 33 495 31
+hcdev 1 S 39 507 31
+hcdev 2 S 40 519 32
+hcdev 3 S 37 507 32
+hcdev 2 S 44 531 32
+hcdev 3 S 41 519 32
+hcdev 3 S 45 531 33
+hcdev 2 F 0 774 56
+hcdev 0 T 4 870 56
+hcdev 3 F 1 774 57
+hcdev 0 S 34 882 57
+hcdev 0 S 38 894 57
+hcdev 1 T 5 894 58
+hcdev 0 S 42 906 58
+hcdev 1 S 43 906 58
+hcdev 0 S 46 918 59
+hcdev 1 S 47 918 59
+hcdev 2 F 4 1017 80
+hcdev 3 F 5 1017 81
+hcdev 0 F 2 1161 83
+hcdev 1 F 3 1161 84
+hcdev 2 F 8 1260 105
+hcdev 3 F 9 1260 106
+hcdev 0 F 6 1404 108
+hcdev 1 F 7 1404 109
+hcdev 2 F 12 1503 131
+hcdev 3 F 13 1503 131
+hcdev 0 F 10 1647 133
+hcdev 1 F 11 1647 133
+hcdev 0 F 14 1890 148
+hcdev 1 F 15 1890 149
+checked {'tables': 792, 'p': 0, 'joint': 0, 'assignment': 0, 'order': 0, 'f1': 0} 6786 {'groups': ['J', 'L', 'N'], 'means': {'F': {'A25': 0.5165569131251128, 'A50': 0.5486920487250528, 'A75': 0.5543972007347229, 'D': 0.4753712413635178, 'Dctx': 0.48179143956847703, 'MC': 0.4822544695978814, 'MI': 0.5436218735217659, 'MU': 0.5477791489686229, 'S': 0.5410600350115111, 'Wjoint': 0.4545698871151203, 'Z0': 0.4822544695978814, 'raw': 0.3511917353540572}, 'T': {'A25': 0.43669774657046484, 'A50': 0.38861552836440744, 'A75': 0.3226793992359907, 'D': 0.4806428895481148, 'Dctx': 0.48245100941179625, 'MC': 0.46382935329014074, 'MI': 0.3227516473130481, 'MU': 0.3158748407372426, 'S': 0.3048654370893759, 'Wjoint': 0.4428049655818815, 'Z0': 0.46382935329014074, 'raw': 0.36955842511398146}}, 'frame_required': np.float64(0.5231660722138044), 'alternatives': [{'method': 'S', 'truss': np.float64(0.3048654370893759), 'frame': np.float64(0.5410600350115111), 'truss_raw_margin': np.float64(-0.06469298802460555), 'frame_raw_margin': np.float64(0.18986829965745394), 'frame_retention_margin': np.float64(0.01789396279770672), 'minimum': np.float64(-0.06469298802460555), 'passed': False}, {'method': 'D', 'truss': np.float64(0.4806428895481148), 'frame': np.float64(0.4753712413635178), 'truss_raw_margin': np.float64(0.11108446443413333), 'frame_raw_margin': np.float64(0.12417950600946065), 'frame_retention_margin': np.float64(-0.047794830850286574), 'minimum': np.float64(-0.047794830850286574), 'passed': False}, {'method': 'A25', 'truss': np.float64(0.43669774657046484), 'frame': np.float64(0.5165569131251128), 'truss_raw_margin': np.float64(0.06713932145648338), 'frame_raw_margin': np.float64(0.16536517777105558), 'frame_retention_margin': np.float64(-0.006609159088691641), 'minimum': np.float64(-0.006609159088691641), 'passed': False}, {'method': 'A50', 'truss': np.float64(0.38861552836440744), 'frame': np.float64(0.5486920487250528), 'truss_raw_margin': np.float64(0.019057103250425977), 'frame_raw_margin': np.float64(0.19750031337099566), 'frame_retention_margin': np.float64(0.025525976511248438), 'minimum': np.float64(0.019057103250425977), 'passed': True}, {'method': 'A75', 'truss': np.float64(0.3226793992359907), 'frame': np.float64(0.5543972007347229), 'truss_raw_margin': np.float64(-0.046879025877990754), 'frame_raw_margin': np.float64(0.2032054653806657), 'frame_retention_margin': np.float64(0.031231128520918472), 'minimum': np.float64(-0.046879025877990754), 'passed': False}], 'top': 'A50', 'passed': True}
