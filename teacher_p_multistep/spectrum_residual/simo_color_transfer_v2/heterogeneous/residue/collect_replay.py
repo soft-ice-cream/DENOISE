@@ -56,13 +56,15 @@ for base in sorted(staging.glob('*/*')):
         signatures.append(dict(**who,**v))
         ledger.append(dict(**who,nfe=v['nfe'],used=0,stage='numerical'))
     elif lab.startswith('F'):
+        # The initial job used the entry point before the subset runner was added.
+        # Hash of the blob at 58a1459, checked against that run's F00 manifest.
         assert who['source']=='58a145906f4b733dbd96e919df1690c690d4cd4c'
         log=(base/'console.log').read_text()
         passed=re.findall(r'passed (F\d\d) ([TKQ]) (\d+) (\S+) (\d+)',log)
         if (base/'OK.json').exists():
             v=verified(base)
             assert v['nfe']==43776 and len(passed)==3 and v['updates']==0
-            assert v['source']['run_fixed.py']=='3c5fc6adbe436184c9ec5a0bed3c10d09771d25534e0d9fac3ad22d2c0d2eff1'
+            assert v['source']['run_fixed.py']=='0ca2e2dba78c03fa057591ebf2d7aa9a23ce2757cb0ffda570074d148aba4ab2'
             for name,s in v['source'].items():
                 if name!='run_fixed.py':assert s==sha(here/name)
         for j,(k,b,n,dev,m) in enumerate(passed):
