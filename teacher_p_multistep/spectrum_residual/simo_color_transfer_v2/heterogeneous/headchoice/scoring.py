@@ -106,6 +106,17 @@ def evidence(args):
                 for m in ('MC','MI'):
                     test=grade(rr[h],watch[m][h],tol)[0]
                     assert all(test[k]==ids[m,h][k] for k in ['R','P','paired','J','f1'])
+                # Descriptive support on the teacher's fixed FFT grid, never used for selection.
+                mm=p.weighted(X,F,[a for a in range(3) if a!=h])
+                cc=v['MC'];mi=v['MI'];dH=mi-cc
+                for zone,valid in [('below',bins<40),('common',(bins>=40)&(bins<=300)),('upper',bins>300)]:
+                    if not valid.any():continue
+                    y0=cc[:,:,valid];u0=mm[:,:,valid];part=dH[:,:,valid];err0=y0-u0
+                    factor=norm(u0)**2
+                    rows['bands'].append(dict(tt,zone=zone,start=f[valid][0],end=f[valid][-1],
+                        mc=norm(err0)/norm(u0),mi=norm(err0+part)/norm(u0),head=norm(part)/norm(y0),
+                        fraction=norm(part)**2/max(norm(dH)**2,1e-50),level=factor/norm(mm)**2,
+                        cross=2*np.vdot(err0,part).real/factor,sq=norm(part)**2/factor))
                 if w=='W':
                     alts={m:detect(p.weighted(z,F,[a for a in range(3) if a!=h])) for m,z in bank.items()}
                     rows['recurrence'].extend(recurrence(tt,tol,alts))
