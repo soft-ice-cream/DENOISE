@@ -1,0 +1,78 @@
+{
+ "batches": 512,
+ "code": {
+  "PROTOCOL.md": "6b5a774229c97422e044a20541ab043889d1b7ffe0e4da538f057bcaad0c92b2",
+  "features_xh.py": "671d5f12dafde1f12fed5b440ddec5bb9312fc415c2c43d91237d20ff59fe47d",
+  "probes_xh.py": "7ec48068b72fd357caddc625a90b45982fd8628ced0eae374272a642b2ec38cf",
+  "replay_xh.py": "788fefdf8f5a2664ea8b1fb6a9b859375c1e01d26ddb074746836e947c85b733",
+  "source_domain.py": "00c667e4a419a7843a49a1e80b4ac67e8f7be6146045af1588b980b171db1572"
+ },
+ "control": [
+  {
+   "exact_hash": true,
+   "rel16": 0.0,
+   "source": "dev-1-00"
+  },
+  {
+   "exact_hash": true,
+   "rel16": 0.0,
+   "source": "dev-2-01"
+  },
+  {
+   "exact_hash": false,
+   "rel16": 0.0,
+   "source": "dev-3-08"
+  },
+  {
+   "exact_hash": true,
+   "rel16": 0.0,
+   "source": "dev-4-00"
+  }
+ ],
+ "exact_clean": "6a005e89e392b74ec540ea5387a20da21a7e6e49779d85ee1df39f980774a598",
+ "exact_inputs": 6144,
+ "files": {
+  "source.txt": "f57f9339c32d2e9dd67202a6f5dd1f72ef307ab059bcc319ed7e575f536f732b",
+  "training_profile.csv.gz": "d8a9e4e39f550266eb34538bbead436f9d42bb8727c815030c25efb1bdf583d2",
+  "training_summary.csv": "4d37ae9599a093792e5eeef4432758dc45415b5599c28a6fc0134dffa299f72e"
+ },
+ "inputs": {
+  "teacher_p/TRAINING.md": "888223b9a75bc389da101011d28bc3642d4312ec5a3097d00f19a9ee9b65f02b",
+  "teacher_p/manifest.json": "6800fba50ab678d4459e310194051d0fb005629887ef2e9e47ccaa5b0d52dbdb",
+  "teacher_p_multistep/spectrum_residual/mechanical.py": "3f5d39ccda14047a0d56ab2e3c123eaa2829ab86bdf3f23c670684aa87613ccd",
+  "teacher_p_multistep/spectrum_residual/run01/train_parents.json": "b217b5e675bf86afa33819787a62fde9ef1b5072cbb06cba2e62cc749a75211f",
+  "teacher_p_multistep/spectrum_residual/run01/training_manifest.json": "1bce37a14d7c36aaccaabd5b6a7d0c6d93ea5b0a49273cd2bae81a0b80dc011c",
+  "teacher_p_multistep/spectrum_residual/train.py": "ad8af3331ed457c1bed83ab77618fb8cba0c31a3be3ebedb616a0ec8e5c341dd",
+  "teacher_p_multistep/spectrum_residual/train_v2/artifacts/fit/OK.json": "2fbd0d7e13a6b0ea62ccf88bcf1efad59adab7e47a79b2dda380f6456b5d2ef1",
+  "teacher_p_multistep/spectrum_residual/train_v2/artifacts/fit/design.csv": "6719780308fce18a2ccc4da7e9039d78db0600d05781d2ef0ee48e28560f4ec2",
+  "teacher_p_multistep/spectrum_residual/train_v2/artifacts/fit/training.csv": "d86786985365891bd0fe82e4085fbcbeadb7bc5c582cf2f17789ea8bbcec17ca",
+  "teacher_p_multistep/spectrum_residual/train_v2/fit.py": "d7b481f3cd512193d979a10697d02d99f836398e256c1981f792df56819a2332",
+  "teacher_p_multistep/spectrum_residual/train_v2/prepare.py": "90bcf014b762bf37d5e03c24c9be2c52de7a2019517619ca4443b3dea2ce3db0",
+  "unconditional_score/experiments/mechanical_score_tail_coverage_dsm/acceleration_transfer/dense_modal_pilot/data.py": "e8b120cf2473a84b107611b4150f45d3e3102a1dac3c64e991b347e1c5f4859e",
+  "unconditional_score/experiments/mechanical_score_tail_coverage_dsm/acceleration_transfer/dense_modal_pilot/train_dense.py": "82d1698b2ad638975239fe6e24a68023b7ea3629e83d25c8176991928a114f53",
+  "unconditional_score/experiments/mechanical_score_tail_coverage_dsm/acceleration_transfer/modal_research_program/spectral_dictionary_synthesis/generate.py": "11a89f63118e163bab1823b23f3d0cbbeb8e6a66f3a82147853c26194f67e27a",
+  "unconditional_score/experiments/mechanical_score_tail_coverage_dsm/acceleration_transfer/modal_research_program/spectral_dictionary_synthesis/run.py": "deec85f918f636e569ca6d52b457ae3660346dda5c550840750377455d3b1740"
+ },
+ "nfe": 0,
+ "updates": 0,
+ "white_profiles": {
+  "C_law": {
+   "counts": [
+    192,
+    192,
+    96
+   ],
+   "hash": "26793aa5cc879079f8682dd1994036d31e8630ef54ed9a3b5344ca7ec0dc6c96",
+   "seed": 120263101
+  },
+  "P_law": {
+   "counts": [
+    640,
+    640,
+    256
+   ],
+   "hash": "687d2bd3c72c39e4e67379e2808a82d9231e3cd5bcf3f3f0e4ca54e6839babde",
+   "seed": 120264601
+  }
+ }
+}

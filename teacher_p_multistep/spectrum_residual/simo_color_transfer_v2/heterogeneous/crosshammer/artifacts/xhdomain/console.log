@@ -1,0 +1,4 @@
+reconstruction Haswell 54 54 [] 6a005e89e392b74ec540ea5387a20da21a7e6e49779d85ee1df39f980774a598
+C_law {'seed': 120263101, 'counts': [192, 192, 96], 'hash': '26793aa5cc879079f8682dd1994036d31e8630ef54ed9a3b5344ca7ec0dc6c96'}
+P_law {'seed': 120264601, 'counts': [640, 640, 256], 'hash': '687d2bd3c72c39e4e67379e2808a82d9231e3cd5bcf3f3f0e4ca54e6839babde'}
+Passed white law/spectrum training source check 14688
