@@ -1,0 +1,78 @@
+{
+ "code": {
+  "EXTERNAL_PROTOCOL.md": "075db6fbaedeb40ca1e387f5626aaaed5abbb6d058dbff03c087b4b3a23ef019",
+  "FRAME_PROTOCOL.md": "9aa01c60fb0fef54b54a9f7bee21ec24abd441a39e5a8d9eb83bdc1c53956080",
+  "PROTOCOL.md": "6b5a774229c97422e044a20541ab043889d1b7ffe0e4da538f057bcaad0c92b2",
+  "TAIL_PROTOCOL.md": "91f79dc54ef974a67c6fec7d1d0a5608dad77d18ad946a713e7b142e75753d09",
+  "cross_validation.py": "122dd0546254510e3cc96c1e8affe9e42936414585bad1bdb5f540e785c4736f",
+  "features_xh.py": "671d5f12dafde1f12fed5b440ddec5bb9312fc415c2c43d91237d20ff59fe47d",
+  "frame_extra.py": "4dc060d79eefd66e3c5973daf3681496b9265d4769a7b5800678ff2f585c6444",
+  "frame_pairs.py": "c3a09df444897d157b1e24efb4c3153ff2ef96feef22d8362a512590b8c380a9",
+  "fresh_pairs.py": "682b130d4674b473322dcd54736056b9ea505c19bc2efe3e8fb9cf5c75a2fbb0",
+  "independent_check.py": "15e33798182347e14e36981eb64984df268eddb56db4d8916ca1afb122072c4b",
+  "probes_xh.py": "7ec48068b72fd357caddc625a90b45982fd8628ced0eae374272a642b2ec38cf",
+  "published_frequency.py": "27fe025d6e8f2d5334137b0a49c3f6392e2c68bafe51ca6c22d3c1b0450081de",
+  "replay_xh.py": "788fefdf8f5a2664ea8b1fb6a9b859375c1e01d26ddb074746836e947c85b733",
+  "source_domain.py": "00c667e4a419a7843a49a1e80b4ac67e8f7be6146045af1588b980b171db1572",
+  "summaries_xh.py": "e8983067808c4f94b3cbbbba52c8628680bd1a5ab7ca0b1aa7f1a92b75f2cb2c",
+  "summarize_frame.py": "0d2f1fd9bcc31a513af23ce87c54e254716f33c01b9acd563c7153c00b3656ae",
+  "summarize_pairs.py": "6b3daa468fa91f87f81710f4c131fec2cf8c4a9129bb2e1cb05040245e4b1990",
+  "summarize_white.py": "2c93462ced6964f33d73b7add5755f65c955ddd89dbcd191cd257366806e01fc",
+  "tail_repeatability.py": "440f66ab3168e95ddafa12cddedd46713c536cf20e892314ca217a5dbb0225a7",
+  "verify_shards.py": "2f4de39d7800bc9faa0b434dddb022a18ca0dadabb78fece00bf1942b0d51c41"
+ },
+ "files": {
+  "pairs.csv.gz": "92f3d458bd3e0db86a68967f6ccd5d95064499c263d739810cddb8d308898669",
+  "repeatability.png": "6edc20aada2f5702eb42d405b3c67d4c28e66519cb58ff87612c71aa0216d86d",
+  "source.txt": "eeb7a4b4a57b664ce0b010323536a36851a81a32a12a56b0f60606b75efdfa0b",
+  "summary.csv": "2c03ae6fe015ace63a4c6e0d1af6c6a1766fa05b6aa54a9119bebade50f38bf8"
+ },
+ "measurements": [
+  {
+   "case": "M1",
+   "f": "0ad7bd067a22a35e2a81e40f497be5585920aff7d0852a05867e1d2ad3062b7c",
+   "hammer": "b9d9372c698f75122ee5dee8ee62263d9197e97c602667e0fdcbb40689766208",
+   "native": "dbafdd482549f514a9b57486e2ce6dfff8bf1d8272eca48631ed649b9a089224",
+   "reduced": "7b953f87c1b5514e251da0bf5be8eaa2079f6462117b26c0d44429fc7de9ab8a"
+  },
+  {
+   "case": "M3",
+   "f": "b1ebae3867bc032638539b3b963eaadd3b208e963e9c83686026c07171d3b381",
+   "hammer": "ce60107ef91443bbfebc0082c2aef46ef28ba26468e75cee1924bc23ae25a9c3",
+   "native": "5fc99bb1f3f0f18361f61fb902b61a80e2135803170e3b97716f1d6ec359c9e4",
+   "reduced": "5c7923df4480cfc95d8be8e6a60aeba3c735a5458d98a29952905afd05566272"
+  },
+  {
+   "case": "M4",
+   "f": "19f366667281c67255459688ab0604285ab932ce593fe7ba0f1e39acc11f1358",
+   "hammer": "868b2fa4923a8e7d2d697626b1c05f7b4ba3b4402394f7b36bd0b042f86f9fb5",
+   "native": "dced2f037817682b23c3320a970f30ff064d7a55a362ccd5c09c99eed493df59",
+   "reduced": "093dccb419887d91bd6f1d860a79dcf79be05b473080a6b224ca689d77f47f55"
+  },
+  {
+   "case": "M2-M5",
+   "f": "011d20f39c3f1d1c75aa7b9caf7c00a9733769eaabd2e5a40985697b9b28e0f4",
+   "hammer": "28b840f7e06be1f9d2fc18099b57ee3b11023b348ecd56504ef6ab6a9c5f22af",
+   "native": "67ad081728eeba92a4b8bec9769dcec776ad5d7841b406b5ce292987f5d8bdad",
+   "reduced": "e3d03bae5e37a7408098c88c53f99f0e06d1fc338808621f685e099516d40d1d"
+  },
+  {
+   "case": "M3-M4",
+   "f": "8eddf8588835e7004dab1aad9a5eebda662d64b26e4e2f8fef6eba3d650e6d2e",
+   "hammer": "5aa1cf64157658745bdf7e2e2421eb7cc54b4b8c83f46b822c181263ea5b381d",
+   "native": "fd41f03c8541118e7ffa9faa2cbee8e1bb94920f8b88bf8934bc11650608084a",
+   "reduced": "3d206829dd2cf7f2af3f956f3e7da5f7ece14a82c097d0746737598b7961bdf5"
+  },
+  {
+   "case": "M3-M5",
+   "f": "919f853e71c27bcfd17b8c9b9db24cbd663a977a1613b7f41dfb517e98dcc774",
+   "hammer": "da425e2403dd8a4b95fd9f112c45832e74cee3ba2296ebdc1e453e2b6ea53cda",
+   "native": "daae2d784719987b3defd9ed9f32bac256471a7568166bee7c7caa74b869dae2",
+   "reduced": "4dfb40e106a97449699a51236c54b3807ae7fdcedd12a817539249693c9441dd"
+  }
+ ],
+ "nfe": 0,
+ "records": 33696,
+ "simulated": 144,
+ "updates": 0
+}
