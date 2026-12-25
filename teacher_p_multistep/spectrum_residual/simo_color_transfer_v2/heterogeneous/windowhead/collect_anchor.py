@@ -72,6 +72,11 @@ def run(part,run,h):
     counts={k:int((prev.loc[re.index,k]!=re[k]).sum()) for k in ['base','Y','K','Wjoint','M','MU','MC','MI','G100','G50']}
     assert not any(counts[k] for k in ['base','Y','K'])
     n=getrows('B','scores')
+    # A frame-only panel has no synthetic true weak modes or near-pair labels.
+    # Keep the cross-panel columns missing, never fill them with zeros.
+    for key in ('weak','weak_joint','near_both'):
+        if key not in n:n[key]=np.nan
+        assert n[key].isna().all()
     n0=n[n.domain=='native'];n1=n[n.domain=='band80']
     r0=getrows('R','scores');r1=getrows('R','original_rule')
     assert len(r0)==len(r1)==len(n0)==len(n1)==12096
