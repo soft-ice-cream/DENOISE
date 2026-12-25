@@ -1,0 +1,96 @@
+{
+ "bank": "24a502860f744e1a362babfd9894de49fe3999c26fd387b991b7419a676823af",
+ "code": {
+  "PROTOCOL.md": "ad5429408a9710242f683f5055d11090f65460dea89d7a5b4bffff1f9cd73ffa",
+  "compute_banks.py": "f8e5c27f8e4bc7b397f08963c360ebb6209292646326db50f6e3e2b716eeff84",
+  "paired_sources.py": "0a5bc889e4241aac69b8198dad34282f89f5334fdfed7f348841d37f25a44b24",
+  "readout_cc.py": "7f4d5bef217d4dbcc099ade8f7171d4c1cf5ef489617342bc12d88173b087259",
+  "score_bank.py": "4b9e170208824ea8edb7c9cc1c749d906e52496e7af1087776c5334eb2b1675c"
+ },
+ "files": {
+  "bank_OK.json": "24a502860f744e1a362babfd9894de49fe3999c26fd387b991b7419a676823af",
+  "bank_banks.csv": "a8d1476277149d0b82f3208f4268981fe063e19fa7da36a6d262d47dabfb3e4f",
+  "bank_console.log": "0fec3f0492d282a86688557a3416f291423b76aee18b34831fc080e02fe3497c",
+  "bank_inputs.csv.gz": "b1bbd8a86e8c6bd6781bd0fe1b32afcf6b6229ba684c8d88043973efad280eff",
+  "bank_source.txt": "cd979a3b5aa311d3a32dd397b3c118e618c977153819f2b87331706918b370d3",
+  "catalogs0.csv.gz": "f72bdf5e5612b740c7355544cfd12598207d297ba82fb181df6ebf1e6434f866",
+  "catalogs1.csv.gz": "1d140d89f111bf0c6394dbde6b59429de3a6cefffbbe32c8f1fb6287f3c0fd39",
+  "catalogs2.csv.gz": "e6cbfd10336f934755953aeebb1b60fe5bcfc0ecc5368da336bd19398dff666e",
+  "catalogs3.csv.gz": "c7aecd48aa32e0087eb4bbd087b2086068da55c38e25331ed085b2233d631495",
+  "matrices0.npz": "9573d3db6a984bb6bab12f907fdb4ea1ab3678e737795b6eb27dacce70716f10",
+  "matrices1.npz": "da71841f7d39a348811e1ce340d2641d882826bc8342b33b79862a1f5b300221",
+  "matrices2.npz": "5bda58be73fe51806cd4fa6487a4b8991ca3e1cf000c172490a356354e1aaff4",
+  "matrices3.npz": "a7221a61c372c7c038f689f25078df203d3dc87e54cfd828bde7b036f987dbbd",
+  "modes0.csv.gz": "a2d5625f9aabc3dbd48323e37e2f803ee3bfb97b4ae60fd11122d89b6b0754f5",
+  "modes1.csv.gz": "0d4e5214556884773b0cf12fbf70b8629136470b5bc7c0fff108a7a21c3de7ff",
+  "modes2.csv.gz": "0a666a33308520a5d5209484fa99e67f8a241d374b7bda6b817c55d7e08eb842",
+  "modes3.csv.gz": "763f880578d30e7e9e0be27d247fbd77e5b8ae358fcc1c0d7a397ac9feb02520",
+  "pairs0.csv.gz": "b3fa18a9f5bf5413a7ec80d1e640474e85beab42a67eb0c03295097a403ea49e",
+  "pairs1.csv.gz": "9b5e3341d56ffe1caaa5400afcbe423feab637b920f8d1ed620eb9dd5513537c",
+  "pairs2.csv.gz": "b1305fc592f97c9c6d7a22c418fe8152e4144cd730f8ac70f3c16dce34d2e66a",
+  "pairs3.csv.gz": "9662d81e329386cd3c1ffaa35dc6b8801224da52fffb4bba0289a00d4b967a38",
+  "references0.csv.gz": "90d9b9c734d3577a30dfb8190e9288377ce9d1e3411bcb6d51c9573b80dad8df",
+  "references1.csv.gz": "2846ed712f8c1393f88fb45f3de1e649bb3db5bc7ebaf6551c632c23d6d8f5e9",
+  "references2.csv.gz": "90f5478a888973e2c1501a648ae6ab1f127aa938eb9f2a952988662fc104af84",
+  "references3.csv.gz": "e5572b64356d8cf891b295e54dbbfd5d87a17135f5b249ea3beff8e237d0f96e",
+  "scores0.csv.gz": "2ebd99c56ce645c73fc6cf3e7e0b646e27118a11df3a99a63c15db5960e01834",
+  "scores1.csv.gz": "8d0d57a38f530e5ff7726eb2e415d1ee332c0574c3883b43ca5538bd275c84c4",
+  "scores2.csv.gz": "448c286deecb64e25a6e1a6c79705c7f955ae52968859bc942e40016faf6b8e4",
+  "scores3.csv.gz": "4085e7c497f88ece95f2bfb5950d23344120a6076f4cfc595da39c5a1e931852",
+  "source.txt": "6ea46f9adb2c3be7e5819c995da5fc068d414ef7f1a230a635a8ce6c82eb8de5"
+ },
+ "heads": "28a6193c4018206eb5432ed5bd81e8ed9801b61b6689f645cf4099c02a88a1d2",
+ "nfe": 0,
+ "origin": "9451f646e174355c93805f98709f4650d011eb0b",
+ "part": "SR",
+ "preregistered": "e54afc0bf7888161342f29191f5d118be7d7563a",
+ "prior": {},
+ "references": 2304,
+ "scores": 3744,
+ "seconds": 47.28687381744385,
+ "stage": "score_SR",
+ "teacher": "63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f",
+ "updates": 0,
+ "workers": [
+  {
+   "leaves": {
+    "catalogs": 4996,
+    "modes": 3456,
+    "pairs": 72,
+    "references": 432,
+    "scores": 936
+   },
+   "seconds": 28.348251342773438
+  },
+  {
+   "leaves": {
+    "catalogs": 6356,
+    "modes": 5760,
+    "pairs": 72,
+    "references": 720,
+    "scores": 936
+   },
+   "seconds": 29.137678146362305
+  },
+  {
+   "leaves": {
+    "catalogs": 4708,
+    "modes": 3456,
+    "pairs": 72,
+    "references": 432,
+    "scores": 936
+   },
+   "seconds": 28.212472438812256
+  },
+  {
+   "leaves": {
+    "catalogs": 6098,
+    "modes": 5760,
+    "pairs": 72,
+    "references": 720,
+    "scores": 936
+   },
+   "seconds": 29.16420030593872
+  }
+ ]
+}

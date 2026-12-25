@@ -1,0 +1,110 @@
+{
+ "bank": "c396566c82adb3d48c8d8ce952c51dc26146c649561c4d670cd8012fae02b868",
+ "code": {
+  "PROTOCOL.md": "ad5429408a9710242f683f5055d11090f65460dea89d7a5b4bffff1f9cd73ffa",
+  "compute_banks.py": "f8e5c27f8e4bc7b397f08963c360ebb6209292646326db50f6e3e2b716eeff84",
+  "paired_sources.py": "0a5bc889e4241aac69b8198dad34282f89f5334fdfed7f348841d37f25a44b24",
+  "readout_cc.py": "7f4d5bef217d4dbcc099ade8f7171d4c1cf5ef489617342bc12d88173b087259",
+  "score_bank.py": "4b9e170208824ea8edb7c9cc1c749d906e52496e7af1087776c5334eb2b1675c"
+ },
+ "files": {
+  "bank_OK.json": "c396566c82adb3d48c8d8ce952c51dc26146c649561c4d670cd8012fae02b868",
+  "bank_banks.csv": "ccbcc5cbdf1e4c4c4545d60ed1b2dbb14add85e5784193e9e26278cfc53919fa",
+  "bank_console.log": "856ecac5bafd21f5d4c7144c976876fdcc03f7aa62137972e64a5c308a15bee4",
+  "bank_inputs.csv.gz": "9c9a6fded213b0c6df7f0e49040171ea1267c338861eebe6967475546c8a6601",
+  "bank_source.txt": "9cd5b95922649ac278050fa001e677cd7efa96a1afb9c2e9b9fc2d46d33de4f2",
+  "catalogs0.csv.gz": "7cd962e3b0218ab312a04fbd46ce4987938231729dd2bd44d01668394c473772",
+  "catalogs1.csv.gz": "d61ee3b539e6d838c522f3ffe55c19d93ebc5c18d15a6fdaee2270d399caa0ef",
+  "catalogs2.csv.gz": "4006aafd9dd4a00ebd8788acfbda8393caa1294f29a56fb19d3dc417e3603f97",
+  "catalogs3.csv.gz": "97f522318c3d0e7f300e259ffbb0584be9f7838680426d464ae352e3f7f45852",
+  "matrices0.npz": "64e79d44ec2521454308d97d20c02e417eb0c81ec423b2fbfa999932787ca21c",
+  "matrices1.npz": "818a93fee0f8a1ee703b8f7a35753b80d95df1656ca24a062cdb7ef5283165f5",
+  "matrices2.npz": "cd713c3cf7963a11b4824cafb4f138ae0016224821ec394df25781209e1f3167",
+  "matrices3.npz": "3d26ea7330eb73c6544ded3d82e8be889368e5f3840764c282173427af932e08",
+  "modes0.csv.gz": "c1685dbe71163fbe7a2908d11884244c87d375d64fbdff371ccd512a04e15287",
+  "modes1.csv.gz": "00495df48d9a9ccf8132fab5bdef9c4f3ad9b73112dafe86ab1fa62d91948336",
+  "modes2.csv.gz": "35f7144070759f0822153902b14753356dbba306cfe80ef795b46251a1fe9817",
+  "modes3.csv.gz": "183bcdba9282278178a962f03032a72b486a8b6c15afe64a9f4fc7547f6df5e9",
+  "pairs0.csv.gz": "2f34d08ce2ac9116fa0f2fd95f1b0b9474ce921ec14ad66c63b36add07f940df",
+  "pairs1.csv.gz": "e271279faa817409fc656e43281ebafef8ee6ee56214a6113825b222cd1a6ecc",
+  "pairs2.csv.gz": "a7f8e99f4c415d800e72cc52d0201f570b6187302441acb77653c106214fbf76",
+  "pairs3.csv.gz": "9cf1a9c8fbe9d4d9987f7e30455c0d59a9186d8c22c2e0720a180ff8aa5b7648",
+  "references0.csv.gz": "af77276780bf07887f71e737519ad0d77fb6f0fac037e840fe969aaf50c827ac",
+  "references1.csv.gz": "9bfb9149b83830fc74e28996e036f350513f3a68d65a2e6891def893929e6650",
+  "references2.csv.gz": "6724dc15ec26af3ec35285c403af7ad3d9a510bdb0d2cfb4ee3b92a412aed8d7",
+  "references3.csv.gz": "cb5166be8d88c15838eadb564b3b499642242dad144b2d1cbf83954a6b6ad1cb",
+  "scores0.csv.gz": "6d50315246b11d4e0f35e965df35271b28f26a026a1f7a78dbe2978437daf7fc",
+  "scores1.csv.gz": "bab08b7baf40c7b563f20a2e8df46e02646d55caddf731538689d6723b31f4e4",
+  "scores2.csv.gz": "cbcdfe236907861eeeea6ff232c43ed71269d27d8c81904cb8035a0ac648659a",
+  "scores3.csv.gz": "5c1db6eb90620488dc9c05b0744184ba074196fd6ea3aa1951792fbb05d25c4f",
+  "source.txt": "4634167323df25d628ec7b09feb0e53673a47a3a8cef5924d5eef2e1131a03b3"
+ },
+ "heads": "28a6193c4018206eb5432ed5bd81e8ed9801b61b6689f645cf4099c02a88a1d2",
+ "nfe": 0,
+ "origin": "9451f646e174355c93805f98709f4650d011eb0b",
+ "part": "F",
+ "preregistered": "e54afc0bf7888161342f29191f5d118be7d7563a",
+ "prior": {
+  "delta": {
+   "J": 0.0,
+   "P": 0.0,
+   "R": 0.0,
+   "direct_frf": 0.0,
+   "f1": 0.0,
+   "fixed_repeat_abs": 0.0,
+   "forecast": 0.0,
+   "freq_f1": 0.0,
+   "modal_frf": 0.0,
+   "paired": 0.0
+  },
+  "rows": 1296
+ },
+ "references": 7872,
+ "scores": 7488,
+ "seconds": 238.95327281951904,
+ "stage": "score_F",
+ "teacher": "63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f",
+ "updates": 0,
+ "workers": [
+  {
+   "leaves": {
+    "catalogs": 11201,
+    "modes": 17088,
+    "pairs": 144,
+    "references": 2136,
+    "scores": 1872
+   },
+   "seconds": 165.015207529068
+  },
+  {
+   "leaves": {
+    "catalogs": 9596,
+    "modes": 15936,
+    "pairs": 144,
+    "references": 1992,
+    "scores": 1872
+   },
+   "seconds": 165.91386795043945
+  },
+  {
+   "leaves": {
+    "catalogs": 8477,
+    "modes": 14496,
+    "pairs": 144,
+    "references": 1812,
+    "scores": 1872
+   },
+   "seconds": 163.96134972572327
+  },
+  {
+   "leaves": {
+    "catalogs": 11126,
+    "modes": 15456,
+    "pairs": 144,
+    "references": 1932,
+    "scores": 1872
+   },
+   "seconds": 164.03380370140076
+  }
+ ]
+}

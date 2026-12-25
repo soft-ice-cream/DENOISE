@@ -1,0 +1,18 @@
+validated F 16
+cached F 2 2 12 2592 61.05
+cached F 1 1 12 2592 61.27
+cached F 3 3 12 2592 61.77
+cached F 0 0 12 2592 62.36
+cached F 2 6 24 5184 122.16
+cached F 1 5 24 5184 123.27
+cached F 3 7 24 5184 123.5
+cached F 0 4 24 5184 124.1
+cached F 2 10 36 7776 183.48
+cached F 1 9 36 7776 184.54
+cached F 3 11 36 7776 185.32
+cached F 0 8 36 7776 185.63
+cached F 2 14 48 10368 244.57
+cached F 1 13 48 10368 245.45
+cached F 3 15 48 10368 246.39
+cached F 0 12 48 10368 246.46
+BANK OK F {'new_innovations': 96, 'replayed_innovations': 96, 'rows': 576} 41472 304.0657057762146

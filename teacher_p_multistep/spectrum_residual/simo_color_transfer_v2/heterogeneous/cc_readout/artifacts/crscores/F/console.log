@@ -1,0 +1,17 @@
+graded F 3 3 468 41
+graded F 2 2 468 41
+graded F 0 0 468 41
+graded F 1 1 468 42
+graded F 3 7 936 81
+graded F 2 6 936 82
+graded F 0 4 936 82
+graded F 1 5 936 83
+graded F 3 11 1404 121
+graded F 2 10 1404 122
+graded F 0 8 1404 123
+graded F 1 9 1404 124
+graded F 3 15 1872 162
+graded F 2 14 1872 162
+graded F 0 12 1872 163
+graded F 1 13 1872 165
+readout validated F 7488 {'rows': 1296, 'delta': {'R': 0.0, 'P': 0.0, 'J': 0.0, 'paired': 0.0, 'f1': 0.0, 'freq_f1': 0.0, 'forecast': 0.0, 'direct_frf': 0.0, 'modal_frf': 0.0, 'fixed_repeat_abs': 0.0}} 238.99

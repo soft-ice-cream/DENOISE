@@ -1,0 +1,29 @@
+M2-M5 https://info.ippt.gov.pl/~ljank/benchmark/modified_M2-M5.7z ccba9fbed1c644cd2a8e15d25f1326c4af7dd834c8caf1e57f93e8448b3e6b4f 36 ['M2-M5_E1Z_S1Z_Test_1.txt', 'M2-M5_E1Z_S1Z_Test_2.txt', 'M2-M5_E1Z_S1Z_Test_3.txt']
+M3-M4 https://info.ippt.gov.pl/~ljank/benchmark/modified_M3-M4.7z bce234f1d45b2a32bce49c1027c97c0db3aa1caf94f4674363cfa12b7231faf6 36 ['M3-M4_E1Z_S1Z_Test_1.txt', 'M3-M4_E1Z_S1Z_Test_2.txt', 'M3-M4_E1Z_S1Z_Test_3.txt']
+M3-M5 https://info.ippt.gov.pl/~ljank/benchmark/modified_M3-M5.7z 89d5e261a662e4611de44b1a0aa5392d0d90a5299061f909956234766c0b8f0c 36 ['M3-M5_E1Z_S1Z_Test_1.txt', 'M3-M5_E1Z_S1Z_Test_2.txt', 'M3-M5_E1Z_S1Z_Test_3.txt']
+validated SR 24
+cached SR 1 25 12 2304 61.25
+cached SR 0 24 12 2304 61.7
+cached SR 2 26 12 2304 63.09
+cached SR 3 27 12 2304 63.34
+cached SR 1 29 24 4608 122.39
+cached SR 0 28 24 4608 124.48
+cached SR 2 30 24 4608 126.31
+cached SR 3 31 24 4608 127.45
+cached SR 1 33 36 6912 183.4
+cached SR 0 32 36 6912 187.45
+cached SR 2 34 36 6912 190.06
+cached SR 3 35 36 6912 190.97
+cached SR 1 37 48 9216 245.04
+cached SR 0 36 48 9216 251.01
+cached SR 2 38 48 9216 254.12
+cached SR 3 39 48 9216 254.93
+cached SR 1 41 60 11520 306.37
+cached SR 0 40 60 11520 315.54
+cached SR 2 42 60 11520 317.5
+cached SR 3 43 60 11520 318.58
+cached SR 1 45 72 13824 367.81
+cached SR 3 47 72 13824 378.79
+cached SR 0 44 72 13824 379.55
+cached SR 2 46 72 13824 380.27
+BANK OK SR {'new_innovations': 384, 'replayed_innovations': 384, 'rows': 2304} 55296 400.1072807312012

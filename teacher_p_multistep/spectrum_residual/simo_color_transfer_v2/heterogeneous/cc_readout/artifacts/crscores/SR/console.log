@@ -1,0 +1,28 @@
+M2-M5 https://info.ippt.gov.pl/~ljank/benchmark/modified_M2-M5.7z ccba9fbed1c644cd2a8e15d25f1326c4af7dd834c8caf1e57f93e8448b3e6b4f 36 ['M2-M5_E1Z_S1Z_Test_1.txt', 'M2-M5_E1Z_S1Z_Test_2.txt', 'M2-M5_E1Z_S1Z_Test_3.txt']
+M3-M4 https://info.ippt.gov.pl/~ljank/benchmark/modified_M3-M4.7z bce234f1d45b2a32bce49c1027c97c0db3aa1caf94f4674363cfa12b7231faf6 36 ['M3-M4_E1Z_S1Z_Test_1.txt', 'M3-M4_E1Z_S1Z_Test_2.txt', 'M3-M4_E1Z_S1Z_Test_3.txt']
+M3-M5 https://info.ippt.gov.pl/~ljank/benchmark/modified_M3-M5.7z 89d5e261a662e4611de44b1a0aa5392d0d90a5299061f909956234766c0b8f0c 36 ['M3-M5_E1Z_S1Z_Test_1.txt', 'M3-M5_E1Z_S1Z_Test_2.txt', 'M3-M5_E1Z_S1Z_Test_3.txt']
+graded SR 0 24 156 5
+graded SR 2 26 156 5
+graded SR 1 25 156 5
+graded SR 3 27 156 5
+graded SR 2 30 312 9
+graded SR 0 28 312 9
+graded SR 1 29 312 10
+graded SR 3 31 312 10
+graded SR 2 34 468 14
+graded SR 0 32 468 14
+graded SR 1 33 468 14
+graded SR 3 35 468 15
+graded SR 2 38 624 19
+graded SR 0 36 624 19
+graded SR 1 37 624 19
+graded SR 3 39 624 19
+graded SR 2 42 780 23
+graded SR 0 40 780 23
+graded SR 1 41 780 24
+graded SR 3 43 780 24
+graded SR 2 46 936 28
+graded SR 0 44 936 28
+graded SR 1 45 936 29
+graded SR 3 47 936 29
+readout validated SR 3744 {} 47.3
