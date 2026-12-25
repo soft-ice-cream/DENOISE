@@ -27,7 +27,7 @@ def matrix_at(row):
 def contribution(r,f,fd,alpha):
     pole=2j*np.pi*fd-alpha
     s=2j*np.pi*f[:,None,None]
-    v=r/(s-pole)+r.conj()/(s-pole.conj())
+    v=r/(s-pole)+r.conj()/(s-pole.conjugate())
     return np.linalg.svd(v,compute_uv=False)[:,0]
 def illustration():
     d=tab(q/'weak_fits.csv')
