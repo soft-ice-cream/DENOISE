@@ -45,6 +45,24 @@ def grab(tag,x,fd,obs,manifest,ledger,bins,sel):
     else:assert {'CC','IC','M','Transfer'}.issubset(data)
     return {n:t.reshape(len(x),-1,x.shape[2],len(bins)) for n,t in data.items()}
 
+def recurrence(tag,tol,choices):
+    # Frequency and shape recurrence of *the same* net-new proposals, not just similar totals.
+    from ippt_plscf import pair,mac
+    mc=choices['MC']
+    def novel(a):
+        matched=set(pair(mc,choices[a],tol).values())
+        return [i for i in range(len(choices[a])) if i not in matched]
+    new={a:novel(a) for a in choices if a!='MC'}
+    items={a:[choices[a][i] for i in idx] for a,idx in new.items()}
+    rr={a:pair(items['MI'],z,tol) for a,z in items.items()}
+    for j,m in enumerate(items['MI']):
+        r=dict(tag,id=new['MI'][j],hz=m['f'])
+        for a,z in items.items():
+            k=rr[a].get(j)
+            r['freq_'+a]=int(k is not None)
+            r['shape_'+a]=int(k is not None and mac(m['shape'],z[k]['shape'])>=.8)
+        yield r
+
 def evidence(args):
     name,n,suite,sel=args
     dst=result/name;start=time.time()
@@ -89,6 +107,8 @@ def evidence(args):
                     test=grade(rr[h],watch[m][h],tol)[0]
                     assert all(test[k]==ids[m,h][k] for k in ['R','P','paired','J','f1'])
                 if w=='W':
+                    alts={m:detect(p.weighted(z,F,[a for a in range(3) if a!=h])) for m,z in bank.items()}
+                    rows['recurrence'].extend(recurrence(tt,tol,alts))
                     for m in ['MI','S','D','Z0','Dctx','A25','A50','A75','MU']:
                         if m not in bank:continue
                         v0=v['MC'];v1=v['MI']
@@ -102,7 +122,8 @@ def evidence(args):
                 rows['color'].append(dict(tag,transfer_l2=norm(a)/norm(bank['MC']),cc_l2=norm(z)/norm(bank['MC']),
                         gap=norm(z-a)/norm(bank['MC']),rel_gap=norm(z-a)/max(norm(a),1e-25)))
         print(name,n,panel,uid,len(rows['scores']),round(time.time()-start),flush=True)
-    for field,q in rows.items():csvfile(dst,field+str(n)+'.gz',q)
+    for field,q in rows.items():
+        if q:csvfile(dst,field+str(n)+'.gz',q)
     if store:np.savez_compressed(dst/f'polebank{n}.npz',**store)
     return dict(seconds=time.time()-start,groups=sorted(keys),tables={k:len(t) for k,t in rows.items()},npz=len(store))
 
