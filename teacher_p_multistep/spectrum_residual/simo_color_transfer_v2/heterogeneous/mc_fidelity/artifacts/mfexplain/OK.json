@@ -1,0 +1,18 @@
+{
+  "head": "e4bbae4441e2468f7af1f7f070009e400b5c1922",
+  "updates": 0,
+  "teacher_forwards": 0,
+  "stats": "062ca4ae5eeb24c2613426f26146341173435c096128e402f437f0993acf8d86",
+  "code": {
+    "mfexplain.py": "11be1c1c17e32c656714755f54fb0dc601e76f2f1f3094e826ed6959797655b2"
+  },
+  "files": {
+    "source.txt": "38d28558999100cffcfb302b16656366c31363cab5e3aa82e426410f751324cf",
+    "weak_causes.csv": "81bc756a4d1223715d78a70c6b0bf5f2f96f569ba872f0248976903c01c994b3",
+    "fields.csv": "1cf7a8ee8b1fce3dc4434943923f624f3e32b0852c6f8f1ba0e308a51091d76b",
+    "weak_transitions.csv": "da1d63eda4de460765c29e1ac9fd18eb6cfec434dbaedca0290f20ca25a7ec7f",
+    "weak.json": "46c8502e5c8aaf48966259e6fff572521bc7c2dcfe72d19c8093ea0d63cb5f9c",
+    "weak_counts.csv": "e9849abce35ab98426ca9514cad316e6e38a553c6f8a831240cd13a1eecc7c41",
+    "paired_terms.csv": "030dd2156368504c6d130c1f9a0985c1a7b36db61ab6fb3e3f12e1fdbd381b20"
+  }
+}

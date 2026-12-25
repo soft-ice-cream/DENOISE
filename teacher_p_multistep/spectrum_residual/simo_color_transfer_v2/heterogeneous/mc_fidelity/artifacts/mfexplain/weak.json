@@ -1,0 +1,97 @@
+{
+  "unique_weak": 35,
+  "parents": 28,
+  "n_modes": 768,
+  "membership": [
+    {
+      "A_status": "joint",
+      "B_status": "joint",
+      "count": 161
+    },
+    {
+      "A_status": "joint",
+      "B_status": "mac",
+      "count": 8
+    },
+    {
+      "A_status": "joint",
+      "B_status": "median_out",
+      "count": 4
+    },
+    {
+      "A_status": "joint",
+      "B_status": "no_roots",
+      "count": 1
+    },
+    {
+      "A_status": "joint",
+      "B_status": "short",
+      "count": 69
+    },
+    {
+      "A_status": "mac",
+      "B_status": "joint",
+      "count": 13
+    },
+    {
+      "A_status": "mac",
+      "B_status": "mac",
+      "count": 9
+    },
+    {
+      "A_status": "mac",
+      "B_status": "median_out",
+      "count": 1
+    },
+    {
+      "A_status": "mac",
+      "B_status": "short",
+      "count": 4
+    },
+    {
+      "A_status": "median_out",
+      "B_status": "median_out",
+      "count": 2
+    },
+    {
+      "A_status": "median_out",
+      "B_status": "short",
+      "count": 3
+    },
+    {
+      "A_status": "no_roots",
+      "B_status": "short",
+      "count": 10
+    },
+    {
+      "A_status": "short",
+      "B_status": "joint",
+      "count": 10
+    },
+    {
+      "A_status": "short",
+      "B_status": "mac",
+      "count": 5
+    },
+    {
+      "A_status": "short",
+      "B_status": "median_out",
+      "count": 2
+    },
+    {
+      "A_status": "short",
+      "B_status": "no_roots",
+      "count": 7
+    },
+    {
+      "A_status": "short",
+      "B_status": "short",
+      "count": 111
+    }
+  ],
+  "paired_rows": 420,
+  "A": 243,
+  "B": 184,
+  "lost": 82,
+  "gained": 23
+}
