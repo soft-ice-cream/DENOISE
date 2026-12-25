@@ -1,5 +1,11 @@
 # 白噪声模型向有色噪声迁移 · 多测点锤击
 
+[第一阶段报告](heterogeneous/mc_fidelity/RESULTS_REPORT.md) · [同阶诊断](heterogeneous/mc_fidelity/MECHANISM.md) · [分谱及逐布置](heterogeneous/mc_fidelity/ENDPOINTS.md) · [理论](heterogeneous/mc_fidelity/THEORY.md) · [运行与断点](heterogeneous/mc_fidelity/README.md) · [判定](heterogeneous/mc_fidelity/DECISION.md)
+
+**轻量有色修正头已完成双种子配对训练。** 5 dB 独立新仿真上，响应损失 A 的联合 F1 为 84.56%，联合维纳为 82.84%。保幅项 B 提高已知极点下的幅值投影，但盲 F1 为 80.91%。两臂在框架上超过联合维纳，在桁架上落后。没有切换默认模型。
+
+## 上一阶段的固定极点诊断
+
 [零训练诊断](heterogeneous/pole_isolation/RESULTS_REPORT.md) · [极点替换](heterogeneous/pole_isolation/SWAPS.md) · [阻尼和振型](heterogeneous/pole_isolation/NOMINATIONS.md) · [幅相保留](heterogeneous/pole_isolation/ALL_MODES.md) · [两次噪声](heterogeneous/pole_isolation/REPEATS.md) · [决定](heterogeneous/pole_isolation/DECISION.md) · [数据](heterogeneous/pole_isolation/README.md)
 
 **已完成频率、衰减和有色修正的分离核查。** 5 dB 下只纠正目标衰减率，两次抽样都改善已找到弱阶的单阶复响应，但 CC 自身的留数幅差均值反而升高。固定全真极点时，旧有色修正使弱阶沿真响应方向的平均保留从 70.87% 降到 62.37%。值得继续验证 MC 专用轻量修正头能否同时保住幅相和降噪收益。未做训练或更换推理。

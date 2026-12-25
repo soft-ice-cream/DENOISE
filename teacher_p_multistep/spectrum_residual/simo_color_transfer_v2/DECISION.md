@@ -1,5 +1,11 @@
 # 研究判定 · 白噪声模型如何迁移到有色噪声下的多测点锤击
 
+[第一阶段报告](heterogeneous/mc_fidelity/RESULTS_REPORT.md) · [同阶诊断](heterogeneous/mc_fidelity/MECHANISM.md) · [分谱及逐布置](heterogeneous/mc_fidelity/ENDPOINTS.md) · [理论](heterogeneous/mc_fidelity/THEORY.md) · [运行与断点](heterogeneous/mc_fidelity/README.md) · [判定](heterogeneous/mc_fidelity/DECISION.md)
+
+**暂不进入未知互谱与第三试件阶段。** A 出现一项低于 raw，B 的仿真盲辨识与留锤预测均落后 A。两者都没有在桁架上超过联合维纳。A 的仿真优势使联合停止条件没有整体触发，但仍没有合格直读候选。下一项只建议查稳定链的中断位置和未配极点的跨锤证据。
+
+## 上一阶段的固定极点诊断
+
 [零训练诊断](heterogeneous/pole_isolation/RESULTS_REPORT.md) · [极点替换](heterogeneous/pole_isolation/SWAPS.md) · [阻尼和振型](heterogeneous/pole_isolation/NOMINATIONS.md) · [幅相保留](heterogeneous/pole_isolation/ALL_MODES.md) · [两次噪声](heterogeneous/pole_isolation/REPEATS.md) · [决定](heterogeneous/pole_isolation/DECISION.md) · [数据](heterogeneous/pole_isolation/README.md)
 
 **建议下一轮仅做 MC 底座轻量有色修正头的等预算对照。** 原单改衰减的联合判据未过。补充核查发现，旧头让 48/48 个仿真父的全阶跨噪声离散减小，也让 48/48 父的两次误差内积升高。需把适配底座和保护机械幅相的效果分开验证。保留 Wjoint、盲模态辨识和留锤预测，暂不整网训练，不对所有极点统一调阻尼。

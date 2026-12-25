@@ -1,5 +1,11 @@
 # 白噪声模型迁移到低信噪比多测点有色噪声 · 进展简报
 
+[第一阶段报告](heterogeneous/mc_fidelity/RESULTS_REPORT.md) · [同阶诊断](heterogeneous/mc_fidelity/MECHANISM.md) · [分谱及逐布置](heterogeneous/mc_fidelity/ENDPOINTS.md) · [理论](heterogeneous/mc_fidelity/THEORY.md) · [运行与断点](heterogeneous/mc_fidelity/README.md) · [判定](heterogeneous/mc_fidelity/DECISION.md)
+
+**新仿真与两件实物已完成配对评估。** 两个随机种子各 512 步，A、B 共 2,048 次更新，白模型冻结。新仿真 96 父中 B 相对 A 的保幅与正交离散同时增加。A 通过而 B 漏掉的 82 次弱阶判定中，69 次未形成足够长的稳定链，其中 50 次固定极点投影反而更准。保留全部有利与不利结果。
+
+## 上一阶段的固定极点诊断
+
 [零训练诊断](heterogeneous/pole_isolation/RESULTS_REPORT.md) · [极点替换](heterogeneous/pole_isolation/SWAPS.md) · [阻尼和振型](heterogeneous/pole_isolation/NOMINATIONS.md) · [幅相保留](heterogeneous/pole_isolation/ALL_MODES.md) · [两次噪声](heterogeneous/pole_isolation/REPEATS.md) · [决定](heterogeneous/pole_isolation/DECISION.md) · [数据](heterogeneous/pole_isolation/README.md)
 
 在原 48 个仿真父与两件实物上完成了零训练核查。4,349 个配频项对应 86,980 行读出和极点对照，6,918 对全参考项复核两次扰动。5 dB 下，CC_W 已配频弱阶的留数幅差在纠正衰减后从 66.19% / 57.70% 降至 13.92% / 19.70%。25 / 28 个漏阶观测项仍在。桁架 V 的 X 谱联合 F1 落后 Wjoint 8.33 个百分点，其中 6.56 来自配频后振型淘汰差异。无网络前向或训练。
