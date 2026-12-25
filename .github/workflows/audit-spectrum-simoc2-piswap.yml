@@ -1,0 +1,103 @@
+name: Transfer SIMO v2 piswap
+on: workflow_dispatch
+permissions:
+  contents: read
+  actions: read
+defaults:
+  run:
+    shell: bash
+env:
+  A: teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/pole_isolation
+  OPENBLAS_CORETYPE: Haswell
+  OMP_NUM_THREADS: 1
+  OPENBLAS_NUM_THREADS: 1
+  MKL_NUM_THREADS: 1
+  MPLBACKEND: Agg
+  NPY_DISABLE_CPU_FEATURES: AVX512F,AVX512_SKX,AVX512_CLX,AVX512_CNL,AVX512_ICL
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 75
+    strategy:
+      fail-fast: false
+      matrix:
+        item: [SL, SR]
+    env:
+      PART: ${{ matrix.item }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            teacher_p
+            teacher_p_multistep/spectrum_residual/train_v2/artifacts/fit
+            teacher_p_multistep/spectrum_residual/frozen_audit_v1
+            teacher_p_multistep/covariance_pilot/modal_readout_pair
+            teacher_p_multistep/spectrum_residual/p1_simo_validation_v1/artifacts/field
+            teacher_p_multistep/spectrum_residual/simo_color_transfer_v1/artifacts/selection
+            teacher_p_multistep/spectrum_residual/simo_color_transfer_v2
+            teacher_p_multistep/spectrum_residual/p1_simo_validation_v1/artifacts
+            teacher_p_multistep/spectrum_residual/run01
+            scripts
+            outputs/mandi/pilot
+            outputs/mandi/inventory.csv
+            unconditional_score/experiments/mechanical_score_tail_coverage_dsm/acceleration_transfer/dense_modal_pilot
+            unconditional_score/experiments/mechanical_score_tail_coverage_dsm/acceleration_transfer/modal_research_program/spectral_dictionary_synthesis
+      - run: git pull --ff-only origin main && test -z "$(git status --porcelain)" && test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ secrets.GITHUB_TOKEN }}
+          run-id: 51797231704
+          name: crbank-51797231704-${{ matrix.item }}
+          path: ${{ runner.temp }}/ccpack/
+      - run: |
+          test ! -e "$A/artifacts/piswap"
+          git fetch --quiet --no-tags --depth=1 --filter=blob:none origin d56da308132baf289527c708fb195019874af034
+          git diff --exit-code d56da308132baf289527c708fb195019874af034 HEAD -- "$A/../cc_readout" "$A/../timing" "$A/../residue" "$A/../headchoice" "$A/../crosshammer" scripts/ippt_plscf.py
+          python -m pip install -q torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -q numpy==2.2.6 scipy==1.15.3 threadpoolctl==3.6.0 pandas==2.2.3 matplotlib==3.10.3 openpyxl==3.1.5
+          export PYTHONPATH="$PWD/$A:$PWD/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/cc_readout:$PWD/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/headchoice:$PWD/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/windowhead:$PWD/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/windowhead/controls:$PWD/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/crosshammer:$PWD/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/residue:$PWD/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/timing:$PWD/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/spatial:$PWD/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous:$PWD/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/:$PWD:$PWD/teacher_p_multistep/spectrum_residual/:$PWD/teacher_p_multistep/spectrum_residual/simo_color_transfer_v1:$PWD/teacher_p_multistep/spectrum_residual/p1_simo_validation_v1:$PWD/teacher_p_multistep/spectrum_residual/p1_white_simo_v1:$PWD/teacher_p_multistep/spectrum_residual/frozen_audit_v1:$PWD/scripts"
+          echo "connect-timeout = 12" > ~/.curlrc
+          cd "$A"
+          python -u audit_archive.py "$PART" 2>&1 | tee "$RUNNER_TEMP/scores.log"
+          test -f "$RUNNER_TEMP/piout/$PART/OK.json"
+          cp "$RUNNER_TEMP/scores.log" "$RUNNER_TEMP/piout/$PART/console.log"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: pifit-${{ github.run_id }}-${{ matrix.item }}
+          path: ${{ runner.temp }}/piout/
+          compression-level: 1
+          retention-days: 4
+          if-no-files-found: error
+  publish:
+    needs: run
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/pole_isolation
+      - run: git pull --ff-only origin main && test -z "$(git status --porcelain)" && test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: pifit-${{ github.run_id }}-*
+          merge-multiple: true
+          path: ${{ runner.temp }}/staged/
+      - run: |
+          for part in SL SR; do test -f "$RUNNER_TEMP/staged/$part/OK.json"; done
+          test ! -e "$A/artifacts/piswap"
+          mkdir -p "$A/artifacts"
+          cp -R "$RUNNER_TEMP/staged" "$A/artifacts/piswap"
+          git add --sparse -f "$A/artifacts/piswap"
+          git diff --cached --check -- . ":!*.csv" ":!*.csv.gz" ":!*.log"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Verify SIMO colored transfer v2 piswap $GITHUB_RUN_ID"
+          git push origin HEAD:main
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$(git rev-parse HEAD)"
