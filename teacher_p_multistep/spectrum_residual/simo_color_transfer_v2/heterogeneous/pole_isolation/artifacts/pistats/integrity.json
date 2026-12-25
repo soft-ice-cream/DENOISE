@@ -1,0 +1,52 @@
+{
+  "scores": {
+    "T": "8465db5c5dec378ce22396e7b9bf218a35a45ee099c5b099ad4088811686a7f8",
+    "F": "c052ffa67bb190d6580f1a6cfedbc663643834fe432fb54355f318613fd3a3dd",
+    "SL": "89c504065e510809c6e13c59e542c8d34fee3802f927b6996ca6d14632619e67",
+    "SR": "8356882ac2be9bb3c82e18a16c8754128abcd4f90e2fe3ad289e3fa2efaebeb0",
+    "crsummary": "617cd7ec42c80b60774c0b3c624ba526e691eb942875f6e86f0077bd2530ae8c",
+    "crlines": "69414f0c9e9be010974ff64e6333c6edd85f715985aff45cb76bb9305f2a8705"
+  },
+  "swap": {
+    "SL": {
+      "file": "6a9007e45e69940186cb0c823fa64cf91654acaf8d571eb256b8c803d1be12d8",
+      "designs": 7134,
+      "matches": 2186,
+      "counts": {
+        "tracks": 16128,
+        "controls": 576,
+        "swaps": 43720
+      }
+    },
+    "SR": {
+      "file": "a5ffa5c76959bcce747e4c19b8c8e71e74ab5f44286624ecb819af83052cec0e",
+      "designs": 7065,
+      "matches": 2163,
+      "counts": {
+        "tracks": 16128,
+        "controls": 576,
+        "swaps": 43260
+      }
+    }
+  },
+  "rank_loss": 0,
+  "ill_rows": 0,
+  "max_condition": 123.7369711506,
+  "observations": 4608,
+  "checks": {
+    "fit": 4.997975858076061e-13,
+    "pair": 3.308386897771243e-11,
+    "complex": 1.3589968039795508e-10,
+    "self": 4.85063074145266e-13,
+    "projection": 2.7073898678509067e-12,
+    "freq": 0.0,
+    "decay": 0.0,
+    "holdfreq": 0.0,
+    "holddecay": 0.0,
+    "old_res": 1.7500001447956492e-11,
+    "old_pair": 1.2419031287807935e-11,
+    "old_width": 5.909756135722305e-13,
+    "old_mac": 9.099998532491327e-12,
+    "old_cpx": 1.1251555962657755e-11
+  }
+}
