@@ -1,0 +1,75 @@
+{
+ "code": {
+  "EXTERNAL_PROTOCOL.md": "075db6fbaedeb40ca1e387f5626aaaed5abbb6d058dbff03c087b4b3a23ef019",
+  "FRAME_PROTOCOL.md": "9aa01c60fb0fef54b54a9f7bee21ec24abd441a39e5a8d9eb83bdc1c53956080",
+  "PROTOCOL.md": "6b5a774229c97422e044a20541ab043889d1b7ffe0e4da538f057bcaad0c92b2",
+  "cross_validation.py": "122dd0546254510e3cc96c1e8affe9e42936414585bad1bdb5f540e785c4736f",
+  "features_xh.py": "671d5f12dafde1f12fed5b440ddec5bb9312fc415c2c43d91237d20ff59fe47d",
+  "frame_extra.py": "4dc060d79eefd66e3c5973daf3681496b9265d4769a7b5800678ff2f585c6444",
+  "frame_pairs.py": "c3a09df444897d157b1e24efb4c3153ff2ef96feef22d8362a512590b8c380a9",
+  "fresh_pairs.py": "682b130d4674b473322dcd54736056b9ea505c19bc2efe3e8fb9cf5c75a2fbb0",
+  "probes_xh.py": "7ec48068b72fd357caddc625a90b45982fd8628ced0eae374272a642b2ec38cf",
+  "published_frequency.py": "27fe025d6e8f2d5334137b0a49c3f6392e2c68bafe51ca6c22d3c1b0450081de",
+  "replay_xh.py": "788fefdf8f5a2664ea8b1fb6a9b859375c1e01d26ddb074746836e947c85b733",
+  "source_domain.py": "00c667e4a419a7843a49a1e80b4ac67e8f7be6146045af1588b980b171db1572",
+  "summaries_xh.py": "e8983067808c4f94b3cbbbba52c8628680bd1a5ab7ca0b1aa7f1a92b75f2cb2c",
+  "summarize_frame.py": "0d2f1fd9bcc31a513af23ce87c54e254716f33c01b9acd563c7153c00b3656ae",
+  "summarize_pairs.py": "6b3daa468fa91f87f81710f4c131fec2cf8c4a9129bb2e1cb05040245e4b1990",
+  "summarize_white.py": "2c93462ced6964f33d73b7add5755f65c955ddd89dbcd191cd257366806e01fc",
+  "verify_shards.py": "2f4de39d7800bc9faa0b434dddb022a18ca0dadabb78fece00bf1942b0d51c41"
+ },
+ "differences": 13376,
+ "digests": 87552,
+ "files": {
+  "domain.png": "a8b00027c7d7e4b4f6ba476c041f9cdf7fa82047b4c2c077f0fd6bed9dcbe187",
+  "domain_summary.csv": "dd52c37b1c36ad1fda8564bd814588ec72255b8094b3e90738846b49eef642f5",
+  "frequency_curves.csv": "0ce7e5abfe2565aeeb86e048af9bc4b5525f433da270a6445940acc2fe6cfb64",
+  "local_snr_power.csv": "f8a2a9525417675f273343e3683e84c7bd5dfb2ae4353e8642356f478b97ad76",
+  "source.txt": "1d55728a41bb35cfdca69238af7258b8dc699f85fbe1ea63736caf799ca04772",
+  "spectral_response.png": "234554c8d86f52facc73953bfc2448d9717f43c0f2488cfb5d02d4d01f62205c",
+  "strata.csv": "2653681ca4aafcc064817f7c69dfdf39e3242473163ae28ff6d077c9db725673",
+  "tail_by_case.csv": "e25ae915fde5cd200e2a4165e43a4d5d2f119260c2af157b0f0f2483c31fe2ff",
+  "weak_detail.csv": "177cf7fd10899567b541df5ff7a1395c934c2087d50915c8cc88371fc149278f",
+  "weak_paired.csv": "160ee955e0f5b8024f083b82b1e10f3f56f4bdd68cd10939b2cb96f86698ac86",
+  "weak_summary.csv": "65fb4d45d25d0607d5c42f455dbcb1d224a3e4f973f14bff46af4a571201df1e",
+  "weak_terms.png": "f912489e6246badae191c5776b07729d9f3ff0fb993b1caa2dba6c2bc1c69d96",
+  "white_main.csv": "86d4afa5c5a7920a78d54c370a09ec58b1775d7da69e920911a543a92c9de29e",
+  "white_paired.csv": "4d7343c928176a84b989c0d59f34c7d027f60ae498127f0380d156c6e3aa15c5",
+  "white_scores.csv": "a9bfc73a64cd4fd04e42f3e9a1c21253db0b8d62fee6c85f8925d81b6071f6ec",
+  "white_stages.png": "fb4c67fc5733155e989a5e45c87207069da5486c26c2cdea3c902c697d53505e",
+  "white_steps.csv": "f4702887f2fd384b14c11c887994a054b02d7e3de4d1cf317a0246ad23d28157"
+ },
+ "inputs": {
+  "H00": "7b5361b5278ef8d0326b6727870b9d9024a287acdba18d5e2ea4ef54767af1a6",
+  "H01": "11bb9ab3ce9dc66081daf7f06101eee6edb6cd3467a2dfd5a0581325c6837b51",
+  "H02": "925efdc75dc3ee1c0fff462064b2a5b017af32fcd31843bece14d8d7f044d65b",
+  "H03": "4e8cd3092afceb8b03332048efad99bcacebf105319015761dd1d3bd88e2fa67",
+  "H04": "289be695755f34c5eb83f62c3d70b0017b3ddb2177a190da860d2ea6db19fb1d",
+  "H05": "923ed2fa7bae84841546049be5c9efefcf8b25c78d907b2d32ad0f7f9e0e1d74",
+  "xhdomain": "4d2c4da59facffd4520fe3399a131f9dfc4c659bfd503a327b428c8ef4bdc74b"
+ },
+ "max_closure": {
+  "M": 0.0,
+  "MU": 0.0,
+  "q_add": 2.161087881053748e-08,
+  "synthesis": 2.5540313825411402e-15,
+  "white": 2.413484702301868e-16
+ },
+ "modal_repeats": 1188,
+ "nfe": 321024,
+ "reference": {
+  "F00": "35dfe01b52e384cc57acd536501ca39b297521809e1de14066446e5109a76bcd",
+  "F01": "22f9e16b1a8bf1aa26b65c4e8e5e87835879b67738777a2b7364b9cd73725e63",
+  "F02": "dd730a4c76fe6a1c69831875dfc36b97f41b78f963a97a4ffc374d61a5d976d1",
+  "F03": "2eaef0f1bd3ff058bec0996704a4ad9231dc145e8090812490848d2c23a95b6b",
+  "F04": "ecbc70aa322678721dbdc20d624a22f2e4b4c615e8f36f8a896fad83930bcda0",
+  "F05": "b276866ad0618b0ea89ecd56141bfbcce5985785e9cdd4058dd0e8a0bcfb8f25"
+ },
+ "updates": 0,
+ "weak": {
+  "error": 0.1382555343190533,
+  "max_round": 5.16168931759e-08,
+  "modes": 38,
+  "n": 304
+ }
+}

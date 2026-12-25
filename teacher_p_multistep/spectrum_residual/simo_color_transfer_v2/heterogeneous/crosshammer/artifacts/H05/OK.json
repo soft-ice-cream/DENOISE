@@ -1,0 +1,42 @@
+{
+ "archive": {
+  "K05": "88ff717c4dbcb9aebe988d09d2bd46925aa0bddcd22b02def53e6d453073d5a1",
+  "Q05": "41014a4acff5fc656810dc9c887c66af781fb39c8efc7973f24ed987f06ef82b",
+  "T05": "a6d928af128b2c88d1340ce7385237ad8f399b7785f47d8a2bd5016d3261ef41"
+ },
+ "bill": 56064,
+ "case": "M3-M5",
+ "checked": 14592,
+ "code": {
+  "PROTOCOL.md": "6b5a774229c97422e044a20541ab043889d1b7ffe0e4da538f057bcaad0c92b2",
+  "cross_validation.py": "122dd0546254510e3cc96c1e8affe9e42936414585bad1bdb5f540e785c4736f",
+  "features_xh.py": "671d5f12dafde1f12fed5b440ddec5bb9312fc415c2c43d91237d20ff59fe47d",
+  "fresh_pairs.py": "682b130d4674b473322dcd54736056b9ea505c19bc2efe3e8fb9cf5c75a2fbb0",
+  "probes_xh.py": "7ec48068b72fd357caddc625a90b45982fd8628ced0eae374272a642b2ec38cf",
+  "replay_xh.py": "788fefdf8f5a2664ea8b1fb6a9b859375c1e01d26ddb074746836e947c85b733",
+  "source_domain.py": "00c667e4a419a7843a49a1e80b4ac67e8f7be6146045af1588b980b171db1572"
+ },
+ "errors": {
+  "M": 0.0,
+  "MU": 0.0,
+  "q_add": 2.1480121761252405e-08,
+  "synthesis": 2.0121285111275178e-15,
+  "white": 2.3685142769336384e-16
+ },
+ "files": {
+  "branches.csv.gz": "942bc7c5b104dd7a11813904e19841a3184e69a34892d2ed172940867ead414e",
+  "curves.csv.gz": "51dda3bb81e203ba1dcb431bb1c84a94ea8cc778c4a3bdbaa8a73e5294b8492a",
+  "domain.csv.gz": "d537ac89c93a49c4dc96388c0209f1de3b58c84a6bf7b0fceec6ea4829bc5f31",
+  "identity.csv.gz": "0b73a9b150b78849791a91fd549b47fd4ca23f581d901f801a339d17d1451d5d",
+  "mismatches.csv.gz": "b2f2f5c3ce00dbe23a7bbf12c119b0c9e8f21c285cff89352f529628af4adfe7",
+  "source.txt": "3f8da9db7d576a5693613a7515f2378576e8a8dd6af1262d304225b5c7e447c0",
+  "weak.csv.gz": "658e888f5462d01dd6f640042f4ffc09919cd2a891f9b2d7483962f25cc2cbc6"
+ },
+ "heads": "28a6193c4018206eb5432ed5bd81e8ed9801b61b6689f645cf4099c02a88a1d2",
+ "mismatches": 3648,
+ "seconds": 852.0742347240448,
+ "teacher": "63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f",
+ "updates": 0,
+ "weak_rows": 64,
+ "white_checked": 198
+}
