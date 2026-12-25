@@ -144,7 +144,7 @@ def run(name):
                     for key in w[0,0]:
                         vv=np.stack([[w[jj,ll][key] for ll in (a,c)] for jj in range(4)])
                         H[key]=p.weighted(vv,ff[:,[a,c]],[0,1])
-                        if sp!='W' or key in ('A','Q','DC') or key[0].islower() or key=='M':continue
+                        if sp!='W' or key in ('A','Q','DC') or key[0] in 'mut' or key=='M':continue
                         r=H[key];met=p.score(ref,p.detect(r))[0];tg=dict(t1,method=key)
                         if key in ('raw','Wjoint','MU'):
                             oldrec=hist.pop(join(tg,ks))

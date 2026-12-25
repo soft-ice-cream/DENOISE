@@ -31,9 +31,11 @@ sample,amp,shape,noise=[np.random.default_rng([ROOT,30,i]) for i in range(4)]
 repl=np.random.default_rng([ROOT,110])
 ids=np.concatenate([sample.permutation(len(x)) for _ in range(12)]).reshape(512,12)
 S=shapes()
+inputs.append(src/'training.csv')
+hist=list(csv.DictReader((src/'training.csv').open()))
+assert len(hist)==512 and sha(src/'training.csv')==fit['files']['training.csv']
 inputs.append(src/'design.csv')
-hist=list(csv.DictReader((src/'design.csv').open()))
-assert len(hist)==512 and sha(src/'design.csv')==fit['files']['design.csv']
+assert len(list(csv.DictReader(inputs[-1].open())))==6144 and sha(inputs[-1])==fit['files']['design.csv']
 for step,ind in enumerate(ids):
     s=np.exp(amp.uniform(np.log(.02),np.log(.14),12)).astype('f4')
     weights=np.vstack((np.tile(np.eye(3)[1:,:],(3,1)),shape.dirichlet(np.ones(3),6)))
@@ -44,7 +46,7 @@ for step,ind in enumerate(ids):
     beta=repl.uniform(.5,1.5,(3,1));db[loc]=ex.norm(ex.B[None,:]**beta)
     for key,sp in [('A',da),('B',db)]:
         y=(x[ind]+s[:,None]*color(e,sp)).astype('f4')
-        assert digest(y)==hist[step][key],(step,key)
+        assert digest(y)==hist[step][key] and digest(e)==hist[step]["eps"] and digest(s)==hist[step]["sigma"],(step,key)
     report('B_actual','actual',x[ind],y,s,ind)
 # Protocol reconstructions. The white teacher's original train.npz is not distributed.
 law=SimpleNamespace(local=mc.LocalLaw(None),global_law=mc.GlobalLaw({'meta':{'scale':1}}))
