@@ -1,8 +1,17 @@
 # 研究判定 · 白噪声模型如何迁移到有色噪声下的多测点锤击
 
-[最新结果](heterogeneous/residue/RESULTS_REPORT.md) · [当前决策](heterogeneous/residue/DECISION.md) · [固定极点与振型](heterogeneous/residue/METHOD.md) · [同一原始响应与邻阶核验](heterogeneous/residue/REFERENCE_RESULTS.md) · [分组明细](heterogeneous/residue/DETAILS.md) · [代码及表格](heterogeneous/residue/README.md)
+[最新报告](heterogeneous/crosshammer/RESULTS_REPORT.md) · [决定](heterogeneous/crosshammer/DECISION.md) · [白谱](heterogeneous/crosshammer/WHITE_DIAGNOSIS.md) · [弱阶增量](heterogeneous/crosshammer/SPECTRUM_DIAGNOSIS.md) · [跨锤](heterogeneous/crosshammer/CROSS_HAMMER_RESULTS.md) · [第二件实物](heterogeneous/crosshammer/FRAME_RESULTS.md) · [全部派生数据和运行记录](heterogeneous/crosshammer/README.md)
 
-**最新研究判断。** 保留仿真中的谱修正候选，实测不切换到 M。当前谱修正的得失主要通过极点选择表现，白噪声下也已有明显缺口。下一步优先检验共同极点是否能在不同原始锤击上稳定获得支持，并保留幅相与弱模态保护检查。
+实测默认方法保持不变。同样的有色修正 M 在两件实物上结果不同。新噪声 5 dB 的[桁架](heterogeneous/crosshammer/CROSS_HAMMER_RESULTS.md)上，raw、联合经验维纳、MU、M 的有色联合 F1 分别为 34.56%、45.03%、33.62%、33.42%。跨锤判决 M+D 为 33.44%，白谱和有色组均未达到不低于 raw 的要求。[十二通道框架](heterogeneous/crosshammer/FRAME_RESULTS.md) 5 dB 有色组依次为 38.54%、49.71%、53.40%、57.09%，加 D 后为 56.21%。
+
+白谱下逐通道主干加入物理输入头，在桁架旧三批降低 9.25 个百分点，在框架提高 4.27。固定真极点的仿真中，谱头使弱阶增量方向增益降低 11.54 个百分点，主要损失来自加性复谱项。暂不更换模型或以 D 删阶，优先核对有限窗边界影响。实物指标使用不同锤击的一致性，已知的是人工叠加噪声的互谱。没有继续训练。
+
+## 上轮固定极点审计
+
+
+[上轮结果](heterogeneous/residue/RESULTS_REPORT.md) · [上轮决策](heterogeneous/residue/DECISION.md) · [固定极点与振型](heterogeneous/residue/METHOD.md) · [同一原始响应与邻阶核验](heterogeneous/residue/REFERENCE_RESULTS.md) · [分组明细](heterogeneous/residue/DETAILS.md) · [代码及表格](heterogeneous/residue/README.md)
+
+**上轮研究判断。** 保留仿真中的谱修正候选，实测不切换到 M。当前谱修正的得失主要通过极点选择表现，白噪声下也已有明显缺口。下一步优先检验共同极点是否能在不同原始锤击上稳定获得支持，并保留幅相与弱模态保护检查。
 
 ## 前轮三批验证
 
