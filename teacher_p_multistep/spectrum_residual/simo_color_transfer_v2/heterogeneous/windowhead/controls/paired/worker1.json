@@ -1,0 +1,17 @@
+{
+ "differences": {
+  "native_C": 72,
+  "native_G100": 288,
+  "native_G50": 288,
+  "native_I": 72,
+  "native_M": 288,
+  "native_MC": 288,
+  "native_MI": 288,
+  "native_MU": 288
+ },
+ "inputs": 576,
+ "nfe": 55296,
+ "scores": 12096,
+ "seconds": 1857.4871640205383,
+ "unit": 1
+}

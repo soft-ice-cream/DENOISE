@@ -1,0 +1,25 @@
+{
+ "differences": {
+  "band80_C": 72,
+  "band80_G100": 288,
+  "band80_G50": 288,
+  "band80_I": 72,
+  "band80_M": 288,
+  "band80_MC": 288,
+  "band80_MI": 288,
+  "band80_MU": 288,
+  "native_C": 72,
+  "native_G100": 288,
+  "native_G50": 288,
+  "native_I": 72,
+  "native_M": 288,
+  "native_MC": 288,
+  "native_MI": 288,
+  "native_MU": 288
+ },
+ "inputs": 576,
+ "nfe": 55296,
+ "scores": 12096,
+ "seconds": 1846.6830732822418,
+ "unit": 3
+}
