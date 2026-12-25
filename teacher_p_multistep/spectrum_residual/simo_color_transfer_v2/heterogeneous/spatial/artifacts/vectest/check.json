@@ -1,0 +1,59 @@
+{
+ "seed": 276113,
+ "checks": [
+  {
+   "shape": [
+    4,
+    3,
+    261
+   ],
+   "score_closure": 4.839878497975292e-16,
+   "bins": 261,
+   "u_zero": 1,
+   "m_zero": 1,
+   "r_negative": 133,
+   "r_grow": 0,
+   "clipped_energy": 0.5025238191877888,
+   "norm_error": 2.5166342068163425e-16,
+   "orth_error": 5.9519577674438214e-18,
+   "clip_error": 3.174377475970038e-16
+  },
+  {
+   "shape": [
+    17,
+    841
+   ],
+   "score_closure": 1.087671619437458e-15,
+   "bins": 841,
+   "u_zero": 1,
+   "m_zero": 1,
+   "r_negative": 422,
+   "r_grow": 1,
+   "clipped_energy": 0.5072736567603163,
+   "norm_error": 3.294227677543413e-16,
+   "orth_error": 8.68278693961473e-19,
+   "clip_error": 1.9052515341783177e-16
+  },
+  {
+   "shape": [
+    25,
+    841
+   ],
+   "score_closure": 1.8865117801247777e-15,
+   "bins": 841,
+   "u_zero": 1,
+   "m_zero": 1,
+   "r_negative": 405,
+   "r_grow": 0,
+   "clipped_energy": 0.4830932593254375,
+   "norm_error": 2.919948941224078e-16,
+   "orth_error": 3.6497769159578954e-18,
+   "clip_error": 3.4791531631158785e-16
+  }
+ ],
+ "permutation": [
+  2.5287418976910666e-16,
+  2.930244425143097e-16,
+  3.2587996839703724e-16
+ ]
+}

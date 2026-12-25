@@ -1,0 +1,16 @@
+{
+ "updates": 0,
+ "nfe": 0,
+ "old": "ebf89b1b26be25c84b420876ff2dcc12af1f8879dc4c074046f085a3bd7073d0",
+ "contract": "28491a60fe2e9e8321ff09a681e518ca939c1ab5f33157dcb89c5726c0f27cac",
+ "operator": "a1193e2666563131a7cec9ed088676d26faa264209e4168c4ecb36120c36de22",
+ "script": "4bbe9d1aba8fd5d04df363b37e6eac8eb2ce416644c0b1276d784caca85956b6",
+ "cached": 72,
+ "pairs": 108,
+ "files": {
+  "check.json": "0d2e30620a98f9b0728c8299b01a5dff56d4879e579d5dd3e7f955dc075ff60a",
+  "old_pairs.csv": "f140e568f1df0c4ec9fdc89ce664725e88cb913edb6ed1db7d0adf6a9e85e399",
+  "sealed.csv": "9b768096d8633ab63e0543c44aeedc7e952e119b87f53de85a8685fb08865aca",
+  "source.txt": "9445076f1c88052b29d8fcc8db527d4848dc5e253f1e8feb775b9da5d2018f1b"
+ }
+}
