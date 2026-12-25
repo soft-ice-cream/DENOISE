@@ -1,0 +1,19 @@
+{
+ "files": {
+  "geometry.csv": "ec9d8fd0da2634ce194341fed1bd1bd9b0773ed4fc806a12895e0bdefd3f7171",
+  "held_738.png": "ac17f9ed95a7499333ea02873264ff36142f1f24c8f06a61931b20b0ab874080",
+  "m4_738.csv": "6ed0788d51b161892b4d8694aaf77f3c30814669615a1569dc9d4f4b37b5aa5b",
+  "predictive_cost.csv": "0b61f6e5af68ad2dcd16ce56f218c1cbe7392bbdff76385e790cd8286f28dc11",
+  "source.txt": "0919d02ecb17361fd90b1a5419a522a0e97bc7140d8ea6931bf00125ee2239be"
+ },
+ "inputs": {
+  "resneighbor": "a25822b03ea6d671b5ae628cd30a1fa7017b68fa76b804cf33916bc88bf23213",
+  "resref": "dd895f49f6c78d1912dce516039867a77fd807bcdad6a2aa03622c0e20cf99f2",
+  "resstats": "f7b99fefca276038eefc5320894f656c1a15fa03c5775cd3b40082bd9705ec66"
+ },
+ "joined": 7628,
+ "network_calls": 0,
+ "overlap": 7628,
+ "script": "8f24d5bd2c2ca9a07f08d8f847d19fd22e2080aca0e000943d9cbce196f397e4",
+ "updates": 0
+}
