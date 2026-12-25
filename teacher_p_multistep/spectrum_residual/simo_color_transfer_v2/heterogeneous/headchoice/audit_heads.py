@@ -50,7 +50,8 @@ def main_tables(t):
         for new,old in [('MI','MC'),('MI','raw'),('CC','MC'),('IC','MI'),('M','MU'),('M_W','M'),('CC','Transfer'),
                         ('CC','Wjoint'),('CC','raw'),('CC','M'),('MC','Wjoint'),('MC','raw'),('MC','MI'),
                         ('S','MC'),('D','MC'),('Dctx','D'),('Z0','MC'),('A25','MC'),('A50','MC'),('A75','MC'),
-                        ('A25','raw'),('A50','raw'),('A75','raw'),('D','raw'),('S','raw')]:
+                        ('A25','raw'),('A50','raw'),('A75','raw'),('D','raw'),('S','raw'),
+                        ('A25','MI'),('A50','MI'),('A75','MI'),('D','MI'),('S','MI'),('A50','Wjoint'),('Dctx','MC')]:
             if new not in set(g.method) or old not in set(g.method):continue
             left=g[g.method==new].set_index('uid')
             right=g[g.method==old].set_index('uid')
