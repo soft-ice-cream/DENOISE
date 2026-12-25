@@ -1,0 +1,29 @@
+{
+ "sample_equivalents": 147456,
+ "updates": 0,
+ "records": 362,
+ "sources": 40,
+ "workflows": 10,
+ "reference_implementations": 72,
+ "chains": 2200,
+ "legacy_median_disagreements": 218,
+ "legacy_swapped": 13,
+ "tied_swapped": 0,
+ "stable_outputs_changed": 0,
+ "min_mac": 0.9999999999999996,
+ "nfe": 0,
+ "seed": 276231,
+ "python": "3.11.18",
+ "numpy": "2.2.6",
+ "files": {
+  "audit.json": "ff49bfbf433b6b1e8e9e6c8f794da286f94404ca4895715d955b058705400699",
+  "deltas.csv": "20bdcf12f4f11adbb910c47059de0e21c5d0b4ea7d6ea9a65fc1d6f6eb60d2a5",
+  "implementation.csv": "67c8cc0092988ceab22191b94980a46c8674efe3a6999829d027b4c1cbf0b7eb",
+  "ledger.csv": "bda38a9f7e071bc64d878deb88c6aaabe35d506c3baeb2e1256c6ed202f9af0f",
+  "numbers.csv": "607474534126fd7eebb0db1e5a999974a8c0656f46b8a9bede704f25479dba7f",
+  "runs.csv": "cfc3e02911b216852cc61b3830d109a8c987320c910f0db27d1c89600a5ce369",
+  "source.json": "419b94ca7207bb8a545ae59a5c1dc205337bbfbf458f905bd5399e0c3cc05c99",
+  "source.txt": "83ff11624486efcb9db1824bc0f4c7eb658f8aac0f8730830de2b6cf9efd9da1",
+  "workflows.json": "1f4a5f476986478ce4530abbbf9bf1bc8da6341c0fe701f29d97430a65fd4040"
+ }
+}

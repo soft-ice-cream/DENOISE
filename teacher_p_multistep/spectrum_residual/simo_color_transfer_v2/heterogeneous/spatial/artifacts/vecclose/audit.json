@@ -1,0 +1,18 @@
+{
+ "sample_equivalents": 147456,
+ "updates": 0,
+ "records": 362,
+ "sources": 40,
+ "workflows": 10,
+ "reference_implementations": 72,
+ "chains": 2200,
+ "legacy_median_disagreements": 218,
+ "legacy_swapped": 13,
+ "tied_swapped": 0,
+ "stable_outputs_changed": 0,
+ "min_mac": 0.9999999999999996,
+ "nfe": 0,
+ "seed": 276231,
+ "python": "3.11.18",
+ "numpy": "2.2.6"
+}

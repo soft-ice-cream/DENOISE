@@ -1,0 +1,7 @@
+rule,transform,n,chain_changed,representative_changed,n_changed,decision_changed,f1_changed,aligned_swaps,other_chain,same_selection
+legacy,binary,2160,0,0,0,0,0,0,0,0
+legacy,decimal,2160,0,1259,92,110,162,162,0,0
+legacy,probe,2160,0,1305,78,129,165,165,0,0
+ties,binary,2160,0,0,0,0,0,0,0,0
+ties,decimal,2160,0,0,0,0,0,0,0,0
+ties,probe,2160,0,0,0,0,0,0,0,0
