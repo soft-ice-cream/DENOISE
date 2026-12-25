@@ -57,7 +57,10 @@ def snapshot(x):
             meta=dict(panel=p,db=d,batch=b,focus=focus)
             by={}
             for k,f in y.groupby('method'):
-                q=f.groupby('uid')[cols].mean()
+                # Simulation: a fixed list within each parent. Field:
+                # equal weight per table first; varying holdout mode counts.
+                q=f.groupby('uid')[cols].mean() if p=='S' else (
+                    f.groupby(['uid','group','holdout'])[cols].mean().groupby(level='uid').mean())
                 by[k]=q
                 res.append(dict(meta,method=k,items=len(f),parents=len(q),**q.mean().to_dict()))
                 for u,row in q.iterrows():
@@ -77,6 +80,9 @@ def snapshot(x):
     q=r[((r.panel=='S')&(r.focus=='weak'))|((r.panel!='S')&(r.focus=='all'))]
     z=q.merge(old[old.spectrum=='ALL'],on=['panel','batch','db','method'],validate='1:1',suffixes=['','_old'])
     assert len(z)==len(q)==60
+    z['abs_difference']=(z.res_err-z.fixed_abs).abs()
+    z['mac_difference']=(z.mac-z.fixed_mac).abs()
+    put('old_comparison',z[['panel','batch','db','method','res_err','fixed_abs','abs_difference','mac','fixed_mac','mac_difference']])
     close('all ref amp',z.res_err,z.fixed_abs)
     close('all ref mac',z.mac,z.fixed_mac)
     put('fixed_weak_rows',x[x.weak.eq(1)])
