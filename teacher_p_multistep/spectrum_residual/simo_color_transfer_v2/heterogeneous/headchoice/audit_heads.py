@@ -220,6 +220,21 @@ def overlap(n,detail):
                    observed=u[key].eq(z).mean(),grid_baseline=reg.reindex(b.index)@b))
     emit('anchor_exposure',r)
 
+def spectral():
+    b=pool('bands')
+    assert abs(b.mi**2-b.mc**2-b.cross-b.sq).max()<1e-8
+    assert abs(b.groupby(['group','holdout']).fraction.sum()-1).max()<1e-8
+    b['full_cross']=b.level*b.cross;b['full_sq']=b.level*b.sq
+    b['worse']=b.mi>b.mc
+    emit('h1_parts',groupmean(combined(b),group+['zone','start','end'],
+        ['mc','mi','head','fraction','level','cross','sq','full_cross','full_sq','worse']))
+    r=pool('reference')
+    r=r[r.panel=='F'].copy()
+    r['zone']=np.where(r.f<10,'below',np.where(r.f<=75,'common','upper'))
+    r['rescued']=~r.MC_joint&r.MI_joint;r['lost']=r.MC_joint&~r.MI_joint
+    emit('frame_band_hits',combined(r).groupby(['test','zone']).agg(reference=('k','size'),mc=('MC_joint','sum'),
+        mi=('MI_joint','sum'),lost=('lost','sum'),rescued=('rescued','sum')).reset_index())
+
 def controls():
     z=pool('nulls')
     g=z.assign(changed=z.df1.ne(0),flag=z.dP.ne(0),paired=z.dpair.ne(0),max_delta=z.df1.abs())
@@ -268,6 +283,7 @@ def run():
     assert lock['top']==confirm['top'] and verify(hold)['lock']==sha(dev/'lock.json')
     t=pool('scores')
     a=main_tables(t)
+    spectral()
     shifts(t)
     exact(t)
     u,n,z,detail=crossings()
