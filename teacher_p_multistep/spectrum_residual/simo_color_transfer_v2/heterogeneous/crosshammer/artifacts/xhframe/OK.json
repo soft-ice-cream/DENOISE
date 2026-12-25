@@ -1,0 +1,43 @@
+{
+ "archive": "a84cd3d0378e4f254a11ae02d03dd9e60a251783aff23683f0d11346fa306512",
+ "cases": 16,
+ "code": {
+  "FRAME_PROTOCOL.md": "9aa01c60fb0fef54b54a9f7bee21ec24abd441a39e5a8d9eb83bdc1c53956080",
+  "PROTOCOL.md": "6b5a774229c97422e044a20541ab043889d1b7ffe0e4da538f057bcaad0c92b2",
+  "cross_validation.py": "122dd0546254510e3cc96c1e8affe9e42936414585bad1bdb5f540e785c4736f",
+  "features_xh.py": "671d5f12dafde1f12fed5b440ddec5bb9312fc415c2c43d91237d20ff59fe47d",
+  "frame_pairs.py": "c3a09df444897d157b1e24efb4c3153ff2ef96feef22d8362a512590b8c380a9",
+  "fresh_pairs.py": "682b130d4674b473322dcd54736056b9ea505c19bc2efe3e8fb9cf5c75a2fbb0",
+  "probes_xh.py": "7ec48068b72fd357caddc625a90b45982fd8628ced0eae374272a642b2ec38cf",
+  "replay_xh.py": "788fefdf8f5a2664ea8b1fb6a9b859375c1e01d26ddb074746836e947c85b733",
+  "source_domain.py": "00c667e4a419a7843a49a1e80b4ac67e8f7be6146045af1588b980b171db1572"
+ },
+ "controls": {
+  "Dmin": 0.18246479375186167,
+  "Dneg": -0.602008258782753,
+  "noise_closure": 2.842170943040401e-14,
+  "regr": 0.0
+ },
+ "errors": {
+  "MU": 0.0,
+  "synthesis": 3.736485824830271e-15,
+  "white": 2.2131821942033501e-16
+ },
+ "files": {
+  "branches.csv.gz": "8939ff1f9bb614eba5c51ef104216623a335f0f5ac0a5028ae6282ae21b9a49a",
+  "domain.csv.gz": "65014ad0fd24dba2fb3e00dbe9e2be75874be44635e4ba87d05f7d20cffb9595",
+  "keys.csv.gz": "1b2be9e6dc0449e9d8efd9613cb782a72b641541cfb8acd4e42b85b9590a0427",
+  "modes.csv.gz": "7550b1bd161141fe339ad3b3d54e1bf7abd523e215eb29987bcabe11d38d748f",
+  "pooled.csv.gz": "e375948394dde3381b915a1ac9ed62e93be0a8e0373e4b4891a97a084b32f6bd",
+  "scores.csv.gz": "d5fdae8a8d8b5766d65b264afb17033856d85e729bb9d7bee35cf9f7f621853f",
+  "single.csv.gz": "8f42d4050156e0505081a29754a50a383429f9195ceac73155ddaf35fb6677d5",
+  "source.csv.gz": "a016a8e577e2b64149cf36dffc2bb37d45126cc4836d5b839a641e190bb10424",
+  "source.txt": "e72a104a8b02a399646d826f02c132ac4036938ee773082020a14371cfebb2e9"
+ },
+ "heads": "28a6193c4018206eb5432ed5bd81e8ed9801b61b6689f645cf4099c02a88a1d2",
+ "identity": "64c85a0b1653a44f7e83491d7937aaa0559d5781783114411d872959de29cffa",
+ "nfe": 110592,
+ "seconds": 3422.7464990615845,
+ "teacher": "63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f",
+ "updates": 0
+}
