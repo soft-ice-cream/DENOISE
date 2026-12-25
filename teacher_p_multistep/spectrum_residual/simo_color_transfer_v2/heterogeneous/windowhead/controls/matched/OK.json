@@ -1,0 +1,42 @@
+{
+ "cases": 1152,
+ "code": {
+  "ANCHOR_PROTOCOL.md": "cda151de6a59c0dcfbb84a8bacded2b08b2ab02617c3cbac73ca91ce0b901940",
+  "PROTOCOL.md": "9cd0e4c6a5ca2531892f29762797492021a6b079967aa2daa34beef540f693ce",
+  "bench_wh.py": "cc202543d634523cf3bee4db51feaedef683f6d1ab2420e65d64cd6ec6a76eb2",
+  "collect_anchor.py": "d77352814a6da18bfc7f7eed677eb8ce91686ccc2f4989b86e7678730b0952c6",
+  "common_anchor.py": "f2ddb49a1bf7628ab5d3a1b9d6f73a44a9723aa4a2173bb868f4c363097a10c8",
+  "compare_wh.py": "5240652dfb5a74d3edca660e15e81226197f6f77ec1d3b5be55aefa19442a26d",
+  "contrasts_wh.py": "19fbe00ef5034eae5711d9c8a62812802086b8bccea7f250869810318215c3fa",
+  "gate_wh.py": "75b6cb11bfc5abdcb6c516bd99d1b782c277ef4ce72d9b789fd1a9dc5ea2bc6e",
+  "import_wh.py": "7a8c330352de563e7fb8b68cca050f324a2588e2215262666685211da8472e73",
+  "partition_wh.py": "68e4f1eb6442c203c6d1b430095ee4ddd67a49ad71680b9aab457054b98c2896",
+  "plots_wh.py": "7f7e61a07a8d98e53356c0003834928030773cd5081c46a1b24386fb6580a752",
+  "preflight.py": "92f38463386b40fe1e4e5383605523f6abb1081489bb071c3dc01445c4b6a4e8",
+  "probe_wh.py": "036c56b3d770d34506458aff95b7bcbd6d56bd8095c2b975ec941cba569a92e0",
+  "readout_wh.py": "d165e27932f6eb3ebb74e5e1c7b7ca09cf19d2f8e7be18a92cd6db633a670a92",
+  "release_wh.py": "67f879ea2794cefc5176760993ce753046e2be3968b91fa7530ab8ad782ed2fa",
+  "self_check.py": "3fa6f4d6b295dee9c1fa671abec6d4b491685655b4cb9468deb2e5ae613b31b1",
+  "statistics_wh.py": "5c46a04951ea6ef95375857334509bd96e8949970b3e91582bc65dfafdaccadc",
+  "store_wh.py": "04697ce58fe9b39750fb0e94b29da5e2b2706c67b580c52e18c9ad3c39d87197",
+  "terminal_wh.py": "ea33f5bda767d63ffd043647fb223baa93469c3d79dfe40c31011424d91d9268",
+  "verify_wh.py": "48cbb5265b687dadc9dd4331f41a8d98d1f3c49ea0d3cff6f194fa0b1b9cc183"
+ },
+ "counts": 6912,
+ "files": {
+  "all_pairs.csv.gz": "464335a09ee89ccfe51cc37ca483d6ba8a80c666d817ef9b4096780f6de094c6",
+  "all_paths.csv.gz": "797f49c278ef5b18cb6894b86cceee2815ba624e02c143d23a159992422b42d3",
+  "changes.csv": "efca8660ab4dc4fdeb5817b6a2a5511528f3dbff447886e580adeadca87f9a07",
+  "source.txt": "27099e1aadb5d6c93e0a9f2888260cd880c2fb4271564ec8a6c192153b0da98d",
+  "summary.csv": "bb3b2091e37e74c65cf79142f3bcdfb4684f4982be6337d0164b5831ed7461bf"
+ },
+ "heads": "28a6193c4018206eb5432ed5bd81e8ed9801b61b6689f645cf4099c02a88a1d2",
+ "initial": "9cd1126cbef8657c17958abd36769e08f2a116b26429061feb3e3a16986b3d47",
+ "nfe": 0,
+ "paths": 1200,
+ "plan": "66b80358bfda378f733478bec7fdccab46d1cbf2cad16785447c827aa6330ebc",
+ "program": "46df7e5a64dd36a461728a06aadd1e95953c8226122e041fef36a5fa242bc491",
+ "registry": "c75f4880e8bafeccb1608b17ad359a45091d9337dd58d3332da4428a0b1a8f4f",
+ "teacher": "63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f",
+ "updates": 0
+}

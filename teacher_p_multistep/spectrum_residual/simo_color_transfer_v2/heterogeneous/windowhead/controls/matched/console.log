@@ -1,0 +1,26 @@
+tested 0 432
+tested 1 864
+tested 2 1296
+tested 3 1728
+tested 4 2160
+tested 5 2592
+tested 6 3024
+tested 7 3456
+tested 8 3888
+tested 9 4320
+tested 10 4752
+tested 11 5184
+tested 12 5616
+tested 13 6048
+tested 14 6480
+tested 15 6912
+    rule  reference  measurement spectrum    n  old  differs    delta  absmean  largest  changeP  changeR  gone  new  mismatch
+  center          0            1      all 1152   87        0 0.000000 0.000000 0.000000        0        0    87    0       170
+  center          1            0      all 1152  174        0 0.000000 0.000000 0.000000        0        0   174    0       233
+  center          1            1      all 1152  230        0 0.000000 0.000000 0.000000        0        0   230    0       255
+original          0            1      all 1152   87       87 0.000373 0.004944 0.168831       50        0     0    0         0
+original          1            0      all 1152  174      174 0.001132 0.004841 0.126316        0      144     0    0         0
+original          1            1      all 1152  230      230 0.001436 0.008980 0.242754       50      144     0    0         0
+ reference    n       maxrel  same  old  new
+     False 1152 7.682432e-16  1152 1113    0
+      True   48 2.883664e-16    48  118    0
