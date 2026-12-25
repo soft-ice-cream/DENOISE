@@ -1,0 +1,60 @@
+{
+  "tolerance": 1e-09,
+  "error": {
+    "waveform": 7.903087487336143e-16,
+    "forced": 1.5669794019039e-15,
+    "amplitudes": 7.631697779613084e-16,
+    "force_residue": 1.7643139177762435e-15,
+    "permutation": 1.234677384751155e-15,
+    "independent_acceleration": 1.088299715321776e-15,
+    "reference_ls": 0.0,
+    "fractions": 0.0,
+    "linear": 7.892737081548367e-16,
+    "gain": 1.3322676295501878e-15,
+    "phase": 3.209585364641192e-14
+  },
+  "missing_pole_rel": 0.21366570097444168,
+  "wrong_force_rel": 1.4049868595502502,
+  "design": {
+    "ncol": 10,
+    "rank": 10,
+    "cond": 3.8421902654765265,
+    "smin": 0.37640178741767577,
+    "deficient": 0,
+    "ill": 0
+  },
+  "forced_design": {
+    "ncol": 10,
+    "rank": 10,
+    "cond": 3.887651338300783,
+    "smin": 0.3701563146259825,
+    "deficient": 0,
+    "ill": 0
+  },
+  "duplicated": {
+    "ncol": 12,
+    "rank": 10,
+    "cond": 1.1031407657996838e+16,
+    "smin": 1.3297870755983003e-16,
+    "deficient": 1,
+    "ill": 1
+  },
+  "empty": {
+    "ncol": 2,
+    "rank": 2,
+    "cond": 2.983223587866337,
+    "smin": 0.4494751338080677,
+    "deficient": 0,
+    "ill": 0
+  },
+  "code": {
+    "PROTOCOL.md": "9b269690355822ec4ce42696bdefc445ccce7db53f15a9b7303142268b02443f",
+    "polefit.py": "0a4846fa74a87a4b3cc5f2bec67d936338b3016f0793bbfe6b57e80b5236979d",
+    "verify_basis.py": "84bf1f646c4938b83fb638a813dad707288a895fab741076fc7667cf1a799337"
+  },
+  "files": {
+    "source.txt": "75d219e578e07a10244973752a08758957adf45e4cb87addc647f04b0fdcfaac"
+  },
+  "updates": 0,
+  "nfe": 0
+}
