@@ -364,6 +364,8 @@ for where,z in pairs.groupby(DE+['kind']):
         better_modes_worse_prediction=((z.f1>1e-12)&(z.forecast>0)).sum(),both_worse=((z.f1< -1e-12)&(z.forecast>0)).sum(),
         unchanged_score=(z.f1.abs()<=1e-12).sum()))
 export(pd.DataFrame(disc),'tradeoff')
+from channel_diagnostics import channel_checks
+channel_checks(ph,p,prior,export,bootstrap,byparent,DE,contrasts)
 from visualize_fit import plot
 plot(out,G,ex,ci,decci)
 ledger=json.loads((D/'resdata/budget.json').read_text())
@@ -372,6 +374,6 @@ s=dict(teacher=sig[0],head=sig[1],updates=0,nfe_selected=nfe,total_nfe_including
     input_archives=hashes,budget=sha(D/'resdata/budget.json'),checks=checks,input_digests=checks//8,verified=replay,records=len(g),
     proposals=count,matched=int(g.paired.sum()),max_mac_drift=float(gap),soft_closure=float(gap_soft),score_closure=float(gap_f1),
     catalog_closure=float(spliterr),bootstraps=4000,seed=278101,field_configurations=6,simulation_parents=144,
-    code={n:sha(root/n) for n in ['aggregate.py','visualize_fit.py','collect_replay.py','fixed_score.py','polefit.py','run_fixed.py','match_shard.py']})
+    code={n:sha(root/n) for n in ['aggregate.py','channel_diagnostics.py','visualize_fit.py','collect_replay.py','fixed_score.py','polefit.py','run_fixed.py','match_shard.py']})
 print('Success',s['records'],s['proposals'],s['verified'],s['updates'],flush=True)
 (out/'OK.json').write_text(json.dumps(s,indent=1,allow_nan=False,sort_keys=True)+'\n')
