@@ -1,6 +1,12 @@
 # 白噪声模型迁移到低信噪比多测点有色噪声 · 进展简报
 
-[最新报告](heterogeneous/windowhead/RESULTS_REPORT.md) · [窗与物理头](heterogeneous/windowhead/BOUNDARY.md) · [留数与保护](heterogeneous/windowhead/READOUT.md) · [数值复核](heterogeneous/windowhead/NUMERICS.md) · [决策](heterogeneous/windowhead/DECISION.md) · [运行和数据](heterogeneous/windowhead/README.md)
+[最新报告](heterogeneous/headchoice/RESULTS_REPORT.md) · [极点诊断](heterogeneous/headchoice/POLES.md) · [有色迁移](heterogeneous/headchoice/TRANSFER.md) · [决策 B](heterogeneous/headchoice/DECISION.md) · [运行与数据](heterogeneous/headchoice/README.md)
+
+冻结教师和有色修正头，在 GitHub Actions 上完成 1,632 条多测点输入的推理与 7,182 行评分。桁架白谱 0/5 dB 的 569 个新增提名里，只开复谱支路可重现 407 个的频率及振型，只开模板为 15 个。三份原生单锤表均无邻近极点的有 336 个，但不能由此确认物理假峰。框架获益集中在振型和短稳定链。旧头缩放方案在新噪声上未通过。已复核并保留全部不利结果。
+
+## 上轮窗效应与物理输入头
+
+[上轮报告](heterogeneous/windowhead/RESULTS_REPORT.md) · [窗与物理头](heterogeneous/windowhead/BOUNDARY.md) · [留数与保护](heterogeneous/windowhead/READOUT.md) · [数值复核](heterogeneous/windowhead/NUMERICS.md) · [决策](heterogeneous/windowhead/DECISION.md) · [运行和数据](heterogeneous/windowhead/README.md)
 
 完成五档有限窗对照、两件实物、144 个原仿真父及 48 个新父的留数和谱项检验。桁架白谱加入物理输入头后，提名数均值由 5.92 增至 9.86，联合命中几乎不变。尾段达到 1% 时同极点、同带外反事实差为 −0.07 pp，95% 区间 [−1.62, +1.47]。发现框架参考极点表存在数值敏感性，保留原表，并用同一留出参考重算带外干预。权重未变。
 

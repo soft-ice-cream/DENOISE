@@ -1,6 +1,12 @@
 # 研究判定 · 白噪声模型如何迁移到有色噪声下的多测点锤击
 
-[最新报告](heterogeneous/windowhead/RESULTS_REPORT.md) · [窗与物理头](heterogeneous/windowhead/BOUNDARY.md) · [留数与保护](heterogeneous/windowhead/READOUT.md) · [数值复核](heterogeneous/windowhead/NUMERICS.md) · [决策](heterogeneous/windowhead/DECISION.md) · [运行和数据](heterogeneous/windowhead/README.md)
+[最新报告](heterogeneous/headchoice/RESULTS_REPORT.md) · [极点诊断](heterogeneous/headchoice/POLES.md) · [有色迁移](heterogeneous/headchoice/TRANSFER.md) · [决策 B](heterogeneous/headchoice/DECISION.md) · [运行与数据](heterogeneous/headchoice/README.md)
+
+按事前约定走 B。停止修剪或统一缩放旧物理输入头，使用 MC 开展白到有色的迁移研究。MI 保留作框架参照，Wjoint 继续参与每次比较。CC 只通过两件实物的相对 raw 平均分筛查。下一步固定 CC 的极点，成对验证用 CC 和 Wjoint 的复频响估计留数，先区分振型收益与幅值代价。暂不训练，不改 pLSCF，不使用第三试件。
+
+## 上轮窗效应与物理输入头
+
+[上轮报告](heterogeneous/windowhead/RESULTS_REPORT.md) · [窗与物理头](heterogeneous/windowhead/BOUNDARY.md) · [留数与保护](heterogeneous/windowhead/READOUT.md) · [数值复核](heterogeneous/windowhead/NUMERICS.md) · [决策](heterogeneous/windowhead/DECISION.md) · [运行和数据](heterogeneous/windowhead/README.md)
 
 M_W 保留为模态外推对照。联合 F1、弱阶留数及直接与模态预测一起报告。桁架白谱 5 dB 的负差不能由框架改善抵消。没有足够证据按末段能量或带外功率切换模型。冻结 D、DK，不继续调阈，不重训。框架原始频响的 230 次评分翻转已定位到稳定链代表极点的并列处理。下一步检查桁架物理输入头带来的额外提名。
 

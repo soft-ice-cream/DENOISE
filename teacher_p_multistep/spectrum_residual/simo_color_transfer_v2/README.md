@@ -1,6 +1,12 @@
 # 白噪声模型向有色噪声迁移 · 多测点锤击
 
-[最新报告](heterogeneous/windowhead/RESULTS_REPORT.md) · [窗与物理头](heterogeneous/windowhead/BOUNDARY.md) · [留数与保护](heterogeneous/windowhead/READOUT.md) · [数值复核](heterogeneous/windowhead/NUMERICS.md) · [决策](heterogeneous/windowhead/DECISION.md) · [运行和数据](heterogeneous/windowhead/README.md)
+[最新报告](heterogeneous/headchoice/RESULTS_REPORT.md) · [极点诊断](heterogeneous/headchoice/POLES.md) · [有色迁移](heterogeneous/headchoice/TRANSFER.md) · [决策 B](heterogeneous/headchoice/DECISION.md) · [运行与数据](heterogeneous/headchoice/README.md)
+
+本轮用两件实物和 48 个仿真父区分了输入支路的作用。旧物理输入头增量减半只通过了开发筛选，换噪声后在桁架低于直接辨识 2.73 个百分点。转向白主干 MC。保留现有有色修正直接作用在 MC 上的方案 CC 做下一轮复查。已知互谱 5 dB 下，CC 相对 MC 的联合 F1 在桁架和框架提高 5.29、4.38 个百分点，同时两件试件的固定极点幅差变大。尚未改变部署配置。
+
+## 上轮窗效应与物理输入头
+
+[上轮报告](heterogeneous/windowhead/RESULTS_REPORT.md) · [窗与物理头](heterogeneous/windowhead/BOUNDARY.md) · [留数与保护](heterogeneous/windowhead/READOUT.md) · [数值复核](heterogeneous/windowhead/NUMERICS.md) · [决策](heterogeneous/windowhead/DECISION.md) · [运行和数据](heterogeneous/windowhead/README.md)
 
 在 0/5 dB 多测点锤击上，固定 M 的极点并用联合维纳频响重拟合留数，能更好地预测另一锤。新 48 个仿真父的有色模态预测误差由 0.2144 降到 0.1748，但真实弱阶联合命中从 28/48 变成 25/48。5 dB 桁架白谱仍比直接辨识低 4.57 个百分点。当前保留主干 MC 和联合维纳 Wjoint 双基准，停止跨锤 D 筛查，不改默认流程。
 
