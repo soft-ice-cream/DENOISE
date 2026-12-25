@@ -288,9 +288,11 @@ def run():
     print('Compiled common mode panel',time.time()-start)
     differences(t,g)
     gates(t)
+    from mfsummary import sheet
+    sheet(OUT)
     from mfplot import plots
     plots(OUT)
-    seal(OUT,BASE_FILES+['mftrain.py','mfbench.py','mfscore.py','mfstats.py','mfplot.py','mfendcheck.py'],updates=0,teacher_forwards=0,
+    seal(OUT,BASE_FILES+['mftrain.py','mfbench.py','mfscore.py','mfstats.py','mfplot.py','mfendcheck.py','mfsummary.py'],updates=0,teacher_forwards=0,
         checks=clos,inputs=proof['shards'],elapsed=time.time()-start)
     print('Verified all statistics',check(OUT)['checks'])
 if __name__=='__main__':run()
