@@ -239,8 +239,8 @@ fig,axs=plt.subplots(1,2,figsize=(10,4),sharey=True)
 for j,(ax,q,title) in enumerate(zip(axs,['sim-physical','field-held'],['Known simulation modes','Agreement with third hits'])):
     data=[next(d for d in roll if d['panel']==q and d['area']=='color' and d['base']==m and d['method']==m+'+P') for m in base]
     for i,(k,c,l) in enumerate([('hits','#12637c','Hit-count term'),('count','#c05e13','Report-count term'),('total','#263849','Net change')]):
-        z=[100*v[k] for v in data]
-        ax.barh(np.arange(4)+.225*(i-1),z,height=.19,color=c,label=l)
+        bar_values=[100*v[k] for v in data]
+        ax.barh(np.arange(4)+.225*(i-1),bar_values,height=.19,color=c,label=l)
     ax.set_yticks(range(4),base);ax.axvline(0,color='#899',lw=.8);ax.set_title(title,loc='left',fontweight='bold')
     ax.set_xlabel('Change in joint F1 (percentage points)')
     ax.grid(axis='x',alpha=.16);ax.set_axisbelow(True)
