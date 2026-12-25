@@ -1,0 +1,17 @@
+{
+  "head": "7180fb16b1511c8630f4b49a3457c6f6b0a8fee6",
+  "updates": 0,
+  "teacher_forwards": 0,
+  "source": "88b06e81a7572c71b2f3524d2393858a3e1783384ddbbebd4db187ea710ebf87",
+  "code": {
+    "mfmatch.py": "73f38d8d4430a1be467ae7b4f288ba111164a733d2022d4f5a33bc2104b17d29"
+  },
+  "files": {
+    "source.txt": "478cfa3625ca87bc7f442ac320b0a024b06196430d872c2f826a81240be0e65a",
+    "catalog.csv": "57a5169bae1b9ed95c84eac8e0960aff6f81413740450cbcc6d2f7dc2bf6c32f",
+    "field_names.csv": "f254a6d366dd92c20dcf56668d7c3f884f91c2d57622a9af9908d0e389563f6f",
+    "weak_summary.csv": "b069c79e51c7a0ee305dfca6168b6282e99836d3a3214000ceaa213d26d78f2a",
+    "weak_joined.csv": "470b063711aef399e4525d717a0bf097e6316fa28b0ca321746c2d6eecabc215",
+    "catalog_summary.csv": "6a1b38e44a893a77c959e1aa4b1deb0883f4848e377bd36804424bd374059b25"
+  }
+}
