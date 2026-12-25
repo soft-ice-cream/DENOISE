@@ -1,0 +1,77 @@
+M1 https://info.ippt.gov.pl/~ljank/benchmark/modified_M1.7z 457692dffb0e0350a59fa84ccce27e46f1ed0750ed4eb083adb1b5fe611ada8d 36 ['M1_E1Z_S1Z_Test_1.txt', 'M1_E1Z_S1Z_Test_2.txt', 'M1_E1Z_S1Z_Test_3.txt']
+M3 https://info.ippt.gov.pl/~ljank/benchmark/modified_M3.7z 4e4dd37d605bd43b114047ee013cf2b57ba7f3f8fe477080b853bf152d122467 36 ['M3_E1Z_S1Z_Test_1.txt', 'M3_E1Z_S1Z_Test_2.txt', 'M3_E1Z_S1Z_Test_3.txt']
+M4 https://info.ippt.gov.pl/~ljank/benchmark/modified_M4.7z d0a6b82286cd93b67f94a585d9b3cb2ff51b4fc1c7cc587303eb14c35a46d786 36 ['M4_E1Z_S1Z_Test_1.txt', 'M4_E1Z_S1Z_Test_2.txt', 'M4_E1Z_S1Z_Test_3.txt']
+M2-M5 https://info.ippt.gov.pl/~ljank/benchmark/modified_M2-M5.7z ccba9fbed1c644cd2a8e15d25f1326c4af7dd834c8caf1e57f93e8448b3e6b4f 36 ['M2-M5_E1Z_S1Z_Test_1.txt', 'M2-M5_E1Z_S1Z_Test_2.txt', 'M2-M5_E1Z_S1Z_Test_3.txt']
+M3-M4 https://info.ippt.gov.pl/~ljank/benchmark/modified_M3-M4.7z bce234f1d45b2a32bce49c1027c97c0db3aa1caf94f4674363cfa12b7231faf6 36 ['M3-M4_E1Z_S1Z_Test_1.txt', 'M3-M4_E1Z_S1Z_Test_2.txt', 'M3-M4_E1Z_S1Z_Test_3.txt']
+M3-M5 https://info.ippt.gov.pl/~ljank/benchmark/modified_M3-M5.7z 89d5e261a662e4611de44b1a0aa5392d0d90a5299061f909956234766c0b8f0c 36 ['M3-M5_E1Z_S1Z_Test_1.txt', 'M3-M5_E1Z_S1Z_Test_2.txt', 'M3-M5_E1Z_S1Z_Test_3.txt']
+input verification passed Counter({'F': 36864, 'T': 20736, 'S': 9216}) Counter({'T': 864, 'S': 384, 'F': 384}) Counter({'F': 128, 'T': 72, 'S': 48})
+cached 3 S 1 192 7
+cached 1 S 3 192 7
+cached 2 S 0 192 7
+cached 3 S 5 384 14
+cached 2 S 4 384 14
+cached 1 S 7 384 14
+cached 2 S 8 576 21
+cached 3 S 9 576 21
+cached 3 S 13 768 27
+cached 2 S 12 768 28
+cached 3 S 17 960 34
+cached 3 S 21 1152 41
+cached 0 T 0 3456 120
+cached 0 S 2 3648 127
+cached 0 S 6 3840 134
+cached 1 T 1 3840 134
+cached 0 S 10 4032 140
+cached 1 S 11 4032 141
+cached 0 S 14 4224 147
+cached 1 S 15 4224 147
+cached 2 T 2 4224 147
+cached 2 S 16 4416 154
+cached 1 S 19 4416 154
+cached 0 S 18 4416 154
+cached 3 T 3 4608 160
+cached 1 S 23 4608 161
+cached 0 S 22 4608 161
+cached 2 S 20 4608 161
+cached 3 S 25 4800 167
+cached 1 S 27 4800 167
+cached 0 S 26 4800 168
+cached 2 S 24 4800 168
+cached 3 S 29 4992 173
+cached 1 S 31 4992 174
+cached 2 S 28 4992 174
+cached 0 S 30 4992 175
+cached 3 S 33 5184 180
+cached 1 S 35 5184 181
+cached 2 S 32 5184 181
+cached 3 S 37 5376 187
+cached 1 S 39 5376 187
+cached 2 S 36 5376 188
+cached 3 S 41 5568 193
+cached 2 S 40 5568 195
+cached 3 S 45 5760 201
+cached 2 S 44 5760 202
+cached 3 F 1 8064 280
+cached 2 F 0 8064 282
+cached 0 T 4 8448 293
+cached 0 S 34 8640 300
+cached 1 T 5 8832 306
+cached 0 S 38 8832 306
+cached 1 S 43 9024 313
+cached 0 S 42 9024 313
+cached 0 S 46 9216 320
+cached 1 S 47 9216 320
+cached 3 F 5 10368 360
+cached 2 F 4 10368 361
+cached 1 F 3 11520 399
+cached 0 F 2 11520 399
+cached 3 F 9 12672 439
+cached 2 F 8 12672 441
+cached 1 F 7 13824 478
+cached 0 F 6 13824 479
+cached 3 F 13 14976 519
+cached 2 F 12 14976 521
+cached 1 F 11 16128 545
+cached 0 F 10 16128 545
+cached 1 F 15 18432 597
+cached 0 F 14 18432 598

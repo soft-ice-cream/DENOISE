@@ -1,0 +1,122 @@
+{
+ "cache_bytes": 310170788,
+ "code": {
+  "PROTOCOL.md": "40f6a9b57aa5a48d94169ad184559b70cc3969f2ae1556883db24f139bd9b4e4",
+  "input_heads.py": "fd90b559e088b171633bc4a05dbb235c0c560e309df462c4466dd21cf6bd2445",
+  "sealed.py": "e2b61b5139b9a41aaef6ba90fb461af13fda45c71ffdd13c887d1796697de7d9"
+ },
+ "counts": {
+  "F": 36864,
+  "S": 9216,
+  "T": 20736
+ },
+ "files": {
+  "inputs.csv.gz": "38ef22fd4e084aa88e6e6a6e7e7a5c8ec5d03b912d5c6a507caefa79c108349a",
+  "manifest.csv": "665ffe957b087a5a0d3373c24d57dc87ac9a363e2ddcaabd74867531af12b160",
+  "source.txt": "a834482ea7fcae0bb33df10426c00bc2e51dd9ac6cdaad159a4e4bd153002e44",
+  "sources.json": "7e960b9f54342d8d60a798675e9e1229ff8e75031da78c2c49b97cd7560aa5df"
+ },
+ "groups": {
+  "F": 128,
+  "S": 48,
+  "T": 72
+ },
+ "head_calls": {
+  "color_C": 66816,
+  "color_I": 66816,
+  "color_U": 66816,
+  "context_convolution": 47808,
+  "head_tail_ablations": 191232,
+  "head_tail_recheck": 47808,
+  "teacher": 66816
+ },
+ "heads": "28a6193c4018206eb5432ed5bd81e8ed9801b61b6689f645cf4099c02a88a1d2",
+ "nfe": 66816,
+ "origin": "712d7c147f0403c9920714bd87e781e05ae26e5b",
+ "samples": {
+  "F": 384,
+  "S": 384,
+  "T": 864
+ },
+ "seconds": 694.2409470081329,
+ "teacher": "63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f",
+ "updates": 0,
+ "workers": [
+  {
+   "cost": {
+    "color_C": 18432,
+    "color_I": 18432,
+    "color_U": 18432,
+    "context_convolution": 13248,
+    "head_tail_ablations": 52992,
+    "head_tail_recheck": 13248,
+    "teacher": 18432
+   },
+   "err": {
+    "MU": 0.0,
+    "both_zero": 1.443902272018661e-08,
+    "synthesis": 3.3045085782744508e-15,
+    "white": 2.167636670468311e-16
+   },
+   "seconds": 598.0694279670715,
+   "unit": 0
+  },
+  {
+   "cost": {
+    "color_C": 18432,
+    "color_I": 18432,
+    "color_U": 18432,
+    "context_convolution": 13248,
+    "head_tail_ablations": 52992,
+    "head_tail_recheck": 13248,
+    "teacher": 18432
+   },
+   "err": {
+    "MU": 0.0,
+    "both_zero": 1.6453179512366613e-08,
+    "synthesis": 2.690029536978832e-15,
+    "white": 2.1159303227553076e-16
+   },
+   "seconds": 597.3628671169281,
+   "unit": 1
+  },
+  {
+   "cost": {
+    "color_C": 14976,
+    "color_I": 14976,
+    "color_U": 14976,
+    "context_convolution": 10656,
+    "head_tail_ablations": 42624,
+    "head_tail_recheck": 10656,
+    "teacher": 14976
+   },
+   "err": {
+    "MU": 0.0,
+    "both_zero": 1.3904212779855575e-08,
+    "synthesis": 2.6482146342761866e-15,
+    "white": 2.2564614853998056e-16
+   },
+   "seconds": 521.2289254665375,
+   "unit": 2
+  },
+  {
+   "cost": {
+    "color_C": 14976,
+    "color_I": 14976,
+    "color_U": 14976,
+    "context_convolution": 10656,
+    "head_tail_ablations": 42624,
+    "head_tail_recheck": 10656,
+    "teacher": 14976
+   },
+   "err": {
+    "MU": 0.0,
+    "both_zero": 1.4822017554769064e-08,
+    "synthesis": 2.872043188239957e-15,
+    "white": 2.3170825984319944e-16
+   },
+   "seconds": 518.5860650539398,
+   "unit": 3
+  }
+ ]
+}
