@@ -1,0 +1,85 @@
+{
+  "arms": {
+    "A": {
+      "panels": {
+        "F": {
+          "CC": 0.030670793756999992,
+          "Wjoint": 0.08310921825899997,
+          "mean": 0.581995105485,
+          "raw": 0.198083676539,
+          "raw_all": true,
+          "raw_passes": 4,
+          "worst_raw": 0.193697614724
+        },
+        "Q": {
+          "CC": 0.007305688338000049,
+          "Wjoint": 0.017190510875999987,
+          "mean": 0.845554443042,
+          "raw": 0.12180313549599997,
+          "raw_all": true,
+          "raw_passes": 4,
+          "worst_raw": 0.11020617184
+        },
+        "T": {
+          "CC": -0.03964256457600002,
+          "Wjoint": -0.08431082336700002,
+          "mean": 0.360266246068,
+          "raw": 0.026473713334999982,
+          "raw_all": false,
+          "raw_passes": 3,
+          "worst_raw": -0.00570630000024
+        }
+      },
+      "physical_advantage": false,
+      "raw_gate": false,
+      "sim_interval": [
+        0.0115326328684,
+        0.022738586054
+      ],
+      "simulation_advantage": true,
+      "truss_stop": true
+    },
+    "B": {
+      "panels": {
+        "F": {
+          "CC": 0.026886452726999965,
+          "Wjoint": 0.07932487722899995,
+          "mean": 0.578210764455,
+          "raw": 0.19429933550899997,
+          "raw_all": true,
+          "raw_passes": 4,
+          "worst_raw": 0.189212301826
+        },
+        "Q": {
+          "CC": -0.029173680794999934,
+          "Wjoint": -0.019288858256999997,
+          "mean": 0.809075073909,
+          "raw": 0.08532376636299999,
+          "raw_all": true,
+          "raw_passes": 4,
+          "worst_raw": 0.0782236273974
+        },
+        "T": {
+          "CC": 0.004754696626999955,
+          "Wjoint": -0.03991356216400005,
+          "mean": 0.404663507271,
+          "raw": 0.07087097453799995,
+          "raw_all": true,
+          "raw_passes": 4,
+          "worst_raw": 0.0445488546796
+        }
+      },
+      "physical_advantage": false,
+      "raw_gate": true,
+      "sim_interval": [
+        -0.0284272644378,
+        -0.0105908776176
+      ],
+      "simulation_advantage": false,
+      "truss_stop": true
+    }
+  },
+  "comment": "The mechanical protection test and adverse-event review remain necessary. No automatic release.",
+  "formal_stop_1": false,
+  "necessary_conditions_only": []
+}

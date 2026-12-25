@@ -1,0 +1,132 @@
+{
+  "additional_preflight": 192,
+  "calibration": "66a6844657057ee13cfdcb48fb05033f4287ef0fbd8d6be044bc50a262a5b7d2",
+  "identities": 20384,
+  "legacy": "28a6193c4018206eb5432ed5bd81e8ed9801b61b6689f645cf4099c02a88a1d2",
+  "panels": {
+    "DEV": 16,
+    "F": 16,
+    "Q": 96,
+    "S": 48,
+    "T": 6
+  },
+  "preflight": "c2e21ebe2dbe87fcd2e487e613c9c9a229aa35f65d5a4ded8f361bad369817d8",
+  "regressions": {
+    "F": {
+      "exact_scores_1e_8": false,
+      "exact_wave_spectra": {
+        "replay_CC": 0.75,
+        "replay_M": 0.75,
+        "replay_MC": 0.75,
+        "replay_Wjoint": 1.0
+      },
+      "max_delta": {
+        "J": 0.0,
+        "P": 0.0,
+        "R": 0.0,
+        "direct_frf": 1.5743399972567573e-08,
+        "f1": 0.0,
+        "forecast": 3.784509999826824e-08,
+        "modal_frf": 4.2680599998679014e-08,
+        "paired": 0.0,
+        "rejected": 0.0,
+        "unmatched": 0.0
+      },
+      "n": 4032,
+      "same_counts": 4032
+    },
+    "SL": {
+      "exact_scores_1e_8": false,
+      "exact_wave_spectra": {
+        "replay_CC": 0.0,
+        "replay_M": 0.0,
+        "replay_MC": 0.0,
+        "replay_Wjoint": 1.0
+      },
+      "max_delta": {
+        "J": 0.0,
+        "P": 0.0,
+        "R": 0.0,
+        "direct_frf": 2.1014999962432057e-08,
+        "f1": 0.0,
+        "forecast": 1.8420399999774517e-07,
+        "modal_frf": 2.0395390001870517e-07,
+        "paired": 0.0,
+        "rejected": 0.0,
+        "unmatched": 0.0
+      },
+      "n": 2016,
+      "same_counts": 2016
+    },
+    "SR": {
+      "exact_scores_1e_8": false,
+      "exact_wave_spectra": {
+        "replay_CC": 0.0,
+        "replay_M": 0.0,
+        "replay_MC": 0.0,
+        "replay_Wjoint": 1.0
+      },
+      "max_delta": {
+        "J": 0.0,
+        "P": 0.0,
+        "R": 0.0,
+        "direct_frf": 1.1006400013613415e-08,
+        "f1": 0.0,
+        "forecast": 6.474559999247731e-08,
+        "modal_frf": 1.0058930000056421e-07,
+        "paired": 0.0,
+        "rejected": 0.0,
+        "unmatched": 0.0
+      },
+      "n": 2016,
+      "same_counts": 2016
+    },
+    "T": {
+      "exact_scores_1e_8": false,
+      "exact_wave_spectra": {
+        "replay_CC": 0.75,
+        "replay_M": 0.75,
+        "replay_MC": 0.75,
+        "replay_Wjoint": 1.0
+      },
+      "max_delta": {
+        "J": 0.0,
+        "P": 0.0,
+        "R": 0.0,
+        "direct_frf": 9.192600014529262e-09,
+        "f1": 0.0,
+        "forecast": 7.707199989326341e-09,
+        "modal_frf": 1.498250001841228e-08,
+        "paired": 0.0,
+        "rejected": 0.0,
+        "unmatched": 0.0
+      },
+      "n": 1512,
+      "same_counts": 1512
+    }
+  },
+  "scores": 47400,
+  "shards": {
+    "DEV": "ffe4c45985dff04ed39f12d2db395c3ba5d973020b1350a0f137e67e12fcb543",
+    "F": "2ada753fdfd076ac4ba4a48ce5ed25d6851c3f4d9837e55a00dd012449b79ac1",
+    "Q0": "15686f86becb7c63eaa1fda6cb75f1db3b43c1679087723bbab91c64c5844a1d",
+    "Q1": "f778b3843eff4b7d2f31ca0ea066d010f5d395be740545f99702c98ad6ead97e",
+    "Q2": "a7ad19d0a9fba83a8679c60769578fd06b94e94d504f3cdb9f00733667ce2c88",
+    "Q3": "9d881c75fdc106b8485d83c8ae565e8593d863a7912a04dd9c2c946cdeaf988b",
+    "Q4": "eb13ca8a0c79de99fa459ce65161c2edc5883ec58ba4cfe561959c2fa8bb0e64",
+    "Q5": "2acfce1b183a4bcf30c6c77860d458a2fb0af2b492201f6e40dcc1b5c859a9ae",
+    "SL": "1fa4807221391f8aa6bad1257826f4b5c101d6a3b2ec18bd897362ca04e22c6a",
+    "SR": "226a2cedde425cbb9fe3297d0f487ed530ddb8e21b0ff85ade081f4dcffd0d07",
+    "T": "ac7a5374770ffac4aa113c4777ad7fb329699b58bb68ef36880e2143827290a4"
+  },
+  "sources": {
+    "clean": 368,
+    "force": 46
+  },
+  "teacher": "63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f",
+  "training": "4097770b7b731ac522645f6d7c37b22d3fb1a70f1061c298baec60650ed6ea13",
+  "training_nfe": 98304,
+  "updates": 2048,
+  "validation_nfe": 530688,
+  "white_impacts": 3584
+}
