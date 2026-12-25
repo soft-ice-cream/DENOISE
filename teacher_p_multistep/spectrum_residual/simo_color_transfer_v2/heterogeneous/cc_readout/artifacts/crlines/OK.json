@@ -1,0 +1,29 @@
+{
+  "prior": "617cd7ec42c80b60774c0b3c624ba526e691eb942875f6e86f0077bd2530ae8c",
+  "program": "c9395fc9c47e17f7944227bef68176b1fae42df349d817a8ea07cee5b8f1e541",
+  "scale_checks": {
+    "residue": 4.82859229920885e-13,
+    "own": 1.7762980176403978e-15,
+    "common": 1.4432899320127035e-15,
+    "overshoot": 2.032887447578839e-16,
+    "same_rows": 2.753321500734076e-12,
+    "immutable": 0,
+    "all_weak": 3.7547194623495235e-12
+  },
+  "files": {
+    "matched_weak.csv": "31f7e7d6477f225bc078ff5069075e2d8fecc2b989c182b86881fe6f151739cc",
+    "conditional_macro.csv": "ba46dd31609854f17103291508799972bf115b862eab608e994d08fda9cfb3cb",
+    "source.txt": "a6b81d76a85f6ba3edb16b479453a4f9dfed6852d46a70ecf4f89fcd870f52e0",
+    "paired_counts.csv": "12aecee011ed862e2f48e45e638804b5dcbcf35d98ebeff24def4cfb12d1147a",
+    "weak_by_parent.csv": "3907cac268c24309cb56ac2e503ecd422906de8c8993e2ecddcb6418be246ac9",
+    "conditional_items.csv": "af1e84b87a7d93db101daf477dcad44a29ea508fc2f516162850cc78407ec9ca",
+    "weak_all.csv": "c97f140304f7bb6c1719b919d1f9508f90e0a3893ec258ee914685e82a7147b2",
+    "width.png": "26326afbad2ee39bf09b74f65c6d7079d9651b80173ca9dcf2f1fd15fe2cb6cd"
+  },
+  "post_hoc": true,
+  "decisions_unchanged": true,
+  "inference": 0,
+  "fitting": 0,
+  "updates": 0,
+  "prior_outcome": "STOP"
+}
