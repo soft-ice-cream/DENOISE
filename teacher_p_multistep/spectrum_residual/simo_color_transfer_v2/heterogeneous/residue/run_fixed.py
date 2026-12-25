@@ -7,16 +7,18 @@ from joint_drive import prepare
 root=Path(__file__).resolve().parent
 repo=root.parents[4]
 D=root/'artifacts'
-def main(key):
+def main(key,only='TKQ',workdir=None,recordings=None):
     i=int(key[1:]);assert key=='F%02d'%i and 0<=i<6
-    out=D/key
+    out=D/key if workdir is None else workdir
     old=p.verify(p.site/'clockrepeat')
     gate=p.verify(D/'rescheck')
     for path,sha in gate['code'].items():assert p.sha(root/path)==sha
     versions={u:p.sha(root/u) for u in ['polefit.py','run_fixed.py','fixed_score.py','PROTOCOL.md']}
     case=p.ip.sf.CASES[i]
-    reg=p.ip.take(case);F=p.load_forces(p.ip,case,reg)
-    native=np.stack([a[1] for a in reg]).reshape(4,3,3,2048)
+    if recordings is None:
+        reg=p.ip.take(case);F=p.load_forces(p.ip,case,reg)
+        native=np.stack([a[1] for a in reg]).reshape(4,3,3,2048)
+    else:F,native=recordings
     fd=p.resample(F,2048,axis=-1)
     spec=np.fft.rfft(fd,axis=-1)[...,p.bins]
     archive={};bill=0;hashchecks=0;verified=0;results=0;arr=0;dev=0.
@@ -24,6 +26,7 @@ def main(key):
     def join(row,keys):return tuple(str(row[t]) for t in keys)
     with ProcessPoolExecutor(max_workers=2) as workers:
         for j,b in enumerate('TKQ'):
+            if b not in only:continue
             a=p.site/f'{b}{i:02d}'
             archive[a.name]=p.sha(a/'OK.json')
             assert archive[a.name]==old['inputs'][a.name]
@@ -91,7 +94,7 @@ def main(key):
             print('passed',key,b,verified,dev,arr,flush=True)
             del scored,modes,cross,replayed,linked
     p.verify_net(net)
-    assert bill==43776 and verified==1056 and hashchecks==14592 and results==9216
+    assert bill==14592*len(only) and verified==352*len(only) and hashchecks==4864*len(only) and results==3072*len(only)
     p.write_ok(out,teacher=p.TEACHER,bs=p.bsh,updates=0,nfe=bill,case=case,verified=verified,
         checks=hashchecks,records=results,modes=arr,max_mac_closure=dev,inputs=archive,source=versions,
         check=p.sha(D/'rescheck/OK.json'),repetition=p.sha(p.site/'clockrepeat/OK.json'))
