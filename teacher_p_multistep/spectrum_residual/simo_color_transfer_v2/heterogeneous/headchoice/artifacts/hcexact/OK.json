@@ -1,0 +1,28 @@
+{
+ "added_events": 1083,
+ "code": {
+  "sensitivity.py": "6b733fcdca62f1b9cd66140a79457edd9b6c572628fcf61f4dc1fb43e0ae1cb1"
+ },
+ "decision_change": false,
+ "files": {
+  "color_parts.csv": "10507f0ee118685d35f9f5b7b907be3c3923bad5afac444ed03860eeac5dce7e",
+  "color_sites.csv": "540085d462dc86702804b70b0376431c79483c8d24a3aec6555e75ebeb636bfe",
+  "continuous_measure.csv": "8be4f3faaa1606dd2ab96923a788930112ed3b4e59a940b7cf68f6b7c02e68a2",
+  "decision.png": "f3d0623f28fcae738f44fe851c09cc3f9a74a2959f4ca419005e9e08ca4314fc",
+  "exact_distribution.csv": "6ba37e3dc23e0e2af93329c9c522bcf368991ad9248974cf3996a1269055f56d",
+  "exact_events.csv": "a51721e68036317e487c58bcdc5499b4dcc3089b623fddd2f252372e7ad54c84",
+  "outside_by_band.csv": "8a7f153abfcf4c09ce5180333f7e158cab6be1bde7f51082d837db0f8e53d605",
+  "reference_union.csv": "161c56ca3394f34e98953bf2555514f80b1ceb22368e397bd398165dc0a0cd7b",
+  "source.txt": "bc423bf895fcda299805768e0d0b4042aa82baa07071d5259105eb5075447843"
+ },
+ "nfe": 0,
+ "source": {
+  "hcdev": "10d55ccdeae47c9e7f312c6c737e58a83ea228d21c96d493acc65c3dc1af64ff",
+  "hchold": "79859768317f299797ea42051c7e495b03025b42811814e09668a15a2dc17540",
+  "hcinputs": "97564a4c092a579f57e06c5ae5bf2dbac5a785cd15b7960a5f6e02a427cb390d",
+  "hcplots": "b276a1a862dbb6073893b7dc232b668e5047816ec7ab0f3858c812de594dc4ea",
+  "hcseal": "609f6beaa3bd21a718a8deac1b759894d7feb6da5696b81b000e130f8a0180aa",
+  "hcstat": "752f63b9f9e6c4f00e3d1a108d61380674db5af5c4031795671a18d53a137619"
+ },
+ "updates": 0
+}
