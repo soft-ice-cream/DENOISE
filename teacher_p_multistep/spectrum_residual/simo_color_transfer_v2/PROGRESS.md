@@ -1,6 +1,12 @@
 # 白噪声模型迁移到低信噪比多测点有色噪声 · 进展简报
 
-[最新报告](heterogeneous/cc_readout/RESULTS_REPORT.md) · [阻尼和单阶响应](heterogeneous/cc_readout/POLE_WIDTH.md) · [极点与振型](heterogeneous/cc_readout/ATTRIBUTION.md) · [决定](heterogeneous/cc_readout/DECISION.md) · [数据与复现](heterogeneous/cc_readout/README.md)
+[零训练诊断](heterogeneous/pole_isolation/RESULTS_REPORT.md) · [极点替换](heterogeneous/pole_isolation/SWAPS.md) · [阻尼和振型](heterogeneous/pole_isolation/NOMINATIONS.md) · [幅相保留](heterogeneous/pole_isolation/ALL_MODES.md) · [两次噪声](heterogeneous/pole_isolation/REPEATS.md) · [决定](heterogeneous/pole_isolation/DECISION.md) · [数据](heterogeneous/pole_isolation/README.md)
+
+在原 48 个仿真父与两件实物上完成了零训练核查。4,349 个配频项对应 86,980 行读出和极点对照，6,918 对全参考项复核两次扰动。5 dB 下，CC_W 已配频弱阶的留数幅差在纠正衰减后从 66.19% / 57.70% 降至 13.92% / 19.70%。25 / 28 个漏阶观测项仍在。桁架 V 的 X 谱联合 F1 落后 Wjoint 8.33 个百分点，其中 6.56 来自配频后振型淘汰差异。无网络前向或训练。
+
+## 上轮 CC 提名与联合维纳读出
+
+[上轮报告](heterogeneous/cc_readout/RESULTS_REPORT.md) · [阻尼和单阶响应](heterogeneous/cc_readout/POLE_WIDTH.md) · [极点与振型](heterogeneous/cc_readout/ATTRIBUTION.md) · [决定](heterogeneous/cc_readout/DECISION.md) · [数据与复现](heterogeneous/cc_readout/README.md)
 
 完成 6,048 条多测点有色输入、13 臂 17,784 条评分和已存复留数复核。5 dB 新噪声下，桁架联合 F1 从 38.56% 到 39.98%，框架从 55.37% 到 55.27%。仿真两批合计 31 个已配频弱阶观测项只涉及 8 阶。CC_W 留数都偏高，该阶对真频率处的贡献仍都偏低。共 167,616 次教师等价前向，模型更新为零。
 

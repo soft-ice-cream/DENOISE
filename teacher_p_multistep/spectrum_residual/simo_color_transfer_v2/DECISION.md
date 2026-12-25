@@ -1,6 +1,12 @@
 # 研究判定 · 白噪声模型如何迁移到有色噪声下的多测点锤击
 
-[最新报告](heterogeneous/cc_readout/RESULTS_REPORT.md) · [阻尼和单阶响应](heterogeneous/cc_readout/POLE_WIDTH.md) · [极点与振型](heterogeneous/cc_readout/ATTRIBUTION.md) · [决定](heterogeneous/cc_readout/DECISION.md) · [数据与复现](heterogeneous/cc_readout/README.md)
+[零训练诊断](heterogeneous/pole_isolation/RESULTS_REPORT.md) · [极点替换](heterogeneous/pole_isolation/SWAPS.md) · [阻尼和振型](heterogeneous/pole_isolation/NOMINATIONS.md) · [幅相保留](heterogeneous/pole_isolation/ALL_MODES.md) · [两次噪声](heterogeneous/pole_isolation/REPEATS.md) · [决定](heterogeneous/pole_isolation/DECISION.md) · [数据](heterogeneous/pole_isolation/README.md)
+
+**建议下一轮仅做 MC 底座轻量有色修正头的等预算对照。** 原单改衰减的联合判据未过。补充核查发现，旧头让 48/48 个仿真父的全阶跨噪声离散减小，也让 48/48 父的两次误差内积升高。需把适配底座和保护机械幅相的效果分开验证。保留 Wjoint、盲模态辨识和留锤预测，暂不整网训练，不对所有极点统一调阻尼。
+
+## 上轮 CC 提名与联合维纳读出
+
+[上轮报告](heterogeneous/cc_readout/RESULTS_REPORT.md) · [阻尼和单阶响应](heterogeneous/cc_readout/POLE_WIDTH.md) · [极点与振型](heterogeneous/cc_readout/ATTRIBUTION.md) · [决定](heterogeneous/cc_readout/DECISION.md) · [数据与复现](heterogeneous/cc_readout/README.md)
 
 CC_W 未通过预先登记的联合要求。保留用于预测对照，维持原推理和验收配置。下一步建议仅在现有仿真相同配频项上，分别控制中心频率和衰减率，量化留数与单阶频响误差来自目标极点还是其余清单。保持第三试件和互谱估计实验封存。
 

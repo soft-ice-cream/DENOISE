@@ -1,6 +1,12 @@
 # 白噪声模型向有色噪声迁移 · 多测点锤击
 
-[最新报告](heterogeneous/cc_readout/RESULTS_REPORT.md) · [阻尼和单阶响应](heterogeneous/cc_readout/POLE_WIDTH.md) · [极点与振型](heterogeneous/cc_readout/ATTRIBUTION.md) · [决定](heterogeneous/cc_readout/DECISION.md) · [数据与复现](heterogeneous/cc_readout/README.md)
+[零训练诊断](heterogeneous/pole_isolation/RESULTS_REPORT.md) · [极点替换](heterogeneous/pole_isolation/SWAPS.md) · [阻尼和振型](heterogeneous/pole_isolation/NOMINATIONS.md) · [幅相保留](heterogeneous/pole_isolation/ALL_MODES.md) · [两次噪声](heterogeneous/pole_isolation/REPEATS.md) · [决定](heterogeneous/pole_isolation/DECISION.md) · [数据](heterogeneous/pole_isolation/README.md)
+
+**已完成频率、衰减和有色修正的分离核查。** 5 dB 下只纠正目标衰减率，两次抽样都改善已找到弱阶的单阶复响应，但 CC 自身的留数幅差均值反而升高。固定全真极点时，旧有色修正使弱阶沿真响应方向的平均保留从 70.87% 降到 62.37%。值得继续验证 MC 专用轻量修正头能否同时保住幅相和降噪收益。未做训练或更换推理。
+
+## 上轮 CC 提名与联合维纳读出
+
+[上轮报告](heterogeneous/cc_readout/RESULTS_REPORT.md) · [阻尼和单阶响应](heterogeneous/cc_readout/POLE_WIDTH.md) · [极点与振型](heterogeneous/cc_readout/ATTRIBUTION.md) · [决定](heterogeneous/cc_readout/DECISION.md) · [数据与复现](heterogeneous/cc_readout/README.md)
 
 在两件多测点实物与 48 个仿真结构上完成 CC 与联合维纳的交叉辨识。5 dB 下，固定 CC 极点、改用联合维纳读出能改善留出锤预测，却让两件实物的自由留数幅差都变大。仿真真弱阶没有新增命中，含漏配幅差增加 8.88 个百分点。已配频弱阶的估计阻尼普遍偏高，需分开看留数和单阶频响。暂不采用 CC_W 或重训修正头。
 
