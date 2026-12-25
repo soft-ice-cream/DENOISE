@@ -1,0 +1,78 @@
+name: Transfer SIMO v2 resselect
+on:
+  workflow_dispatch:
+    inputs:
+      shards:
+        description: 'CPU-aware replay. JSON array of AMD and Intel job pairs like JQ04-SKIP'
+        type: string
+        required: true
+permissions:
+  contents: read
+  actions: read
+defaults:
+  run:
+    shell: bash
+env:
+  A: teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/residue
+  OPENBLAS_CORETYPE: Haswell
+  OMP_NUM_THREADS: 1
+  OPENBLAS_NUM_THREADS: 1
+  MKL_NUM_THREADS: 1
+  MPLBACKEND: Agg
+  NPY_DISABLE_CPU_FEATURES: AVX512F,AVX512_SKX,AVX512_CLX,AVX512_CNL,AVX512_ICL
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 55
+    strategy:
+      fail-fast: false
+      matrix:
+        part: ${{ fromJSON(inputs.shards) }}
+    env:
+      SLOT: ${{ matrix.part }}
+    steps:
+      - name: Route outstanding CPU fingerprints without consulting results
+        run: |
+          [[ "$SLOT" =~ ^(JT?K?Q?0[0-5]|SKIP)-(JT?K?Q?0[0-5]|SKIP)$ ]]
+          if grep -q AuthenticAMD /proc/cpuinfo; then PART="${SLOT%-*}"; else PART="${SLOT#*-}"; fi
+          echo "PART=$PART" >> "$GITHUB_ENV"
+          echo "Assigned $PART on $(grep -m1 'model name' /proc/cpuinfo)"
+      - uses: actions/checkout@v4
+        if: env.PART != 'SKIP'
+        with:
+          sparse-checkout: |
+            teacher_p
+            teacher_p_multistep/spectrum_residual/train_v2/artifacts/fit
+            teacher_p_multistep/spectrum_residual/frozen_audit_v1
+            teacher_p_multistep/covariance_pilot/modal_readout_pair
+            teacher_p_multistep/spectrum_residual/p1_simo_validation_v1/artifacts/field
+            teacher_p_multistep/spectrum_residual/simo_color_transfer_v1/artifacts/selection
+            teacher_p_multistep/spectrum_residual/simo_color_transfer_v2
+            teacher_p_multistep/spectrum_residual/p1_simo_validation_v1/artifacts
+            teacher_p_multistep/spectrum_residual/run01
+            scripts
+      - if: env.PART != 'SKIP'
+        run: git pull --ff-only origin main && test -z "$(git status --porcelain)" && test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+      - uses: actions/setup-python@v5
+        if: env.PART != 'SKIP'
+        with:
+          python-version: '3.11'
+      - if: env.PART != 'SKIP'
+        run: |
+          [[ "$PART" =~ ^JT?K?Q?0[0-5]$ && ${#PART} -gt 3 ]]
+          test ! -e "$A/artifacts/$PART"
+          mkdir -p "$A/artifacts/$PART"
+          echo "$GITHUB_SHA $GITHUB_RUN_ID $(git rev-parse HEAD)" > "$A/artifacts/$PART/source.txt"
+          python -m pip install -q torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -q numpy==2.2.6 scipy==1.15.3 threadpoolctl==3.6.0
+          export PYTHONPATH="$PWD/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/timing:$PWD/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/spatial:$PWD/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous:$PWD/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/:$PWD:$PWD/teacher_p_multistep/spectrum_residual/:$PWD/teacher_p_multistep/spectrum_residual/simo_color_transfer_v1:$PWD/teacher_p_multistep/spectrum_residual/p1_simo_validation_v1:$PWD/teacher_p_multistep/spectrum_residual/p1_white_simo_v1:$PWD/teacher_p_multistep/spectrum_residual/frozen_audit_v1:$PWD/scripts"
+          cd "$A"
+          python -u match_shard.py "$PART"  2>&1 | tee "artifacts/$PART/console.log"
+          test -f "artifacts/$PART/OK.json"
+      - uses: actions/upload-artifact@v4
+        if: env.PART != 'SKIP' && always() && env.PART != ''
+        with:
+          name: simoc2-resselect-${{ env.PART }}
+          path: teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/residue/artifacts/${{ env.PART }}
+          if-no-files-found: error
+          retention-days: 7
