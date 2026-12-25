@@ -1,0 +1,36 @@
+{
+ "case": "M3-M5",
+ "code": {
+  "PROTOCOL.md": "6b5a774229c97422e044a20541ab043889d1b7ffe0e4da538f057bcaad0c92b2",
+  "cross_validation.py": "122dd0546254510e3cc96c1e8affe9e42936414585bad1bdb5f540e785c4736f",
+  "features_xh.py": "671d5f12dafde1f12fed5b440ddec5bb9312fc415c2c43d91237d20ff59fe47d",
+  "fresh_pairs.py": "682b130d4674b473322dcd54736056b9ea505c19bc2efe3e8fb9cf5c75a2fbb0",
+  "probes_xh.py": "7ec48068b72fd357caddc625a90b45982fd8628ced0eae374272a642b2ec38cf",
+  "replay_xh.py": "788fefdf8f5a2664ea8b1fb6a9b859375c1e01d26ddb074746836e947c85b733",
+  "source_domain.py": "00c667e4a419a7843a49a1e80b4ac67e8f7be6146045af1588b980b171db1572"
+ },
+ "controls": {
+  "Dmin": 0.18246479375186167,
+  "Dneg": -0.602008258782753,
+  "noise_closure": 2.842170943040401e-14,
+  "regr": 0.0
+ },
+ "files": {
+  "keys.csv.gz": "615cc67f42bf7710266ff66d26ff8a19e4dcc954d4b531aec6d8713494b4bfcc",
+  "modes.csv.gz": "ab8df4002f102f0be16ce98b86c0cb297f8297e3a3c5f0903ff9696d5ff20876",
+  "pooled.csv.gz": "f03aeded5d4d2854a2d5ae8243f910c5ef4922f02014c43560c2b46067271ecf",
+  "scores.csv.gz": "8b9674f4d28a377eef2e05a5fd5c3611c2e41c44a3587badedf87116cbdb6a45",
+  "single.csv.gz": "3a46ce9c2826586e4e77a700431492e7535994fc60055666e983f3d7bce6c020",
+  "source.txt": "bf5ed0aa6e60a78c90c7e758e433f3b7f1ff8fc4f1c41545f2d50cf48cedfe67",
+  "systems.csv.gz": "fcc5a85ad25d41ef7510f1c20b6a52888c6a6b8a524e69c6f2ed417663a895fb"
+ },
+ "force": "919f853e71c27bcfd17b8c9b9db24cbd663a977a1613b7f41dfb517e98dcc774",
+ "heads": "28a6193c4018206eb5432ed5bd81e8ed9801b61b6689f645cf4099c02a88a1d2",
+ "inputs": 1312,
+ "nfe": 31488,
+ "rows": 2400,
+ "seconds": 594.7066705226898,
+ "sensor": "4dfb40e106a97449699a51236c54b3807ae7fdcedd12a817539249693c9441dd",
+ "teacher": "63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f",
+ "updates": 0
+}

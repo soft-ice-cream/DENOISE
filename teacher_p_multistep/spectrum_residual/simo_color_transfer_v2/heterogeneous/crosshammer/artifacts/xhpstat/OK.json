@@ -1,0 +1,50 @@
+{
+ "bootstrap": 4000,
+ "code": {
+  "FRAME_PROTOCOL.md": "9aa01c60fb0fef54b54a9f7bee21ec24abd441a39e5a8d9eb83bdc1c53956080",
+  "PROTOCOL.md": "6b5a774229c97422e044a20541ab043889d1b7ffe0e4da538f057bcaad0c92b2",
+  "cross_validation.py": "122dd0546254510e3cc96c1e8affe9e42936414585bad1bdb5f540e785c4736f",
+  "features_xh.py": "671d5f12dafde1f12fed5b440ddec5bb9312fc415c2c43d91237d20ff59fe47d",
+  "frame_pairs.py": "c3a09df444897d157b1e24efb4c3153ff2ef96feef22d8362a512590b8c380a9",
+  "fresh_pairs.py": "682b130d4674b473322dcd54736056b9ea505c19bc2efe3e8fb9cf5c75a2fbb0",
+  "probes_xh.py": "7ec48068b72fd357caddc625a90b45982fd8628ced0eae374272a642b2ec38cf",
+  "replay_xh.py": "788fefdf8f5a2664ea8b1fb6a9b859375c1e01d26ddb074746836e947c85b733",
+  "source_domain.py": "00c667e4a419a7843a49a1e80b4ac67e8f7be6146045af1588b980b171db1572",
+  "summaries_xh.py": "e8983067808c4f94b3cbbbba52c8628680bd1a5ab7ca0b1aa7f1a92b75f2cb2c",
+  "summarize_frame.py": "0d2f1fd9bcc31a513af23ce87c54e254716f33c01b9acd563c7153c00b3656ae",
+  "summarize_pairs.py": "6b3daa468fa91f87f81710f4c131fec2cf8c4a9129bb2e1cb05040245e4b1990",
+  "summarize_white.py": "2c93462ced6964f33d73b7add5755f65c955ddd89dbcd191cd257366806e01fc",
+  "verify_shards.py": "2f4de39d7800bc9faa0b434dddb022a18ca0dadabb78fece00bf1942b0d51c41"
+ },
+ "field_setups": 6,
+ "files": {
+  "change.csv": "4e4f51d69e35f94ca36c0841ea2f1311a94ad82996f5588837e48cc4c1dcad58",
+  "conditions5.png": "09f4cb9afb83af8eafc5585ea96ee0466e899efab4584ea14742460a23f69abc",
+  "cross_impact.png": "5f1d9916d9649b7b999b7574b51bc12ced8f450780c0a7cff2588bfa284da73c",
+  "gates5.csv": "bb391498a0cb6d30a56b55111bb48ab9355578396a88627894ffa7c7e3e47055",
+  "overview.csv": "abfa4ca2e0422674aea8b1c001cebdcbd38fd3c7d8d9177def4a0cade1b88218",
+  "paired_sim.csv": "70f769b60b21a1ff3c53cadbeba31b9bdfefe0f07a3f8ee344dc14801aab7e80",
+  "removal.csv": "6e2502db4be47c7fdae67da9a675da8b3a64f0706927d0ee0b19ab0fe4b24c54",
+  "scores.csv": "f45bac11c8a136c10e07af0583c2f10a3912235fecb7f1d46afca95acfcb3ee0",
+  "single_support.csv": "a2b6593b0eaeb36f424325579c60161f16e40b8e6959424cf00f3684ed2f8785",
+  "source.txt": "5c4ff1ec20f705e6cf7cf56ac2be2d6c0d951185612ca847f5c02142e301a40b"
+ },
+ "matrices": {
+  "J00": "093fae8cfa52eee2c3f05c67183a2e5c25f31b479669b24b52a343bef8d5ad05",
+  "J01": "37b55717c8bc899a3a405f56840f32aca49ac1fc0b8407c75bcf32db649ddfb2",
+  "J02": "489023c5fb857d65464e866bae16e5fa2da0f489d68dc6bd9ac8f15d7c219a31",
+  "J03": "9ae4ff2b5b3c1432b66e03c4e9a642c41f766ff69d87e0f769d11a4497c9d84f",
+  "J04": "6d23331d1904ed90f48297b0cf41f942f9bd1870b3fd76346e83c80a6a8990a1",
+  "J05": "676cb481746a28776bfa5a0b5d0aed70deea8b73a4c522921a701c77bd8ff4fe"
+ },
+ "max_D_noise_test": 2.842170943040401e-14,
+ "max_regression_diff": 0.0,
+ "nfe": 188928,
+ "pooled": 45998,
+ "scores": 14400,
+ "seed": 281401,
+ "sim_parents": 96,
+ "single": 88421,
+ "stimuli": 7872,
+ "updates": 0
+}
