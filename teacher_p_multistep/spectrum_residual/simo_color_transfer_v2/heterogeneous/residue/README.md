@@ -44,3 +44,15 @@ python -u aggregate.py recheck
 ```
 
 [统计脚本](aggregate.py) · [通道与参数诊断](channel_diagnostics.py) · [图表](visualize_fit.py) · [统计清单](artifacts/resstats/OK.json)。历史工作流中的临时分片有保留期。离线重算只依赖已提交的文件。
+
+## 同一原始频响及邻阶对照
+
+在查看主对照后增加了以下同数据检验。它们没有影响主评分或者模型。
+
+- [相同原始响应的换表结果](REFERENCE_RESULTS.md)，[计算前的定义](REFERENCE_CHECK.md)，[参考表](artifacts/resref/)和[运行脚本](reference_control.py)。original 是与两锤拟合同锤的未追加噪声响应，held 为留出锤原响应。在相同参照下，bb 是 MU 的本阶和其余极点，ab 只把本阶替换为 M，ba 只替换其余极点，aa 全部来自 M。此处前一个字母表示本阶，与主四格表的前一个字母表示去噪响应不同。upper 使用参照信息给出一对一匹配上限，只用于检查配对。
+- [邻阶检查范围](NEIGHBOR_CHECK.md)，[运行脚本](neighbor_control.py)和[全表](artifacts/resneighbor/)。nearest.csv.gz 是已配极点的长表。catalog 表示提名者。raw 与 original 前缀表示公共输入，raw 是加噪后，original 是追加前。held 只作参照。delta 是去掉最近邻后的 MAC 减去完整表的 MAC。drop_neighbor 和 drop_selected 是分别去掉邻阶和本阶后留锤预测误差的增加量，正值支持保留对应项。local_neighbor 和 local_selected 在全带共同分母下只计参考附近 ±8 Hz 的分子变化。表中的 gains 和 losses 记录保持所配极点身份时 MAC 通过状态的变化，未对删除后的表重新配频。它们不等于一个新方法的 F1。
+
+[补充计算如何复算](REFERENCE_RESULTS.md) · [核验与运行记录](DETAILS.md)
+
+
+[封存数据交叉检查](artifacts/resverify/OK.json) · [脚本](geometry_check.py) · [混合表最近间距敏感性](artifacts/resverify/geometry.csv) · [同一条目全带和局部预测代价](artifacts/resverify/predictive_cost.csv) · [738.565 Hz 三批明细](artifacts/resverify/m4_738.csv) · [两批案例图](artifacts/resverify/held_738.png)。geometry 中 gap_ge4 要求交叉表的本阶和其余阶间距至少 4 Hz，simple 要求两边都只有一个窗内提名且两表直接配对一致。predictive_cost 中 regained 为仅在该次去邻阶后通过振型门槛，both 为全带以及局部预测误差均增加。差值以去掉邻阶减原表计。以上只诊断同批结果，未用来调参。
