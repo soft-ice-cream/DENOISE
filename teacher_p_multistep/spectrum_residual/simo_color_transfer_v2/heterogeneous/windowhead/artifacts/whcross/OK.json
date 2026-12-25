@@ -1,0 +1,32 @@
+{
+ "code": {
+  "PROTOCOL.md": "9cd0e4c6a5ca2531892f29762797492021a6b079967aa2daa34beef540f693ce",
+  "bench_wh.py": "cc202543d634523cf3bee4db51feaedef683f6d1ab2420e65d64cd6ec6a76eb2",
+  "compare_wh.py": "5240652dfb5a74d3edca660e15e81226197f6f77ec1d3b5be55aefa19442a26d",
+  "contrasts_wh.py": "19fbe00ef5034eae5711d9c8a62812802086b8bccea7f250869810318215c3fa",
+  "gate_wh.py": "75b6cb11bfc5abdcb6c516bd99d1b782c277ef4ce72d9b789fd1a9dc5ea2bc6e",
+  "import_wh.py": "7a8c330352de563e7fb8b68cca050f324a2588e2215262666685211da8472e73",
+  "plots_wh.py": "7f7e61a07a8d98e53356c0003834928030773cd5081c46a1b24386fb6580a752",
+  "preflight.py": "92f38463386b40fe1e4e5383605523f6abb1081489bb071c3dc01445c4b6a4e8",
+  "probe_wh.py": "036c56b3d770d34506458aff95b7bcbd6d56bd8095c2b975ec941cba569a92e0",
+  "readout_wh.py": "d165e27932f6eb3ebb74e5e1c7b7ca09cf19d2f8e7be18a92cd6db633a670a92",
+  "self_check.py": "3fa6f4d6b295dee9c1fa671abec6d4b491685655b4cb9468deb2e5ae613b31b1",
+  "statistics_wh.py": "5c46a04951ea6ef95375857334509bd96e8949970b3e91582bc65dfafdaccadc",
+  "store_wh.py": "04697ce58fe9b39750fb0e94b29da5e2b2706c67b580c52e18c9ad3c39d87197",
+  "terminal_wh.py": "ea33f5bda767d63ffd043647fb223baa93469c3d79dfe40c31011424d91d9268",
+  "verify_wh.py": "48cbb5265b687dadc9dd4331f41a8d98d1f3c49ea0d3cff6f194fa0b1b9cc183"
+ },
+ "files": {
+  "boundaries.csv": "387afaa2527247fe67b564ea691297298f781704527f618321ee8a613687912c",
+  "frame_states.csv": "93faec4a2e62590ff72f1af75da33eaa2df96d504194363b8fa65b4890395ca8",
+  "profile.csv": "e6b01eaa7de02abe72a437e026d4ef7b4c78b6eb6278377e348a15441a4f7bd1",
+  "source.txt": "4d5950186c472c587ae16b5c9abe6d2c092c401e41eb1b2c6b7c8c12e70da9fb",
+  "spectrum_effect.csv": "edbec919159cdc80711704b9d72645a1bbeda99556659e82619fba9bb8681e49",
+  "weak_links.csv": "57ec43ea68e00b714e1119a2a75736d2f0bfbda59a926fcde092b567b5324fdd"
+ },
+ "heads": "28a6193c4018206eb5432ed5bd81e8ed9801b61b6689f645cf4099c02a88a1d2",
+ "input": "cf44cc05a468ff885db927690d434ea1d4104f511b758571c516c1d20d06fc04",
+ "nfe": 0,
+ "teacher": "63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f",
+ "updates": 0
+}
