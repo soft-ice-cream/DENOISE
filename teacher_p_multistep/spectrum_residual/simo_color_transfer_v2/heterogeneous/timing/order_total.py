@@ -110,7 +110,7 @@ for x in cov:
     assert int(ref['identity'])==int(x['id'])+(9300 if x['dataset']=='field' else 19200)
     assert ref['K']!=x['Knew'] and x['pre']!=x['data']
     assert int(x['rep'])!=int(x['holdout'])
-shards=group(cov,'data')
+shards={s:v for (s,),v in group(cov,'data').items()}
 assert set(shards)==set(meta)
 for key,s in shards.items():
     assert len(s)==(1 if meta[key]['dataset']=='sim' else 2)

@@ -148,7 +148,7 @@ def boot(X):
     return np.percentile(Y/144,[2.5,97.5],axis=0)
 effects=[];disagree=[]
 def push(s,sel,where,comp,r):
-    m=group(r,'id')
+    m={i:v for (i,),v in group(r,'id').items()}
     ismain=(s=='sim' and len(m)==144)
     cols=[col for col in r[0] if col.endswith(('_white','_shift','_correction','_net','_hit','_count'))]
     ids=sorted(m)
