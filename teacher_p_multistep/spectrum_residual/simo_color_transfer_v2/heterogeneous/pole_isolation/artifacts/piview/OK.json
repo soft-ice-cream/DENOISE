@@ -1,0 +1,17 @@
+{
+  "inputs": "d1f12b6bf31764ba7edffe82463a9f3ab338a73e1caeb1e20a60b9f6d15a2c1f",
+  "script": "df5c2d05c1d9b469abc045d9c3c4d49df1944ec31d4b40e663d18ff5c83e5990",
+  "checks": {
+    "curve": 2.2676749367178672e-11,
+    "F1 plot": 5.000000413701855e-12
+  },
+  "files": {
+    "truss.png": "e8bfcffdcc4727ed6a6b2d8b995b0fe4ce02afd6496ea14326c3141221880a0f",
+    "example.csv": "5ed45c9471fc0f4db969e3f2b9828ea0b362b8f0158eada7562a586823890619",
+    "source.txt": "e9dd5086dc114d5a9c496963ad65d012c740ac21fdd1a8ac94917719195496fe",
+    "example.png": "27516271ad8191ba42069bd755df89d41b5567e362cf34d6cdcd1a01b9ebb20d"
+  },
+  "updates": 0,
+  "inference": 0,
+  "fits": 0
+}
