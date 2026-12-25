@@ -1,0 +1,183 @@
+{
+ "code": {
+  "CONTEXT_PROTOCOL.md": "e50da31b0a548a4b55a9c42554c946bd91bee2f50d5b14d2e02f6d90ca24b217",
+  "EXTERNAL_PROTOCOL.md": "075db6fbaedeb40ca1e387f5626aaaed5abbb6d058dbff03c087b4b3a23ef019",
+  "FRAME_PROTOCOL.md": "9aa01c60fb0fef54b54a9f7bee21ec24abd441a39e5a8d9eb83bdc1c53956080",
+  "PROTOCOL.md": "6b5a774229c97422e044a20541ab043889d1b7ffe0e4da538f057bcaad0c92b2",
+  "TAIL_PROTOCOL.md": "91f79dc54ef974a67c6fec7d1d0a5608dad77d18ad946a713e7b142e75753d09",
+  "cross_validation.py": "122dd0546254510e3cc96c1e8affe9e42936414585bad1bdb5f540e785c4736f",
+  "features_xh.py": "671d5f12dafde1f12fed5b440ddec5bb9312fc415c2c43d91237d20ff59fe47d",
+  "frame_extra.py": "4dc060d79eefd66e3c5973daf3681496b9265d4769a7b5800678ff2f585c6444",
+  "frame_pairs.py": "c3a09df444897d157b1e24efb4c3153ff2ef96feef22d8362a512590b8c380a9",
+  "fresh_pairs.py": "682b130d4674b473322dcd54736056b9ea505c19bc2efe3e8fb9cf5c75a2fbb0",
+  "independent_check.py": "15e33798182347e14e36981eb64984df268eddb56db4d8916ca1afb122072c4b",
+  "input_overlap.py": "c2216d9df6cdd15ee0865ebb0a90dd5a47b0b5b74ff246a9ac8a7dc157f527f2",
+  "probes_xh.py": "7ec48068b72fd357caddc625a90b45982fd8628ced0eae374272a642b2ec38cf",
+  "published_frequency.py": "27fe025d6e8f2d5334137b0a49c3f6392e2c68bafe51ca6c22d3c1b0450081de",
+  "replay_xh.py": "788fefdf8f5a2664ea8b1fb6a9b859375c1e01d26ddb074746836e947c85b733",
+  "source_domain.py": "00c667e4a419a7843a49a1e80b4ac67e8f7be6146045af1588b980b171db1572",
+  "summaries_xh.py": "e8983067808c4f94b3cbbbba52c8628680bd1a5ab7ca0b1aa7f1a92b75f2cb2c",
+  "summarize_frame.py": "0d2f1fd9bcc31a513af23ce87c54e254716f33c01b9acd563c7153c00b3656ae",
+  "summarize_pairs.py": "6b3daa468fa91f87f81710f4c131fec2cf8c4a9129bb2e1cb05040245e4b1990",
+  "summarize_white.py": "2c93462ced6964f33d73b7add5755f65c955ddd89dbcd191cd257366806e01fc",
+  "tail_repeatability.py": "440f66ab3168e95ddafa12cddedd46713c536cf20e892314ca217a5dbb0225a7",
+  "verify_shards.py": "2f4de39d7800bc9faa0b434dddb022a18ca0dadabb78fece00bf1942b0d51c41"
+ },
+ "files": {
+  "array_digest_differences.csv": "9298eefeade6c90121f8241347bcc1c15f5930f3b990d4650972eb87f14fd86f",
+  "score_recheck.csv": "f27980db59961e3526e3ea411a885e3a64e40b3f72396e34bdcd1883ce86d7b2",
+  "source.txt": "74f965ade848937aeca81aca5b5c60701718fda169d704ea53d5361173b83395",
+  "spatial_interaction.csv": "526325cd7aed7edd1923adce4ca967d1cb84bb9f3715a0893f3379f6bbc7cfc3",
+  "unique_windows.csv": "66384e6e3b0f2aa94c1d660c84f4d63f1dae84457132035c933c401e3dc0d6d6"
+ },
+ "frame": {
+  "checked_associations": 107272,
+  "max_gap": 0.0,
+  "pooled": 43986,
+  "reference_decisions": 189504,
+  "rows": 13824,
+  "single": 81338
+ },
+ "ippt_and_sim": {
+  "checked_associations": 107168,
+  "max_gap": 0.0,
+  "pooled": 45998,
+  "reference_decisions": 106272,
+  "rows": 14400,
+  "single": 88421
+ },
+ "nfe": 0,
+ "records": {
+  "H00": {
+   "commit": "1bbc44a02dd47e0fe799a8228b5e2a0e238d3489",
+   "inputs": 6,
+   "run": "51744289198",
+   "scripts": {},
+   "sha": "7b5361b5278ef8d0326b6727870b9d9024a287acdba18d5e2ea4ef54767af1a6"
+  },
+  "H01": {
+   "commit": "1bbc44a02dd47e0fe799a8228b5e2a0e238d3489",
+   "inputs": 7,
+   "run": "51744289198",
+   "scripts": {},
+   "sha": "11bb9ab3ce9dc66081daf7f06101eee6edb6cd3467a2dfd5a0581325c6837b51"
+  },
+  "H02": {
+   "commit": "1bbc44a02dd47e0fe799a8228b5e2a0e238d3489",
+   "inputs": 7,
+   "run": "51744289198",
+   "scripts": {},
+   "sha": "925efdc75dc3ee1c0fff462064b2a5b017af32fcd31843bece14d8d7f044d65b"
+  },
+  "H03": {
+   "commit": "1bbc44a02dd47e0fe799a8228b5e2a0e238d3489",
+   "inputs": 7,
+   "run": "51744289198",
+   "scripts": {},
+   "sha": "4e8cd3092afceb8b03332048efad99bcacebf105319015761dd1d3bd88e2fa67"
+  },
+  "H04": {
+   "commit": "1bbc44a02dd47e0fe799a8228b5e2a0e238d3489",
+   "inputs": 7,
+   "run": "51744289198",
+   "scripts": {},
+   "sha": "289be695755f34c5eb83f62c3d70b0017b3ddb2177a190da860d2ea6db19fb1d"
+  },
+  "H05": {
+   "commit": "1bbc44a02dd47e0fe799a8228b5e2a0e238d3489",
+   "inputs": 7,
+   "run": "51744289198",
+   "scripts": {},
+   "sha": "923ed2fa7bae84841546049be5c9efefcf8b25c78d907b2d32ad0f7f9e0e1d74"
+  },
+  "J00": {
+   "commit": "1bbc44a02dd47e0fe799a8228b5e2a0e238d3489",
+   "inputs": 7,
+   "run": "51743869883",
+   "scripts": {},
+   "sha": "093fae8cfa52eee2c3f05c67183a2e5c25f31b479669b24b52a343bef8d5ad05"
+  },
+  "J01": {
+   "commit": "1bbc44a02dd47e0fe799a8228b5e2a0e238d3489",
+   "inputs": 7,
+   "run": "51743869883",
+   "scripts": {},
+   "sha": "37b55717c8bc899a3a405f56840f32aca49ac1fc0b8407c75bcf32db649ddfb2"
+  },
+  "J02": {
+   "commit": "1bbc44a02dd47e0fe799a8228b5e2a0e238d3489",
+   "inputs": 7,
+   "run": "51743869883",
+   "scripts": {},
+   "sha": "489023c5fb857d65464e866bae16e5fa2da0f489d68dc6bd9ac8f15d7c219a31"
+  },
+  "J03": {
+   "commit": "1bbc44a02dd47e0fe799a8228b5e2a0e238d3489",
+   "inputs": 7,
+   "run": "51743869883",
+   "scripts": {},
+   "sha": "9ae4ff2b5b3c1432b66e03c4e9a642c41f766ff69d87e0f769d11a4497c9d84f"
+  },
+  "J04": {
+   "commit": "1bbc44a02dd47e0fe799a8228b5e2a0e238d3489",
+   "inputs": 7,
+   "run": "51743869883",
+   "scripts": {},
+   "sha": "6d23331d1904ed90f48297b0cf41f942f9bd1870b3fd76346e83c80a6a8990a1"
+  },
+  "J05": {
+   "commit": "1bbc44a02dd47e0fe799a8228b5e2a0e238d3489",
+   "inputs": 7,
+   "run": "51743869883",
+   "scripts": {},
+   "sha": "676cb481746a28776bfa5a0b5d0aed70deea8b73a4c522921a701c77bd8ff4fe"
+  },
+  "xhdomain": {
+   "commit": "0077d16a4a7fa5813f08c9af1ce9476f4e3aa0ca",
+   "inputs": 3,
+   "run": "51743494491",
+   "scripts": {},
+   "sha": "4d2c4da59facffd4520fe3399a131f9dfc4c659bfd503a327b428c8ef4bdc74b"
+  },
+  "xhframe": {
+   "commit": "05e05a22a6039a9b73c35a7fc102d3237decd691",
+   "inputs": 9,
+   "run": "51744612049",
+   "scripts": {},
+   "sha": "5c1905b9c09d278fbbd78f57a97a2526a3dda6ed19159f074a7cb493c3cec29b"
+  },
+  "xhfstat": {
+   "commit": "cbf702350b1a9cb6b3a41f1047bf33ae235e191b",
+   "inputs": 15,
+   "run": "51752352964",
+   "scripts": {},
+   "sha": "7935cd9fc0ab81d2760dee5ea232e6d5ca9b47bc796a4e7645809a6738f09a0a"
+  },
+  "xhpstat": {
+   "commit": "cdec5993367c55cd23fd0e38f504c405ec088a45",
+   "inputs": 10,
+   "run": "51745585607",
+   "scripts": {},
+   "sha": "75803c98ed488d2a7e93b8c3c062e5a2ab0939cf58ef229c0c294410c01fe4da"
+  },
+  "xhwstat": {
+   "commit": "278decef57a4bda18d32781ebfba6c41e42fffd9",
+   "inputs": 17,
+   "run": "51746925280",
+   "scripts": {},
+   "sha": "105c6ff17dfd7b113ca27171de9175ddc2381ee001eb35836625162ae6bd093d"
+  }
+ },
+ "updates": 0,
+ "white": {
+  "distinct_clean": 96,
+  "fresh": 7872,
+  "input_overlap": 0,
+  "max_term_closure": 4.00007138523506e-10,
+  "old_unique_sim": 144,
+  "prior": 10944,
+  "recovered_absolute": 0.13825553431903836,
+  "weak_parents": 35,
+  "white_rows": 5544
+ }
+}
