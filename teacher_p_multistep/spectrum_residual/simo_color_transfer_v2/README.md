@@ -1,6 +1,12 @@
 # 白噪声模型向有色噪声迁移 · 多测点锤击
 
-[最新报告](heterogeneous/headchoice/RESULTS_REPORT.md) · [极点诊断](heterogeneous/headchoice/POLES.md) · [有色迁移](heterogeneous/headchoice/TRANSFER.md) · [决策 B](heterogeneous/headchoice/DECISION.md) · [运行与数据](heterogeneous/headchoice/README.md)
+[最新报告](heterogeneous/cc_readout/RESULTS_REPORT.md) · [阻尼和单阶响应](heterogeneous/cc_readout/POLE_WIDTH.md) · [极点与振型](heterogeneous/cc_readout/ATTRIBUTION.md) · [决定](heterogeneous/cc_readout/DECISION.md) · [数据与复现](heterogeneous/cc_readout/README.md)
+
+在两件多测点实物与 48 个仿真结构上完成 CC 与联合维纳的交叉辨识。5 dB 下，固定 CC 极点、改用联合维纳读出能改善留出锤预测，却让两件实物的自由留数幅差都变大。仿真真弱阶没有新增命中，含漏配幅差增加 8.88 个百分点。已配频弱阶的估计阻尼普遍偏高，需分开看留数和单阶频响。暂不采用 CC_W 或重训修正头。
+
+## 上轮白模型输入头取舍与有色谱迁移
+
+[上轮报告](heterogeneous/headchoice/RESULTS_REPORT.md) · [极点诊断](heterogeneous/headchoice/POLES.md) · [有色迁移](heterogeneous/headchoice/TRANSFER.md) · [决策 B](heterogeneous/headchoice/DECISION.md) · [运行与数据](heterogeneous/headchoice/README.md)
 
 本轮用两件实物和 48 个仿真父区分了输入支路的作用。旧物理输入头增量减半只通过了开发筛选，换噪声后在桁架低于直接辨识 2.73 个百分点。转向白主干 MC。保留现有有色修正直接作用在 MC 上的方案 CC 做下一轮复查。已知互谱 5 dB 下，CC 相对 MC 的联合 F1 在桁架和框架提高 5.29、4.38 个百分点，同时两件试件的固定极点幅差变大。尚未改变部署配置。
 

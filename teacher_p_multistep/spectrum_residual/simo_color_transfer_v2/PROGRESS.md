@@ -1,6 +1,12 @@
 # 白噪声模型迁移到低信噪比多测点有色噪声 · 进展简报
 
-[最新报告](heterogeneous/headchoice/RESULTS_REPORT.md) · [极点诊断](heterogeneous/headchoice/POLES.md) · [有色迁移](heterogeneous/headchoice/TRANSFER.md) · [决策 B](heterogeneous/headchoice/DECISION.md) · [运行与数据](heterogeneous/headchoice/README.md)
+[最新报告](heterogeneous/cc_readout/RESULTS_REPORT.md) · [阻尼和单阶响应](heterogeneous/cc_readout/POLE_WIDTH.md) · [极点与振型](heterogeneous/cc_readout/ATTRIBUTION.md) · [决定](heterogeneous/cc_readout/DECISION.md) · [数据与复现](heterogeneous/cc_readout/README.md)
+
+完成 6,048 条多测点有色输入、13 臂 17,784 条评分和已存复留数复核。5 dB 新噪声下，桁架联合 F1 从 38.56% 到 39.98%，框架从 55.37% 到 55.27%。仿真两批合计 31 个已配频弱阶观测项只涉及 8 阶。CC_W 留数都偏高，该阶对真频率处的贡献仍都偏低。共 167,616 次教师等价前向，模型更新为零。
+
+## 上轮白模型输入头取舍与有色谱迁移
+
+[上轮报告](heterogeneous/headchoice/RESULTS_REPORT.md) · [极点诊断](heterogeneous/headchoice/POLES.md) · [有色迁移](heterogeneous/headchoice/TRANSFER.md) · [决策 B](heterogeneous/headchoice/DECISION.md) · [运行与数据](heterogeneous/headchoice/README.md)
 
 冻结教师和有色修正头，在 GitHub Actions 上完成 1,632 条多测点输入的推理与 7,182 行评分。桁架白谱 0/5 dB 的 569 个新增提名里，只开复谱支路可重现 407 个的频率及振型，只开模板为 15 个。三份原生单锤表均无邻近极点的有 336 个，但不能由此确认物理假峰。框架获益集中在振型和短稳定链。旧头缩放方案在新噪声上未通过。已复核并保留全部不利结果。
 

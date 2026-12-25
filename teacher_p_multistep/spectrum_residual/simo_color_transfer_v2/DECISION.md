@@ -1,6 +1,12 @@
 # 研究判定 · 白噪声模型如何迁移到有色噪声下的多测点锤击
 
-[最新报告](heterogeneous/headchoice/RESULTS_REPORT.md) · [极点诊断](heterogeneous/headchoice/POLES.md) · [有色迁移](heterogeneous/headchoice/TRANSFER.md) · [决策 B](heterogeneous/headchoice/DECISION.md) · [运行与数据](heterogeneous/headchoice/README.md)
+[最新报告](heterogeneous/cc_readout/RESULTS_REPORT.md) · [阻尼和单阶响应](heterogeneous/cc_readout/POLE_WIDTH.md) · [极点与振型](heterogeneous/cc_readout/ATTRIBUTION.md) · [决定](heterogeneous/cc_readout/DECISION.md) · [数据与复现](heterogeneous/cc_readout/README.md)
+
+CC_W 未通过预先登记的联合要求。保留用于预测对照，维持原推理和验收配置。下一步建议仅在现有仿真相同配频项上，分别控制中心频率和衰减率，量化留数与单阶频响误差来自目标极点还是其余清单。保持第三试件和互谱估计实验封存。
+
+## 上轮白模型输入头取舍与有色谱迁移
+
+[上轮报告](heterogeneous/headchoice/RESULTS_REPORT.md) · [极点诊断](heterogeneous/headchoice/POLES.md) · [有色迁移](heterogeneous/headchoice/TRANSFER.md) · [决策 B](heterogeneous/headchoice/DECISION.md) · [运行与数据](heterogeneous/headchoice/README.md)
 
 按事前约定走 B。停止修剪或统一缩放旧物理输入头，使用 MC 开展白到有色的迁移研究。MI 保留作框架参照，Wjoint 继续参与每次比较。CC 只通过两件实物的相对 raw 平均分筛查。下一步固定 CC 的极点，成对验证用 CC 和 Wjoint 的复频响估计留数，先区分振型收益与幅值代价。暂不训练，不改 pLSCF，不使用第三试件。
 
