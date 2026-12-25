@@ -1,8 +1,19 @@
 # 白噪声模型迁移到低信噪比多测点有色噪声 · 进展简报
 
+[最新判断](heterogeneous/timing/DECISION.md) · [三批迁移分解](heterogeneous/timing/TRANSFER_AUDIT.md) · [跨批逐阶复核](heterogeneous/timing/REPEATABILITY.md) · [前置与后置](heterogeneous/timing/ORDER_RESULTS.md) · [跨锤位约束](heterogeneous/timing/DRIVE_RESULTS.md) · [短窗、真值与力峰对齐](heterogeneous/timing/RESULTS_REPORT.md) · [多测点幅相](heterogeneous/spatial/RESULTS_REPORT.md) · [辨识数值复核](heterogeneous/spatial/NUMERICAL_AUDIT.md) · [四参考频响分图](heterogeneous/timing/artifacts/clockclose/GALLERY.md)
+
+**已完成的新增检验**　空间复响应比例、辨识数值并列、实测锤力驱动的真值控制、时间位置、跨锤位方向约束先后顺序、三批迁移分解和实测逐阶复核均已交付。全部采用低信噪多测点加速度与共同辨识器。
+
+- 48 个新梁板的有色联合 F1 从 MU 的 74.44% 升到 M 的 79.59%。按 MU 恢复方向且保留 M 总幅值，得分 78.11%，未能稳定超过 M。偶数稳定链并列导致的数值漂移已有独立复现与显式规则，保留旧结果。
+- 另外三批共 144 个短窗结构使用实测力，谱修正相对 MU 提高 5.32 个百分点 [4.71, 5.90]，相对联合经验维纳提高 1.32 个百分点 [0.62, 2.04]。不统一平移到力峰，不将跨锤位滤波接在网络前或后。
+- 同一桁架的三批加噪结果对留出锤的一致性从 MU 的 30.85% 变为 M 的 28.09%，联合经验维纳为 40.59%。有色情况下 M4 配置最值得复核。白谱也有明显差距。
+- 合计 599,040 个白模型单路样本等价前向，零训练。三批 19,152 个参照评分已复算，四种公共方法的主要对照为其中 6,336 条。[缓存核算与全部表格](heterogeneous/timing/TRANSFER_AUDIT.md) · [逐阶证据](heterogeneous/timing/REPEATABILITY.md)
+
+## 之前的多测点与少锤试验
+
 [多测点 EMA 加测](heterogeneous/EMA_RESULTS.md) · [驱动点 128 张分图](heterogeneous/artifacts/emagallery/GALLERY.md) · [桁架少锤](heterogeneous/FEW_HIT_RESULTS.md) · [两锤合并](heterogeneous/GLS_RESULTS.md) · [白模型偏差与噪声波动](heterogeneous/ARRAY_RISK_RESULTS.md)
 
-**新结论。** 给白模型提供投影后的真实扰动谱，对 17 路梁和 25 路板有效。单锤时，48 个结构有 44 个联合 F1 提高，新增的弱模态联合命中为净 109 次。仍漏掉 792/1,002 次弱模态机会。稀疏坐标替换降低了联合 F1，保留原稠密方案。
+**前批结论。** 给白模型提供投影后的真实扰动谱，对 17 路梁和 25 路板有效。单锤时，48 个结构有 44 个联合 F1 提高，新增的弱模态联合命中为净 109 次。仍漏掉 792/1,002 次弱模态机会。稀疏坐标替换降低了联合 F1，保留原稠密方案。
 
 现场证据存在限制。在原始信号仍有未知噪声的同一真实桁架上，加入人工扰动后，M 比直接做四参考辨识更容易复现留出锤的结果，却未超过同计算量白模型或联合经验维纳。两锤互谱加权降低了频响误差，模态得分低于先普通 H1 再去噪。实际重复只有三锤，不能用仿真换算实测节省次数。
 

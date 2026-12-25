@@ -1,5 +1,13 @@
 # 研究判定 · 白噪声模型如何迁移到有色噪声下的多测点锤击
 
+[最新判断](heterogeneous/timing/DECISION.md) · [三批迁移分解](heterogeneous/timing/TRANSFER_AUDIT.md) · [跨批逐阶复核](heterogeneous/timing/REPEATABILITY.md) · [前置与后置](heterogeneous/timing/ORDER_RESULTS.md) · [跨锤位约束](heterogeneous/timing/DRIVE_RESULTS.md) · [短窗、真值与力峰对齐](heterogeneous/timing/RESULTS_REPORT.md) · [多测点幅相](heterogeneous/spatial/RESULTS_REPORT.md) · [辨识数值复核](heterogeneous/spatial/NUMERICAL_AUDIT.md) · [四参考频响分图](heterogeneous/timing/artifacts/clockclose/GALLERY.md)
+
+**研究判断**　保留 M 为仿真候选，不作为实测默认。针对单一试件上新增有色噪声的三组低信噪条件，M 对同算力 MU 的实测留锤联合 F1 降低 2.75 个百分点，其中 M4 布置降低 14.83 个百分点。白噪声下 MU 相对联合经验维纳已低 18.21 个百分点。有效的模拟迁移和当前现场限制需要同时保留。
+
+跨锤位约束作用于原始记录可改善联合分数，但加入谱修正流程后有近频损失。对极点已配对但振型不一致的重复案例，下一步先[固定共同极点比较留数](heterogeneous/timing/DECISION.md)。不采用对照之后再挑阈值、删除困难配置或按布置切换的规则。
+
+## 之前的多测点与少锤试验
+
 [多测点 EMA 加测](heterogeneous/EMA_RESULTS.md) · [驱动点 128 张分图](heterogeneous/artifacts/emagallery/GALLERY.md) · [桁架少锤](heterogeneous/FEW_HIT_RESULTS.md) · [两锤合并](heterogeneous/GLS_RESULTS.md) · [白模型偏差与噪声波动](heterogeneous/ARRAY_RISK_RESULTS.md)
 
 ## 梁板与少锤试验后的判断
@@ -8,7 +16,7 @@
 
 同一 IPPT 桁架上四参考两锤联合 F1 从 MU 的 33.03% 到 M 的 30.28%，主要损失来自同时配到的模态跨过 MAC 门槛。新噪声下测试先将两锤合并再恢复，M 的普通 H1 版本优于逐锤去噪，但仍落后于同条件的联合经验维纳。不能仅用频响误差或仿真排名挑实测算法。
 
-下一项优先检验修正是否保留多测点之间的复响应比例。需与无谱头、原始多锤 H1、全互谱经验维纳同时比较，并对共同极点和新增极点分开考察。没有用本批测试选新权重。下文记录先前实验的独立判定。
+本阶段提出的多测点复响应比例检验已在[空间对照](heterogeneous/spatial/RESULTS_REPORT.md)完成。没有用本批测试选新权重。下文记录先前实验的独立判定。
 
 ## 此前少通道证据
 

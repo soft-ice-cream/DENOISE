@@ -1,8 +1,25 @@
 # 白噪声模型向有色噪声迁移 · 多测点锤击
 
+[最新判断](heterogeneous/timing/DECISION.md) · [三批迁移分解](heterogeneous/timing/TRANSFER_AUDIT.md) · [跨批逐阶复核](heterogeneous/timing/REPEATABILITY.md) · [前置与后置](heterogeneous/timing/ORDER_RESULTS.md) · [跨锤位约束](heterogeneous/timing/DRIVE_RESULTS.md) · [短窗、真值与力峰对齐](heterogeneous/timing/RESULTS_REPORT.md) · [多测点幅相](heterogeneous/spatial/RESULTS_REPORT.md) · [辨识数值复核](heterogeneous/spatial/NUMERICAL_AUDIT.md) · [四参考频响分图](heterogeneous/timing/artifacts/clockclose/GALLERY.md)
+
+**本轮结果**　白模型加谱修正 M 在低信噪仿真中有用。实际桁架加噪时，白模型的起点和振型稳定性需要先核查。以下为三批同一方案、四锤位、三路同步加速度的联合 F1，0 和 5 dB 等权。四个方法都按两次锤击估计 H1，用相同的四参考 pLSCF 识别，再做频率与复振型匹配。
+
+| 对照 | 直接辨识 | 联合经验维纳 | 白模型 MU | 谱修正 M |
+|:--|--:|--:|--:|--:|
+| 144 个仿真结构，白 | 68.96% | 82.44% | 86.27% | 86.27% |
+| 144 个仿真结构，有色 | 65.73% | 80.47% | 76.47% | 81.79% |
+| 同一实测桁架留锤，白 | 31.91% | 44.83% | 26.62% | 26.62% |
+| 同一实测桁架留锤，有色 | 25.60% | 40.59% | 30.85% | 28.09% |
+
+仿真按已知模态计分。桁架是同一副试件上有控制地叠加扰动，用第三次锤击的原记录作参照，只能量化重复性。已知的是新增噪声互谱。未更新网络，未修改历史阈值。
+
+![实测力驱动仿真和实测桁架相对联合经验维纳的差距](heterogeneous/timing/artifacts/clockaudit/gap.png)
+
+## 之前的多测点与少锤试验
+
 [多测点 EMA 加测](heterogeneous/EMA_RESULTS.md) · [驱动点 128 张分图](heterogeneous/artifacts/emagallery/GALLERY.md) · [桁架少锤](heterogeneous/FEW_HIT_RESULTS.md) · [两锤合并](heterogeneous/GLS_RESULTS.md) · [白模型偏差与噪声波动](heterogeneous/ARRAY_RISK_RESULTS.md)
 
-**最新验证。** 48 个低信噪比仿真梁板中，单锤联合 F1 从直接辨识的 43.38% 提高到白模型 MU 的 74.56%，加入频谱修正 M 后达到 79.79%。按结构配对，M 相对 MU 的差为 +5.24 个百分点，95% 区间为 +4.36 至 +6.12 个百分点。实测桁架加噪后，四参考联合辨识的单锤 M 为 30.52%，MU 为 30.83%，联合经验维纳为 36.76%。这项试验以另一锤为参照，未获得真实模态参数。
+**前批验证。** 48 个低信噪比仿真梁板中，单锤联合 F1 从直接辨识的 43.38% 提高到白模型 MU 的 74.56%，加入频谱修正 M 后达到 79.79%。按结构配对，M 相对 MU 的差为 +5.24 个百分点，95% 区间为 +4.36 至 +6.12 个百分点。实测桁架加噪后，四参考联合辨识的单锤 M 为 30.52%，MU 为 30.83%，联合经验维纳为 36.76%。这项试验以另一锤为参照，未获得真实模态参数。
 
 ![有色噪声下的四阶梁和十一阶板](heterogeneous/artifacts/emaresults/array.png)
 
