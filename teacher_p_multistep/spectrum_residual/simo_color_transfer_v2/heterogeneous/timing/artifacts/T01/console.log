@@ -1,0 +1,12 @@
+M3 https://info.ippt.gov.pl/~ljank/benchmark/modified_M3.7z 4e4dd37d605bd43b114047ee013cf2b57ba7f3f8fe477080b853bf152d122467 36 ['M3_E1Z_S1Z_Test_1.txt', 'M3_E1Z_S1Z_Test_2.txt', 'M3_E1Z_S1Z_Test_3.txt']
+Verifying measured drive, recurrence and poles before inference M3
+Dynamic and short-window control complete 4.657092848981602e-13 1
+Finished input 17208 3072 70
+Finished input 17209 6144 182
+Finished input 17210 9216 294
+Finished input 17211 12288 406
+Finished input 17212 15360 518
+Finished input 17213 18432 630
+Finished input 17214 21504 742
+Finished input 17215 24576 854
+Finished input 9101 29184 1001
