@@ -1,0 +1,30 @@
+{
+  "source": "5563c3a9c5ef6d533bd435e4a53c5fe8c5ab6bf19c3dd9d7a8504502b73edd12",
+  "program": "924a6b4bf1edb7c919e852e6a67df67e7ee8efad8bf813d1e2dcb5630c77d800",
+  "note": "f9005f1d94088537b91809b832f6fcc0ee698c25d0300468737e044241bd68b5",
+  "files": {
+    "source.txt": "51d5b77b11afac4213ed90ac1c6c10cd11ef37a9e5735c88ddf188ac403320e9",
+    "noise_rows.csv.gz": "026401f67687e6b759735990e757eb2d3361e0a06fe94bb2156cc495f660b9a8",
+    "noise_deltas.csv": "8355c6e04cc4ab251fde2ff5f796560a13a612a142d400f1adf89165fc868cbb",
+    "noise_by_unit.csv": "86994aa9037c6366c90d0a74d6a8e3ee2188af8f6ef4279c61847f8e792afd48",
+    "noise_pairs.csv": "70add27fdc707ea0974fe821b3f2c42230500e6601ef852bdd422356583e40c0"
+  },
+  "checks": {
+    "same target": 0.0,
+    "total=along+orth": 7.470256520087274e-16,
+    "total=cross+spread": 6.389933767890187e-16,
+    "along=cross_along+spread_along": 2.2095751957530379e-16,
+    "orth=cross_orth+spread_orth": 5.662949454515761e-16,
+    "cross=cross_along+cross_orth": 6.638214348383414e-16,
+    "spread=spread_along+spread_orth": 7.086591553856082e-16,
+    "difference": 5.551115123125783e-16,
+    "60 reference means": 2.753249267749536e-11
+  },
+  "inputs": 6918,
+  "readouts": 5,
+  "rows": 34590,
+  "slices": 240,
+  "updates": 0,
+  "inference": 0,
+  "fits": 0
+}
