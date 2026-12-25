@@ -1,8 +1,15 @@
 # 白噪声模型向有色噪声迁移 · 多测点锤击
 
-[最新判断](heterogeneous/timing/DECISION.md) · [三批迁移分解](heterogeneous/timing/TRANSFER_AUDIT.md) · [跨批逐阶复核](heterogeneous/timing/REPEATABILITY.md) · [前置与后置](heterogeneous/timing/ORDER_RESULTS.md) · [跨锤位约束](heterogeneous/timing/DRIVE_RESULTS.md) · [短窗、真值与力峰对齐](heterogeneous/timing/RESULTS_REPORT.md) · [多测点幅相](heterogeneous/spatial/RESULTS_REPORT.md) · [辨识数值复核](heterogeneous/spatial/NUMERICAL_AUDIT.md) · [四参考频响分图](heterogeneous/timing/artifacts/clockclose/GALLERY.md)
+[最新结果](heterogeneous/residue/RESULTS_REPORT.md) · [当前决策](heterogeneous/residue/DECISION.md) · [固定极点与振型](heterogeneous/residue/METHOD.md) · [同一原始响应与邻阶核验](heterogeneous/residue/REFERENCE_RESULTS.md) · [分组明细](heterogeneous/residue/DETAILS.md) · [代码及表格](heterogeneous/residue/README.md)
 
-**本轮结果**　白模型加谱修正 M 在低信噪仿真中有用。实际桁架加噪时，白模型的起点和振型稳定性需要先核查。以下为三批同一方案、四锤位、三路同步加速度的联合 F1，0 和 5 dB 等权。四个方法都按两次锤击估计 H1，用相同的四参考 pLSCF 识别，再做频率与复振型匹配。
+**冻结极点后的结果。** 谱修正 M 相对同一白模型 MU 的有色组联合 F1 在仿真提高 5.32 个百分点，在同一实测桁架加噪后下降 2.75 个百分点。将两张极点表交叉用于两组频响，单是换表就分别贡献 +5.34 和 −3.08 个百分点。固定真极点后，仿真弱模态幅值还存在额外损失。下文的三批自由选阶数值作为对照保留。
+
+## 前轮三批验证
+
+
+[前轮判断](heterogeneous/timing/DECISION.md) · [三批迁移分解](heterogeneous/timing/TRANSFER_AUDIT.md) · [跨批逐阶复核](heterogeneous/timing/REPEATABILITY.md) · [前置与后置](heterogeneous/timing/ORDER_RESULTS.md) · [跨锤位约束](heterogeneous/timing/DRIVE_RESULTS.md) · [短窗、真值与力峰对齐](heterogeneous/timing/RESULTS_REPORT.md) · [多测点幅相](heterogeneous/spatial/RESULTS_REPORT.md) · [辨识数值复核](heterogeneous/spatial/NUMERICAL_AUDIT.md) · [四参考频响分图](heterogeneous/timing/artifacts/clockclose/GALLERY.md)
+
+**三批结果**　白模型加谱修正 M 在低信噪仿真中有用。实际桁架加噪时，白模型的起点和振型稳定性需要先核查。以下为三批同一方案、四锤位、三路同步加速度的联合 F1，0 和 5 dB 等权。四个方法都按两次锤击估计 H1，用相同的四参考 pLSCF 识别，再做频率与复振型匹配。
 
 | 对照 | 直接辨识 | 联合经验维纳 | 白模型 MU | 谱修正 M |
 |:--|--:|--:|--:|--:|

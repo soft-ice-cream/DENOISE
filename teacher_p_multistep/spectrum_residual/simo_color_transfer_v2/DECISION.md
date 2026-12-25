@@ -1,10 +1,17 @@
 # 研究判定 · 白噪声模型如何迁移到有色噪声下的多测点锤击
 
-[最新判断](heterogeneous/timing/DECISION.md) · [三批迁移分解](heterogeneous/timing/TRANSFER_AUDIT.md) · [跨批逐阶复核](heterogeneous/timing/REPEATABILITY.md) · [前置与后置](heterogeneous/timing/ORDER_RESULTS.md) · [跨锤位约束](heterogeneous/timing/DRIVE_RESULTS.md) · [短窗、真值与力峰对齐](heterogeneous/timing/RESULTS_REPORT.md) · [多测点幅相](heterogeneous/spatial/RESULTS_REPORT.md) · [辨识数值复核](heterogeneous/spatial/NUMERICAL_AUDIT.md) · [四参考频响分图](heterogeneous/timing/artifacts/clockclose/GALLERY.md)
+[最新结果](heterogeneous/residue/RESULTS_REPORT.md) · [当前决策](heterogeneous/residue/DECISION.md) · [固定极点与振型](heterogeneous/residue/METHOD.md) · [同一原始响应与邻阶核验](heterogeneous/residue/REFERENCE_RESULTS.md) · [分组明细](heterogeneous/residue/DETAILS.md) · [代码及表格](heterogeneous/residue/README.md)
+
+**最新研究判断。** 保留仿真中的谱修正候选，实测不切换到 M。当前谱修正的得失主要通过极点选择表现，白噪声下也已有明显缺口。下一步优先检验共同极点是否能在不同原始锤击上稳定获得支持，并保留幅相与弱模态保护检查。
+
+## 前轮三批验证
+
+
+[前轮判断](heterogeneous/timing/DECISION.md) · [三批迁移分解](heterogeneous/timing/TRANSFER_AUDIT.md) · [跨批逐阶复核](heterogeneous/timing/REPEATABILITY.md) · [前置与后置](heterogeneous/timing/ORDER_RESULTS.md) · [跨锤位约束](heterogeneous/timing/DRIVE_RESULTS.md) · [短窗、真值与力峰对齐](heterogeneous/timing/RESULTS_REPORT.md) · [多测点幅相](heterogeneous/spatial/RESULTS_REPORT.md) · [辨识数值复核](heterogeneous/spatial/NUMERICAL_AUDIT.md) · [四参考频响分图](heterogeneous/timing/artifacts/clockclose/GALLERY.md)
 
 **研究判断**　保留 M 为仿真候选，不作为实测默认。针对单一试件上新增有色噪声的三组低信噪条件，M 对同算力 MU 的实测留锤联合 F1 降低 2.75 个百分点，其中 M4 布置降低 14.83 个百分点。白噪声下 MU 相对联合经验维纳已低 18.21 个百分点。有效的模拟迁移和当前现场限制需要同时保留。
 
-跨锤位约束作用于原始记录可改善联合分数，但加入谱修正流程后有近频损失。对极点已配对但振型不一致的重复案例，下一步先[固定共同极点比较留数](heterogeneous/timing/DECISION.md)。不采用对照之后再挑阈值、删除困难配置或按布置切换的规则。
+跨锤位约束作用于原始记录可改善联合分数，但加入谱修正流程后有近频损失。对极点已配对但振型不一致的重复案例，[固定共同极点比较留数](heterogeneous/residue/RESULTS_REPORT.md)已经完成。不采用对照之后再挑阈值、删除困难配置或按布置切换的规则。
 
 ## 之前的多测点与少锤试验
 

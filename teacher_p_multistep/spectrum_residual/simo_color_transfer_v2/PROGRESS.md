@@ -1,8 +1,15 @@
 # 白噪声模型迁移到低信噪比多测点有色噪声 · 进展简报
 
-[最新判断](heterogeneous/timing/DECISION.md) · [三批迁移分解](heterogeneous/timing/TRANSFER_AUDIT.md) · [跨批逐阶复核](heterogeneous/timing/REPEATABILITY.md) · [前置与后置](heterogeneous/timing/ORDER_RESULTS.md) · [跨锤位约束](heterogeneous/timing/DRIVE_RESULTS.md) · [短窗、真值与力峰对齐](heterogeneous/timing/RESULTS_REPORT.md) · [多测点幅相](heterogeneous/spatial/RESULTS_REPORT.md) · [辨识数值复核](heterogeneous/spatial/NUMERICAL_AUDIT.md) · [四参考频响分图](heterogeneous/timing/artifacts/clockclose/GALLERY.md)
+[最新结果](heterogeneous/residue/RESULTS_REPORT.md) · [当前决策](heterogeneous/residue/DECISION.md) · [固定极点与振型](heterogeneous/residue/METHOD.md) · [同一原始响应与邻阶核验](heterogeneous/residue/REFERENCE_RESULTS.md) · [分组明细](heterogeneous/residue/DETAILS.md) · [代码及表格](heterogeneous/residue/README.md)
 
-**已完成的新增检验**　空间复响应比例、辨识数值并列、实测锤力驱动的真值控制、时间位置、跨锤位方向约束先后顺序、三批迁移分解和实测逐阶复核均已交付。全部采用低信噪多测点加速度与共同辨识器。
+**本次交付。** 复核 6,336 个两锤结果，完成 55,296 组主拟合和 475,012 个复留数矩阵检查。含各处理器路径核验共 295,680 个样本等价前向。冻结表代入原始频响和最近邻敏感性对照均为零网络调用。所有实验无训练。单一实测桁架的成绩衡量留锤重复性，不能当作多试件验证。
+
+## 前轮三批验证
+
+
+[前轮判断](heterogeneous/timing/DECISION.md) · [三批迁移分解](heterogeneous/timing/TRANSFER_AUDIT.md) · [跨批逐阶复核](heterogeneous/timing/REPEATABILITY.md) · [前置与后置](heterogeneous/timing/ORDER_RESULTS.md) · [跨锤位约束](heterogeneous/timing/DRIVE_RESULTS.md) · [短窗、真值与力峰对齐](heterogeneous/timing/RESULTS_REPORT.md) · [多测点幅相](heterogeneous/spatial/RESULTS_REPORT.md) · [辨识数值复核](heterogeneous/spatial/NUMERICAL_AUDIT.md) · [四参考频响分图](heterogeneous/timing/artifacts/clockclose/GALLERY.md)
+
+**前轮检验**　空间复响应比例、辨识数值并列、实测锤力驱动的真值控制、时间位置、跨锤位方向约束先后顺序、三批迁移分解和实测逐阶复核均已交付。全部采用低信噪多测点加速度与共同辨识器。
 
 - 48 个新梁板的有色联合 F1 从 MU 的 74.44% 升到 M 的 79.59%。按 MU 恢复方向且保留 M 总幅值，得分 78.11%，未能稳定超过 M。偶数稳定链并列导致的数值漂移已有独立复现与显式规则，保留旧结果。
 - 另外三批共 144 个短窗结构使用实测力，谱修正相对 MU 提高 5.32 个百分点 [4.71, 5.90]，相对联合经验维纳提高 1.32 个百分点 [0.62, 2.04]。不统一平移到力峰，不将跨锤位滤波接在网络前或后。
