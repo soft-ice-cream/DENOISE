@@ -61,13 +61,15 @@
 
 附加的[辨识器零效应测试](controls/PLAN.md)在主结果发布核验之后单独运行，未调用网络，未改变原统计。[控制脚本](controls/roundoff_wh.py)、[清单](controls/out/OK.json)、[输入次序和舍入敏感性](controls/out/effect.csv)、[原始最小二乘系统](controls/out/system.csv)、[逐阶记录](controls/out/singular.csv.gz)、[逐条比较](controls/out/pairs.csv.gz)与 [GitHub 运行 51773700304](https://github.com/soft-ice-cream/DENOISE/actions/runs/51773700304) 可单独复核。
 
-为核验框架读出，保留以下三组双评分。前两组不调用模型。第三组是正在核验的框架网络对照。它们都不参与主方法选择。
+为核验框架读出，保留以下三组双评分。前两组不调用模型。第三组对相同输入只预测一次，每份频响只算一套根，先后采用两种代表点规则评分。它们都不参与主方法选择。
 
 | 编号 | 范围 | 文件和复算记录 |
 | :--- | :--- | :--- |
 | [51774685867](https://github.com/soft-ice-cream/DENOISE/actions/runs/51774685867) | 框架白谱、输入倒序和相邻双精度数 | [设计](controls/TIE.md) · [程序](controls/tie_wh.py) · [摘要](controls/ties/summary.csv) · [清单](controls/ties/OK.json) |
 | [51775427377](https://github.com/soft-ice-cream/DENOISE/actions/runs/51775427377) | 框架两种带外状态下的同一带内原始频响 | [设计](controls/MATCHED.md) · [程序](controls/matched_wh.py) · [汇总](controls/matched/summary.csv) · [清单](controls/matched/OK.json) |
-| [51776310986](https://github.com/soft-ice-cream/DENOISE/actions/runs/51776310986) | 16 个框架设置，原生和带外干预，四谱两档的同批输出 | [设计](controls/PAIRED.md) · [程序](controls/paired_wh.py) |
+| [51776310986](https://github.com/soft-ice-cream/DENOISE/actions/runs/51776310986) | 16 个框架设置，原生和带外干预，四谱两档的同批输出 | [设计](controls/PAIRED.md) · [程序](controls/paired_wh.py) · [结论对照](controls/paired/contrasts.csv) · [清单](controls/paired/OK.json) |
+
+最后一组的[逐设置结果](controls/paired/by_setting.csv.gz)按相同 16 个设置聚合。[按评分规则的绝对指标](controls/paired/aggregate.csv)中的 archive、original、center 分别为封存、同次预测原规则和同次预测明确并列。数值影响见 [deltas](controls/paired/deltas.csv)。[原始分组文件夹](controls/paired/)中 inputs0–3 记录输入与预测哈希，systems0–3 记录并列改变的代表阶及频率，scores0–3 保存 48,384 行读数。压缩 CSV 用支持 gzip 的读表工具读取即可。按每个原生 uid 除以四的余数确定分组编号。此处不提供原始实物信号镜像。
 
 完整工作流位于[仓库 workflows](../../../../../.github/workflows/)，本轮文件名前缀为 audit-spectrum-simoc2-wh。每个单元的环境、数值线程、输入脚本及执行命令以对应 yml 为准。每个运行的代码版本可在 [registry](artifacts/whrelease/registry.json) 和 [最终核验来源](artifacts/whrelease/source.txt) 中找到。无须依赖 Actions 的临时下载件，矩阵压缩结果也已入库。结果清单记录代码、参数状态及数据文件的哈希，console.log 为运行日志，未计入派生表的 SHA 验证。
 
