@@ -1,0 +1,29 @@
+M2-M5 https://info.ippt.gov.pl/~ljank/benchmark/modified_M2-M5.7z ccba9fbed1c644cd2a8e15d25f1326c4af7dd834c8caf1e57f93e8448b3e6b4f 36 ['M2-M5_E1Z_S1Z_Test_1.txt', 'M2-M5_E1Z_S1Z_Test_2.txt', 'M2-M5_E1Z_S1Z_Test_3.txt']
+M3-M4 https://info.ippt.gov.pl/~ljank/benchmark/modified_M3-M4.7z bce234f1d45b2a32bce49c1027c97c0db3aa1caf94f4674363cfa12b7231faf6 36 ['M3-M4_E1Z_S1Z_Test_1.txt', 'M3-M4_E1Z_S1Z_Test_2.txt', 'M3-M4_E1Z_S1Z_Test_3.txt']
+M3-M5 https://info.ippt.gov.pl/~ljank/benchmark/modified_M3-M5.7z 89d5e261a662e4611de44b1a0aa5392d0d90a5299061f909956234766c0b8f0c 36 ['M3-M5_E1Z_S1Z_Test_1.txt', 'M3-M5_E1Z_S1Z_Test_2.txt', 'M3-M5_E1Z_S1Z_Test_3.txt']
+scored SR 3 27 180 2304 69.72
+scored SR 2 26 180 2304 70.93
+scored SR 1 25 180 2304 70.98
+scored SR 0 24 180 2304 71.07
+scored SR 2 30 360 4608 138.64
+scored SR 3 31 360 4608 138.88
+scored SR 1 29 360 4608 140.61
+scored SR 0 28 360 4608 142.26
+scored SR 2 34 540 6912 206.57
+scored SR 3 35 540 6912 209.08
+scored SR 1 33 540 6912 210.31
+scored SR 0 32 540 6912 212.35
+scored SR 2 38 720 9216 274.82
+scored SR 3 39 720 9216 277.57
+scored SR 1 37 720 9216 279.97
+scored SR 0 36 720 9216 280.92
+scored SR 2 42 900 11520 344.62
+scored SR 3 43 900 11520 346.99
+scored SR 1 41 900 11520 349.89
+scored SR 0 40 900 11520 350.06
+scored SR 2 46 1080 13824 415.77
+scored SR 3 47 1080 13824 417.8
+scored SR 1 45 1080 13824 420.77
+scored SR 0 44 1080 13824 421.39
+replay SR {'n': 2016, 'max_delta': {'P': 0.0, 'R': 0.0, 'J': 0.0, 'unmatched': 0.0, 'rejected': 0.0, 'paired': 0.0, 'f1': 0.0, 'forecast': 6.474559999247731e-08, 'modal_frf': 1.0058930000056421e-07, 'direct_frf': 1.1006400013613415e-08}, 'same_counts': 2016, 'exact_scores_1e_8': False, 'exact_wave_spectra': {'replay_MC': 0.0, 'replay_Wjoint': 1.0, 'replay_CC': 0.0, 'replay_M': 0.0}}
+verified SR 4320 437.4

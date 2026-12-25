@@ -1,0 +1,106 @@
+{
+  "code": {
+    "PROTOCOL.md": "23f0debdf74df28367b2a6112757499dfae89db1529ef6741894e3cadc8e82fc",
+    "THEORY.md": "0053fc06c59cda854c98c2f0ad436163de955c155a625506a731b655d08ce096",
+    "mfbench.py": "ec8db17889869cc11d54a2ada2c9ef7bae181fc96008162ab8468c58c0519a16",
+    "mfdata.py": "054c9741ea1266ba434df7f5967c8b3bb45c42ff29bc96179853262e3b17b5b8",
+    "mfmodel.py": "2bc5fcdd373e3631ed98bcf55d74085a20fadb4bfc026ef19cbd4c91917c8c3c",
+    "mfops.py": "53e76fcc26f992afc9e69d9844a2a7ca1f70c1f3820887a6c85651e267f57a27",
+    "mfscore.py": "48624e7d573622224d6e92f0fca26c0b853fa61aae243649eead19a105075717",
+    "mftrain.py": "58cf31882987f760e1cc15d85ac39a0a718370c3ccc922af12fd8f2f369b9398",
+    "preflight.py": "ac2aad94215fbd2e7f5c622dad82252c23305cde32c5e5ef417c498aca9d386a"
+  },
+  "elapsed": 321.7552583217621,
+  "files": {
+    "geometry0.csv.gz": "f2871271f601a80d90e060a115892a6610388aac8555c67e78e739ec3920357a",
+    "geometry1.csv.gz": "554451097b7ccabbaab7cd643300c89258a302b6c2b9692ee93f136a834ef70d",
+    "geometry2.csv.gz": "e9a751d70e94ac64d3aeb1f1cee28e0425b94cc81d4d151d3376e7a7ac255c43",
+    "geometry3.csv.gz": "bb9798ff0108354895cd276d8510ff655e5c1f0497f7a098fa6fe1d21dcc80af",
+    "inputs0.csv.gz": "cab885b689e950f37fb2a5c2eab7dfde3659e5af9fcf2b177400002d84780151",
+    "inputs1.csv.gz": "681028dbb384d5d01a1328be67baa115ca05b2f8aaf1779624608879d1131741",
+    "inputs2.csv.gz": "6fc12c665777b841452b06c77afd5ed3f5cdf70a435200024ccbb884fce72d83",
+    "inputs3.csv.gz": "c72364c0050ef7e633cc35ba113376376a5e4789985398396f64e3d94892fc66",
+    "modes0.csv.gz": "3c42931919682ca0e8433039725644ffe6744c2570cafdb6dceea8b60906f9ed",
+    "modes1.csv.gz": "98bd0669e894274156560380ac941c4b7ae991ca69a65bdcbda4a91cf8ad5eaa",
+    "modes2.csv.gz": "9a3fd58f30a1f6459574f093418856ab43cc2d12e116063821dd27aadb868cc0",
+    "modes3.csv.gz": "619921e62ce946d8c85ab7609fb621f2dff9d92ab38776cb07364e2592a45b93",
+    "poles0.csv.gz": "51e99c019fe330a2b6ff707d4f42459560a646473194e76237b0b326e2e5a46e",
+    "poles1.csv.gz": "6bf88e644cd3ce8d36bfcc5f4330a603f4f0962bd81148beb88c97d7f0211cfe",
+    "poles2.csv.gz": "d95553d99470f06233b5b95691fea2823a84b42a5554b6ec33b9319532d6bbe2",
+    "poles3.csv.gz": "6a514796f5423105a1f15efb55869d06355ce604ec919d071301bee367ff1782",
+    "scores0.csv.gz": "f1765d16196b4928d991885df47977307dc91efcfc73735ca1d4fd5f7d33b3a5",
+    "scores1.csv.gz": "b5e1d29fa764c6a3303d8bff21c5ec7816d600fc2b640e49e15e1664aa9bed3f",
+    "scores2.csv.gz": "424d27f7a0d1b2f5c6c4e9dfd6cad2df4f2c002228e34fc95843052dffa06763",
+    "scores3.csv.gz": "a3fbfa63911669496a079f4d1c9306c3182909456f6d90964fd97ddad663a7a7",
+    "source.txt": "96997d480f89e230642ee1b7d1a7ff6c240ade8432da3a35a3413805a3b92516",
+    "systems0.csv.gz": "17ab867507fbc906286fd5d4417796dcdb3b20b89e4c353c98f669827d5bfd1f",
+    "systems1.csv.gz": "519df51eb6d1c5d048688ed8e354427eeb216b4f2cb94ab74c615ee7373cbf46",
+    "systems2.csv.gz": "41ece445f3c7d3b8d2bda7f1a39f0764205b895cdf1ff866860f4992155d31f7",
+    "systems3.csv.gz": "a40715fd761d8244fb7f6b51af4f39df3e6928327285099215ccdd703c00588d"
+  },
+  "head": "7f80abce0d74df21c17bd41e14bef4d29b14cfdf",
+  "legacy": "28a6193c4018206eb5432ed5bd81e8ed9801b61b6689f645cf4099c02a88a1d2",
+  "nfe": 49152,
+  "parents": 16,
+  "part": "DEV",
+  "regression": {},
+  "scores": 3840,
+  "teacher": "63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f",
+  "train": "4097770b7b731ac522645f6d7c37b22d3fb1a70f1061c298baec60650ed6ea13",
+  "updates": 0,
+  "white": 512,
+  "workers": [
+    {
+      "nfe": 12288,
+      "rows": {
+        "geometry": 3456,
+        "inputs": 512,
+        "modes": 5760,
+        "poles": 5368,
+        "scores": 960,
+        "systems": 4
+      },
+      "seconds": 316.7565116882324,
+      "white": 128
+    },
+    {
+      "nfe": 12288,
+      "rows": {
+        "geometry": 5760,
+        "inputs": 512,
+        "modes": 9600,
+        "poles": 6693,
+        "scores": 960,
+        "systems": 4
+      },
+      "seconds": 318.52625131607056,
+      "white": 128
+    },
+    {
+      "nfe": 12288,
+      "rows": {
+        "geometry": 3456,
+        "inputs": 512,
+        "modes": 5760,
+        "poles": 5170,
+        "scores": 960,
+        "systems": 4
+      },
+      "seconds": 316.1386921405792,
+      "white": 128
+    },
+    {
+      "nfe": 12288,
+      "rows": {
+        "geometry": 5760,
+        "inputs": 512,
+        "modes": 9600,
+        "poles": 6709,
+        "scores": 960,
+        "systems": 4
+      },
+      "seconds": 316.6478147506714,
+      "white": 128
+    }
+  ]
+}

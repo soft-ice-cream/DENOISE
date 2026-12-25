@@ -1,0 +1,14 @@
+M1 https://info.ippt.gov.pl/~ljank/benchmark/modified_M1.7z 457692dffb0e0350a59fa84ccce27e46f1ed0750ed4eb083adb1b5fe611ada8d 36 ['M1_E1Z_S1Z_Test_1.txt', 'M1_E1Z_S1Z_Test_2.txt', 'M1_E1Z_S1Z_Test_3.txt']
+M3 https://info.ippt.gov.pl/~ljank/benchmark/modified_M3.7z 4e4dd37d605bd43b114047ee013cf2b57ba7f3f8fe477080b853bf152d122467 36 ['M3_E1Z_S1Z_Test_1.txt', 'M3_E1Z_S1Z_Test_2.txt', 'M3_E1Z_S1Z_Test_3.txt']
+M4 https://info.ippt.gov.pl/~ljank/benchmark/modified_M4.7z d0a6b82286cd93b67f94a585d9b3cb2ff51b4fc1c7cc587303eb14c35a46d786 36 ['M4_E1Z_S1Z_Test_1.txt', 'M4_E1Z_S1Z_Test_2.txt', 'M4_E1Z_S1Z_Test_3.txt']
+M2-M5 https://info.ippt.gov.pl/~ljank/benchmark/modified_M2-M5.7z ccba9fbed1c644cd2a8e15d25f1326c4af7dd834c8caf1e57f93e8448b3e6b4f 36 ['M2-M5_E1Z_S1Z_Test_1.txt', 'M2-M5_E1Z_S1Z_Test_2.txt', 'M2-M5_E1Z_S1Z_Test_3.txt']
+M3-M4 https://info.ippt.gov.pl/~ljank/benchmark/modified_M3-M4.7z bce234f1d45b2a32bce49c1027c97c0db3aa1caf94f4674363cfa12b7231faf6 36 ['M3-M4_E1Z_S1Z_Test_1.txt', 'M3-M4_E1Z_S1Z_Test_2.txt', 'M3-M4_E1Z_S1Z_Test_3.txt']
+M3-M5 https://info.ippt.gov.pl/~ljank/benchmark/modified_M3-M5.7z 89d5e261a662e4611de44b1a0aa5392d0d90a5299061f909956234766c0b8f0c 36 ['M3-M5_E1Z_S1Z_Test_1.txt', 'M3-M5_E1Z_S1Z_Test_2.txt', 'M3-M5_E1Z_S1Z_Test_3.txt']
+scored T 2 2 540 3456 98.33
+scored T 3 3 540 3456 99.22
+scored T 1 1 540 3456 99.53
+scored T 0 0 540 3456 99.69
+scored T 1 5 1080 6912 163.46
+scored T 0 4 1080 6912 165.34
+replay T {'n': 1512, 'max_delta': {'P': 0.0, 'R': 0.0, 'J': 0.0, 'unmatched': 0.0, 'rejected': 0.0, 'paired': 0.0, 'f1': 0.0, 'forecast': 7.707199989326341e-09, 'modal_frf': 1.498250001841228e-08, 'direct_frf': 9.192600014529262e-09}, 'same_counts': 1512, 'exact_scores_1e_8': False, 'exact_wave_spectra': {'replay_MC': 0.75, 'replay_Wjoint': 1.0, 'replay_CC': 0.75, 'replay_M': 0.75}}
+verified T 3240 189.9

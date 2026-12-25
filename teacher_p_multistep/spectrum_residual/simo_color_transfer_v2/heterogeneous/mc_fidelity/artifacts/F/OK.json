@@ -1,0 +1,128 @@
+{
+  "code": {
+    "PROTOCOL.md": "23f0debdf74df28367b2a6112757499dfae89db1529ef6741894e3cadc8e82fc",
+    "THEORY.md": "0053fc06c59cda854c98c2f0ad436163de955c155a625506a731b655d08ce096",
+    "mfbench.py": "ec8db17889869cc11d54a2ada2c9ef7bae181fc96008162ab8468c58c0519a16",
+    "mfdata.py": "054c9741ea1266ba434df7f5967c8b3bb45c42ff29bc96179853262e3b17b5b8",
+    "mfmodel.py": "2bc5fcdd373e3631ed98bcf55d74085a20fadb4bfc026ef19cbd4c91917c8c3c",
+    "mfops.py": "53e76fcc26f992afc9e69d9844a2a7ca1f70c1f3820887a6c85651e267f57a27",
+    "mfscore.py": "48624e7d573622224d6e92f0fca26c0b853fa61aae243649eead19a105075717",
+    "mftrain.py": "58cf31882987f760e1cc15d85ac39a0a718370c3ccc922af12fd8f2f369b9398",
+    "preflight.py": "ac2aad94215fbd2e7f5c622dad82252c23305cde32c5e5ef417c498aca9d386a"
+  },
+  "elapsed": 562.4094822406769,
+  "files": {
+    "geometry0.csv.gz": "e7beb02801ee5ccce39cbbc5e187f333ae2832ebad348402bb0e849a4e1568d3",
+    "geometry1.csv.gz": "ef077af96c7bcb7cce4724258da9588d9e2fdc49b0c3b9d2d36f963b08195db2",
+    "geometry2.csv.gz": "f22b1f539c6d53b62694b2da37a495bb9e6c161c8b64bc5f83c721fa932c1ae4",
+    "geometry3.csv.gz": "d4accadc0465e989e0602831d718002a3943bda9da3082eac34a573a12cb9bbc",
+    "inputs0.csv.gz": "50b5abca665dd26a09a929e12993a90cd334aa9dada7372afd2b5c118817f919",
+    "inputs1.csv.gz": "5bb1134527210de141f8dccf384013e8b725a6cb689841d15e73b30464659c65",
+    "inputs2.csv.gz": "2ed91d38c386419d9659c64d5b6439b55452acf00287da35fb28aaf71e9a76ac",
+    "inputs3.csv.gz": "1d275a6f7d8983fec58d34f5870a8f9dd0f20583f682c5b48ff5a3843a367919",
+    "modes0.csv.gz": "a2954ddf2d0bdf9fa2f149ca00e1f9ad5676e1437321fd57c49a5dfcb6db551a",
+    "modes1.csv.gz": "a377c5c3f1a0c00e862220c96449a3313a129c8b2f871ba7eafb946b8319e701",
+    "modes2.csv.gz": "51f6da340009e9108b38765b62237c440f904542e1fa8f17542714ca711ced1f",
+    "modes3.csv.gz": "46b9409d1433db347caf1c67d2e41e7ff0ba8330562b1e357940e1387bddf6d8",
+    "poles0.csv.gz": "9d105b74eba048ae6bf2a932d165b894661599b26b61f6a062fb250a539f2c23",
+    "poles1.csv.gz": "c7d00e98509e4e44ebe54125943989c37168f95bd911e8293f40ec1625202607",
+    "poles2.csv.gz": "81d9bc784da2f6992f4f053da0a517666139ed66bed3105f476c6dec24bca295",
+    "poles3.csv.gz": "0082c7fba525e983ac5f541f5cc23e11c469966bd3e1198117b0cf94386dea7e",
+    "scores0.csv.gz": "f5b0da1c85c1a09f7e05494ab965dc9b4e1cf1d82c5c42d73ed651a4f494b2d1",
+    "scores1.csv.gz": "1be5b37a65a7ed6b8b9cc3e8df777cffd6b23ef3e54a404b6865284be48e5448",
+    "scores2.csv.gz": "d329259cecfead708be6d81859ec93f6451c249710130d9cd20f50a98680cd9e",
+    "scores3.csv.gz": "28019bc1f98400be6f8b9d64c7995210b976b17d37874a7414c72abb83998d00",
+    "source.txt": "96997d480f89e230642ee1b7d1a7ff6c240ade8432da3a35a3413805a3b92516",
+    "systems0.csv.gz": "8cb678149aaf04db75922a2caa63d0c54dc2ddc49647a5f4fe34f7bd9ea3b2f3",
+    "systems1.csv.gz": "5a9cc6fed608bc3a1eee9e85b6976c1f91e5ae52bb8361d8f006fb22fc077834",
+    "systems2.csv.gz": "3ea308e93ec27c32ddff14fe1d1211939d615c549a62aa72ec301123eabfc6fd",
+    "systems3.csv.gz": "d8df62061cd5432f1aed5691eaa709188fe797a0aa2421b867d6478f10d21404"
+  },
+  "head": "7f80abce0d74df21c17bd41e14bef4d29b14cfdf",
+  "legacy": "28a6193c4018206eb5432ed5bd81e8ed9801b61b6689f645cf4099c02a88a1d2",
+  "nfe": 55296,
+  "parents": 16,
+  "part": "F",
+  "regression": {
+    "exact_scores_1e_8": false,
+    "exact_wave_spectra": {
+      "replay_CC": 0.75,
+      "replay_M": 0.75,
+      "replay_MC": 0.75,
+      "replay_Wjoint": 1.0
+    },
+    "max_delta": {
+      "J": 0.0,
+      "P": 0.0,
+      "R": 0.0,
+      "direct_frf": 1.5743399972567573e-08,
+      "f1": 0.0,
+      "forecast": 3.784509999826824e-08,
+      "modal_frf": 4.2680599998679014e-08,
+      "paired": 0.0,
+      "rejected": 0.0,
+      "unmatched": 0.0
+    },
+    "n": 4032,
+    "same_counts": 4032
+  },
+  "scores": 8640,
+  "teacher": "63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f",
+  "train": "4097770b7b731ac522645f6d7c37b22d3fb1a70f1061c298baec60650ed6ea13",
+  "updates": 0,
+  "white": 0,
+  "workers": [
+    {
+      "nfe": 13824,
+      "rows": {
+        "geometry": 19224,
+        "inputs": 144,
+        "modes": 32040,
+        "poles": 14735,
+        "scores": 2160,
+        "systems": 4
+      },
+      "seconds": 489.0718810558319,
+      "white": 0
+    },
+    {
+      "nfe": 13824,
+      "rows": {
+        "geometry": 17928,
+        "inputs": 144,
+        "modes": 29880,
+        "poles": 13070,
+        "scores": 2160,
+        "systems": 4
+      },
+      "seconds": 486.8511595726013,
+      "white": 0
+    },
+    {
+      "nfe": 13824,
+      "rows": {
+        "geometry": 16308,
+        "inputs": 144,
+        "modes": 27180,
+        "poles": 11371,
+        "scores": 2160,
+        "systems": 4
+      },
+      "seconds": 487.1147680282593,
+      "white": 0
+    },
+    {
+      "nfe": 13824,
+      "rows": {
+        "geometry": 17388,
+        "inputs": 144,
+        "modes": 28980,
+        "poles": 14506,
+        "scores": 2160,
+        "systems": 4
+      },
+      "seconds": 490.20327162742615,
+      "white": 0
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+scored F 2 2 540 3456 119.91
+scored F 0 0 540 3456 121.37
+scored F 1 1 540 3456 122.01
+scored F 3 3 540 3456 122.17
+scored F 2 6 1080 6912 239.31
+scored F 1 5 1080 6912 241.06
+scored F 0 4 1080 6912 242.14
+scored F 3 7 1080 6912 243.64
+scored F 2 10 1620 10368 361.66
+scored F 1 9 1620 10368 362.53
+scored F 0 8 1620 10368 365.11
+scored F 3 11 1620 10368 367.28
+scored F 1 13 2160 13824 484.54
+scored F 2 14 2160 13824 484.99
+scored F 0 12 2160 13824 487.42
+scored F 3 15 2160 13824 488.67
+replay F {'n': 4032, 'max_delta': {'P': 0.0, 'R': 0.0, 'J': 0.0, 'unmatched': 0.0, 'rejected': 0.0, 'paired': 0.0, 'f1': 0.0, 'forecast': 3.784509999826824e-08, 'modal_frf': 4.2680599998679014e-08, 'direct_frf': 1.5743399972567573e-08}, 'same_counts': 4032, 'exact_scores_1e_8': False, 'exact_wave_spectra': {'replay_MC': 0.75, 'replay_Wjoint': 1.0, 'replay_CC': 0.75, 'replay_M': 0.75}}
+verified F 8640 562.4
