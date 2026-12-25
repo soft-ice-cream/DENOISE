@@ -58,9 +58,14 @@ jobs:
           cp artifacts/hcstat/source.txt artifacts/hcplots/source.txt
           python -u charts.py 2>&1 | tee artifacts/hcplots/console.log
           test -f artifacts/hcplots/OK.json
+          test ! -e artifacts/hcseal
+          mkdir -p artifacts/hcseal
+          cp artifacts/hcstat/source.txt artifacts/hcseal/source.txt
+          python -u verify_heads.py 2>&1 | tee artifacts/hcseal/console.log
+          test -f artifacts/hcseal/OK.json
       - run: |
           git pull --ff-only origin main
-          git add --sparse -f "$A/artifacts/hcstat" "$A/artifacts/hcplots"
+          git add --sparse -f "$A/artifacts/hcstat" "$A/artifacts/hcplots" "$A/artifacts/hcseal"
           git diff --cached --check -- . ":!*.csv" ":!*.csv.gz" ":!*.log"
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
