@@ -1,0 +1,66 @@
+{
+  "archived_history": "8465db5c5dec378ce22396e7b9bf218a35a45ee099c5b099ad4088811686a7f8",
+  "capability": "AVX512",
+  "code": {
+    "PROTOCOL.md": "23f0debdf74df28367b2a6112757499dfae89db1529ef6741894e3cadc8e82fc",
+    "THEORY.md": "0053fc06c59cda854c98c2f0ad436163de955c155a625506a731b655d08ce096",
+    "mfbench.py": "ec8db17889869cc11d54a2ada2c9ef7bae181fc96008162ab8468c58c0519a16",
+    "mfcompare.py": "ecdcfd0a704951106c3e4f19de7dd4c3d66d8d14a44545ee9135a56566e5c43f",
+    "mfdata.py": "054c9741ea1266ba434df7f5967c8b3bb45c42ff29bc96179853262e3b17b5b8",
+    "mfmodel.py": "2bc5fcdd373e3631ed98bcf55d74085a20fadb4bfc026ef19cbd4c91917c8c3c",
+    "mfops.py": "53e76fcc26f992afc9e69d9844a2a7ca1f70c1f3820887a6c85651e267f57a27",
+    "mfscore.py": "48624e7d573622224d6e92f0fca26c0b853fa61aae243649eead19a105075717",
+    "preflight.py": "ac2aad94215fbd2e7f5c622dad82252c23305cde32c5e5ef417c498aca9d386a"
+  },
+  "current": "ac7a5374770ffac4aa113c4777ad7fb329699b58bb68ef36880e2143827290a4",
+  "files": {
+    "replay_delta.csv": "e3908e42fdcba06be9a121dfe26a59fe2a9b19f7b6e7bfc2bda98b930f3bbd6d",
+    "source.txt": "192731e889a040cc8e08c07aa24463be4e82432ad7413710f625f0217ea3b08a",
+    "wrapper_pairs.csv": "fa7c69abad52466c20bad2aaeb59677bc7ea379c6bad3fc7338dd0e4de7796f4",
+    "wrapper_summary.csv": "24bc207e7993d25cbf41f5b051f07f1b5f5a63d108fa9b0de4ff026f5ff997e2"
+  },
+  "head": "ba02be004651dcdf56522d966cfbd309b910f701",
+  "legacy": "28a6193c4018206eb5432ed5bd81e8ed9801b61b6689f645cf4099c02a88a1d2",
+  "machine": "x86_64",
+  "summaries": [
+    {
+      "eq": 24,
+      "exact_new": 24,
+      "exact_old": 12,
+      "max_abs": 0.0,
+      "method": "CC",
+      "n": 24,
+      "relative": 0.0
+    },
+    {
+      "eq": 24,
+      "exact_new": 24,
+      "exact_old": 12,
+      "max_abs": 0.0,
+      "method": "M",
+      "n": 24,
+      "relative": 0.0
+    },
+    {
+      "eq": 24,
+      "exact_new": 24,
+      "exact_old": 12,
+      "max_abs": 0.0,
+      "method": "MC",
+      "n": 24,
+      "relative": 0.0
+    },
+    {
+      "eq": 24,
+      "exact_new": 24,
+      "exact_old": 24,
+      "max_abs": 0.0,
+      "method": "Wjoint",
+      "n": 24,
+      "relative": 0.0
+    }
+  ],
+  "teacher": "63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f",
+  "teacher_forwards": 1152,
+  "updates": 0
+}

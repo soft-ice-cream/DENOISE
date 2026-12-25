@@ -1,0 +1,5 @@
+method,n,eq,relative,max_abs,exact_old,exact_new
+CC,24,24,0.0,0.0,12,24
+M,24,24,0.0,0.0,12,24
+MC,24,24,0.0,0.0,12,24
+Wjoint,24,24,0.0,0.0,24,24
