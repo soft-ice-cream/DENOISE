@@ -1,0 +1,148 @@
+{
+  "5": {
+    "checks": [
+      {
+        "panel": "T",
+        "batch": "O",
+        "tests": {
+          "f1": true,
+          "held_modal": true,
+          "free_abs": false,
+          "fixed_abs": true
+        },
+        "passed": false
+      },
+      {
+        "panel": "T",
+        "batch": "V",
+        "tests": {
+          "f1": true,
+          "held_modal": true,
+          "free_abs": false,
+          "fixed_abs": true
+        },
+        "passed": false
+      },
+      {
+        "panel": "F",
+        "batch": "O",
+        "tests": {
+          "f1": true,
+          "held_modal": true,
+          "free_abs": false,
+          "fixed_abs": true
+        },
+        "passed": false
+      },
+      {
+        "panel": "F",
+        "batch": "V",
+        "tests": {
+          "f1": false,
+          "held_modal": true,
+          "free_abs": false,
+          "fixed_abs": true
+        },
+        "passed": false
+      },
+      {
+        "panel": "S",
+        "batch": "O",
+        "tests": {
+          "weak_hits": true,
+          "near_hits": true,
+          "fixed_abs": true,
+          "with_misses": false
+        },
+        "passed": false
+      },
+      {
+        "panel": "S",
+        "batch": "V",
+        "tests": {
+          "weak_hits": true,
+          "near_hits": true,
+          "fixed_abs": true,
+          "with_misses": false
+        },
+        "passed": false
+      },
+      {
+        "panel": "S",
+        "batch": "OV",
+        "upper": {
+          "fixed_abs": -0.11212749752717943,
+          "free_missed1": 0.14135977670680103
+        },
+        "passed": false
+      }
+    ],
+    "passed": false
+  },
+  "0": {
+    "checks": [
+      {
+        "panel": "T",
+        "batch": "O",
+        "tests": {
+          "f1": true,
+          "held_modal": true,
+          "free_abs": false
+        },
+        "passed": false
+      },
+      {
+        "panel": "T",
+        "batch": "V",
+        "tests": {
+          "f1": true,
+          "held_modal": true,
+          "free_abs": false
+        },
+        "passed": false
+      },
+      {
+        "panel": "F",
+        "batch": "O",
+        "tests": {
+          "f1": true,
+          "held_modal": true,
+          "free_abs": false
+        },
+        "passed": false
+      },
+      {
+        "panel": "F",
+        "batch": "V",
+        "tests": {
+          "f1": true,
+          "held_modal": true,
+          "free_abs": false
+        },
+        "passed": false
+      },
+      {
+        "panel": "S",
+        "batch": "O",
+        "tests": {
+          "weak_hits": false,
+          "near_hits": false
+        },
+        "passed": false
+      },
+      {
+        "panel": "S",
+        "batch": "V",
+        "tests": {
+          "weak_hits": true,
+          "near_hits": true
+        },
+        "passed": true
+      }
+    ],
+    "passed": false
+  },
+  "primary": false,
+  "both": false,
+  "outcome": "STOP"
+}
