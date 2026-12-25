@@ -1,0 +1,208 @@
+{
+ "nfe_selected": 262656,
+ "runs": [
+  {
+   "id": "51724149422",
+   "job": "simoc2-resrun-F00",
+   "log_sha": "de96ccfd9cb72eeb9a2747db9209d45b63f66769926ffee33a1ff6fb802f15a5",
+   "nfe": 43776,
+   "passed": [
+    "T",
+    "K",
+    "Q"
+   ],
+   "source": "58a145906f4b733dbd96e919df1690c690d4cd4c",
+   "stage": "initial",
+   "stopped_on_digest": false,
+   "used": 43776
+  },
+  {
+   "id": "51724149422",
+   "job": "simoc2-resrun-F01",
+   "log_sha": "1f3ee017534bb17547d0fa78eb5dc537e7c429169ad03d94d4fbccd46ef50212",
+   "nfe": 1536,
+   "passed": [],
+   "source": "58a145906f4b733dbd96e919df1690c690d4cd4c",
+   "stage": "initial",
+   "stopped_on_digest": true,
+   "used": 0
+  },
+  {
+   "id": "51724149422",
+   "job": "simoc2-resrun-F02",
+   "log_sha": "9ba0642fcd47327c1caa796bea76c5152e91b403f79d80aedfff8b440ad94021",
+   "nfe": 1536,
+   "passed": [],
+   "source": "58a145906f4b733dbd96e919df1690c690d4cd4c",
+   "stage": "initial",
+   "stopped_on_digest": true,
+   "used": 0
+  },
+  {
+   "id": "51724149422",
+   "job": "simoc2-resrun-F03",
+   "log_sha": "1ad52d39f1b983efa548f1c6b4e67fbc34f36b228001fb08aec0456f2d140256",
+   "nfe": 16128,
+   "passed": [
+    "T"
+   ],
+   "source": "58a145906f4b733dbd96e919df1690c690d4cd4c",
+   "stage": "initial",
+   "stopped_on_digest": true,
+   "used": 14592
+  },
+  {
+   "id": "51724149422",
+   "job": "simoc2-resrun-F04",
+   "log_sha": "354f69020a5a78ef3f7ec648535f6e8d887ec21197a9a3d16a83553653135142",
+   "nfe": 30720,
+   "passed": [
+    "T",
+    "K"
+   ],
+   "source": "58a145906f4b733dbd96e919df1690c690d4cd4c",
+   "stage": "initial",
+   "stopped_on_digest": true,
+   "used": 29184
+  },
+  {
+   "id": "51724149422",
+   "job": "simoc2-resrun-F05",
+   "log_sha": "f05cd9ec887cba6c5237fe25be4ec8c34ad91972d0210e771c4ddd2c9b187783",
+   "nfe": 1536,
+   "passed": [],
+   "source": "58a145906f4b733dbd96e919df1690c690d4cd4c",
+   "stage": "initial",
+   "stopped_on_digest": true,
+   "used": 0
+  },
+  {
+   "id": "51724865199",
+   "job": "simoc2-rescpu-chip0",
+   "nfe": 6912,
+   "source": "aa4ef513233dda6ec092964599e521787435b76b",
+   "stage": "numerical",
+   "used": 0
+  },
+  {
+   "id": "51724865199",
+   "job": "simoc2-rescpu-chip1",
+   "nfe": 6912,
+   "source": "aa4ef513233dda6ec092964599e521787435b76b",
+   "stage": "numerical",
+   "used": 0
+  },
+  {
+   "id": "51724865199",
+   "job": "simoc2-rescpu-chip2",
+   "nfe": 6912,
+   "source": "aa4ef513233dda6ec092964599e521787435b76b",
+   "stage": "numerical",
+   "used": 0
+  },
+  {
+   "id": "51725186947",
+   "job": "simoc2-resmatch-JKQ03",
+   "nfe": 15168,
+   "passed": [
+    "K"
+   ],
+   "source": "e417b49a75ce7dd9f4e0fbd101d12b4d4d6ee69a",
+   "stage": "matched",
+   "used": 14592
+  },
+  {
+   "id": "51725186947",
+   "job": "simoc2-resmatch-JTKQ01",
+   "nfe": 15552,
+   "passed": [
+    "Q"
+   ],
+   "source": "e417b49a75ce7dd9f4e0fbd101d12b4d4d6ee69a",
+   "stage": "matched",
+   "used": 14592
+  },
+  {
+   "id": "51725186947",
+   "job": "simoc2-resmatch-JTKQ02",
+   "nfe": 29952,
+   "passed": [
+    "K",
+    "Q"
+   ],
+   "source": "e417b49a75ce7dd9f4e0fbd101d12b4d4d6ee69a",
+   "stage": "matched",
+   "used": 29184
+  },
+  {
+   "id": "51725186947",
+   "job": "simoc2-resmatch-JTKQ05",
+   "nfe": 29952,
+   "passed": [
+    "K",
+    "Q"
+   ],
+   "source": "e417b49a75ce7dd9f4e0fbd101d12b4d4d6ee69a",
+   "stage": "matched",
+   "used": 29184
+  },
+  {
+   "id": "51726005589",
+   "job": "simoc2-resselect-JQ03",
+   "nfe": 14784,
+   "passed": [
+    "Q"
+   ],
+   "source": "11924c989e87f8bcd3500e49eff47d34833e7a85",
+   "stage": "matched",
+   "used": 14592
+  },
+  {
+   "id": "51726593470",
+   "job": "simoc2-resselect-JT02",
+   "nfe": 14976,
+   "passed": [
+    "T"
+   ],
+   "source": "c67cd98030aa4737bbd5b353bf5709d2d8d63a0b",
+   "stage": "matched",
+   "used": 14592
+  },
+  {
+   "id": "51726710174",
+   "job": "simoc2-resselect-JT05",
+   "nfe": 14976,
+   "passed": [
+    "T"
+   ],
+   "source": "c67cd98030aa4737bbd5b353bf5709d2d8d63a0b",
+   "stage": "matched",
+   "used": 14592
+  },
+  {
+   "id": "51727465418",
+   "job": "simoc2-resselect-JQ04",
+   "nfe": 14784,
+   "passed": [
+    "Q"
+   ],
+   "source": "42993c76b581a095820788e061a295d581724f46",
+   "stage": "matched",
+   "used": 14592
+  },
+  {
+   "id": "51727465418",
+   "job": "simoc2-resselect-JTK01",
+   "nfe": 29568,
+   "passed": [
+    "K",
+    "T"
+   ],
+   "source": "42993c76b581a095820788e061a295d581724f46",
+   "stage": "matched",
+   "used": 29184
+  }
+ ],
+ "total_nfe": 295680,
+ "updates": 0
+}

@@ -1,0 +1,77 @@
+{
+ "bs": "28a6193c4018206eb5432ed5bd81e8ed9801b61b6689f645cf4099c02a88a1d2",
+ "case": "M3",
+ "check": "a11112e5fea4206a1b87e586ccfec632f32d805587d7488b67799e342d62a15c",
+ "checks": 14592,
+ "files": {
+  "K_cross.csv.gz": "b5d6d3cc3df054c1e106175d18d62900d7fa21d7f89a50f48dd2968f6b7ac0ab",
+  "K_links.csv.gz": "297760defc6d053ed0f65ea7a40128f819ebbe605bf710150fd8cea0cd1b80cd",
+  "K_metrics.csv.gz": "34f0466708bd634b1f03ab9efc57194ce77d72ef931ff807803b347fc8e55844",
+  "K_poles.csv.gz": "15e898ab822a42cb784efb46a983eb70b28df74b1557a47ecbd64fc8924fce83",
+  "K_replayed.csv.gz": "638cc401c0490277deab1ae6e5570536f98ceb1451e4b6642b5241d0f0bbcb0a",
+  "Q_cross.csv.gz": "60a49701c212cc14289904e867eacac01cf56adfcf4a26be9b5405425528b01d",
+  "Q_links.csv.gz": "43e2ecc79056bff3f547d28fa6c29a214859245e03404399df1d6bc68834e2fa",
+  "Q_metrics.csv.gz": "e53006c729982175cf8f5789915fe67a099c84e2e73003382b36e19e7b59e628",
+  "Q_poles.csv.gz": "0f330e299f34804f6398fe8310791e1bfb118967e4c6b518ae800306d9875fca",
+  "Q_replayed.csv.gz": "05bcffba4097be5e1e3a0cda7134235a12205e38e3484c7ef96aeae2b9d01acf",
+  "T_cross.csv.gz": "b2b1ae4fb9a464c01d8d0677f10f27e2ec2cbb6225871e23aee575a3ca99d8e7",
+  "T_links.csv.gz": "e58922e08f2f2b2b897827beb4b34a0cfecb0087ec1e526e7a3db44730b5370b",
+  "T_metrics.csv.gz": "7e6f47ee8b0bd6d4456e02e60db9609063063b754daaba9b2134801d6247c7bf",
+  "T_poles.csv.gz": "63bae99c70e0335dae247c25a5c93e47e746959ada355a7250d6a46ebf8b022f",
+  "T_replayed.csv.gz": "f5132fb8631f17119a59d2848053508d8bb8b456ed80ada7b22315a4c7e63099"
+ },
+ "inputs": {
+  "K01": "d9b6a57082e21f878ec15322bc7b4a3148ac1d152483af0dc514a3d3b08ec71c",
+  "Q01": "807e86703f258546d2d77725f3ee51935b42100f917dd4e7870f82b5a25af53e",
+  "T01": "2d6dfa863ea368a6d6e6be6935ce4d026078f12cdf3db5f04405879097e7d510"
+ },
+ "max_mac_closure": 6.084022174945859e-14,
+ "modes": 79884,
+ "nfe": 43776,
+ "origin": {
+  "K01": {
+   "content": {
+    "K_cross.csv.gz": "ebf16cd7725c571116c503f3faf7d0b83ba9a45861ad0cad63838bfed5b0c9fe",
+    "K_links.csv.gz": "c1c41976821cf90e1f25e3855a51be087e412b531f6d6438a90325ea96623155",
+    "K_metrics.csv.gz": "1231d1b213b73482be432583d1c2d14f44afe428019aa7bc3716f81c44f880b5",
+    "K_poles.csv.gz": "07681bbcae2479286d6e568dc165de8e62719515a5a1c9e085ca2e51a6de6260",
+    "K_replayed.csv.gz": "c0e7e620def29bbcf9f1a0b1768a951474e3b5da538c94572270f6c73fab47f6"
+   },
+   "id": "51727465418",
+   "job": "simoc2-resselect-JTK01",
+   "source": "42993c76b581a095820788e061a295d581724f46",
+   "variant": "native"
+  },
+  "Q01": {
+   "content": {
+    "Q_cross.csv.gz": "dd4e829cdb90718d54b3b765aa326438f6fa3dd79cce4dd4abb05ec0a905a79d",
+    "Q_links.csv.gz": "6453559b9f1bf6d57e57319d883832db9343bc4346b977ae29ecfc8afded1197",
+    "Q_metrics.csv.gz": "7f2111c36b07a380262bf2da31418055afd83509d1fe0ad179adacae7ebd9294",
+    "Q_poles.csv.gz": "bb9d248be14583cd20cb04ee86fb8cced0239e35ae31518051baad1fd1a5501c",
+    "Q_replayed.csv.gz": "d518c26ecc66f892906b346895efe9365f0b656a5bb2f8ded415b74b3e39c905"
+   },
+   "id": "51725186947",
+   "job": "simoc2-resmatch-JTKQ01",
+   "source": "e417b49a75ce7dd9f4e0fbd101d12b4d4d6ee69a",
+   "variant": "native"
+  },
+  "T01": {
+   "content": {
+    "T_cross.csv.gz": "1631511b8e564d7d6ddf99e41b8f4e7ac367b89b948a52b57d0b53480622e38e",
+    "T_links.csv.gz": "4b27fb690305564f1d8b259060e9d68ccdc334edf6e93e544ea7983f133b1795",
+    "T_metrics.csv.gz": "c156526cda03c44cd61565aeba3a3a615eee470705bd72e9ce0defff94e92edc",
+    "T_poles.csv.gz": "04774dc317c34ad19a06a31f7952e120c35fb54a11f0c0341f71ebc9ea3653e8",
+    "T_replayed.csv.gz": "67089a956ab77927955b2c0732bfc30c0b9c50b6f186959491fceec35de57d6f"
+   },
+   "id": "51727465418",
+   "job": "simoc2-resselect-JTK01",
+   "source": "42993c76b581a095820788e061a295d581724f46",
+   "variant": "native"
+  }
+ },
+ "records": 9216,
+ "repetition": "18d9a25fb203741e43d6da862dd57ae360a15aa3e93b4aa1c827d9d375f2baec",
+ "teacher": "63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f",
+ "updates": 0,
+ "verified": 1056
+}

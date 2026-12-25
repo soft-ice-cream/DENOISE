@@ -1,0 +1,1155 @@
+[
+ {
+  "covered": [
+   "T01",
+   "K01",
+   "K02",
+   "Q02",
+   "T03",
+   "Q03",
+   "T04",
+   "K04",
+   "K05",
+   "Q05"
+  ],
+  "id": "51724865199",
+  "job": "simoc2-rescpu-chip0",
+  "maximum_relative": 4.738632267774764e-07,
+  "nfe": 6912,
+  "probes": [
+   {
+    "cpu": "AVX512",
+    "data": [
+     {
+      "exact": false,
+      "expected": "f87ad3b240ac7d2c0f334ac2d8b6446a1cece6bbed141c4276f2a68c4868d80f",
+      "got": "0fcdc53897ab9cbebaa14bd9143f366357b24197432d92eab0a0232025f93359",
+      "shard": "T00"
+     },
+     {
+      "exact": false,
+      "expected": "6bac68f5f6ed0b298f5bb89724a89fac3ce620e6b898ff8fc098112c0ce24306",
+      "got": "e9f0768eff9cb8d4c4b891deee055f0f5742456d481db371c938d0a9f2c8a2df",
+      "shard": "K00"
+     },
+     {
+      "exact": false,
+      "expected": "4a30cdba08d8caabb7d90c0713964e07f490c58b253bacc15064d8eaac0b17bd",
+      "got": "e00565bf5cb6f76a9475e4494d56c7c3a9a64151f4a584698080ba958f119a9f",
+      "shard": "Q00"
+     },
+     {
+      "exact": true,
+      "expected": "5bc61cc328355cfedf885dd4911dd5fd364d6d9d827da46ac5b36e477e45b1ff",
+      "got": "5bc61cc328355cfedf885dd4911dd5fd364d6d9d827da46ac5b36e477e45b1ff",
+      "shard": "T01"
+     },
+     {
+      "exact": true,
+      "expected": "7cff0bb499a81a86ef3e353dcec62f001d407924f461a8bc2c7fe605df366150",
+      "got": "7cff0bb499a81a86ef3e353dcec62f001d407924f461a8bc2c7fe605df366150",
+      "shard": "K01"
+     },
+     {
+      "exact": false,
+      "expected": "ee459c894f1355165af98d821b066267cd2370d620b022762bcc1aaf5ec1672e",
+      "got": "34f0b1750311b40bf5a8e7d08f5672339375303fd0e4f59274a309b08aad017a",
+      "shard": "Q01"
+     },
+     {
+      "exact": false,
+      "expected": "7292c432d6801e777a17811be90913115fc75b727c518c25d609709c51fcceda",
+      "got": "f027cd5cc69f48af1eb44853bff305c262d110998039017a463f684c0756e06a",
+      "shard": "T02"
+     },
+     {
+      "exact": true,
+      "expected": "b0da59f463d1239b2c3e7544e0c1936188913b5aaffb887410aad9e5a9341fa5",
+      "got": "b0da59f463d1239b2c3e7544e0c1936188913b5aaffb887410aad9e5a9341fa5",
+      "shard": "K02"
+     },
+     {
+      "exact": true,
+      "expected": "f6d5cee290bb3da2959b90f7415bce0c9c0528b230f48d0737fc2a422c1f49aa",
+      "got": "f6d5cee290bb3da2959b90f7415bce0c9c0528b230f48d0737fc2a422c1f49aa",
+      "shard": "Q02"
+     },
+     {
+      "exact": true,
+      "expected": "737c345b94859a8d1d1bdb939190e4c2c8502e8722d967b348f548bb6f52789d",
+      "got": "737c345b94859a8d1d1bdb939190e4c2c8502e8722d967b348f548bb6f52789d",
+      "shard": "T03"
+     },
+     {
+      "exact": false,
+      "expected": "e9167657701a7c1cb13d485cf0598f837aad722f3e58f169c08a691d3106637b",
+      "got": "9a398d1e93bef3129d684e83b9dc3fe95c4a69cb6be805a65711f48690cdefba",
+      "shard": "K03"
+     },
+     {
+      "exact": true,
+      "expected": "1916b5f8822b04eed6588be5bc00e4613f4bfef690de8d5465e9bb887c6d7725",
+      "got": "1916b5f8822b04eed6588be5bc00e4613f4bfef690de8d5465e9bb887c6d7725",
+      "shard": "Q03"
+     },
+     {
+      "exact": true,
+      "expected": "a99902b35c8f710bd6d52ce30642be1d01bb2d698753d43346fa59e8bec6d262",
+      "got": "a99902b35c8f710bd6d52ce30642be1d01bb2d698753d43346fa59e8bec6d262",
+      "shard": "T04"
+     },
+     {
+      "exact": true,
+      "expected": "de5d394daaa1411e759c12efecb3a090be30f736cfc6498370d372e295a14b0b",
+      "got": "de5d394daaa1411e759c12efecb3a090be30f736cfc6498370d372e295a14b0b",
+      "shard": "K04"
+     },
+     {
+      "exact": false,
+      "expected": "9c21294a131e7553cc4c7c5959802fc4f35e1e387cb9f3245b10090d255d3854",
+      "got": "ad046c275f8bd867baefe034cf4abca45a68c5864e0acc0f2aff72757cde3c07",
+      "shard": "Q04"
+     },
+     {
+      "exact": false,
+      "expected": "827f3221e2eff574a9da30d5c2757ebbb61458a4dfb7dee58cb16c989fb00842",
+      "got": "c32c7a4d7d05621d4524dd95e0cc4691976f2ccc776f1237382a8b44e7aafd6a",
+      "shard": "T05"
+     },
+     {
+      "exact": true,
+      "expected": "ab3fa73cec1b2c40e70a1feb91013e8ea7a156437353f4bfdc0ddbef5b888f5d",
+      "got": "ab3fa73cec1b2c40e70a1feb91013e8ea7a156437353f4bfdc0ddbef5b888f5d",
+      "shard": "K05"
+     },
+     {
+      "exact": true,
+      "expected": "a48d9b45f837bf4e74b8b850d737c691202034fb7c9b08e6aa1730c8026c5f1c",
+      "got": "a48d9b45f837bf4e74b8b850d737c691202034fb7c9b08e6aa1730c8026c5f1c",
+      "shard": "Q05"
+     }
+    ],
+    "model": "INTEL(R) XEON(R) PLATINUM 8573C",
+    "nfe": 3456,
+    "task": "native"
+   },
+   {
+    "cpu": "AVX2",
+    "data": [
+     {
+      "exact": false,
+      "expected": "f87ad3b240ac7d2c0f334ac2d8b6446a1cece6bbed141c4276f2a68c4868d80f",
+      "got": "e3a402d9be073e43f04fd681dc2c622f5d5c654f613cd3741f6dbcec90587644",
+      "shard": "T00"
+     },
+     {
+      "exact": false,
+      "expected": "6bac68f5f6ed0b298f5bb89724a89fac3ce620e6b898ff8fc098112c0ce24306",
+      "got": "ee63e64ded6e7c66fed5a01da1d6dda5fca604da344a0821505aa053c6535905",
+      "shard": "K00"
+     },
+     {
+      "exact": false,
+      "expected": "4a30cdba08d8caabb7d90c0713964e07f490c58b253bacc15064d8eaac0b17bd",
+      "got": "448fd4d4060e0ac1d6db38549892a02819e10f692d3130219c92e06f737c7a15",
+      "shard": "Q00"
+     },
+     {
+      "exact": false,
+      "expected": "5bc61cc328355cfedf885dd4911dd5fd364d6d9d827da46ac5b36e477e45b1ff",
+      "got": "2120c8cc664fc896bada578a02628bdbd13b9a1c5ca48ec4f9be14337b9b4016",
+      "shard": "T01"
+     },
+     {
+      "exact": false,
+      "expected": "7cff0bb499a81a86ef3e353dcec62f001d407924f461a8bc2c7fe605df366150",
+      "got": "5944e168441fd64da6941119442a7f38ec0390527ba701ad986501e404c289e8",
+      "shard": "K01"
+     },
+     {
+      "exact": false,
+      "expected": "ee459c894f1355165af98d821b066267cd2370d620b022762bcc1aaf5ec1672e",
+      "got": "1219e27ffb8e3e960fa1c88cd0539fd3d6459514159105375c62ce572d4c3fd0",
+      "shard": "Q01"
+     },
+     {
+      "exact": false,
+      "expected": "7292c432d6801e777a17811be90913115fc75b727c518c25d609709c51fcceda",
+      "got": "b53ccd5fccb5d02d3c4d3a52450d79c8e974da72d54a2e1a20f55fa472f160fb",
+      "shard": "T02"
+     },
+     {
+      "exact": false,
+      "expected": "b0da59f463d1239b2c3e7544e0c1936188913b5aaffb887410aad9e5a9341fa5",
+      "got": "2ca123bcd50127a1436dd5b9627adfdcc6fcb6bcbe7c429979492c21fc187242",
+      "shard": "K02"
+     },
+     {
+      "exact": false,
+      "expected": "f6d5cee290bb3da2959b90f7415bce0c9c0528b230f48d0737fc2a422c1f49aa",
+      "got": "ee981cfe39520d7fd3cc4c8a206c12ed654ea5a7596e04440c1c1af8fd01e31a",
+      "shard": "Q02"
+     },
+     {
+      "exact": false,
+      "expected": "737c345b94859a8d1d1bdb939190e4c2c8502e8722d967b348f548bb6f52789d",
+      "got": "745a55de32e212f3fa098e90ec3767cf7aae6c9e5cbbd1a2f96a61b65ee2160e",
+      "shard": "T03"
+     },
+     {
+      "exact": false,
+      "expected": "e9167657701a7c1cb13d485cf0598f837aad722f3e58f169c08a691d3106637b",
+      "got": "ddce5b7224d85de38cffc03141d54c3b201a9706e07cfd900d579d27a0a1cdd9",
+      "shard": "K03"
+     },
+     {
+      "exact": false,
+      "expected": "1916b5f8822b04eed6588be5bc00e4613f4bfef690de8d5465e9bb887c6d7725",
+      "got": "7716c7703a57f61c27968873414a6bc6b649e7ff836c5122183f023cf87d7c66",
+      "shard": "Q03"
+     },
+     {
+      "exact": false,
+      "expected": "a99902b35c8f710bd6d52ce30642be1d01bb2d698753d43346fa59e8bec6d262",
+      "got": "ab804d148dbf59e62069dc05b302b94917b6ec306ea8c6b9f9e6ad8916e2a5c9",
+      "shard": "T04"
+     },
+     {
+      "exact": false,
+      "expected": "de5d394daaa1411e759c12efecb3a090be30f736cfc6498370d372e295a14b0b",
+      "got": "e315500c067a0ea20b19155c49c733791267341c5c38e4b79c64f72d6305aee9",
+      "shard": "K04"
+     },
+     {
+      "exact": false,
+      "expected": "9c21294a131e7553cc4c7c5959802fc4f35e1e387cb9f3245b10090d255d3854",
+      "got": "d908745dda5f54133ddb365358c731cd6ca41acfb38daf225c6b4880f54219a5",
+      "shard": "Q04"
+     },
+     {
+      "exact": false,
+      "expected": "827f3221e2eff574a9da30d5c2757ebbb61458a4dfb7dee58cb16c989fb00842",
+      "got": "c03fdd11d6d17f70afc763be674c02778ea6285a3f3c7fac2a0d22b0b5f1205b",
+      "shard": "T05"
+     },
+     {
+      "exact": false,
+      "expected": "ab3fa73cec1b2c40e70a1feb91013e8ea7a156437353f4bfdc0ddbef5b888f5d",
+      "got": "e38bd8a9bf3ef2d0fedc435e80f5b872b747bdaeeb8ed74ab30692afe634220b",
+      "shard": "K05"
+     },
+     {
+      "exact": false,
+      "expected": "a48d9b45f837bf4e74b8b850d737c691202034fb7c9b08e6aa1730c8026c5f1c",
+      "got": "f80ea0709eee12c9c3a8e4f5302c4948083ea9ae2aeb7c658f5743673c2cc1ed",
+      "shard": "Q05"
+     }
+    ],
+    "model": "INTEL(R) XEON(R) PLATINUM 8573C",
+    "nfe": 3456,
+    "task": "avx2"
+   }
+  ],
+  "source": "aa4ef513233dda6ec092964599e521787435b76b",
+  "updates": 0
+ },
+ {
+  "covered": [
+   "T00",
+   "K00",
+   "Q00",
+   "Q01",
+   "T02",
+   "K03",
+   "Q04",
+   "T05"
+  ],
+  "id": "51724865199",
+  "job": "simoc2-rescpu-chip1",
+  "maximum_relative": 4.685191070578171e-07,
+  "nfe": 6912,
+  "probes": [
+   {
+    "cpu": "AVX512",
+    "data": [
+     {
+      "exact": true,
+      "expected": "f87ad3b240ac7d2c0f334ac2d8b6446a1cece6bbed141c4276f2a68c4868d80f",
+      "got": "f87ad3b240ac7d2c0f334ac2d8b6446a1cece6bbed141c4276f2a68c4868d80f",
+      "shard": "T00"
+     },
+     {
+      "exact": true,
+      "expected": "6bac68f5f6ed0b298f5bb89724a89fac3ce620e6b898ff8fc098112c0ce24306",
+      "got": "6bac68f5f6ed0b298f5bb89724a89fac3ce620e6b898ff8fc098112c0ce24306",
+      "shard": "K00"
+     },
+     {
+      "exact": true,
+      "expected": "4a30cdba08d8caabb7d90c0713964e07f490c58b253bacc15064d8eaac0b17bd",
+      "got": "4a30cdba08d8caabb7d90c0713964e07f490c58b253bacc15064d8eaac0b17bd",
+      "shard": "Q00"
+     },
+     {
+      "exact": false,
+      "expected": "5bc61cc328355cfedf885dd4911dd5fd364d6d9d827da46ac5b36e477e45b1ff",
+      "got": "178a840e5e99c7b9a5933d43c9d4d98a81575213d9a5c70ae0c7124ea649eaad",
+      "shard": "T01"
+     },
+     {
+      "exact": false,
+      "expected": "7cff0bb499a81a86ef3e353dcec62f001d407924f461a8bc2c7fe605df366150",
+      "got": "a35aeec4776c971c67a7755b867f820b5790f87533edce373e83e23f96f8e5af",
+      "shard": "K01"
+     },
+     {
+      "exact": true,
+      "expected": "ee459c894f1355165af98d821b066267cd2370d620b022762bcc1aaf5ec1672e",
+      "got": "ee459c894f1355165af98d821b066267cd2370d620b022762bcc1aaf5ec1672e",
+      "shard": "Q01"
+     },
+     {
+      "exact": false,
+      "expected": "7292c432d6801e777a17811be90913115fc75b727c518c25d609709c51fcceda",
+      "got": "51f8086800d4d1194eec831719e125ca59f76cc4ebed7947fbb7133182343730",
+      "shard": "T02"
+     },
+     {
+      "exact": false,
+      "expected": "b0da59f463d1239b2c3e7544e0c1936188913b5aaffb887410aad9e5a9341fa5",
+      "got": "fcf205da6887f3ed747a582623b49b923c82ee12b8754d055fd41553ab6268d6",
+      "shard": "K02"
+     },
+     {
+      "exact": false,
+      "expected": "f6d5cee290bb3da2959b90f7415bce0c9c0528b230f48d0737fc2a422c1f49aa",
+      "got": "f55f7f2257156ab4a465693747377a36aa32dd029332624955c8d1cc9c146bc1",
+      "shard": "Q02"
+     },
+     {
+      "exact": false,
+      "expected": "737c345b94859a8d1d1bdb939190e4c2c8502e8722d967b348f548bb6f52789d",
+      "got": "b5e912959a588d8b09705d7a9203c09c03d1f45227403737cab0f1a1375f6f44",
+      "shard": "T03"
+     },
+     {
+      "exact": true,
+      "expected": "e9167657701a7c1cb13d485cf0598f837aad722f3e58f169c08a691d3106637b",
+      "got": "e9167657701a7c1cb13d485cf0598f837aad722f3e58f169c08a691d3106637b",
+      "shard": "K03"
+     },
+     {
+      "exact": false,
+      "expected": "1916b5f8822b04eed6588be5bc00e4613f4bfef690de8d5465e9bb887c6d7725",
+      "got": "c00da2799e801293c71126f8a61cac0a4e9a72a8251c2661ac3e76b1658e8060",
+      "shard": "Q03"
+     },
+     {
+      "exact": false,
+      "expected": "a99902b35c8f710bd6d52ce30642be1d01bb2d698753d43346fa59e8bec6d262",
+      "got": "a31028c4ea5cf3f60d9b6cac5be864c08f3b88257fe330e2787dd4760004f823",
+      "shard": "T04"
+     },
+     {
+      "exact": false,
+      "expected": "de5d394daaa1411e759c12efecb3a090be30f736cfc6498370d372e295a14b0b",
+      "got": "da07e7c9613a7ca72538936bfac1db91316cce3cb2b9cb02b4bcba3f238a0b34",
+      "shard": "K04"
+     },
+     {
+      "exact": true,
+      "expected": "9c21294a131e7553cc4c7c5959802fc4f35e1e387cb9f3245b10090d255d3854",
+      "got": "9c21294a131e7553cc4c7c5959802fc4f35e1e387cb9f3245b10090d255d3854",
+      "shard": "Q04"
+     },
+     {
+      "exact": false,
+      "expected": "827f3221e2eff574a9da30d5c2757ebbb61458a4dfb7dee58cb16c989fb00842",
+      "got": "56e6681e9f9947ce67f04a279a948b5baf47e7e73610d5ee50558c0a31831292",
+      "shard": "T05"
+     },
+     {
+      "exact": false,
+      "expected": "ab3fa73cec1b2c40e70a1feb91013e8ea7a156437353f4bfdc0ddbef5b888f5d",
+      "got": "656d18cca2eee8cb67fd3683928870821bd1c5e5d42a24f2eb5deece402dcb94",
+      "shard": "K05"
+     },
+     {
+      "exact": false,
+      "expected": "a48d9b45f837bf4e74b8b850d737c691202034fb7c9b08e6aa1730c8026c5f1c",
+      "got": "fce8e259f656b8598c71dc6bee784ac923348f26b26f9bebf5170b4ec98a3383",
+      "shard": "Q05"
+     }
+    ],
+    "model": "AMD EPYC 9V45 96-Core Processor",
+    "nfe": 3456,
+    "task": "native"
+   },
+   {
+    "cpu": "AVX2",
+    "data": [
+     {
+      "exact": false,
+      "expected": "f87ad3b240ac7d2c0f334ac2d8b6446a1cece6bbed141c4276f2a68c4868d80f",
+      "got": "0d372cfd1f965bed4917e78b3624cef397a2407221e1ee81e304b366cc521c35",
+      "shard": "T00"
+     },
+     {
+      "exact": false,
+      "expected": "6bac68f5f6ed0b298f5bb89724a89fac3ce620e6b898ff8fc098112c0ce24306",
+      "got": "989009cddbbbf16da5984a0be66d88a98c390c4a095a5149043cacba4afdf2c3",
+      "shard": "K00"
+     },
+     {
+      "exact": false,
+      "expected": "4a30cdba08d8caabb7d90c0713964e07f490c58b253bacc15064d8eaac0b17bd",
+      "got": "491bc2942037315d45ca6247dbe90fb380a5a5ad806e4899f1f07ff86f20e983",
+      "shard": "Q00"
+     },
+     {
+      "exact": false,
+      "expected": "5bc61cc328355cfedf885dd4911dd5fd364d6d9d827da46ac5b36e477e45b1ff",
+      "got": "32d6f1faed90a225a3223117a46ffcbd54495e5fa897c3ddb2f8033a847bf6c6",
+      "shard": "T01"
+     },
+     {
+      "exact": false,
+      "expected": "7cff0bb499a81a86ef3e353dcec62f001d407924f461a8bc2c7fe605df366150",
+      "got": "9fcc8cdbb780ecf5ae2761438b4391614cbc2d99c6a369ca7de7f29f858de5bf",
+      "shard": "K01"
+     },
+     {
+      "exact": false,
+      "expected": "ee459c894f1355165af98d821b066267cd2370d620b022762bcc1aaf5ec1672e",
+      "got": "3818abbbe12fb0de70518b602f97a3096f7f70e5027abde0f0e465b2c11acf83",
+      "shard": "Q01"
+     },
+     {
+      "exact": true,
+      "expected": "7292c432d6801e777a17811be90913115fc75b727c518c25d609709c51fcceda",
+      "got": "7292c432d6801e777a17811be90913115fc75b727c518c25d609709c51fcceda",
+      "shard": "T02"
+     },
+     {
+      "exact": false,
+      "expected": "b0da59f463d1239b2c3e7544e0c1936188913b5aaffb887410aad9e5a9341fa5",
+      "got": "21cfb9cc403607320a8941121edffd212850bf627f4e9d8d6062a69db51b3f11",
+      "shard": "K02"
+     },
+     {
+      "exact": false,
+      "expected": "f6d5cee290bb3da2959b90f7415bce0c9c0528b230f48d0737fc2a422c1f49aa",
+      "got": "01acf6602d343aac801d751820d65daf4e7e399eb015cad825b9979ee5578e70",
+      "shard": "Q02"
+     },
+     {
+      "exact": false,
+      "expected": "737c345b94859a8d1d1bdb939190e4c2c8502e8722d967b348f548bb6f52789d",
+      "got": "a65da28fb09b50b9032a5fd016612a16bbd466349503d6af7cbbb653efb75025",
+      "shard": "T03"
+     },
+     {
+      "exact": false,
+      "expected": "e9167657701a7c1cb13d485cf0598f837aad722f3e58f169c08a691d3106637b",
+      "got": "ff96d132d8c4d7641481db17359a97d9758abf1109e8c4279341f952c853e81d",
+      "shard": "K03"
+     },
+     {
+      "exact": false,
+      "expected": "1916b5f8822b04eed6588be5bc00e4613f4bfef690de8d5465e9bb887c6d7725",
+      "got": "7259bd1d700492fc6cab778f40e82e3a3a98976f1afc8138f014c6f1fa3cc26d",
+      "shard": "Q03"
+     },
+     {
+      "exact": false,
+      "expected": "a99902b35c8f710bd6d52ce30642be1d01bb2d698753d43346fa59e8bec6d262",
+      "got": "d5ed85af42eb555bb2685f807f625e562222364ac68f164493f3990c902832b4",
+      "shard": "T04"
+     },
+     {
+      "exact": false,
+      "expected": "de5d394daaa1411e759c12efecb3a090be30f736cfc6498370d372e295a14b0b",
+      "got": "3e8b6aa52b47bf5e417d05ebccc068b8b48c330b66280a581d23ef69bd281556",
+      "shard": "K04"
+     },
+     {
+      "exact": false,
+      "expected": "9c21294a131e7553cc4c7c5959802fc4f35e1e387cb9f3245b10090d255d3854",
+      "got": "225d3c661d827afada257f5bde85cbd8d2742f3be693cf16f7aa6cf276627ca5",
+      "shard": "Q04"
+     },
+     {
+      "exact": true,
+      "expected": "827f3221e2eff574a9da30d5c2757ebbb61458a4dfb7dee58cb16c989fb00842",
+      "got": "827f3221e2eff574a9da30d5c2757ebbb61458a4dfb7dee58cb16c989fb00842",
+      "shard": "T05"
+     },
+     {
+      "exact": false,
+      "expected": "ab3fa73cec1b2c40e70a1feb91013e8ea7a156437353f4bfdc0ddbef5b888f5d",
+      "got": "0b6381d1a6955f4ba1de56ebebaddd8c4b1977b055298ea9f221e6b29d575686",
+      "shard": "K05"
+     },
+     {
+      "exact": false,
+      "expected": "a48d9b45f837bf4e74b8b850d737c691202034fb7c9b08e6aa1730c8026c5f1c",
+      "got": "c96ecc18c011d6b315d580fa751c3f74462e1fdee97312707c1a61b9e3b2a84f",
+      "shard": "Q05"
+     }
+    ],
+    "model": "AMD EPYC 9V45 96-Core Processor",
+    "nfe": 3456,
+    "task": "avx2"
+   }
+  ],
+  "source": "aa4ef513233dda6ec092964599e521787435b76b",
+  "updates": 0
+ },
+ {
+  "covered": [
+   "T01",
+   "K01",
+   "K02",
+   "Q02",
+   "T03",
+   "Q03",
+   "T04",
+   "K04",
+   "K05",
+   "Q05"
+  ],
+  "id": "51724865199",
+  "job": "simoc2-rescpu-chip2",
+  "maximum_relative": 4.738632267774764e-07,
+  "nfe": 6912,
+  "probes": [
+   {
+    "cpu": "AVX512",
+    "data": [
+     {
+      "exact": false,
+      "expected": "f87ad3b240ac7d2c0f334ac2d8b6446a1cece6bbed141c4276f2a68c4868d80f",
+      "got": "0fcdc53897ab9cbebaa14bd9143f366357b24197432d92eab0a0232025f93359",
+      "shard": "T00"
+     },
+     {
+      "exact": false,
+      "expected": "6bac68f5f6ed0b298f5bb89724a89fac3ce620e6b898ff8fc098112c0ce24306",
+      "got": "e9f0768eff9cb8d4c4b891deee055f0f5742456d481db371c938d0a9f2c8a2df",
+      "shard": "K00"
+     },
+     {
+      "exact": false,
+      "expected": "4a30cdba08d8caabb7d90c0713964e07f490c58b253bacc15064d8eaac0b17bd",
+      "got": "e00565bf5cb6f76a9475e4494d56c7c3a9a64151f4a584698080ba958f119a9f",
+      "shard": "Q00"
+     },
+     {
+      "exact": true,
+      "expected": "5bc61cc328355cfedf885dd4911dd5fd364d6d9d827da46ac5b36e477e45b1ff",
+      "got": "5bc61cc328355cfedf885dd4911dd5fd364d6d9d827da46ac5b36e477e45b1ff",
+      "shard": "T01"
+     },
+     {
+      "exact": true,
+      "expected": "7cff0bb499a81a86ef3e353dcec62f001d407924f461a8bc2c7fe605df366150",
+      "got": "7cff0bb499a81a86ef3e353dcec62f001d407924f461a8bc2c7fe605df366150",
+      "shard": "K01"
+     },
+     {
+      "exact": false,
+      "expected": "ee459c894f1355165af98d821b066267cd2370d620b022762bcc1aaf5ec1672e",
+      "got": "34f0b1750311b40bf5a8e7d08f5672339375303fd0e4f59274a309b08aad017a",
+      "shard": "Q01"
+     },
+     {
+      "exact": false,
+      "expected": "7292c432d6801e777a17811be90913115fc75b727c518c25d609709c51fcceda",
+      "got": "f027cd5cc69f48af1eb44853bff305c262d110998039017a463f684c0756e06a",
+      "shard": "T02"
+     },
+     {
+      "exact": true,
+      "expected": "b0da59f463d1239b2c3e7544e0c1936188913b5aaffb887410aad9e5a9341fa5",
+      "got": "b0da59f463d1239b2c3e7544e0c1936188913b5aaffb887410aad9e5a9341fa5",
+      "shard": "K02"
+     },
+     {
+      "exact": true,
+      "expected": "f6d5cee290bb3da2959b90f7415bce0c9c0528b230f48d0737fc2a422c1f49aa",
+      "got": "f6d5cee290bb3da2959b90f7415bce0c9c0528b230f48d0737fc2a422c1f49aa",
+      "shard": "Q02"
+     },
+     {
+      "exact": true,
+      "expected": "737c345b94859a8d1d1bdb939190e4c2c8502e8722d967b348f548bb6f52789d",
+      "got": "737c345b94859a8d1d1bdb939190e4c2c8502e8722d967b348f548bb6f52789d",
+      "shard": "T03"
+     },
+     {
+      "exact": false,
+      "expected": "e9167657701a7c1cb13d485cf0598f837aad722f3e58f169c08a691d3106637b",
+      "got": "9a398d1e93bef3129d684e83b9dc3fe95c4a69cb6be805a65711f48690cdefba",
+      "shard": "K03"
+     },
+     {
+      "exact": true,
+      "expected": "1916b5f8822b04eed6588be5bc00e4613f4bfef690de8d5465e9bb887c6d7725",
+      "got": "1916b5f8822b04eed6588be5bc00e4613f4bfef690de8d5465e9bb887c6d7725",
+      "shard": "Q03"
+     },
+     {
+      "exact": true,
+      "expected": "a99902b35c8f710bd6d52ce30642be1d01bb2d698753d43346fa59e8bec6d262",
+      "got": "a99902b35c8f710bd6d52ce30642be1d01bb2d698753d43346fa59e8bec6d262",
+      "shard": "T04"
+     },
+     {
+      "exact": true,
+      "expected": "de5d394daaa1411e759c12efecb3a090be30f736cfc6498370d372e295a14b0b",
+      "got": "de5d394daaa1411e759c12efecb3a090be30f736cfc6498370d372e295a14b0b",
+      "shard": "K04"
+     },
+     {
+      "exact": false,
+      "expected": "9c21294a131e7553cc4c7c5959802fc4f35e1e387cb9f3245b10090d255d3854",
+      "got": "ad046c275f8bd867baefe034cf4abca45a68c5864e0acc0f2aff72757cde3c07",
+      "shard": "Q04"
+     },
+     {
+      "exact": false,
+      "expected": "827f3221e2eff574a9da30d5c2757ebbb61458a4dfb7dee58cb16c989fb00842",
+      "got": "c32c7a4d7d05621d4524dd95e0cc4691976f2ccc776f1237382a8b44e7aafd6a",
+      "shard": "T05"
+     },
+     {
+      "exact": true,
+      "expected": "ab3fa73cec1b2c40e70a1feb91013e8ea7a156437353f4bfdc0ddbef5b888f5d",
+      "got": "ab3fa73cec1b2c40e70a1feb91013e8ea7a156437353f4bfdc0ddbef5b888f5d",
+      "shard": "K05"
+     },
+     {
+      "exact": true,
+      "expected": "a48d9b45f837bf4e74b8b850d737c691202034fb7c9b08e6aa1730c8026c5f1c",
+      "got": "a48d9b45f837bf4e74b8b850d737c691202034fb7c9b08e6aa1730c8026c5f1c",
+      "shard": "Q05"
+     }
+    ],
+    "model": "Intel(R) Xeon(R) 6973P-C",
+    "nfe": 3456,
+    "task": "native"
+   },
+   {
+    "cpu": "AVX2",
+    "data": [
+     {
+      "exact": false,
+      "expected": "f87ad3b240ac7d2c0f334ac2d8b6446a1cece6bbed141c4276f2a68c4868d80f",
+      "got": "e3a402d9be073e43f04fd681dc2c622f5d5c654f613cd3741f6dbcec90587644",
+      "shard": "T00"
+     },
+     {
+      "exact": false,
+      "expected": "6bac68f5f6ed0b298f5bb89724a89fac3ce620e6b898ff8fc098112c0ce24306",
+      "got": "ee63e64ded6e7c66fed5a01da1d6dda5fca604da344a0821505aa053c6535905",
+      "shard": "K00"
+     },
+     {
+      "exact": false,
+      "expected": "4a30cdba08d8caabb7d90c0713964e07f490c58b253bacc15064d8eaac0b17bd",
+      "got": "448fd4d4060e0ac1d6db38549892a02819e10f692d3130219c92e06f737c7a15",
+      "shard": "Q00"
+     },
+     {
+      "exact": false,
+      "expected": "5bc61cc328355cfedf885dd4911dd5fd364d6d9d827da46ac5b36e477e45b1ff",
+      "got": "2120c8cc664fc896bada578a02628bdbd13b9a1c5ca48ec4f9be14337b9b4016",
+      "shard": "T01"
+     },
+     {
+      "exact": false,
+      "expected": "7cff0bb499a81a86ef3e353dcec62f001d407924f461a8bc2c7fe605df366150",
+      "got": "5944e168441fd64da6941119442a7f38ec0390527ba701ad986501e404c289e8",
+      "shard": "K01"
+     },
+     {
+      "exact": false,
+      "expected": "ee459c894f1355165af98d821b066267cd2370d620b022762bcc1aaf5ec1672e",
+      "got": "1219e27ffb8e3e960fa1c88cd0539fd3d6459514159105375c62ce572d4c3fd0",
+      "shard": "Q01"
+     },
+     {
+      "exact": false,
+      "expected": "7292c432d6801e777a17811be90913115fc75b727c518c25d609709c51fcceda",
+      "got": "b53ccd5fccb5d02d3c4d3a52450d79c8e974da72d54a2e1a20f55fa472f160fb",
+      "shard": "T02"
+     },
+     {
+      "exact": false,
+      "expected": "b0da59f463d1239b2c3e7544e0c1936188913b5aaffb887410aad9e5a9341fa5",
+      "got": "2ca123bcd50127a1436dd5b9627adfdcc6fcb6bcbe7c429979492c21fc187242",
+      "shard": "K02"
+     },
+     {
+      "exact": false,
+      "expected": "f6d5cee290bb3da2959b90f7415bce0c9c0528b230f48d0737fc2a422c1f49aa",
+      "got": "ee981cfe39520d7fd3cc4c8a206c12ed654ea5a7596e04440c1c1af8fd01e31a",
+      "shard": "Q02"
+     },
+     {
+      "exact": false,
+      "expected": "737c345b94859a8d1d1bdb939190e4c2c8502e8722d967b348f548bb6f52789d",
+      "got": "745a55de32e212f3fa098e90ec3767cf7aae6c9e5cbbd1a2f96a61b65ee2160e",
+      "shard": "T03"
+     },
+     {
+      "exact": false,
+      "expected": "e9167657701a7c1cb13d485cf0598f837aad722f3e58f169c08a691d3106637b",
+      "got": "ddce5b7224d85de38cffc03141d54c3b201a9706e07cfd900d579d27a0a1cdd9",
+      "shard": "K03"
+     },
+     {
+      "exact": false,
+      "expected": "1916b5f8822b04eed6588be5bc00e4613f4bfef690de8d5465e9bb887c6d7725",
+      "got": "7716c7703a57f61c27968873414a6bc6b649e7ff836c5122183f023cf87d7c66",
+      "shard": "Q03"
+     },
+     {
+      "exact": false,
+      "expected": "a99902b35c8f710bd6d52ce30642be1d01bb2d698753d43346fa59e8bec6d262",
+      "got": "ab804d148dbf59e62069dc05b302b94917b6ec306ea8c6b9f9e6ad8916e2a5c9",
+      "shard": "T04"
+     },
+     {
+      "exact": false,
+      "expected": "de5d394daaa1411e759c12efecb3a090be30f736cfc6498370d372e295a14b0b",
+      "got": "e315500c067a0ea20b19155c49c733791267341c5c38e4b79c64f72d6305aee9",
+      "shard": "K04"
+     },
+     {
+      "exact": false,
+      "expected": "9c21294a131e7553cc4c7c5959802fc4f35e1e387cb9f3245b10090d255d3854",
+      "got": "d908745dda5f54133ddb365358c731cd6ca41acfb38daf225c6b4880f54219a5",
+      "shard": "Q04"
+     },
+     {
+      "exact": false,
+      "expected": "827f3221e2eff574a9da30d5c2757ebbb61458a4dfb7dee58cb16c989fb00842",
+      "got": "c03fdd11d6d17f70afc763be674c02778ea6285a3f3c7fac2a0d22b0b5f1205b",
+      "shard": "T05"
+     },
+     {
+      "exact": false,
+      "expected": "ab3fa73cec1b2c40e70a1feb91013e8ea7a156437353f4bfdc0ddbef5b888f5d",
+      "got": "e38bd8a9bf3ef2d0fedc435e80f5b872b747bdaeeb8ed74ab30692afe634220b",
+      "shard": "K05"
+     },
+     {
+      "exact": false,
+      "expected": "a48d9b45f837bf4e74b8b850d737c691202034fb7c9b08e6aa1730c8026c5f1c",
+      "got": "f80ea0709eee12c9c3a8e4f5302c4948083ea9ae2aeb7c658f5743673c2cc1ed",
+      "shard": "Q05"
+     }
+    ],
+    "model": "Intel(R) Xeon(R) 6973P-C",
+    "nfe": 3456,
+    "task": "avx2"
+   }
+  ],
+  "source": "aa4ef513233dda6ec092964599e521787435b76b",
+  "updates": 0
+ },
+ {
+  "blocks": [
+   "K"
+  ],
+  "checks": [
+   {
+    "capability": "AVX512",
+    "mode": "native",
+    "model": "AMD EPYC 9V45 96-Core Processor",
+    "nfe": 384,
+    "tests": [
+     {
+      "block": "K",
+      "expected": "e9167657701a7c1cb13d485cf0598f837aad722f3e58f169c08a691d3106637b",
+      "match": true,
+      "mu": "e9167657701a7c1cb13d485cf0598f837aad722f3e58f169c08a691d3106637b"
+     },
+     {
+      "block": "Q",
+      "expected": "1916b5f8822b04eed6588be5bc00e4613f4bfef690de8d5465e9bb887c6d7725",
+      "match": false,
+      "mu": "c00da2799e801293c71126f8a61cac0a4e9a72a8251c2661ac3e76b1658e8060"
+     }
+    ]
+   },
+   {
+    "capability": "AVX2",
+    "mode": "avx2",
+    "model": "AMD EPYC 9V45 96-Core Processor",
+    "nfe": 192,
+    "tests": [
+     {
+      "block": "Q",
+      "expected": "1916b5f8822b04eed6588be5bc00e4613f4bfef690de8d5465e9bb887c6d7725",
+      "match": false,
+      "mu": "7259bd1d700492fc6cab778f40e82e3a3a98976f1afc8138f014c6f1fa3cc26d"
+     }
+    ]
+   }
+  ],
+  "id": "51725186947",
+  "job": "simoc2-resmatch-JKQ03",
+  "results": {
+   "native": "dc71ee9176dacff74fdfd010f3cf0ddeda4729fc47b528ff75a6887b394a8e90"
+  },
+  "script": "dc4a686aa43ce245c9810a24a08ea79ca81c9ab4da09e32fca3d33f9ecf4c8d2",
+  "source": "e417b49a75ce7dd9f4e0fbd101d12b4d4d6ee69a"
+ },
+ {
+  "blocks": [
+   "Q"
+  ],
+  "checks": [
+   {
+    "capability": "AVX512",
+    "mode": "native",
+    "model": "AMD EPYC 9V74 80-Core Processor",
+    "nfe": 576,
+    "tests": [
+     {
+      "block": "T",
+      "expected": "5bc61cc328355cfedf885dd4911dd5fd364d6d9d827da46ac5b36e477e45b1ff",
+      "match": false,
+      "mu": "178a840e5e99c7b9a5933d43c9d4d98a81575213d9a5c70ae0c7124ea649eaad"
+     },
+     {
+      "block": "K",
+      "expected": "7cff0bb499a81a86ef3e353dcec62f001d407924f461a8bc2c7fe605df366150",
+      "match": false,
+      "mu": "a35aeec4776c971c67a7755b867f820b5790f87533edce373e83e23f96f8e5af"
+     },
+     {
+      "block": "Q",
+      "expected": "ee459c894f1355165af98d821b066267cd2370d620b022762bcc1aaf5ec1672e",
+      "match": true,
+      "mu": "ee459c894f1355165af98d821b066267cd2370d620b022762bcc1aaf5ec1672e"
+     }
+    ]
+   },
+   {
+    "capability": "AVX2",
+    "mode": "avx2",
+    "model": "AMD EPYC 9V74 80-Core Processor",
+    "nfe": 384,
+    "tests": [
+     {
+      "block": "T",
+      "expected": "5bc61cc328355cfedf885dd4911dd5fd364d6d9d827da46ac5b36e477e45b1ff",
+      "match": false,
+      "mu": "32d6f1faed90a225a3223117a46ffcbd54495e5fa897c3ddb2f8033a847bf6c6"
+     },
+     {
+      "block": "K",
+      "expected": "7cff0bb499a81a86ef3e353dcec62f001d407924f461a8bc2c7fe605df366150",
+      "match": false,
+      "mu": "9fcc8cdbb780ecf5ae2761438b4391614cbc2d99c6a369ca7de7f29f858de5bf"
+     }
+    ]
+   }
+  ],
+  "id": "51725186947",
+  "job": "simoc2-resmatch-JTKQ01",
+  "results": {
+   "native": "2a03d636be7f65c7104be219bed10a30f24a62de5f56d35cb7762713777ba88d"
+  },
+  "script": "dc4a686aa43ce245c9810a24a08ea79ca81c9ab4da09e32fca3d33f9ecf4c8d2",
+  "source": "e417b49a75ce7dd9f4e0fbd101d12b4d4d6ee69a"
+ },
+ {
+  "blocks": [
+   "K",
+   "Q"
+  ],
+  "checks": [
+   {
+    "capability": "AVX512",
+    "mode": "native",
+    "model": "INTEL(R) XEON(R) PLATINUM 8573C",
+    "nfe": 576,
+    "tests": [
+     {
+      "block": "T",
+      "expected": "7292c432d6801e777a17811be90913115fc75b727c518c25d609709c51fcceda",
+      "match": false,
+      "mu": "f027cd5cc69f48af1eb44853bff305c262d110998039017a463f684c0756e06a"
+     },
+     {
+      "block": "K",
+      "expected": "b0da59f463d1239b2c3e7544e0c1936188913b5aaffb887410aad9e5a9341fa5",
+      "match": true,
+      "mu": "b0da59f463d1239b2c3e7544e0c1936188913b5aaffb887410aad9e5a9341fa5"
+     },
+     {
+      "block": "Q",
+      "expected": "f6d5cee290bb3da2959b90f7415bce0c9c0528b230f48d0737fc2a422c1f49aa",
+      "match": true,
+      "mu": "f6d5cee290bb3da2959b90f7415bce0c9c0528b230f48d0737fc2a422c1f49aa"
+     }
+    ]
+   },
+   {
+    "capability": "AVX2",
+    "mode": "avx2",
+    "model": "INTEL(R) XEON(R) PLATINUM 8573C",
+    "nfe": 192,
+    "tests": [
+     {
+      "block": "T",
+      "expected": "7292c432d6801e777a17811be90913115fc75b727c518c25d609709c51fcceda",
+      "match": false,
+      "mu": "b53ccd5fccb5d02d3c4d3a52450d79c8e974da72d54a2e1a20f55fa472f160fb"
+     }
+    ]
+   }
+  ],
+  "id": "51725186947",
+  "job": "simoc2-resmatch-JTKQ02",
+  "results": {
+   "native": "7c26c81527a9a7786bb6680983b8fea3cce9bd0b20103419b558be59e9659d9b"
+  },
+  "script": "dc4a686aa43ce245c9810a24a08ea79ca81c9ab4da09e32fca3d33f9ecf4c8d2",
+  "source": "e417b49a75ce7dd9f4e0fbd101d12b4d4d6ee69a"
+ },
+ {
+  "blocks": [
+   "K",
+   "Q"
+  ],
+  "checks": [
+   {
+    "capability": "AVX512",
+    "mode": "native",
+    "model": "INTEL(R) XEON(R) PLATINUM 8573C",
+    "nfe": 576,
+    "tests": [
+     {
+      "block": "T",
+      "expected": "827f3221e2eff574a9da30d5c2757ebbb61458a4dfb7dee58cb16c989fb00842",
+      "match": false,
+      "mu": "c32c7a4d7d05621d4524dd95e0cc4691976f2ccc776f1237382a8b44e7aafd6a"
+     },
+     {
+      "block": "K",
+      "expected": "ab3fa73cec1b2c40e70a1feb91013e8ea7a156437353f4bfdc0ddbef5b888f5d",
+      "match": true,
+      "mu": "ab3fa73cec1b2c40e70a1feb91013e8ea7a156437353f4bfdc0ddbef5b888f5d"
+     },
+     {
+      "block": "Q",
+      "expected": "a48d9b45f837bf4e74b8b850d737c691202034fb7c9b08e6aa1730c8026c5f1c",
+      "match": true,
+      "mu": "a48d9b45f837bf4e74b8b850d737c691202034fb7c9b08e6aa1730c8026c5f1c"
+     }
+    ]
+   },
+   {
+    "capability": "AVX2",
+    "mode": "avx2",
+    "model": "INTEL(R) XEON(R) PLATINUM 8573C",
+    "nfe": 192,
+    "tests": [
+     {
+      "block": "T",
+      "expected": "827f3221e2eff574a9da30d5c2757ebbb61458a4dfb7dee58cb16c989fb00842",
+      "match": false,
+      "mu": "c03fdd11d6d17f70afc763be674c02778ea6285a3f3c7fac2a0d22b0b5f1205b"
+     }
+    ]
+   }
+  ],
+  "id": "51725186947",
+  "job": "simoc2-resmatch-JTKQ05",
+  "results": {
+   "native": "33ef4a27e25c8e5a848dfec9825ca1c8b95c0dfa06893f91c3a97b60b3b67c7f"
+  },
+  "script": "dc4a686aa43ce245c9810a24a08ea79ca81c9ab4da09e32fca3d33f9ecf4c8d2",
+  "source": "e417b49a75ce7dd9f4e0fbd101d12b4d4d6ee69a"
+ },
+ {
+  "blocks": [
+   "Q"
+  ],
+  "checks": [
+   {
+    "capability": "AVX512",
+    "mode": "native",
+    "model": "Intel(R) Xeon(R) 6975P-C",
+    "nfe": 192,
+    "tests": [
+     {
+      "block": "Q",
+      "expected": "1916b5f8822b04eed6588be5bc00e4613f4bfef690de8d5465e9bb887c6d7725",
+      "match": true,
+      "mu": "1916b5f8822b04eed6588be5bc00e4613f4bfef690de8d5465e9bb887c6d7725"
+     }
+    ]
+   }
+  ],
+  "id": "51726005589",
+  "job": "simoc2-resselect-JQ03",
+  "results": {
+   "native": "b9b4ef6f33568b4fc728cdefa3ce3d1d7a6c0baa9862540c4caf1f731d7a9373"
+  },
+  "script": "dc4a686aa43ce245c9810a24a08ea79ca81c9ab4da09e32fca3d33f9ecf4c8d2",
+  "source": "11924c989e87f8bcd3500e49eff47d34833e7a85"
+ },
+ {
+  "blocks": [
+   "T"
+  ],
+  "checks": [
+   {
+    "capability": "AVX512",
+    "mode": "native",
+    "model": "AMD EPYC 9V45 96-Core Processor",
+    "nfe": 192,
+    "tests": [
+     {
+      "block": "T",
+      "expected": "7292c432d6801e777a17811be90913115fc75b727c518c25d609709c51fcceda",
+      "match": false,
+      "mu": "51f8086800d4d1194eec831719e125ca59f76cc4ebed7947fbb7133182343730"
+     }
+    ]
+   },
+   {
+    "capability": "AVX2",
+    "mode": "avx2",
+    "model": "AMD EPYC 9V45 96-Core Processor",
+    "nfe": 192,
+    "tests": [
+     {
+      "block": "T",
+      "expected": "7292c432d6801e777a17811be90913115fc75b727c518c25d609709c51fcceda",
+      "match": true,
+      "mu": "7292c432d6801e777a17811be90913115fc75b727c518c25d609709c51fcceda"
+     }
+    ]
+   }
+  ],
+  "id": "51726593470",
+  "job": "simoc2-resselect-JT02",
+  "results": {
+   "avx2": "b9790b1c20316db4ccfb913bca0e839244c5f9c64c9f68fb3e00c70d1543c8db"
+  },
+  "script": "dc4a686aa43ce245c9810a24a08ea79ca81c9ab4da09e32fca3d33f9ecf4c8d2",
+  "source": "c67cd98030aa4737bbd5b353bf5709d2d8d63a0b"
+ },
+ {
+  "blocks": [
+   "T"
+  ],
+  "checks": [
+   {
+    "capability": "AVX512",
+    "mode": "native",
+    "model": "AMD EPYC 9V74 80-Core Processor",
+    "nfe": 192,
+    "tests": [
+     {
+      "block": "T",
+      "expected": "827f3221e2eff574a9da30d5c2757ebbb61458a4dfb7dee58cb16c989fb00842",
+      "match": false,
+      "mu": "56e6681e9f9947ce67f04a279a948b5baf47e7e73610d5ee50558c0a31831292"
+     }
+    ]
+   },
+   {
+    "capability": "AVX2",
+    "mode": "avx2",
+    "model": "AMD EPYC 9V74 80-Core Processor",
+    "nfe": 192,
+    "tests": [
+     {
+      "block": "T",
+      "expected": "827f3221e2eff574a9da30d5c2757ebbb61458a4dfb7dee58cb16c989fb00842",
+      "match": true,
+      "mu": "827f3221e2eff574a9da30d5c2757ebbb61458a4dfb7dee58cb16c989fb00842"
+     }
+    ]
+   }
+  ],
+  "id": "51726710174",
+  "job": "simoc2-resselect-JT05",
+  "results": {
+   "avx2": "86ed9fc9b5b80ffc836c1927b332f941a2a5368955d996a85ee8583fbbcd21f5"
+  },
+  "script": "dc4a686aa43ce245c9810a24a08ea79ca81c9ab4da09e32fca3d33f9ecf4c8d2",
+  "source": "c67cd98030aa4737bbd5b353bf5709d2d8d63a0b"
+ },
+ {
+  "blocks": [
+   "Q"
+  ],
+  "checks": [
+   {
+    "capability": "AVX512",
+    "mode": "native",
+    "model": "AMD EPYC 9V45 96-Core Processor",
+    "nfe": 192,
+    "tests": [
+     {
+      "block": "Q",
+      "expected": "9c21294a131e7553cc4c7c5959802fc4f35e1e387cb9f3245b10090d255d3854",
+      "match": true,
+      "mu": "9c21294a131e7553cc4c7c5959802fc4f35e1e387cb9f3245b10090d255d3854"
+     }
+    ]
+   }
+  ],
+  "id": "51727465418",
+  "job": "simoc2-resselect-JQ04",
+  "results": {
+   "native": "02383247351785a594634c519810374112e6e0184eb57d46b03ef21a6c3b9e94"
+  },
+  "script": "dc4a686aa43ce245c9810a24a08ea79ca81c9ab4da09e32fca3d33f9ecf4c8d2",
+  "source": "42993c76b581a095820788e061a295d581724f46"
+ },
+ {
+  "blocks": [
+   "K",
+   "T"
+  ],
+  "checks": [
+   {
+    "capability": "AVX512",
+    "mode": "native",
+    "model": "Intel(R) Xeon(R) 6975P-C",
+    "nfe": 384,
+    "tests": [
+     {
+      "block": "T",
+      "expected": "5bc61cc328355cfedf885dd4911dd5fd364d6d9d827da46ac5b36e477e45b1ff",
+      "match": true,
+      "mu": "5bc61cc328355cfedf885dd4911dd5fd364d6d9d827da46ac5b36e477e45b1ff"
+     },
+     {
+      "block": "K",
+      "expected": "7cff0bb499a81a86ef3e353dcec62f001d407924f461a8bc2c7fe605df366150",
+      "match": true,
+      "mu": "7cff0bb499a81a86ef3e353dcec62f001d407924f461a8bc2c7fe605df366150"
+     }
+    ]
+   }
+  ],
+  "id": "51727465418",
+  "job": "simoc2-resselect-JTK01",
+  "results": {
+   "native": "a850bdc90a328153fb266881255e343891ebe9d71f05834f0dfab187036caa3d"
+  },
+  "script": "dc4a686aa43ce245c9810a24a08ea79ca81c9ab4da09e32fca3d33f9ecf4c8d2",
+  "source": "42993c76b581a095820788e061a295d581724f46"
+ }
+]
