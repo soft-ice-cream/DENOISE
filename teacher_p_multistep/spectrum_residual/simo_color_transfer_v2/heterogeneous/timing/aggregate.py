@@ -185,6 +185,39 @@ for a in ['color','W','C/0','C/5']:
             accepted=sum(int(r['joint']) for r in u),recall=avg([int(r['joint']) for r in u])))
 emit('modal_levels',classes)
 print('Checks passed',billed,checks,empty,flush=True)
+# Secondary audit: same true mode on both sides. Use physical, not held labels.
+def parameters(r):
+    z,d,g,f=[float(r[k]) for k in ('zeta','damping','freq','fd')]
+    assert 0<z<1 and 0<d<1
+    a=g/np.sqrt(1.-d*d);true=f/np.sqrt(1.-z*z)
+    return dict(fn_abs=abs(a-true)/true,df_hz=abs(g-f),z_signed=(d-z)/z,z_abs=abs(d-z)/z,
+                z_delta_pp=100*(d-z),mac=float(r['mac']),joint=int(r['joint']),up=int(d>z))
+shared=[];changes2=[]
+for a in ('color','W','C/0','C/5','W/0','W/5'):
+    by=group(select(modes,a),'id','db','spectrum','mode')
+    mapped=[{s['method']:s for s in g if s['paired']=='1'} for g in by.values()]
+    assert len(by)==384*(6 if a=='color' else 2 if a=='W' else 3 if a[0]=='C' else 1)
+    for x,y in pairs:
+        matched=[(int(v[x]['id']),parameters(v[x]),parameters(v[y])) for v in mapped if x in v and y in v]
+        if not matched:continue
+        for k in matched[0][1]:
+            parents=np.zeros((48,3))
+            for j,s,t in matched:parents[j]+=[s[k],t[k],1]
+            first,second,total=parents.sum(axis=0)
+            arr=B@parents
+            assert np.min(arr[:,2])>0
+            lo,hi=np.percentile((arr[:,0]-arr[:,1])/arr[:,2],[2.5,97.5])
+            shared.append(dict(area=a,method=x,base=y,metric=k,n=len(matched),opportunities=len(by),
+                parents=int((parents[:,2]>0).sum()),first=first/total,second=second/total,
+                delta=(first-second)/total,lo=lo,hi=hi))
+        both=sum(int(t['joint'])*int(s['joint']) for _,s,t in matched)
+        up=sum(int(s['joint']) for _,s,t in matched)-both
+        down=sum(int(t['joint']) for _,s,t in matched)-both
+        changes2.append(dict(area=a,method=x,base=y,matched=len(matched),up=up,down=down,
+           both=both,neither=len(matched)-both-up-down,
+           gained=sum(v[x]['joint']=='1' for v in mapped if x in v and y not in v),
+           lost=sum(v[y]['joint']=='1' for v in mapped if y in v and x not in v)))
+emit('matched',shared);emit('same_modes',changes2)
 import matplotlib.pyplot as plt
 plt.rcParams.update({'font.size':9,'axes.spines.right':False,'axes.spines.top':False,'axes.edgecolor':'#bcc9ce',
                      'axes.labelcolor':'#344855','text.color':'#152d37','xtick.color':'#344855','ytick.color':'#344855'})
