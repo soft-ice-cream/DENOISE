@@ -1,0 +1,178 @@
+{
+  "cache_forwards": 98304,
+  "code": {
+    "PROTOCOL.md": "23f0debdf74df28367b2a6112757499dfae89db1529ef6741894e3cadc8e82fc",
+    "THEORY.md": "0053fc06c59cda854c98c2f0ad436163de955c155a625506a731b655d08ce096",
+    "mfdata.py": "054c9741ea1266ba434df7f5967c8b3bb45c42ff29bc96179853262e3b17b5b8",
+    "mfmodel.py": "2bc5fcdd373e3631ed98bcf55d74085a20fadb4bfc026ef19cbd4c91917c8c3c",
+    "mfops.py": "53e76fcc26f992afc9e69d9844a2a7ca1f70c1f3820887a6c85651e267f57a27",
+    "mftrain.py": "58cf31882987f760e1cc15d85ac39a0a718370c3ccc922af12fd8f2f369b9398",
+    "preflight.py": "ac2aad94215fbd2e7f5c622dad82252c23305cde32c5e5ef417c498aca9d386a"
+  },
+  "files": {
+    "A0/updates.csv": "1fee49a3014d619b8e8da812d2f0704dd817ff564680f54e99e957625385f91b",
+    "A0/weights_0256.pt": "fb186f843abf4c0d90b9db3466dc99503439d4be180f4bbafadcd953f654d22d",
+    "A0/weights_0512.pt": "14e340d3a8c29b98cfd08624eafa432a9df08b48e42a803dbf677d37f47cce9e",
+    "A1/updates.csv": "90e9d38be79e1634738f0416d1f372fa8d5d4a2590182c81d771227e86c14f77",
+    "A1/weights_0256.pt": "7e58dc7e2db14df7274b18e18ea5618d7ae3e89dc0a6b177103b9d7e27e70e86",
+    "A1/weights_0512.pt": "76d4e4d1a0a1447124ce4a8203f20865177987e2cc7f4d432e2d9825f3e7149f",
+    "B0/updates.csv": "18fe5795e026c9ef2c5c2600a16780fc5d461ace7216ae716a7dae3d59a48765",
+    "B0/weights_0256.pt": "35fe8a7828d8a8ef6dc3517b0f4508e3eb85e3e3c812da368bfbe33cda332030",
+    "B0/weights_0512.pt": "aa57d9c42073e028040b47981dbfd4422e49173cbe67b46b7ac7184606a5e801",
+    "B1/updates.csv": "135bac4cc575e852c0a85651943523f30b301eaae58660bd2c071cdb35ba6de6",
+    "B1/weights_0256.pt": "e4ba81d2d6c6b547b1e8070736d18e6a6c74eb474782013cbd2c8ea431a3abfe",
+    "B1/weights_0512.pt": "cf40982f62eaf032b12166a795f84c79852526272a99d0895b39c766a4bb333b",
+    "cache.json": "f0ac6bd2dc011ef28b4feac00e9e533d8b7b298ef488e2e50575d4aa47fa6fb6",
+    "checkpoints.csv": "0253fc0b7a45add23425624d05b0d19bd5d76364f6a9212dfe33dc4393a96eac",
+    "source.txt": "4f3c53f52e740f409d22a8c73dbb658b3e474e6e3c2463c72cad50846af20ec6"
+  },
+  "head": "841d5bace6edf971409bd0a086b257385f255c93",
+  "legacy": "28a6193c4018206eb5432ed5bd81e8ed9801b61b6689f645cf4099c02a88a1d2",
+  "parents": 256,
+  "partial_restores": 0,
+  "pre": "c2e21ebe2dbe87fcd2e487e613c9c9a229aa35f65d5a4ded8f361bad369817d8",
+  "results": [
+    {
+      "arm": "A",
+      "clip_rate": 0.0,
+      "events": [
+        {
+          "arm": "A",
+          "file": "A0/weights_0256.pt",
+          "initial": "585fc7a35233ba9d9a1d120942e36cdd7e1930acbc66fc82c9568085db106a22",
+          "resume_verified": true,
+          "seed": 294101,
+          "seen": 98304,
+          "sha256": "fb186f843abf4c0d90b9db3466dc99503439d4be180f4bbafadcd953f654d22d",
+          "step": 256,
+          "weights": "fe66e56a2c3d40be1c79842cecf2594e315afaf6b89c615eb5141ada65f7c44a"
+        },
+        {
+          "arm": "A",
+          "file": "A0/weights_0512.pt",
+          "initial": "585fc7a35233ba9d9a1d120942e36cdd7e1930acbc66fc82c9568085db106a22",
+          "resume_verified": true,
+          "seed": 294101,
+          "seen": 196608,
+          "sha256": "14e340d3a8c29b98cfd08624eafa432a9df08b48e42a803dbf677d37f47cce9e",
+          "step": 512,
+          "weights": "af04c4a855e452f80799daaa385f55764e63726f86fb0087a9d34bf192f4ca6b"
+        }
+      ],
+      "first": [
+        0.26192936301231384,
+        0.02400056952962824
+      ],
+      "seconds": 299.75721168518066,
+      "seed": 294101
+    },
+    {
+      "arm": "A",
+      "clip_rate": 0.0,
+      "events": [
+        {
+          "arm": "A",
+          "file": "A1/weights_0256.pt",
+          "initial": "dc47c5d9469616a3267886c6a58fe9b1f9684e59bcb5c6d632e7bcc367a7ef91",
+          "resume_verified": true,
+          "seed": 294102,
+          "seen": 98304,
+          "sha256": "7e58dc7e2db14df7274b18e18ea5618d7ae3e89dc0a6b177103b9d7e27e70e86",
+          "step": 256,
+          "weights": "aaab3a1c34b0c91deb7f52334c3531022db91fd76fa88ec3fef252ab6f99e8fe"
+        },
+        {
+          "arm": "A",
+          "file": "A1/weights_0512.pt",
+          "initial": "dc47c5d9469616a3267886c6a58fe9b1f9684e59bcb5c6d632e7bcc367a7ef91",
+          "resume_verified": true,
+          "seed": 294102,
+          "seen": 196608,
+          "sha256": "76d4e4d1a0a1447124ce4a8203f20865177987e2cc7f4d432e2d9825f3e7149f",
+          "step": 512,
+          "weights": "6d7d1df97d89c46a8083385303875dc505e57c75fb7159c8f9d6a1601eac369f"
+        }
+      ],
+      "first": [
+        0.21223880350589752,
+        0.024329157158018314
+      ],
+      "seconds": 306.13508558273315,
+      "seed": 294102
+    },
+    {
+      "arm": "B",
+      "clip_rate": 0.05078125,
+      "events": [
+        {
+          "arm": "B",
+          "file": "B0/weights_0256.pt",
+          "initial": "585fc7a35233ba9d9a1d120942e36cdd7e1930acbc66fc82c9568085db106a22",
+          "resume_verified": true,
+          "seed": 294101,
+          "seen": 98304,
+          "sha256": "35fe8a7828d8a8ef6dc3517b0f4508e3eb85e3e3c812da368bfbe33cda332030",
+          "step": 256,
+          "weights": "8b363f0696f6f7eeb59d279e30435f5589b166143d3802bf879923322b6f83f8"
+        },
+        {
+          "arm": "B",
+          "file": "B0/weights_0512.pt",
+          "initial": "585fc7a35233ba9d9a1d120942e36cdd7e1930acbc66fc82c9568085db106a22",
+          "resume_verified": true,
+          "seed": 294101,
+          "seen": 196608,
+          "sha256": "aa57d9c42073e028040b47981dbfd4422e49173cbe67b46b7ac7184606a5e801",
+          "step": 512,
+          "weights": "8b7fb93057f47d66f37ea91a760eaab7ea1101c2db69ba38fdc7a554389ee46f"
+        }
+      ],
+      "first": [
+        0.26192936301231384,
+        0.02400056952962824
+      ],
+      "seconds": 304.8509771823883,
+      "seed": 294101
+    },
+    {
+      "arm": "B",
+      "clip_rate": 0.033203125,
+      "events": [
+        {
+          "arm": "B",
+          "file": "B1/weights_0256.pt",
+          "initial": "dc47c5d9469616a3267886c6a58fe9b1f9684e59bcb5c6d632e7bcc367a7ef91",
+          "resume_verified": true,
+          "seed": 294102,
+          "seen": 98304,
+          "sha256": "e4ba81d2d6c6b547b1e8070736d18e6a6c74eb474782013cbd2c8ea431a3abfe",
+          "step": 256,
+          "weights": "6aaec38ff9d495e25d154530fa9abd19b850a58f44b0463a9b18e9ce8825d824"
+        },
+        {
+          "arm": "B",
+          "file": "B1/weights_0512.pt",
+          "initial": "dc47c5d9469616a3267886c6a58fe9b1f9684e59bcb5c6d632e7bcc367a7ef91",
+          "resume_verified": true,
+          "seed": 294102,
+          "seen": 196608,
+          "sha256": "cf40982f62eaf032b12166a795f84c79852526272a99d0895b39c766a4bb333b",
+          "step": 512,
+          "weights": "6b95125ce097999014f4228a492eb27140b9dc8760de75275b4876d5567a066d"
+        }
+      ],
+      "first": [
+        0.21223880350589752,
+        0.024329157158018314
+      ],
+      "seconds": 304.6987154483795,
+      "seed": 294102
+    }
+  ],
+  "seconds": 733.3322186470032,
+  "steps_per_arm": 512,
+  "teacher": "63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f",
+  "teacher_forwards": 92160,
+  "training_selection": false,
+  "updates": 2048
+}
