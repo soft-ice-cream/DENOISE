@@ -1,0 +1,29 @@
+{
+ "budget": {
+  "fits": 171126,
+  "no_neighbor": 1,
+  "waveforms": 1584
+ },
+ "code": "8958f05dd44faba045176aaf7890877beff53689098c9349b0b8e1abda737707",
+ "design": "1bab0c288e73ab0f39b98dfdf62c972e163d28f149ffdbce41b66131f52fc996",
+ "files": {
+  "by_evidence.csv": "5a963cf303b4fe4757ac30269a9e55f35c076ee334aaca84218cbed0c00a19f9",
+  "competition.csv": "e6f36024f96ab8453d3529ca8a24fd2708510282d824819376663c81b27451a1",
+  "layouts.csv": "15361c252bbf34784b13586111eaec6f5b1eb20ff7d4f3bc7046b4051b55cf00",
+  "nearest.csv.gz": "4cffd6059fbd9a828d229bf7f9521bfe0d92213b547704da0856a55b5e49fcc8",
+  "neighbor_summary.csv": "239d593cdb64c4caff9276d682dc2f5f6101acb19746f938362aa7859daf8976",
+  "neighbors_repeat.csv": "c01fdc3bdb836acb323cbbc25cf25d9a364a75f01a54caf086c73518544a37e1",
+  "shared_events.csv": "5a6645dd124aed41d763b08c9343f8d3021f7ae477af1834099972892a6a487a",
+  "source.txt": "0e45fde7f749da16a69b44d3128f237717353ac1e80352d0699404fbe13d3276"
+ },
+ "main": "f7b99fefca276038eefc5320894f656c1a15fa03c5775cd3b40082bd9705ec66",
+ "network_calls": 0,
+ "paired": 39491,
+ "recheck": {
+  "original_mac": 5.00022245830678e-12,
+  "raw_forecast": 2.4050443719891845e-09,
+  "raw_modal_mac": 4.799493186213866e-08
+ },
+ "supplement": "dd895f49f6c78d1912dce516039867a77fd807bcdad6a2aa03622c0e20cf99f2",
+ "updates": 0
+}
