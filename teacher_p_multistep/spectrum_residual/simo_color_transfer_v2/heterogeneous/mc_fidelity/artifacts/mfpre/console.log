@@ -1,0 +1,8 @@
+sources checked 6
+cached 3 10.255
+cached 2 10.317
+cached 0 10.465
+cached 1 10.448
+cache built 16 seconds 45.8
+c lambda 1.9967364585932128 2.7030953842441927 params 5707
+controls {'adjoint': np.float64(3.852602224311804e-16), 'solver': np.float64(2.340966782760002e-15), 'fd': np.float64(6.947606350108565e-10), 'paired_fd': 4.333435654885349e-10, 'cond': np.float64(4.3878625956418125)}

@@ -1,0 +1,25 @@
+{
+  "c": 1.9967364585932128,
+  "code": {
+    "PROTOCOL.md": "23f0debdf74df28367b2a6112757499dfae89db1529ef6741894e3cadc8e82fc",
+    "THEORY.md": "0053fc06c59cda854c98c2f0ad436163de955c155a625506a731b655d08ce096",
+    "mfdata.py": "054c9741ea1266ba434df7f5967c8b3bb45c42ff29bc96179853262e3b17b5b8",
+    "mfmodel.py": "2bc5fcdd373e3631ed98bcf55d74085a20fadb4bfc026ef19cbd4c91917c8c3c",
+    "mfops.py": "53e76fcc26f992afc9e69d9844a2a7ca1f70c1f3820887a6c85651e267f57a27",
+    "preflight.py": "ac2aad94215fbd2e7f5c622dad82252c23305cde32c5e5ef417c498aca9d386a"
+  },
+  "files": {
+    "calibration.json": "66a6844657057ee13cfdcb48fb05033f4287ef0fbd8d6be044bc50a262a5b7d2",
+    "controls.json": "dc7c9911c5c60082a1ffaa843b419daf76a879df9669f255b358c48c251748ba",
+    "source.txt": "0a4f85ae38d0db7d978bfbee7057588a7781182d24e4ef80a5aeb08f3e2bf5eb",
+    "sources.json": "0d5b60ce7454ad32e6a1f9e260a269967b354606bfff0de409bf8d89db8b86c9"
+  },
+  "head": "2950705258ac78ee53c3a175445e4a1068d726a6",
+  "lam": 2.7030953842441927,
+  "legacy": "28a6193c4018206eb5432ed5bd81e8ed9801b61b6689f645cf4099c02a88a1d2",
+  "protocol": "5e5bd8ac1378fc211b5bd1f139d7db7425ed3cd0",
+  "seconds": 71.97682547569275,
+  "teacher": "63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f",
+  "teacher_forwards": 6336,
+  "updates": 0
+}

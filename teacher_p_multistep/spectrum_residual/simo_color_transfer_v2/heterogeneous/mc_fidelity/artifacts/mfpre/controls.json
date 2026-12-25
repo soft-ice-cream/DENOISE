@@ -1,0 +1,74 @@
+{
+  "historical": {
+    "hcdev": "10d55ccdeae47c9e7f312c6c737e58a83ea228d21c96d493acc65c3dc1af64ff",
+    "hchold": "79859768317f299797ea42051c7e495b03025b42811814e09668a15a2dc17540",
+    "hcinputs": "97564a4c092a579f57e06c5ae5bf2dbac5a785cd15b7960a5f6e02a427cb390d",
+    "hcplots": "b276a1a862dbb6073893b7dc232b668e5047816ec7ab0f3858c812de594dc4ea",
+    "hcseal": "609f6beaa3bd21a718a8deac1b759894d7feb6da5696b81b000e130f8a0180aa",
+    "hcstat": "752f63b9f9e6c4f00e3d1a108d61380674db5af5c4031795671a18d53a137619"
+  },
+  "lorentz": [
+    {
+      "half_width": 0.9999999999999999,
+      "kind": "flat",
+      "linear": 1.0,
+      "peak": 1.1996050942102355e-13
+    },
+    {
+      "half_width": 1.0000000003,
+      "kind": "tilt",
+      "linear": 1.0,
+      "peak": 9.995485584176659e-06
+    },
+    {
+      "half_width": 0.9999800007999584,
+      "kind": "narrow",
+      "linear": 0.99998,
+      "peak": 1.1996050942102355e-13
+    },
+    {
+      "half_width": 1.0000200008000415,
+      "kind": "broad",
+      "linear": 1.00002,
+      "peak": 1.1996050942102355e-13
+    },
+    {
+      "half_width": 1.0000080002750116,
+      "kind": "tilted",
+      "linear": 1.000008,
+      "peak": 7.000171261136665e-06
+    }
+  ],
+  "maxima": {
+    "adjoint": 3.852602224311804e-16,
+    "cond": 4.3878625956418125,
+    "fd": 6.947606350108565e-10,
+    "paired_fd": 4.333435654885349e-10,
+    "solver": 2.340966782760002e-15
+  },
+  "n": 32,
+  "perturbations": [
+    {
+      "bound": 747.059539987285,
+      "rel_delta": 0.001,
+      "view_bound": 0.2547429063030695,
+      "view_spectrum": 0.0042405586451081945,
+      "wiener": 0.0003016619972523078
+    },
+    {
+      "bound": 74.53783914120675,
+      "rel_delta": 0.0001,
+      "view_bound": 0.02542845295964438,
+      "view_spectrum": 0.0004239916833981283,
+      "wiener": 3.016446486413387e-05
+    },
+    {
+      "bound": 7.452105678292841,
+      "rel_delta": 1e-05,
+      "view_bound": 0.002542387599831456,
+      "view_spectrum": 4.2398526616693744e-05,
+      "wiener": 3.0164291095848433e-06
+    }
+  ],
+  "white_max_abs": 0.0
+}
