@@ -1,0 +1,39 @@
+{
+ "updates": 0,
+ "nfe": 0,
+ "cases": [
+  "M1",
+  "M3",
+  "M4",
+  "M2-M5",
+  "M3-M4",
+  "M3-M5"
+ ],
+ "grid": 2034,
+ "records": 11664,
+ "source": "306ea544b1a5abd805f4109a18bd803a3c797b29e14550c0677ac3d6880ba6a3",
+ "plot": "1372098eda926964e8ccec47a01245b43fc842e2d95d9e4b950f2d26af0963c0",
+ "code": "5a6d2620489c31384d84721a2ecb10fe467f649d97159df2ae5bb70e81b59143",
+ "design": "add7fe7f9331fe7e3c50c87cbb6a656c555d9225c3abf7e4b61f5dbd733ad32d",
+ "original": {
+  "F00": "db04d1c60a5afc014bd64964caf7bcc6e2f53caf155ff04fb5c45154344732f0",
+  "F01": "ce9c67182224e4b492883587adeac5d9fd20d7e645b8780c543662e654d2a9fa",
+  "F02": "e9e7846c2ea89a6cc69961dd0b7e5a8ee6456c6018f75939061588cc78ba11bd",
+  "F03": "7d8e3f76702cf1ed587d1f79b91c7f03ecd8ec31b9e5549f7bf2a7adb57db6d1",
+  "F04": "5235643299b42759870482adee00045cfd08cc011e70a641dd87f77d8791cecd",
+  "F05": "d9da705642d8a46be5d01117e8d458b3890d5056f53969b58c86892740b8f0c0"
+ },
+ "files": {
+  "event_overlap.csv": "f85182080f32389e19e23902d86a5e06a83549c3e9cd897b86a797d79eebe066",
+  "joint_changes.csv": "4607bb40a6528fa32db8e0f1e3d762090ae3c154b77249cd98a249b6c1bbf30e",
+  "native.csv": "213813b9bc99056d66364d34cc9efa73f983b267846ded42a0426deabc21097e",
+  "native.png": "7a9c464448df466913989cf70f33f0838ae1ed78335be4dc0c59667dea460f33",
+  "per_reference.csv": "62424173b840e083c0e726d169ab8b5ce4b12080f92dfb88ea84d2b6b40e7c34",
+  "reference_grid.csv": "dad383abae4a4c926eaf2d1ec27d3cc5b03a3832b8c8c74ae89f31bb6dbfb7bf",
+  "replay.csv": "1e8563297de321e053d47291b0025fc3756ff229e3e612bf6d0b444c9df1cc94",
+  "replay_detail.csv": "179eacbc00f6c77d56ea0a550183bb99cff4c109e519fd4e16f08059bf49b95c",
+  "singular_gap.csv": "effe460469f54141ee60dd2b17f9b7f1df5d9ed3acc7a207f1b0acd6b47a7e3e",
+  "source.txt": "8e65f65aad5ed1bd06cd0f820ff3f8fb98a3346916b0d8e23433a7b4fdf63854",
+  "wiener_gap.csv": "5e1ad8f73fb42e0f157150bcd99109f6c3b4902fca669e0504100927d102ba4d"
+ }
+}
