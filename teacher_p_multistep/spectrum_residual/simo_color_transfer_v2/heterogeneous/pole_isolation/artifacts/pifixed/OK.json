@@ -1,0 +1,26 @@
+{
+  "source": "d1f12b6bf31764ba7edffe82463a9f3ab338a73e1caeb1e20a60b9f6d15a2c1f",
+  "program": "85ac03bc3f7849b76c85fb52846548f1b790ceacaad1aa0be9a69f82c719ab4d",
+  "note": "f7124393fc1fc356d7591ade950e4344b6fd33510a4a8786c9febf6a71bba0b0",
+  "files": {
+    "fixed_delta.csv": "a245ed0a2548989689003779b11ae616a2f6958e32fcbf219cb4874fabfb0346",
+    "source.txt": "52f5eefb65c9bbc02ce2efed6eaf8bc5c23b56c00e2c71a4e3a58145cdeae2d1",
+    "fixed_parents.csv": "f67c7449b6b09479e3cecadf127aaa9b862cce9510fe5512c7b65b21783dfe7b",
+    "old_comparison.csv": "5bcd406ac646d56ad6a934419d2f76239b2abfc64c383f4fb77d761f68914b36",
+    "funnel.csv": "d95f5a551a3b15feba14171ac0875053bbddf134631276a5c888699fe4397cd1",
+    "shared.csv": "9391a5dff02d5351ce993a18f8b5a73b55973acf1f516f3a9e700e35b0e7db10",
+    "full_truth.png": "1adebcd94462fbeeb054b22a9c251f6b9c008f5c9ba712c6e4c7270baa315418",
+    "fixed_all.csv": "d8a571a9ce0e4e7f4139bb9b4ae4accf4ff673521387b3deee8aa0fba6869fab",
+    "fixed_weak_rows.csv": "c191cd1809180ea9bcd9308e5c69d94a2b3c17bed9d699f55200ba5a62bfa818"
+  },
+  "nfe": 0,
+  "updates": 0,
+  "new_fits": 0,
+  "reference_rows": 13836,
+  "checks": {
+    "Pythagoras": 8.914796285745679e-16,
+    "loss split": 8.315884104947183e-16,
+    "all ref amp": 4.979350265443827e-13,
+    "all ref mac": 4.827249711070181e-13
+  }
+}
