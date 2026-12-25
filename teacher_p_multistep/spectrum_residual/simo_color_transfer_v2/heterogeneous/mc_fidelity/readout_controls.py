@@ -5,6 +5,9 @@ These negative controls are not estimation results for any neural model.
 from mfbench import *
 def main():
     d=ROOT/sys.argv[1];cpu()
+    from functools import lru_cache
+    # T and SL need the very same physical hammer archive in this single runner.
+    ps.ippt=lru_cache(maxsize=6)(ps.ippt)
     controls={}
     for part in ['T','F','SL']:
         book=defaultdict(list);mem={}
