@@ -1,0 +1,48 @@
+done frame D1_p1 216 0
+done frame D1_p3 432 0
+done frame D1_p4 648 0
+done frame D1_p5 864 0
+done frame D2_p1 1080 0
+done frame D2_p3 1296 0
+done frame D2_p4 1512 0
+done frame D2_p5 1728 0
+done frame D3_p1 1944 0
+done frame D3_p3 2160 0
+done frame D3_p4 2376 0
+done frame D3_p5 2592 0
+done frame U_p1 2808 0
+done frame U_p3 3024 0
+done frame U_p4 3240 0
+done frame U_p5 3456 0
+ db method      op  reference  measurement     rule   n  flips      avg  absmean    worst  p  j  crossrun
+ -1 Wjoint reverse          1            1   center 288      0 0.000000 0.000000 0.000000  0  0         0
+ -1 Wjoint reverse          1            1 original 288     52 0.000373 0.009864 0.153846  7 29         0
+ -1 Wjoint     ulp          1            1   center 288      0 0.000000 0.000000 0.000000  0  0         0
+ -1 Wjoint     ulp          1            1 original 288     52 0.001137 0.008784 0.117647 12 25         0
+ -1    raw reverse          1            1   center 288      0 0.000000 0.000000 0.000000  0  0         0
+ -1    raw reverse          1            1 original 288     47 0.003259 0.008441 0.160000 12 19         0
+ -1    raw     ulp          1            1   center 288      0 0.000000 0.000000 0.000000  0  0         0
+ -1    raw     ulp          1            1 original 288     40 0.002104 0.006997 0.155797  9 15         0
+     op method   n  chains  even  changed  same  old  new
+reverse Wjoint 288    2879   861      199   288  300    0
+reverse    raw 288    1893   642      179   288  264    0
+reverse    ref  48     735   321       74    48  124    0
+   same Wjoint 288    2879   861      225   288    0    0
+   same    raw 288    1893   642      151   288    0    0
+   same    ref  48     735   321       84    48    0    0
+    ulp Wjoint 288    2879   861      209   288  320    0
+    ulp    raw 288    1893   642      163   288  246    0
+    ulp    ref  48     735   321       80    48  110    0
+ db method     rule   n   anchor  changed  vs_original
+ -1 Wjoint   center 288 0.391272       32     0.000663
+ -1 Wjoint original 288 0.390609        0     0.000000
+ -1    raw   center 288 0.289370       24     0.000431
+ -1    raw original 288 0.288939        0     0.000000
+  0 Wjoint   center 144 0.327973       16    -0.000237
+  0 Wjoint original 144 0.328210        0     0.000000
+  0    raw   center 144 0.227547       10     0.001204
+  0    raw original 144 0.226343        0     0.000000
+  5 Wjoint   center 144 0.454570       16     0.001563
+  5 Wjoint original 144 0.453007        0     0.000000
+  5    raw   center 144 0.351192       14    -0.000343
+  5    raw original 144 0.351535        0     0.000000
