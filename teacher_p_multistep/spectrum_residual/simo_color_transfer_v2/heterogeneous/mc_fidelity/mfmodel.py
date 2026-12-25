@@ -10,7 +10,7 @@ import multiprocessing as mp
 LEVEL=.03
 def cpu():
     torch.set_num_threads(1)
-    if torch.get_num_interop_threads()!=1:torch.set_num_interop_threads(1)
+    # crio.init sets interop once when loading the frozen teacher.
 def frozen():
     net,heads=models()
     verify_net(net);net.eval();net.requires_grad_(False)
