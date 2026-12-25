@@ -1,5 +1,6 @@
 """Figures are derived from immutable tables, with matched axes and no manual data edits."""
 from pathlib import Path
+from itertools import product
 import numpy as np
 import pandas as pd
 import matplotlib as mpl
