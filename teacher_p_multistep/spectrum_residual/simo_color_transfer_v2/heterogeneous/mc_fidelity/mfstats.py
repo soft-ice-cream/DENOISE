@@ -55,7 +55,16 @@ def geometry(x):
     ts=[]
     for name,filter_ in [('all',x.uid.notna()),('weak',x.weak==1),('other',x.weak==0),('near',x.near==1)]:
         a=x[filter_].copy();a['focus']=name
-        ts.append(extend(a,keys,GEOM))
+        # Reference catalogs can have unequal sizes on the three physical holdouts.
+        # Reproduce the prespecified equal-fold operator used for every blind and fixed score.
+        by_fold=a.groupby(keys+['holdout'],as_index=False)[GEOM].mean()
+        if name=='all':
+            old=a.groupby(keys).E.mean()
+            new=by_fold.groupby(keys).E.mean()
+            impact=(old-new).abs().groupby(level='panel').agg(['size','mean','max']).reset_index()
+            write('fold_weight_audit.csv',impact)
+            print('mode pool vs equal fold',impact.to_dict('records'),flush=True)
+        ts.append(extend(by_fold,keys,GEOM))
     t=spectra(pd.concat(ts,ignore_index=True),keys,GEOM)
     names=['panel','db','spectrum','method','target','focus']
     g=t.groupby(names)
@@ -265,7 +274,7 @@ def controls_on_output(t,g):
         a=g[g.target.eq(which)&g.focus.eq('all')&g.method.isin(h.method)].set_index(i).E.sort_index()
         assert a.index.equals(u.index)
         z=(a-u[c]).abs()/(1+a)
-        assert z.max()<1e-9
+        assert z.max()<1e-9,(which,z.idxmax(),z.max(),a.loc[z.idxmax()],u.loc[z.idxmax(),c])
         error[which]=z.max()
     for name,v in [('Q',96),('DEV',16),('T',6),('F',16),('S',48)]:
         assert h[h.panel==name].uid.nunique()==v
