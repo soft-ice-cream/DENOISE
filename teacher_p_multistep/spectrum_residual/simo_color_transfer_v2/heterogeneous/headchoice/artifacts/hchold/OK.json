@@ -1,0 +1,170 @@
+{
+ "code": {
+  "PROTOCOL.md": "40f6a9b57aa5a48d94169ad184559b70cc3969f2ae1556883db24f139bd9b4e4",
+  "chains.py": "a911c7adab976897ba0202dd755df6ad87692de5f5efcbb4e26cfab5c1c0b939",
+  "scoring.py": "a1d5fd55cb786d7e40ae8f2fee1198626d22e146fc872c4f9fb4dea2d8d650f2"
+ },
+ "files": {
+  "bands0.csv.gz": "018aa62fc1fc300c132d692b35f17675dd54805e7fa2224d24dfd4daac082d90",
+  "bands1.csv.gz": "5e0cef87cd24d462f1d0dc42d0bc7557c7485dc50ba9ee4256643d792797f37e",
+  "bands2.csv.gz": "39e09c369930e58dd0e3c9117ebb315613f32a235734a860897607a810a41224",
+  "bands3.csv.gz": "38d438c2897ee23924241fbd40aa3387a04e215543b2eb46eba8925b057fd494",
+  "modes0.csv.gz": "eddacd0b87741c9c20c669d1fbca2afcccae6a2f7a22a14422fa06a701c21bb8",
+  "modes1.csv.gz": "d9cee51573109dbab69facc70acb22c8e5b077d3e7ebae2c58d44d1063c0b7ac",
+  "modes2.csv.gz": "32814cc484a18510fc3f7bf9b19c0d7a423fe7d1ce2778043106380833f12827",
+  "modes3.csv.gz": "a0c3b59b324c2aafc306de05d9fdf75acf81bd366e04e1cb54283fd1c493ee83",
+  "nominations0.csv.gz": "4852632f014303667c1a3465c790c064591ad75591ab945a7699e886abc3dbec",
+  "nominations1.csv.gz": "e63837606659d71e4c95237dd86ec1a9c89b7cefe02c58bd7052b99a5c91a9ac",
+  "nominations2.csv.gz": "034ea47fac34d4c92c8beff899b86670d30758b5f00bf20cd156460e9aa21be5",
+  "nominations3.csv.gz": "273336bb2aaab604b441d0f97ba578cbd871d8ede8bd600fff25b93023edb047",
+  "nulls0.csv.gz": "86f9b88188f53cc19b7fa40adc1a9dd1f364959dc96a3dcec81c3f74bf42bb1f",
+  "nulls1.csv.gz": "0ce4e2a100b898fa550e7253a0786e918ad7b3a7899535b9e51d38d08c4f7e66",
+  "nulls2.csv.gz": "fa6fa714062d8f9630fd60b5427d3d6bfd8be757c3f7a6d252c5bdefa2074636",
+  "nulls3.csv.gz": "deef5c6dc1850958bccb890cf746a9544ba76d1300ab25a1b260979648bc4e3e",
+  "paths0.csv.gz": "775cb34437aee99872c63098a06e3a89a6b21103cfcd70bdb46b88dd1cf625c2",
+  "paths1.csv.gz": "d507a053fad5b5e56e304e1e4beeebcac9415feedd937dda6ef1badfd86f675c",
+  "paths2.csv.gz": "a8a45084d7e0ba485a791a3bc333733716f3b9daaf9ef97df9ec9274af6ab4e2",
+  "paths3.csv.gz": "12c70f5808bb4bf7437b77e9fc4140020fc8ca2a1fbd52c2c13e6297b54563ed",
+  "polebank0.npz": "b67f5e8fbade8d679783a8e8fda3bbb529e42c1a361c0cfba2a1d9750eee9657",
+  "polebank1.npz": "e5fb643b6ee2916c7b4fdfd2ecc0361c17ef21d5d89972dfb03033c38f9d2625",
+  "polebank2.npz": "a236f40573545d7a583fec01bb1d02e9715f39b46431b8ec13e5cc9fe37929f5",
+  "polebank3.npz": "40a6e66003576f910228bba83a40cffa893da570435404fb5f43f1681438a706",
+  "recheck.json": "4822a7f2fe92f5cf0e8b2d03f7a240c7bc4dcfe3b32b9c3bb18a2fb0b99f5cb0",
+  "recurrence0.csv.gz": "129251b1c371c9e99a12d6b269615ef2267ffaaa6d0943e2fb04fc328dfad3c2",
+  "recurrence1.csv.gz": "d78871d50378391ec5599441bf59c1d18e6e6689b8e69a6aca05ab971ea9bc5a",
+  "recurrence2.csv.gz": "93cb05f0a1918398d7f0f5c1dcf20565c86cc86a239ea2ac950afa07fb5761b7",
+  "recurrence3.csv.gz": "0891c3be28efbfa4d695eec37e0cf68b8b80441e54dae8fab43db622b383cd14",
+  "reference0.csv.gz": "261a8684ca1ec1937ea48ce98fc9fefae9c9da0db026a270910258dd2cc82fb0",
+  "reference1.csv.gz": "39dc899f9468db51bb1edfa01f6f8cd37e5f8fffdd6d61504fdba4ed311dcb91",
+  "reference2.csv.gz": "81ebb7f5df70e54bbf7fc3e222a549bb753d295f6cba1b03b8dbc6a361e0a8d2",
+  "reference3.csv.gz": "9817a7cf179137de555bb841bde6f3938597377448404022e066faa30d1c27d3",
+  "response0.csv.gz": "ead0fcec18f2e533ff9056b1f15e818022fbcdfdd6637dde59bd33675c1e5691",
+  "response1.csv.gz": "165b44806550a646f7ecf7ac4458182171c78def20b8bb2c09ed5a255988d48c",
+  "response2.csv.gz": "ca03f93e519ee29b897c3692b26ffe49b77e7fb20afc9a2b0259d7b76b754a07",
+  "response3.csv.gz": "e889883c865e5182a4c15cd893b71f07fd74b676cb0d6f16f4920c0e45778813",
+  "scores0.csv.gz": "4c17ff6aad71804ee03cead01754fee4dffdb8ceaf9db802a91ea8248a1efa75",
+  "scores1.csv.gz": "7c36118201d18adb1bc231e7f4af882e2850739ffc97853df94ff368ef4e3db1",
+  "scores2.csv.gz": "88d0088402fe1929425323754b08c7ea72c78cf044719fd3af58a1d543209962",
+  "scores3.csv.gz": "e4cb76a83349d18242e7e1bc3a9a5d68dc255ffb1ad654685aeea06110109358",
+  "source.txt": "37b8fe1d27022ef597b0d94d933759c9f896774db1369e0422402734022b2747",
+  "transitions0.csv.gz": "1404080b553ca7936cdd519912c03acba7f5a3b7b3907796fbe75cd61464b1c6",
+  "transitions1.csv.gz": "5e6dc62225f83caa7d05eaa486512eb9978ae62c32e8e565a8b2341509badb00",
+  "transitions2.csv.gz": "b96559890704959a25a87ddfbe7933c9fa37219a965424e7690a3a6f7fbc1ee3",
+  "transitions3.csv.gz": "4ea5aae1811f7db79e1ccaf83174e30db2e25095c6ecb485d030b2a02b6c60a4"
+ },
+ "groups": 22,
+ "heads": "28a6193c4018206eb5432ed5bd81e8ed9801b61b6689f645cf4099c02a88a1d2",
+ "inputs": "97564a4c092a579f57e06c5ae5bf2dbac5a785cd15b7960a5f6e02a427cb390d",
+ "lock": "5a85a99746d26433c6f698f647d9e822c6d0847e0fd58212ef5e2790459b28f3",
+ "nfe": 0,
+ "origin": "712d7c147f0403c9920714bd87e781e05ae26e5b",
+ "seconds": 102.36130785942078,
+ "selection": "A50",
+ "teacher": "63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f",
+ "total": 396,
+ "updates": 0,
+ "workers": [
+  {
+   "groups": [
+    "F02_H_5_W",
+    "F06_H_5_W",
+    "F10_H_5_W",
+    "F14_H_5_W",
+    "T00_H_5_W",
+    "T04_H_5_W"
+   ],
+   "npz": 42,
+   "seconds": 15.627727031707764,
+   "tables": {
+    "bands": 42,
+    "modes": 1134,
+    "nominations": 334,
+    "nulls": 24,
+    "paths": 6140,
+    "recurrence": 80,
+    "reference": 189,
+    "response": 54,
+    "scores": 108,
+    "transitions": 18
+   }
+  },
+  {
+   "groups": [
+    "F03_H_5_W",
+    "F07_H_5_W",
+    "F11_H_5_W",
+    "F15_H_5_W",
+    "T01_H_5_W",
+    "T05_H_5_W"
+   ],
+   "npz": 42,
+   "seconds": 15.448326826095581,
+   "tables": {
+    "bands": 42,
+    "modes": 1176,
+    "nominations": 397,
+    "nulls": 24,
+    "paths": 6242,
+    "recurrence": 63,
+    "reference": 196,
+    "response": 54,
+    "scores": 108,
+    "transitions": 18
+   }
+  },
+  {
+   "groups": [
+    "F00_H_5_W",
+    "F04_H_5_W",
+    "F08_H_5_W",
+    "F12_H_5_W",
+    "T02_H_5_W"
+   ],
+   "npz": 21,
+   "seconds": 14.016958713531494,
+   "tables": {
+    "bands": 39,
+    "modes": 1200,
+    "nominations": 340,
+    "nulls": 12,
+    "paths": 5093,
+    "recurrence": 68,
+    "reference": 200,
+    "response": 45,
+    "scores": 90,
+    "transitions": 15
+   }
+  },
+  {
+   "groups": [
+    "F01_H_5_W",
+    "F05_H_5_W",
+    "F09_H_5_W",
+    "F13_H_5_W",
+    "T03_H_5_W"
+   ],
+   "npz": 21,
+   "seconds": 14.030222177505493,
+   "tables": {
+    "bands": 39,
+    "modes": 1104,
+    "nominations": 295,
+    "nulls": 12,
+    "paths": 5117,
+    "recurrence": 43,
+    "reference": 184,
+    "response": 45,
+    "scores": 90,
+    "transitions": 15
+   }
+  }
+ ],
+ "zero": {
+  "assignment": 0,
+  "f1": 0,
+  "joint": 0,
+  "order": 0,
+  "p": 0,
+  "tables": 72
+ }
+}

@@ -1,0 +1,29 @@
+M1 https://info.ippt.gov.pl/~ljank/benchmark/modified_M1.7z 457692dffb0e0350a59fa84ccce27e46f1ed0750ed4eb083adb1b5fe611ada8d 36 ['M1_E1Z_S1Z_Test_1.txt', 'M1_E1Z_S1Z_Test_2.txt', 'M1_E1Z_S1Z_Test_3.txt']
+M3 https://info.ippt.gov.pl/~ljank/benchmark/modified_M3.7z 4e4dd37d605bd43b114047ee013cf2b57ba7f3f8fe477080b853bf152d122467 36 ['M3_E1Z_S1Z_Test_1.txt', 'M3_E1Z_S1Z_Test_2.txt', 'M3_E1Z_S1Z_Test_3.txt']
+M4 https://info.ippt.gov.pl/~ljank/benchmark/modified_M4.7z d0a6b82286cd93b67f94a585d9b3cb2ff51b4fc1c7cc587303eb14c35a46d786 36 ['M4_E1Z_S1Z_Test_1.txt', 'M4_E1Z_S1Z_Test_2.txt', 'M4_E1Z_S1Z_Test_3.txt']
+M2-M5 https://info.ippt.gov.pl/~ljank/benchmark/modified_M2-M5.7z ccba9fbed1c644cd2a8e15d25f1326c4af7dd834c8caf1e57f93e8448b3e6b4f 36 ['M2-M5_E1Z_S1Z_Test_1.txt', 'M2-M5_E1Z_S1Z_Test_2.txt', 'M2-M5_E1Z_S1Z_Test_3.txt']
+M3-M4 https://info.ippt.gov.pl/~ljank/benchmark/modified_M3-M4.7z bce234f1d45b2a32bce49c1027c97c0db3aa1caf94f4674363cfa12b7231faf6 36 ['M3-M4_E1Z_S1Z_Test_1.txt', 'M3-M4_E1Z_S1Z_Test_2.txt', 'M3-M4_E1Z_S1Z_Test_3.txt']
+M3-M5 https://info.ippt.gov.pl/~ljank/benchmark/modified_M3-M5.7z 89d5e261a662e4611de44b1a0aa5392d0d90a5299061f909956234766c0b8f0c 36 ['M3-M5_E1Z_S1Z_Test_1.txt', 'M3-M5_E1Z_S1Z_Test_2.txt', 'M3-M5_E1Z_S1Z_Test_3.txt']
+hchold 0 T 0 18 2
+hchold 1 T 1 18 2
+hchold 2 T 2 18 2
+hchold 3 T 3 18 2
+hchold 0 T 4 36 4
+hchold 1 T 5 36 4
+hchold 2 F 0 36 5
+hchold 3 F 1 36 5
+hchold 1 F 3 54 7
+hchold 0 F 2 54 7
+hchold 3 F 5 54 8
+hchold 2 F 4 54 8
+hchold 1 F 7 72 10
+hchold 0 F 6 72 10
+hchold 2 F 8 72 11
+hchold 3 F 9 72 11
+hchold 1 F 11 90 13
+hchold 0 F 10 90 13
+hchold 2 F 12 90 14
+hchold 3 F 13 90 14
+hchold 1 F 15 108 15
+hchold 0 F 14 108 15
+checked {'tables': 72, 'p': 0, 'joint': 0, 'assignment': 0, 'order': 0, 'f1': 0} 396 {'groups': ['H'], 'means': {'F': {'A50': 0.5297680082788583, 'MC': 0.45986214587398044, 'MI': 0.5440975899783792, 'MU': 0.555191327427725, 'Wjoint': 0.46170331655947083, 'raw': 0.36464040188474584}, 'T': {'A50': 0.38536499811009445, 'MC': 0.4555008263341611, 'MI': 0.3525559226539667, 'MU': 0.34279652331768334, 'Wjoint': 0.44743805577138335, 'raw': 0.41263751680418337}}, 'frame_required': np.float64(0.5160191086102462), 'alternatives': [{'method': 'A50', 'truss': np.float64(0.38536499811009445), 'frame': np.float64(0.5297680082788583), 'truss_raw_margin': np.float64(-0.02727251869408892), 'frame_raw_margin': np.float64(0.16512760639411245), 'frame_retention_margin': np.float64(0.013748899668612036), 'minimum': np.float64(-0.02727251869408892), 'passed': False}], 'top': 'A50', 'passed': False, 'branch': 'B'}
