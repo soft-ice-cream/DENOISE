@@ -1,0 +1,41 @@
+{
+ "case": "M3-M5",
+ "code": {
+  "PROTOCOL.md": "9cd0e4c6a5ca2531892f29762797492021a6b079967aa2daa34beef540f693ce",
+  "bench_wh.py": "cc202543d634523cf3bee4db51feaedef683f6d1ab2420e65d64cd6ec6a76eb2",
+  "compare_wh.py": "5240652dfb5a74d3edca660e15e81226197f6f77ec1d3b5be55aefa19442a26d",
+  "preflight.py": "92f38463386b40fe1e4e5383605523f6abb1081489bb071c3dc01445c4b6a4e8",
+  "probe_wh.py": "036c56b3d770d34506458aff95b7bcbd6d56bd8095c2b975ec941cba569a92e0",
+  "readout_wh.py": "d165e27932f6eb3ebb74e5e1c7b7ca09cf19d2f8e7be18a92cd6db633a670a92",
+  "self_check.py": "3fa6f4d6b295dee9c1fa671abec6d4b491685655b4cb9468deb2e5ae613b31b1",
+  "store_wh.py": "04697ce58fe9b39750fb0e94b29da5e2b2706c67b580c52e18c9ad3c39d87197",
+  "terminal_wh.py": "ea33f5bda767d63ffd043647fb223baa93469c3d79dfe40c31011424d91d9268"
+ },
+ "errors": {
+  "M": 0.0,
+  "MU": 0.0,
+  "head_replay": 0.0,
+  "q_add": 2.3614358133475108e-08,
+  "synthesis": 2.0895386116788142e-15,
+  "white": 2.31835516402105e-16
+ },
+ "extra_head_views": 6912,
+ "files": {
+  "inputs.csv.gz": "703c31636486567342f8ddaa6f3c276bf976352c630ef651334fa6832bae4898",
+  "modes.csv.gz": "af6598e8535b79098a4db682ecae8beeb2514d0ced43883bb012ef804a0b6e45",
+  "physics.csv.gz": "a84283f7d46411f5e6f48946e87f6ba57619b2d8b82520a17b426b07e4a084dd",
+  "scores.csv.gz": "7fdaf5f14483e65a1c9607dc4a4ba0fb6354866d29f2032e62dfd1f48afb83ab",
+  "source.txt": "beb0581dce828f965e5ddf689d5abfba4874f467615ecdfc4ce2b8250b173a68"
+ },
+ "force": "919f853e71c27bcfd17b8c9b9db24cbd663a977a1613b7f41dfb517e98dcc774",
+ "heads": "28a6193c4018206eb5432ed5bd81e8ed9801b61b6689f645cf4099c02a88a1d2",
+ "history": "323faa1bacc4309622c89c1efaa196e008fd1031ef877eddb2f8426883dfb84e",
+ "inputs": 2336,
+ "modes": 6510,
+ "native": "4dfb40e106a97449699a51236c54b3807ae7fdcedd12a817539249693c9441dd",
+ "nfe": 56064,
+ "scores": 3498,
+ "seconds": 653.1611151695251,
+ "teacher": "63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f",
+ "updates": 0
+}

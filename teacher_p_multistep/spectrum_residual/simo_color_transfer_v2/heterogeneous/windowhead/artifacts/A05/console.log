@@ -1,0 +1,37 @@
+M3-M5 https://info.ippt.gov.pl/~ljank/benchmark/modified_M3-M5.7z 89d5e261a662e4611de44b1a0aa5392d0d90a5299061f909956234766c0b8f0c 36 ['M3-M5_E1Z_S1Z_Test_1.txt', 'M3-M5_E1Z_S1Z_Test_2.txt', 'M3-M5_E1Z_S1Z_Test_3.txt']
+progress A05 J 270 96 2304 36.7
+progress A05 L 540 192 4608 68.81
+progress A05 N 810 288 6912 100.13
+progress A05 ('T', 0) 894 352 8448 116.85
+progress A05 ('T', 1) 978 416 9984 133.67
+progress A05 ('T', 2) 1062 480 11520 150.47
+progress A05 ('T', 3) 1146 544 13056 167.69
+progress A05 ('T', 4) 1230 608 14592 184.56
+progress A05 ('T', 5) 1314 672 16128 201.36
+progress A05 ('T', 6) 1398 736 17664 218.21
+progress A05 ('T', 7) 1482 800 19200 235.34
+progress A05 ('K', 0) 1566 864 20736 252.27
+progress A05 ('K', 1) 1650 928 22272 269.16
+progress A05 ('K', 2) 1734 992 23808 286.2
+progress A05 ('K', 3) 1818 1056 25344 303.44
+progress A05 ('K', 4) 1902 1120 26880 320.59
+progress A05 ('K', 5) 1986 1184 28416 337.87
+progress A05 ('K', 6) 2070 1248 29952 355.33
+progress A05 ('K', 7) 2154 1312 31488 372.69
+progress A05 ('Q', 0) 2238 1376 33024 389.92
+progress A05 ('Q', 1) 2322 1440 34560 407.29
+progress A05 ('Q', 2) 2406 1504 36096 424.79
+progress A05 ('Q', 3) 2490 1568 37632 442.25
+progress A05 ('Q', 4) 2574 1632 39168 459.62
+progress A05 ('Q', 5) 2658 1696 40704 477.34
+progress A05 ('Q', 6) 2742 1760 42240 495.03
+progress A05 ('Q', 7) 2826 1824 43776 512.71
+progress A05 ('V', 0) 2910 1888 45312 530.39
+progress A05 ('V', 1) 2994 1952 46848 547.79
+progress A05 ('V', 2) 3078 2016 48384 565.14
+progress A05 ('V', 3) 3162 2080 49920 582.6
+progress A05 ('V', 4) 3246 2144 51456 600.06
+progress A05 ('V', 5) 3330 2208 52992 617.61
+progress A05 ('V', 6) 3414 2272 54528 635.37
+progress A05 ('V', 7) 3498 2336 56064 652.87
+progress A05 finished 3498 2336 56064 653.16
