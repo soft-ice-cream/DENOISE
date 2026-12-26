@@ -1,0 +1,30 @@
+{
+  "code": {
+    "qe_field.py": "cada87405a610e749dc047d3133b7fa98fce3cddfdc14c79e710951fb296552f",
+    "qe_tables.py": "44a3b5c3e1cd7258d94b984472d2ae3975414b3fc7c2849518701047b1fac005",
+    "qe_triage.py": "330b5314787030f8b4e507d905eb9f4f43092cf7496a7e24bb4fe4be9be36a56"
+  },
+  "files": {
+    "assignment_changes.csv": "25df44344c8c0f8f9f77b0b35a5a2c8c4d99e17c154c71b32d0c0f45c77579a8",
+    "field_snapshot.csv": "c6ced5086e3bc04042c7f1633735fc46e05a7a94ed5289442b87f56b9099605e",
+    "replica_counts.csv": "46786ef231b3b0fb68683fcf6fa0b8199abfa9f506f0e53caebfe8655590d947",
+    "replica_summary.csv": "3c2424eabf6911be6d8a1aa8288b8614b312b28e8835ddcc885db6918854b8a6",
+    "root_profile.csv": "acc8f8a8873da1e1c8492844f5c7824ce3eba98d8597beab5c723bbdb83c9ac8",
+    "roots_joined.csv.gz": "d86c82a24cce5c7548c5a767494225b1635d903c406b1e3e785da7801d931472",
+    "source.txt": "a67b0384bba03c40bebaccd624c1df78abf7057d5dddca0f02726bfd8ded0302",
+    "truss_counts.csv": "1089933d3309f02cbb6b2cf528a540c8257adfeb4cdb892898d26a0f07c07e40",
+    "truss_sites.csv": "6ab3b987fc1c0495b6285090f8fc5b5a5ba7dd4ea3c13d5685ddfb9bbf981304",
+    "truss_split.csv": "056a77e609804405f556d7d3281bc27de60928949b299110d08ee90af10cb9c3"
+  },
+  "head": "d86c6fb02f671f9d6b08f0de069c620698d0891a",
+  "inputs": {
+    "F0": "f138cb91b12f7cf83e0314dfb875848d2f8d6c8adb728dd07fbc8e7cc4621df9",
+    "F1": "478f7374ed31f1f9eff8d6e664baba1105f11820700b3094d2490dc986cda625",
+    "F2": "9b77a4864e92956283073bd9593fcacba65c9d78f8cba1835a4c76aad66c8d5a",
+    "F3": "b314ba42c6a813c2993ca77ae43eba2f9c60752923d8c861e9120d9f6066579d",
+    "T0": "70aaeb62fc49c97b4d106862815dc5e6e958f87de1df4db0be0fadeae4cf58ea",
+    "T1": "9f86dd0fac87b281fa15987695926a0164594e769cc17a77409ae7a61ca3a23a"
+  },
+  "part": "qefield",
+  "updates": 0
+}

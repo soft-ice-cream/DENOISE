@@ -1,0 +1,110 @@
+[
+  {
+    "cluster": 0,
+    "exact1e8": 252,
+    "force": "0ad7bd067a22a35e2a81e40f497be5585920aff7d0852a05867e1d2ad3062b7c",
+    "gap": {
+      "J": 0.0,
+      "P": 0.0,
+      "R": 0.0,
+      "f1": 4.6157522248790883e-14,
+      "forecast": 4.973799150320701e-14,
+      "frf": 4.984901380566953e-14,
+      "modal_frf": 4.96269692007445e-14,
+      "paired": 0.0,
+      "rejected": 0.0,
+      "wave_nmse": 4.2654768606098514e-13
+    },
+    "inference": 193,
+    "nfe": 55296,
+    "panel": "T",
+    "raw": "7b953f87c1b5514e251da0bf5be8eaa2079f6462117b26c0d44429fc7de9ab8a",
+    "rows": {
+      "calls": 193,
+      "chain": 672,
+      "csd": 480,
+      "inputs": 192,
+      "refs": 756,
+      "roots": 984,
+      "scores": 4725,
+      "share": 126
+    },
+    "seconds": 854.655,
+    "site": "M1",
+    "uid": 0,
+    "verified": 252,
+    "white": 192
+  },
+  {
+    "cluster": 1,
+    "exact1e8": 252,
+    "force": "b1ebae3867bc032638539b3b963eaadd3b208e963e9c83686026c07171d3b381",
+    "gap": {
+      "J": 0.0,
+      "P": 0.0,
+      "R": 0.0,
+      "f1": 4.6157522248790883e-14,
+      "forecast": 4.96269692007445e-14,
+      "frf": 4.9682480351975755e-14,
+      "modal_frf": 4.984901380566953e-14,
+      "paired": 0.0,
+      "rejected": 0.0,
+      "wave_nmse": 4.1455727739503345e-13
+    },
+    "inference": 193,
+    "nfe": 55296,
+    "panel": "T",
+    "raw": "5c7923df4480cfc95d8be8e6a60aeba3c735a5458d98a29952905afd05566272",
+    "rows": {
+      "calls": 193,
+      "chain": 672,
+      "csd": 480,
+      "inputs": 192,
+      "refs": 588,
+      "roots": 1170,
+      "scores": 4725,
+      "share": 126
+    },
+    "seconds": 972.023,
+    "site": "M3",
+    "uid": 1,
+    "verified": 252,
+    "white": 192
+  },
+  {
+    "cluster": 2,
+    "exact1e8": 252,
+    "force": "19f366667281c67255459688ab0604285ab932ce593fe7ba0f1e39acc11f1358",
+    "gap": {
+      "J": 0.0,
+      "P": 0.0,
+      "R": 0.0,
+      "f1": 4.7351012000262926e-14,
+      "forecast": 4.984901380566953e-14,
+      "frf": 4.9960036108132044e-14,
+      "modal_frf": 4.9960036108132044e-14,
+      "paired": 0.0,
+      "rejected": 0.0,
+      "wave_nmse": 4.929390229335695e-13
+    },
+    "inference": 193,
+    "nfe": 55296,
+    "panel": "T",
+    "raw": "093dccb419887d91bd6f1d860a79dcf79be05b473080a6b224ca689d77f47f55",
+    "rows": {
+      "calls": 193,
+      "chain": 672,
+      "csd": 480,
+      "inputs": 192,
+      "refs": 924,
+      "roots": 1035,
+      "scores": 4725,
+      "share": 126
+    },
+    "seconds": 972.618,
+    "site": "M4",
+    "uid": 2,
+    "verified": 252,
+    "white": 192
+  }
+]

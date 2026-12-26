@@ -1,0 +1,138 @@
+[
+  {
+    "cluster": 8,
+    "exact1e8": 252,
+    "force": "7176d60db31d05ba463c65ba4acff5bc1f7194ffea962375b11e39ea677bd13b",
+    "gap": {
+      "J": 0.0,
+      "P": 0.0,
+      "R": 0.0,
+      "f1": 4.829470157119431e-14,
+      "forecast": 4.973799150320701e-14,
+      "frf": 5.00155472593633e-14,
+      "modal_frf": 4.951594689828198e-14,
+      "paired": 0.0,
+      "rejected": 0.0,
+      "wave_nmse": 4.8867160318266656e-15
+    },
+    "inference": 194,
+    "nfe": 55584,
+    "panel": "F",
+    "raw": "7b80c1d238f9afdccb7382ecdfec4d95681bbf4cd1d8828283e67e2cc417be88",
+    "rows": {
+      "calls": 194,
+      "chain": 672,
+      "csd": 120,
+      "inputs": 48,
+      "native": 1,
+      "scores": 4746
+    },
+    "seconds": 1529.456,
+    "site": "D3_p1",
+    "uid": 8,
+    "verified": 252,
+    "white": 48
+  },
+  {
+    "cluster": 9,
+    "exact1e8": 252,
+    "force": "91cc651f3ac035dd8b43e76bc67b523c644b059a944c8d4ba31a36a38c84c471",
+    "gap": {
+      "J": 0.0,
+      "P": 0.0,
+      "R": 0.0,
+      "f1": 4.835021272242557e-14,
+      "forecast": 4.9960036108132044e-14,
+      "frf": 4.979350265443827e-14,
+      "modal_frf": 4.9960036108132044e-14,
+      "paired": 0.0,
+      "rejected": 0.0,
+      "wave_nmse": 4.515832152662824e-14
+    },
+    "inference": 194,
+    "nfe": 55584,
+    "panel": "F",
+    "raw": "d4d68ada205bd0f31a4e8ca8ca9190abd4764d8ab14cde744211b96ea7c92585",
+    "rows": {
+      "calls": 194,
+      "chain": 672,
+      "csd": 120,
+      "inputs": 48,
+      "native": 1,
+      "scores": 4746
+    },
+    "seconds": 1531.058,
+    "site": "D3_p3",
+    "uid": 9,
+    "verified": 252,
+    "white": 48
+  },
+  {
+    "cluster": 10,
+    "exact1e8": 252,
+    "force": "bd60c0e99609e815d00c43444dceea74ce082b961393d5b81fd511cc96947c80",
+    "gap": {
+      "J": 0.0,
+      "P": 0.0,
+      "R": 0.0,
+      "f1": 4.785061236134425e-14,
+      "forecast": 4.9460435747050724e-14,
+      "frf": 4.9904524956900786e-14,
+      "modal_frf": 4.973799150320701e-14,
+      "paired": 0.0,
+      "rejected": 0.0,
+      "wave_nmse": 4.64628335805628e-14
+    },
+    "inference": 194,
+    "nfe": 55584,
+    "panel": "F",
+    "raw": "6766f5947755ea5e4ee11f0c7c0f97e52e14d3d72e1f0ab705ae679862887b4d",
+    "rows": {
+      "calls": 194,
+      "chain": 672,
+      "csd": 120,
+      "inputs": 48,
+      "native": 1,
+      "scores": 4746
+    },
+    "seconds": 1529.448,
+    "site": "D3_p4",
+    "uid": 10,
+    "verified": 252,
+    "white": 48
+  },
+  {
+    "cluster": 11,
+    "exact1e8": 252,
+    "force": "0fda2f46068b741fd9bd81ca0da8a9e2ae00e0b813d27cf13fee6acc53a68972",
+    "gap": {
+      "J": 0.0,
+      "P": 0.0,
+      "R": 0.0,
+      "f1": 4.785061236134425e-14,
+      "forecast": 4.979350265443827e-14,
+      "frf": 4.9960036108132044e-14,
+      "modal_frf": 4.951594689828198e-14,
+      "paired": 0.0,
+      "rejected": 0.0,
+      "wave_nmse": 4.989064716909297e-15
+    },
+    "inference": 194,
+    "nfe": 55584,
+    "panel": "F",
+    "raw": "74c9d585c95977e3dc197cc56b3a36c5e5c3d827df85996773491348fa9b21c3",
+    "rows": {
+      "calls": 194,
+      "chain": 672,
+      "csd": 120,
+      "inputs": 48,
+      "native": 1,
+      "scores": 4746
+    },
+    "seconds": 1530.81,
+    "site": "D3_p5",
+    "uid": 11,
+    "verified": 252,
+    "white": 48
+  }
+]
