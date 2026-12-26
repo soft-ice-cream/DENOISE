@@ -1,0 +1,43 @@
+{
+  "plan_commit": "18a3b8ca1b5e1a2558dfb47b24cf623386af0c2a",
+  "plan_blob": "e2a835cf5711063c3e06f22465d839955840b92e",
+  "mc_chain_audit": "4cb2938d7dd8596e3985e12b4bc911296e818762",
+  "mc_pole_support": "483b6ec431c761b4defaf9bab673c600c69ac565",
+  "qn_groups": [
+    80700,
+    80711
+  ],
+  "heads": [
+    294101,
+    294102
+  ],
+  "step": 512,
+  "bootstrap": [
+    298021,
+    4000
+  ],
+  "teachers": 0,
+  "updates": 0,
+  "solver_calls": 0,
+  "refits": 0,
+  "parts": [
+    "Q00",
+    "Q01",
+    "Q02",
+    "Q03",
+    "Q04",
+    "Q05",
+    "Q06",
+    "Q07",
+    "Q08",
+    "Q09",
+    "Q10",
+    "Q11",
+    "T0",
+    "T1",
+    "F0",
+    "F1",
+    "F2",
+    "F3"
+  ]
+}

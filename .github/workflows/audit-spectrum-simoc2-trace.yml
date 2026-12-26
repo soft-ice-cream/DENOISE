@@ -1,0 +1,56 @@
+name: SIMO archive trajectories and identification bounds
+on:
+  workflow_dispatch:
+    inputs:
+      stage:
+        type: choice
+        required: true
+        options: [audit]
+permissions:
+  contents: write
+env:
+  A: teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_root_trace
+  OPENBLAS_NUM_THREADS: 1
+  MKL_NUM_THREADS: 1
+  OMP_NUM_THREADS: 1
+jobs:
+  reduce:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_root_trace
+            teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_chain_audit
+            teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support
+      - run: git pull --ff-only origin main && test -z "$(git status --porcelain)" && test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          python -m pip install -q numpy==2.2.6 pandas==2.2.3 scipy==1.15.3
+          cd "$A"
+          test ! -e results
+          export PYTHONPATH="$PWD:$PWD/../mc_chain_audit"
+          python -P -u ../mc_pole_support/checked.py run.py
+          python -P -u ../mc_pole_support/checked.py verify.py
+          git diff --exit-code
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          path: ${{ env.A }}/results
+          name: trace-records
+          retention-days: 30
+          overwrite: true
+      - run: |
+          git add --sparse -f "$A/results" "$A/MANIFEST.json"
+          git diff --cached --check
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Seal archive trajectory and MAC bounds audit $GITHUB_RUN_ID"
+          git push origin HEAD:main
+          test "$(git rev-parse HEAD)" = "$(git ls-remote origin refs/heads/main | cut -f1)"
