@@ -1,0 +1,214 @@
+{
+  "checks": {
+    "bootstrap": 4000,
+    "candidate": "Tune",
+    "checks": 33,
+    "errors": [
+      {
+        "cal": "L4",
+        "db": 0,
+        "failed": "weak",
+        "kind": "Added",
+        "panel": "Q",
+        "point_passed": false,
+        "test": "Low"
+      },
+      {
+        "cal": "L4",
+        "db": 5,
+        "failed": "f1",
+        "kind": "Added",
+        "panel": "Q",
+        "point_passed": false,
+        "test": "Low"
+      },
+      {
+        "cal": "K",
+        "db": 30,
+        "failed": "f1+held",
+        "kind": "Probe",
+        "panel": "Q",
+        "point_passed": false,
+        "test": "Probe"
+      },
+      {
+        "cal": "L16",
+        "db": 30,
+        "failed": "f1+held",
+        "kind": "Probe",
+        "panel": "Q",
+        "point_passed": false,
+        "test": "Probe"
+      },
+      {
+        "cal": "L4",
+        "db": 5,
+        "failed": "f1",
+        "kind": "Added",
+        "panel": "T",
+        "point_passed": false,
+        "test": "Low"
+      },
+      {
+        "cal": "K",
+        "db": 20,
+        "failed": "f1",
+        "kind": "Added",
+        "panel": "T",
+        "point_passed": false,
+        "test": "High"
+      },
+      {
+        "cal": "L16",
+        "db": 20,
+        "failed": "f1",
+        "kind": "Added",
+        "panel": "T",
+        "point_passed": false,
+        "test": "High"
+      },
+      {
+        "cal": "K",
+        "db": 30,
+        "failed": "f1",
+        "kind": "Added",
+        "panel": "T",
+        "point_passed": false,
+        "test": "High"
+      },
+      {
+        "cal": "L16",
+        "db": 30,
+        "failed": "f1",
+        "kind": "Added",
+        "panel": "T",
+        "point_passed": false,
+        "test": "High"
+      },
+      {
+        "cal": "K",
+        "db": 30,
+        "failed": "f1",
+        "kind": "Probe",
+        "panel": "T",
+        "point_passed": false,
+        "test": "Probe"
+      },
+      {
+        "cal": "L16",
+        "db": 30,
+        "failed": "f1",
+        "kind": "Probe",
+        "panel": "T",
+        "point_passed": false,
+        "test": "Probe"
+      }
+    ],
+    "failed": 11,
+    "fails_by_test": {
+      "High": 4,
+      "Low": 3,
+      "Probe": 4,
+      "White": 0
+    },
+    "legacy_fail": 2,
+    "needs_head_trial": false,
+    "opened": false,
+    "pass_legacy": false,
+    "pass_primary": false,
+    "proceed_instrument": false
+  },
+  "comparison": {
+    "mgdrift": {
+      "changes": 0,
+      "nfe": 3467520,
+      "obs": 16520,
+      "paired_changes": 0,
+      "peak_score_deviation": {
+        "pair_gap_J": 0.0,
+        "pair_gap_P": 0.0,
+        "pair_gap_R": 0.0,
+        "pair_gap_f1": 0.0,
+        "pair_gap_forecast": 8.464830000832e-08,
+        "pair_gap_frf": 2.413409999624e-08,
+        "pair_gap_modal_frf": 8.175290000523e-08,
+        "pair_gap_paired": 0.0,
+        "pair_gap_wave_nmse": 1.776910008022e-08
+      },
+      "replayed": 0,
+      "scores": 408240,
+      "seconds": 85744.3155999185,
+      "units": 118
+    },
+    "mgstats": {
+      "changes": 0,
+      "nfe": 3362688,
+      "obs": 10164,
+      "paired_changes": 0,
+      "peak_score_deviation": {
+        "gap_J": 0.0,
+        "gap_P": 0.0,
+        "gap_R": 0.0,
+        "gap_f1": 4.864997293907e-13,
+        "gap_forecast": 7.498268903095e-05,
+        "gap_frf": 2.547009830822e-08,
+        "gap_modal_frf": 7.474779336702e-05,
+        "gap_paired": 0.0,
+        "gap_wave_nmse": 2.108375846133e-08
+      },
+      "replayed": 94200,
+      "scores": 429768,
+      "seconds": 74916.63942265531,
+      "units": 118
+    },
+    "mgustats": {
+      "changes": 0,
+      "nfe": 2134656,
+      "obs": 10164,
+      "paired_changes": 0,
+      "peak_score_deviation": {
+        "gap_J": 0.0,
+        "gap_P": 0.0,
+        "gap_R": 0.0,
+        "gap_f1": 4.864997293907e-13,
+        "gap_forecast": 7.498519216269e-05,
+        "gap_frf": 2.724636410933e-08,
+        "gap_modal_frf": 7.474976623354e-05,
+        "gap_paired": 0.0,
+        "gap_wave_nmse": 2.108375846133e-08,
+        "pair_gap_J": 0.0,
+        "pair_gap_P": 0.0,
+        "pair_gap_R": 0.0,
+        "pair_gap_f1": 0.0,
+        "pair_gap_forecast": 4.336566402e-05,
+        "pair_gap_frf": 2.152789999044e-08,
+        "pair_gap_modal_frf": 6.000540005e-05,
+        "pair_gap_paired": 0.0,
+        "pair_gap_wave_nmse": 2.404740007123e-08
+      },
+      "replayed": 94200,
+      "scores": 307560,
+      "seconds": 60594.919653892604,
+      "units": 118
+    }
+  },
+  "eligible_by_performance": false,
+  "steps": 1024,
+  "stress": {
+    "all_p0": false,
+    "failures": 23,
+    "failures_by_test": {
+      "High": 7,
+      "Low": 16
+    },
+    "model": "Tune",
+    "opened": false,
+    "p0": "mgustats",
+    "pass_stress": false,
+    "primary_tests": 57,
+    "specimen_requirement": "Additional eligibility check; never auto-open based on scores"
+  },
+  "third_specimen_evaluated": false,
+  "total_panel_predictions": 8964864,
+  "transfer_model": "Tune"
+}

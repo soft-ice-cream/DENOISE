@@ -1,0 +1,111 @@
+{
+  "base": "7c09bcbaebb4f841a24f625efbcc463247380ec2",
+  "code": {
+    "DIAGNOSTIC_PLAN.md": "6290f5e97e2e05a5f427a8b84552f0398075e1cc04b1b806cbcb671c13540529",
+    "DRIFT_PROTOCOL.md": "a72b8197450225c95c902d01a25a3d191a7b5d5e7b67df3d480f9d0728acb407",
+    "GATES.md": "380fcd92553cf6ed7104a260d31a6ba8984b99224c2cbb3cba581761a2350382",
+    "P2_ELIGIBILITY.md": "57da17522ff89120586bd785818d4df2dbeeaff654f7dba7e6fa2d831107e009",
+    "mg_analysis.py": "dee967c76fffed1a43776b8d407ac3df065f9802546db7e5fd8417bd34bbaa18",
+    "mg_charts.py": "c1a4e2fee59e6b403ef47cc4de85cb8bf0d43139c9e32c1304f986f5845c328a",
+    "mg_io.py": "cf9e79aa99139ed700b9fcb131c3a1886b2da0517a0fd53afe485f4fa5a33441",
+    "mg_tables.py": "8ec6deb546a98e90658e2dc35fc66059716cba1392283d4b6275a6b280c58fc8"
+  },
+  "files": {
+    "direction.png": "80a26fc0e96114f6a0e7e74e007f9822dcfd731367471b0a8336b34afba43ed7",
+    "energy.png": "6770ddd2a4e52750d58f4850a6f069c05147f113410594afa6d6d4b14a5105a8",
+    "gates.png": "f343597e1f998a48d0ac0506ae1472bfd55d86a830c632141118beef81a90acf",
+    "low.png": "503f73265ace9262fb1125a3428f8cd281698521c723ea10f3cb1c1635d42d62",
+    "modal_accounting.csv": "ab2c5801b10e83bd766eb96801e4d9d93be95bd494f03feffa9b64738b6283c3",
+    "overview.json": "27d67fb4b1d7078d868ea5fbf70954ded06085a8d40d3470ef090301e81494a6",
+    "partition.csv": "fbfa5b0169b66842ddcdcbd8b89163a62a3ec9bc5dca96c56dfc5a7ed8000506",
+    "placements.csv": "112d180bf4951ae928cd06a183cf6dbb5a863eb7361e58b7d73cc3ad76569793",
+    "source.txt": "7cbaa03e1dc85396e193e66e9398d678ee6e84ac6f0c8f7e3c94adfdd23db7aa",
+    "stress.png": "e104e66a6ac736d3be36c5c34bf11af946457f14afdcba11ba06337522bdea51",
+    "training.png": "2c9f81b7d5dd06fdaa4cdd12cd52faf11a1f5cc5d6147f2570d1c99bb2bfb07b",
+    "white.png": "4510028976406b17e60240456cfe7286de4d86f37cb2a5cf051519491ad66e0d"
+  },
+  "head": "97daaa7c24884548a68d222ee6c5c38cac805785",
+  "inputs": {
+    "mgdrift": "c6ed568c141d93adb6cbce8b6c8cdc2618fd8a9c2487a19c2d79dfa6f7f845cc",
+    "mgstats": "8b65c0b773643bb1647f3c59d5f279a820c4ff16b87e3c79dca366c9bd46425b",
+    "mgustats": "4a379dc2bc196363abfa1325424825df59ad519989d8b899d146c6ce8ca5d29d"
+  },
+  "panels": {
+    "mgdrift": {
+      "changes": 0,
+      "nfe": 3467520,
+      "obs": 16520,
+      "paired_changes": 0,
+      "peak_score_deviation": {
+        "pair_gap_J": 0.0,
+        "pair_gap_P": 0.0,
+        "pair_gap_R": 0.0,
+        "pair_gap_f1": 0.0,
+        "pair_gap_forecast": 8.464830000832e-08,
+        "pair_gap_frf": 2.413409999624e-08,
+        "pair_gap_modal_frf": 8.175290000523e-08,
+        "pair_gap_paired": 0.0,
+        "pair_gap_wave_nmse": 1.776910008022e-08
+      },
+      "replayed": 0,
+      "scores": 408240,
+      "seconds": 85744.3155999185,
+      "units": 118
+    },
+    "mgstats": {
+      "changes": 0,
+      "nfe": 3362688,
+      "obs": 10164,
+      "paired_changes": 0,
+      "peak_score_deviation": {
+        "gap_J": 0.0,
+        "gap_P": 0.0,
+        "gap_R": 0.0,
+        "gap_f1": 4.864997293907e-13,
+        "gap_forecast": 7.498268903095e-05,
+        "gap_frf": 2.547009830822e-08,
+        "gap_modal_frf": 7.474779336702e-05,
+        "gap_paired": 0.0,
+        "gap_wave_nmse": 2.108375846133e-08
+      },
+      "replayed": 94200,
+      "scores": 429768,
+      "seconds": 74916.63942265531,
+      "units": 118
+    },
+    "mgustats": {
+      "changes": 0,
+      "nfe": 2134656,
+      "obs": 10164,
+      "paired_changes": 0,
+      "peak_score_deviation": {
+        "gap_J": 0.0,
+        "gap_P": 0.0,
+        "gap_R": 0.0,
+        "gap_f1": 4.864997293907e-13,
+        "gap_forecast": 7.498519216269e-05,
+        "gap_frf": 2.724636410933e-08,
+        "gap_modal_frf": 7.474976623354e-05,
+        "gap_paired": 0.0,
+        "gap_wave_nmse": 2.108375846133e-08,
+        "pair_gap_J": 0.0,
+        "pair_gap_P": 0.0,
+        "pair_gap_R": 0.0,
+        "pair_gap_f1": 0.0,
+        "pair_gap_forecast": 4.336566402e-05,
+        "pair_gap_frf": 2.152789999044e-08,
+        "pair_gap_modal_frf": 6.000540005e-05,
+        "pair_gap_paired": 0.0,
+        "pair_gap_wave_nmse": 2.404740007123e-08
+      },
+      "replayed": 94200,
+      "scores": 307560,
+      "seconds": 60594.919653892604,
+      "units": 118
+    }
+  },
+  "part": "mgread",
+  "previous": "f15e61483018927b7e136d4ec7e14accbdfe147a5d7560497b9063ec4b5d06ea",
+  "run": "51922102391",
+  "updates": 0
+}
