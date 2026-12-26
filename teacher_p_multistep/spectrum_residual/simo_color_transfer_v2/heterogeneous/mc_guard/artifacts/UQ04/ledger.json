@@ -1,0 +1,554 @@
+[
+  {
+    "cluster": 80604,
+    "force": "3100b81ee9a365d2cf09c257c49bed1608bc6fcb03b12bdf49129b23d17e1de1",
+    "inference": 86,
+    "nfe": 16512,
+    "panel": "Q",
+    "raw": "330842008f439d5f87f641a70ca7ba498321295a8926228a325867ec58f8cfb7",
+    "replication": {
+      "above": 0,
+      "count_changed": 0,
+      "hashes": {
+        "A0": 86,
+        "A1": 86,
+        "K_used": 0,
+        "MC": 86,
+        "Wjoint": 0,
+        "Y": 0
+      },
+      "matched": 580,
+      "maxima": {
+        "J": 0.0,
+        "P": 0.0,
+        "R": 0.0,
+        "f1": 4.615752224879088e-13,
+        "forecast": 7.438295807765671e-08,
+        "frf": 1.6149662052100666e-08,
+        "modal_frf": 8.079255141985042e-08,
+        "paired": 0.0,
+        "wave_nmse": 1.0416090739928663e-08
+      }
+    },
+    "rows": {
+      "calibration": 192,
+      "calls": 86,
+      "drive": 688,
+      "energy": 1204,
+      "impact": 1376,
+      "scores": 1892
+    },
+    "samejob": {
+      "changes": 0,
+      "checked": 1204,
+      "maxgap": {
+        "J": 0.0,
+        "P": 0.0,
+        "R": 0.0,
+        "f1": 0.0,
+        "forecast": 7.43829400018381e-08,
+        "frf": 1.6150000003989362e-08,
+        "modal_frf": 8.079259000010053e-08,
+        "paired": 0.0,
+        "wave_nmse": 1.0416399992552172e-08
+      },
+      "mismatch": {
+        "A0": 86,
+        "A1": 86,
+        "Guard0": 86,
+        "Guard1": 86,
+        "K_used": 0,
+        "MC": 86,
+        "Wjoint": 0,
+        "Y": 0
+      },
+      "same_source": 86
+    },
+    "seconds": 370.68493461608887,
+    "site": "80604",
+    "uid": 644832
+  },
+  {
+    "cluster": 80604,
+    "force": "3100b81ee9a365d2cf09c257c49bed1608bc6fcb03b12bdf49129b23d17e1de1",
+    "inference": 86,
+    "nfe": 16512,
+    "panel": "Q",
+    "raw": "e206e57a892619094d27fa70b89b5754caf81af3eaa1f7ea766da354ecbb77e4",
+    "replication": {
+      "above": 0,
+      "count_changed": 0,
+      "hashes": {
+        "A0": 86,
+        "A1": 86,
+        "K_used": 0,
+        "MC": 86,
+        "Wjoint": 0,
+        "Y": 0
+      },
+      "matched": 580,
+      "maxima": {
+        "J": 0.0,
+        "P": 0.0,
+        "R": 0.0,
+        "f1": 4.546363285840016e-13,
+        "forecast": 4.566080058499011e-08,
+        "frf": 1.2242196867351396e-08,
+        "modal_frf": 4.8987666936839425e-08,
+        "paired": 0.0,
+        "wave_nmse": 3.0050351651489393e-09
+      }
+    },
+    "rows": {
+      "calibration": 192,
+      "calls": 86,
+      "drive": 688,
+      "energy": 1204,
+      "impact": 1376,
+      "scores": 1892
+    },
+    "samejob": {
+      "changes": 0,
+      "checked": 1204,
+      "maxgap": {
+        "J": 0.0,
+        "P": 0.0,
+        "R": 0.0,
+        "f1": 0.0,
+        "forecast": 6.36253199987058e-08,
+        "frf": 1.2241899993714611e-08,
+        "modal_frf": 8.435319000243968e-08,
+        "paired": 0.0,
+        "wave_nmse": 3.0052000055125205e-09
+      },
+      "mismatch": {
+        "A0": 86,
+        "A1": 86,
+        "Guard0": 86,
+        "Guard1": 86,
+        "K_used": 0,
+        "MC": 86,
+        "Wjoint": 0,
+        "Y": 0
+      },
+      "same_source": 86
+    },
+    "seconds": 363.12579798698425,
+    "site": "80604",
+    "uid": 644836
+  },
+  {
+    "cluster": 80604,
+    "force": "3100b81ee9a365d2cf09c257c49bed1608bc6fcb03b12bdf49129b23d17e1de1",
+    "inference": 86,
+    "nfe": 16512,
+    "panel": "Q",
+    "raw": "7d5d731da65b244254ed42616975b12fb9fb9e73bf38c8cdf596a1fd5466dd13",
+    "replication": {
+      "above": 0,
+      "count_changed": 0,
+      "hashes": {
+        "A0": 86,
+        "A1": 86,
+        "K_used": 0,
+        "MC": 86,
+        "Wjoint": 0,
+        "Y": 0
+      },
+      "matched": 580,
+      "maxima": {
+        "J": 0.0,
+        "P": 0.0,
+        "R": 0.0,
+        "f1": 4.761746552617296e-13,
+        "forecast": 4.3011279871052466e-08,
+        "frf": 1.1158456936222194e-08,
+        "modal_frf": 2.3388503300747487e-08,
+        "paired": 0.0,
+        "wave_nmse": 1.1109509479023671e-08
+      }
+    },
+    "rows": {
+      "calibration": 192,
+      "calls": 86,
+      "drive": 688,
+      "energy": 1204,
+      "impact": 1376,
+      "scores": 1892
+    },
+    "samejob": {
+      "changes": 0,
+      "checked": 1204,
+      "maxgap": {
+        "J": 0.0,
+        "P": 0.0,
+        "R": 0.0,
+        "f1": 0.0,
+        "forecast": 4.301090000824459e-08,
+        "frf": 1.1731799975933654e-08,
+        "modal_frf": 2.3388100012233792e-08,
+        "paired": 0.0,
+        "wave_nmse": 1.1109799968878065e-08
+      },
+      "mismatch": {
+        "A0": 86,
+        "A1": 86,
+        "Guard0": 86,
+        "Guard1": 86,
+        "K_used": 0,
+        "MC": 86,
+        "Wjoint": 0,
+        "Y": 0
+      },
+      "same_source": 86
+    },
+    "seconds": 373.183162689209,
+    "site": "80604",
+    "uid": 644833
+  },
+  {
+    "cluster": 80604,
+    "force": "3100b81ee9a365d2cf09c257c49bed1608bc6fcb03b12bdf49129b23d17e1de1",
+    "inference": 86,
+    "nfe": 16512,
+    "panel": "Q",
+    "raw": "34eaaf028f37f981c36981d3715f46759e7e3113c780efec564a7db2a6e43b98",
+    "replication": {
+      "above": 0,
+      "count_changed": 0,
+      "hashes": {
+        "A0": 86,
+        "A1": 86,
+        "K_used": 0,
+        "MC": 86,
+        "Wjoint": 0,
+        "Y": 0
+      },
+      "matched": 580,
+      "maxima": {
+        "J": 0.0,
+        "P": 0.0,
+        "R": 0.0,
+        "f1": 4.761746552617296e-13,
+        "forecast": 4.041539214405532e-08,
+        "frf": 1.72085571903402e-08,
+        "modal_frf": 3.485775573741634e-08,
+        "paired": 0.0,
+        "wave_nmse": 1.6897319599085137e-08
+      }
+    },
+    "rows": {
+      "calibration": 192,
+      "calls": 86,
+      "drive": 688,
+      "energy": 1204,
+      "impact": 1376,
+      "scores": 1892
+    },
+    "samejob": {
+      "changes": 0,
+      "checked": 1204,
+      "maxgap": {
+        "J": 0.0,
+        "P": 0.0,
+        "R": 0.0,
+        "f1": 0.0,
+        "forecast": 4.167920003572689e-08,
+        "frf": 1.7208300007176547e-08,
+        "modal_frf": 3.969328001007799e-08,
+        "paired": 0.0,
+        "wave_nmse": 1.6897700017004524e-08
+      },
+      "mismatch": {
+        "A0": 86,
+        "A1": 86,
+        "Guard0": 86,
+        "Guard1": 86,
+        "K_used": 0,
+        "MC": 86,
+        "Wjoint": 0,
+        "Y": 0
+      },
+      "same_source": 86
+    },
+    "seconds": 365.85199546813965,
+    "site": "80604",
+    "uid": 644837
+  },
+  {
+    "cluster": 80604,
+    "force": "3100b81ee9a365d2cf09c257c49bed1608bc6fcb03b12bdf49129b23d17e1de1",
+    "inference": 86,
+    "nfe": 16512,
+    "panel": "Q",
+    "raw": "f7a71e65ad6d0cab211472d98ef3d03d1ffd3f1d846bbc016175f50751ae5ed3",
+    "replication": {
+      "above": 3,
+      "count_changed": 0,
+      "hashes": {
+        "A0": 86,
+        "A1": 86,
+        "K_used": 0,
+        "MC": 86,
+        "Wjoint": 0,
+        "Y": 0
+      },
+      "matched": 580,
+      "maxima": {
+        "J": 0.0,
+        "P": 0.0,
+        "R": 0.0,
+        "f1": 4.2865710980777294e-13,
+        "forecast": 1.4948641133272211e-07,
+        "frf": 1.466997001653425e-08,
+        "modal_frf": 1.8925197356467471e-07,
+        "paired": 0.0,
+        "wave_nmse": 1.2597131310299048e-08
+      }
+    },
+    "rows": {
+      "calibration": 192,
+      "calls": 86,
+      "drive": 688,
+      "energy": 1204,
+      "impact": 1376,
+      "scores": 1892
+    },
+    "samejob": {
+      "changes": 0,
+      "checked": 1204,
+      "maxgap": {
+        "J": 0.0,
+        "P": 0.0,
+        "R": 0.0,
+        "f1": 0.0,
+        "forecast": 3.382087300010661e-07,
+        "frf": 1.4670100023650434e-08,
+        "modal_frf": 4.611171999999164e-07,
+        "paired": 0.0,
+        "wave_nmse": 1.2597400012026583e-08
+      },
+      "mismatch": {
+        "A0": 86,
+        "A1": 86,
+        "Guard0": 86,
+        "Guard1": 86,
+        "K_used": 0,
+        "MC": 86,
+        "Wjoint": 0,
+        "Y": 0
+      },
+      "same_source": 86
+    },
+    "seconds": 372.5880813598633,
+    "site": "80604",
+    "uid": 644834
+  },
+  {
+    "cluster": 80604,
+    "force": "3100b81ee9a365d2cf09c257c49bed1608bc6fcb03b12bdf49129b23d17e1de1",
+    "inference": 86,
+    "nfe": 16512,
+    "panel": "Q",
+    "raw": "fc41b0ec2d8ce027084d4e9824ae50e0c279b84b893a47070884f09f57ffa4ad",
+    "replication": {
+      "above": 0,
+      "count_changed": 0,
+      "hashes": {
+        "A0": 86,
+        "A1": 86,
+        "K_used": 0,
+        "MC": 86,
+        "Wjoint": 0,
+        "Y": 0
+      },
+      "matched": 580,
+      "maxima": {
+        "J": 0.0,
+        "P": 0.0,
+        "R": 0.0,
+        "f1": 4.761746552617296e-13,
+        "forecast": 4.193265718335781e-08,
+        "frf": 2.063291454357241e-08,
+        "modal_frf": 4.5986388565177894e-08,
+        "paired": 0.0,
+        "wave_nmse": 8.449168531488027e-09
+      }
+    },
+    "rows": {
+      "calibration": 192,
+      "calls": 86,
+      "drive": 688,
+      "energy": 1204,
+      "impact": 1376,
+      "scores": 1892
+    },
+    "samejob": {
+      "changes": 0,
+      "checked": 1204,
+      "maxgap": {
+        "J": 0.0,
+        "P": 0.0,
+        "R": 0.0,
+        "f1": 0.0,
+        "forecast": 2.8965272000011644e-07,
+        "frf": 2.0633000030745308e-08,
+        "modal_frf": 3.3926019999894197e-07,
+        "paired": 0.0,
+        "wave_nmse": 8.448899996293946e-09
+      },
+      "mismatch": {
+        "A0": 86,
+        "A1": 86,
+        "Guard0": 86,
+        "Guard1": 86,
+        "K_used": 0,
+        "MC": 86,
+        "Wjoint": 0,
+        "Y": 0
+      },
+      "same_source": 86
+    },
+    "seconds": 367.3726816177368,
+    "site": "80604",
+    "uid": 644838
+  },
+  {
+    "cluster": 80604,
+    "force": "3100b81ee9a365d2cf09c257c49bed1608bc6fcb03b12bdf49129b23d17e1de1",
+    "inference": 86,
+    "nfe": 16512,
+    "panel": "Q",
+    "raw": "62f1a1007e21842c802ffba22fa26af79751521d1d021b608636cd3a52363226",
+    "replication": {
+      "above": 0,
+      "count_changed": 0,
+      "hashes": {
+        "A0": 86,
+        "A1": 86,
+        "K_used": 0,
+        "MC": 86,
+        "Wjoint": 0,
+        "Y": 0
+      },
+      "matched": 580,
+      "maxima": {
+        "J": 0.0,
+        "P": 0.0,
+        "R": 0.0,
+        "f1": 4.761746552617296e-13,
+        "forecast": 5.049034168536082e-08,
+        "frf": 1.7017419806641954e-08,
+        "modal_frf": 9.517351156826392e-08,
+        "paired": 0.0,
+        "wave_nmse": 1.138602373496056e-08
+      }
+    },
+    "rows": {
+      "calibration": 192,
+      "calls": 86,
+      "drive": 688,
+      "energy": 1204,
+      "impact": 1376,
+      "scores": 1892
+    },
+    "samejob": {
+      "changes": 0,
+      "checked": 1204,
+      "maxgap": {
+        "J": 0.0,
+        "P": 0.0,
+        "R": 0.0,
+        "f1": 0.0,
+        "forecast": 5.04898000075471e-08,
+        "frf": 1.7016900000221824e-08,
+        "modal_frf": 9.51735100000739e-08,
+        "paired": 0.0,
+        "wave_nmse": 1.1385999976187833e-08
+      },
+      "mismatch": {
+        "A0": 86,
+        "A1": 86,
+        "Guard0": 86,
+        "Guard1": 86,
+        "K_used": 0,
+        "MC": 86,
+        "Wjoint": 0,
+        "Y": 0
+      },
+      "same_source": 86
+    },
+    "seconds": 371.53402638435364,
+    "site": "80604",
+    "uid": 644835
+  },
+  {
+    "cluster": 80604,
+    "force": "3100b81ee9a365d2cf09c257c49bed1608bc6fcb03b12bdf49129b23d17e1de1",
+    "inference": 86,
+    "nfe": 16512,
+    "panel": "Q",
+    "raw": "b0dc73f511a449ab2a3782a5ccc71f24ac2c3821d6d10dc0da78098e8b85ee74",
+    "replication": {
+      "above": 1,
+      "count_changed": 0,
+      "hashes": {
+        "A0": 86,
+        "A1": 86,
+        "K_used": 0,
+        "MC": 86,
+        "Wjoint": 0,
+        "Y": 0
+      },
+      "matched": 580,
+      "maxima": {
+        "J": 0.0,
+        "P": 0.0,
+        "R": 0.0,
+        "f1": 4.4442227675745016e-13,
+        "forecast": 7.349633898007246e-08,
+        "frf": 9.802578249118454e-09,
+        "modal_frf": 1.2876122491845e-07,
+        "paired": 0.0,
+        "wave_nmse": 1.2123724579815587e-08
+      }
+    },
+    "rows": {
+      "calibration": 192,
+      "calls": 86,
+      "drive": 688,
+      "energy": 1204,
+      "impact": 1376,
+      "scores": 1892
+    },
+    "samejob": {
+      "changes": 0,
+      "checked": 1204,
+      "maxgap": {
+        "J": 0.0,
+        "P": 0.0,
+        "R": 0.0,
+        "f1": 0.0,
+        "forecast": 7.349630000083596e-08,
+        "frf": 9.84170001050444e-09,
+        "modal_frf": 1.2876126999697424e-07,
+        "paired": 0.0,
+        "wave_nmse": 1.2123699988375591e-08
+      },
+      "mismatch": {
+        "A0": 86,
+        "A1": 86,
+        "Guard0": 86,
+        "Guard1": 86,
+        "K_used": 0,
+        "MC": 86,
+        "Wjoint": 0,
+        "Y": 0
+      },
+      "same_source": 86
+    },
+    "seconds": 364.5338399410248,
+    "site": "80604",
+    "uid": 644839
+  }
+]
