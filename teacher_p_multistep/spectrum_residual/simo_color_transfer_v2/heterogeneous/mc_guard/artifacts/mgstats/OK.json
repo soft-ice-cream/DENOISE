@@ -1,0 +1,83 @@
+{
+  "base": "7c09bcbaebb4f841a24f625efbcc463247380ec2",
+  "checks": 33,
+  "code": {
+    "DIAGNOSTIC_PLAN.md": "6290f5e97e2e05a5f427a8b84552f0398075e1cc04b1b806cbcb671c13540529",
+    "GATES.md": "380fcd92553cf6ed7104a260d31a6ba8984b99224c2cbb3cba581761a2350382",
+    "PROTOCOL.md": "44eb0013ac390cf0d3c4c8963722c020e09c6c51f6dd68432772918752c43e53",
+    "mg_io.py": "cf9e79aa99139ed700b9fcb131c3a1886b2da0517a0fd53afe485f4fa5a33441",
+    "mg_risks.py": "a0f2ac6604defd600d4ea46aa209bee5dd39162f00bcd979eaf0047d71dc849c",
+    "mg_split.py": "a422d78dcaf260384091c75aea1f0a4cd6ed7bf61ae3a36b567f28bfab436f4f",
+    "mg_stats.py": "7ec4f8996d8f67ef3fbdb146d43b6a153f63d430ce184e5988e9978020181e53",
+    "mg_tables.py": "8ec6deb546a98e90658e2dc35fc66059716cba1392283d4b6275a6b280c58fc8"
+  },
+  "effects": {
+    "impacts": 76416,
+    "quiet_tickets": 21312,
+    "regions": 142296
+  },
+  "files": {
+    "activation.csv": "eabaec62e6ddae3a1d14da2c7c3536647fe81df04587c9658d847cd37133234c",
+    "blind_checks.csv": "3b94c81d5149e84013067921e35ee91fbdaa6c41b16406a56d9e78e13250dff9",
+    "direction_counts.csv": "d60a62e762b6754f9953bf673951841e1f9060aebe3c1bf86f91df701f11c73f",
+    "dynamic.csv": "8354d751a460ceb373fda1a28aa44394726b3a11499bd4bd0cd3ae71b79247d5",
+    "field_detail.csv.gz": "4a59a6423f990482827ac56d7833923ed9eefe79dc7b6341c909ec22d69d11de",
+    "gates.json": "c993a8bc6e0571fba168280a471309eca2fd513564fa694a863590fde07238ec",
+    "headline.csv": "7c9824f277f8447457572c0ef6cb536193dd6c28bed6f0c8964a1736ef68c840",
+    "layer_energy.csv": "023b6666dba42c2ac9a354b01927109ea477b37bf10565d401503ed67107f8b8",
+    "ledger.csv": "bc8ee02fb0db41577f1517a24e6ffc378875bc99ca74c792ed73718f6119ae57",
+    "level_intervals.csv": "7c31ba35d434f02ed4a38a20f5ba9a2c7349dcd3cb148db1e4e615898a6e3b3b",
+    "location.csv": "0b7402eb7030953c90bf840c02a6c22fd543d77afa54cc40c2e4adfaee0da0e0",
+    "paired.csv": "61a56a854999b4eb1e672b95301669d748c9173bd775b7a0fb65937fa0fe90f9",
+    "parents.csv.gz": "9c9beeaf257d2ea46fed07fb0760935725bfdc40298c02f077d19a383bfee6e2",
+    "region_detail.csv.gz": "437ce89ed23d910f0b3ee1b507fd72a9a7dc62064976728a8d7adf412cb41476",
+    "review.csv": "458e6f1fccc762f02b81da13650a1454b8f1f00eb8bcfa62c16eac3c42f507df",
+    "screens.csv": "21eb9496dcbeb7e7d38d76fd32c0c7109dd5ec28a0ab4a3cfffcf7cc5475b3b0",
+    "seeds.csv": "8ec6a75f66133803d886fe8784bad3c1c318397f95dd4ecd293b96bc534e3290",
+    "source.txt": "5b85babf13e92331b5a2673c722a0bab90659655d72c667df896139b63ae583f",
+    "spectra.csv": "807316a9ad0f718f4c7e7296fda8a147693aad612ec6aaec935e588da92a5b88"
+  },
+  "head": "7580c96b0ae5d4a161ba20b80e363badca3955f8",
+  "inputs": {
+    "F0": "61ce11c43fe0440cf850ff4d55edd985f5d2229329e4d4a0b57cfba66ce086a2",
+    "F1": "e8a8fe0a4d2ada5a3fec7087065d35532c2c0333fd45f3ec647ca8aa357e3a17",
+    "F2": "ec0237c60c312daef1921bc1723a04d7a52bfa9e4e58338098254c9a14255724",
+    "F3": "7cf239bf0cce808ba9cb9b68bea729aa5f1d7d7bb51cdc2cc03c3eb455de9bf1",
+    "Q00": "282a4965f73d384fbbc97a6e6b0977aa0527604090d6b790766929c63a963f5e",
+    "Q01": "af873317905b5171c974ccf96d5eef7badd951286f44372f1ebeef9aa0b8bff1",
+    "Q02": "f71003d7f7389079b6bb7921905a35eb0ea0042d01823cf72829b20a1b962cd0",
+    "Q03": "d3e8366fef86f636bcc041ef1f8231057817a30cd3e724ee27c7797c8feac2de",
+    "Q04": "a713cbf149b91555a66f63405fcd3c2f2ef806e75dba7251c56235b84e4afd47",
+    "Q05": "7c102ed15bb235b6d5bb8a4bf870c912b0be8840ef214b5373c3d64e0a97e789",
+    "Q06": "b9be90f20ca358b0ad153a9922dd80f8b5bcb332af3262bbdab51ab65f95ca04",
+    "Q07": "467eb3e13fc628f8463de23f6f191f904a375a3b2cd1e992df8be9bfe04a90c4",
+    "Q08": "c34d9efe01d1c8e4ac47766b25b1c1a634c366852406b425b567e901e2ee3126",
+    "Q09": "4f311413a8304a913fbab9ecaf2de0123f24001c14401e8705642171826926c8",
+    "Q10": "141561784e669746fe9de26886713f388fe214522bd60970de7e4565cd7c9c82",
+    "Q11": "84bfd0b561466dc7b3ef4e34976a5e750f25b1d1b2579f0bf298594d87badbc9",
+    "T0": "9d452333fc4adedade80e18ae4528680de5eee08692286525f56396e9bb0420a",
+    "T1": "2e10aea0ee50063448ffdb5e94c02e4d9eb511707e828cc2751116aeda885f1a"
+  },
+  "model": "Guard",
+  "needs_head_trial": true,
+  "parents": 118,
+  "part": "mgstats",
+  "previous": "f15e61483018927b7e136d4ec7e14accbdfe147a5d7560497b9063ec4b5d06ea",
+  "reproduction": {
+    "cells": 208,
+    "maxabs": {
+      "J": 4.4444448121794267e-11,
+      "P": 4.4444448121794267e-11,
+      "R": 3.33333360913457e-11,
+      "f1": 6.092903959142859e-13,
+      "forecast": 1.2845034130792854e-07,
+      "frf": 2.7008149050544716e-09,
+      "modal_frf": 1.2824478491310631e-07,
+      "wave_nmse": 1.652183362343962e-09,
+      "weak_recall": 4.762856775641922e-13
+    }
+  },
+  "run": "51912021457",
+  "scores": 429768,
+  "updates": 0
+}
