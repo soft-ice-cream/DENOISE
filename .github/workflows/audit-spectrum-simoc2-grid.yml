@@ -5,7 +5,7 @@ on:
       stage:
         type: choice
         required: true
-        options: [infer, compute, field]
+        options: [infer, compute, field, frame, reduce]
 permissions:
   contents: read
   actions: read
@@ -183,6 +183,7 @@ jobs:
           retention-days: 30
   frame:
     needs: truss
+    if: always() && (needs.truss.result == 'success' || inputs.stage == 'frame')
     runs-on: ubuntu-24.04
     strategy:
       fail-fast: false
@@ -225,3 +226,57 @@ jobs:
           if-no-files-found: error
           overwrite: true
           retention-days: 30
+  reduce:
+    if: inputs.stage == 'reduce'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 55
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_grid_refit
+            teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_guard
+            teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/crosshammer
+            scripts
+            teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_root_trace
+            teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_chain_audit
+            teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support
+      - run: git pull --ff-only origin main && test -z "$(git status --porcelain)" && test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: grid-*
+          github-token: ${{ github.token }}
+          run-id: 51971431340
+          path: ${{ runner.temp }}/grid/
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: grid-*
+          github-token: ${{ github.token }}
+          run-id: undefined
+          path: ${{ runner.temp }}/grid/
+      - run: |
+          test ! -e "$A/artifacts"
+          mkdir "$A/artifacts"
+          for part in Q00 Q01 Q02 Q03 Q04 Q05 Q06 Q07 Q08 Q09 Q10 Q11 T0 T1 F0 F1 F2 F3; do
+            mv "$RUNNER_TEMP/grid/grid-$part" "$A/artifacts/$part"
+          done
+          python -m pip install -q numpy==2.2.6 pandas==2.2.3 scipy==1.15.3
+          cd "$A"
+          export PYTHONPATH=.:../mc_chain_audit:../mc_root_trace:../mc_pole_support
+          python -P -u ../mc_pole_support/checked.py reduce.py
+          du -sh artifacts
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          test "$(git rev-parse HEAD)" = "$(git ls-remote origin refs/heads/main | cut -f1)"
+          git add --sparse -f "$A/artifacts" "$A/summary" "$A/MANIFEST.json"
+          git commit -m "Seal nested QN and fixed field diagnostics $GITHUB_RUN_ID"
+          git -c http.postBuffer=524288000 push origin HEAD:main
+          test "$(git rev-parse HEAD)" = "$(git ls-remote origin refs/heads/main | cut -f1)"
+          echo "::notice::Released $(git rev-parse HEAD)"

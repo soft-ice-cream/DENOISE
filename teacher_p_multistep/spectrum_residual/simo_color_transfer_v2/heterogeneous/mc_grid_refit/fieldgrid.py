@@ -31,7 +31,10 @@ def fit(H,f,L,hybrid=False):
     diag,=record
     diag['residual']=err(pred,H)
     sv=np.linalg.svd(R,compute_uv=False)
-    gap=(sv[:,0]-sv[:,1])/np.maximum(sv[:,0],1e-300)
+    # Single-drive residues have one singular value. In the output-space
+    # covariance the orthogonal complement has structural eigenvalue zero.
+    second=sv[:,1] if sv.shape[1]>1 else np.zeros(len(sv))
+    gap=(sv[:,0]-second)/np.maximum(sv[:,0],1e-300)
     return pred,R,v,diag,gap
 
 def move(x,t):
