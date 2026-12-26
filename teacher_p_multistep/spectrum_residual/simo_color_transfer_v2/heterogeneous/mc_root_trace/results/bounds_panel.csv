@@ -1,0 +1,5 @@
+panel,category,size,nomination_lo,nomination_hi,fit_lo,fit_hi,both_lo,both_hi,either_lo,either_hi,wu_lo,wu_hi,uw_lo,uw_hi
+F,gain,473,0,462,0,403,0,400,0,469,11,469,66,473
+F,lost,104,0,104,0,98,0,104,0,98,6,104,0,104
+T,gain,51,0,50,0,44,0,44,1,49,1,49,7,51
+T,lost,130,3,122,0,76,6,116,0,81,49,128,6,118

@@ -1,0 +1,10 @@
+model,status,n,complete,any_filtered,certain,possible,loose_dep,loose_full,one_more,conflicts
+MC,ambiguous,12,12,0,0,0,0,12,0,0
+MC,none,56,0,6,0,56,6,6,7,29
+MC,short,4,2,0,0,2,0,2,2,0
+Tune,ambiguous,31,31,2,2,2,2,31,0,0
+Tune,none,63,15,2,1,49,1,19,13,17
+Tune,short,32,15,13,13,30,13,15,0,13
+Wjoint,ambiguous,12,12,0,0,0,0,12,0,0
+Wjoint,none,56,7,1,0,49,6,15,0,0
+Wjoint,short,15,6,3,3,12,3,9,0,0

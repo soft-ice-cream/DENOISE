@@ -1,0 +1,13 @@
+panel,category,possible,n
+F,gain,fit|either,5
+F,gain,nomination|either,32
+F,gain,nomination|fit|both|either,436
+F,lost,nomination|both,5
+F,lost,nomination|fit|both|either,99
+T,gain,either,1
+T,gain,nomination|either,4
+T,gain,nomination|fit|both|either,46
+T,lost,both,2
+T,lost,nomination|both,36
+T,lost,nomination|either,5
+T,lost,nomination|fit|both|either,87
