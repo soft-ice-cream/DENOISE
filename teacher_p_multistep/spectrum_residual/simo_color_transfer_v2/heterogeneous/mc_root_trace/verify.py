@@ -48,7 +48,9 @@ def qn():
     e['n']=1
     cols=['n','complete','any_filtered','certain','possible','loose_dep','loose_full','one_more','conflicts']
     save('controls',e.groupby(['model','role'])[cols].sum().reset_index(),True)
-    save('member_causes',x.groupby(['model','status','cause','raw_reason']).size().reset_index(name='n'),True)
+    m=x.merge(t[key+['status']],on=key,validate='m:1')
+    assert len(m)==len(x)
+    save('member_causes',m.groupby(['model','status','cause','raw_reason']).size().reset_index(name='n'),True)
     save('source',e[e.role=='added'].groupby(['model','status'])[cols].sum().reset_index(),True)
     save('per_parent',e.groupby(['uid','cluster','model','role','status'])[cols].sum().reset_index(),True)
     # Same resampled clusters across models and estimands. Zero denominators omitted.
