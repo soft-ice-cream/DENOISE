@@ -1,0 +1,25 @@
+{
+  "cases": 40,
+  "cluster": 80711,
+  "force": "fee9973111ae96a9e133b1ece792e49493b2abeca4f2c5c32d30b04b574a9630",
+  "nfe": 7680,
+  "panel": "Q",
+  "raw": "08d8a59e96af8efe0ec1483154165f9a6475e477483f74a7c066d01c47ccd0dc",
+  "replay": [],
+  "rows": {
+    "calibration": 256,
+    "calls": 40,
+    "changes": 640,
+    "deletions": 4862,
+    "groups": 6894,
+    "links": 5807,
+    "paths": 101223,
+    "poles": 8428,
+    "probe": 5749,
+    "reference": 6240,
+    "scores": 2560
+  },
+  "seconds": 214.3996684551239,
+  "site": "80711",
+  "uid": 645688
+}

@@ -1,0 +1,38 @@
+{
+  "cases": 40,
+  "cluster": 9,
+  "force": "91cc651f3ac035dd8b43e76bc67b523c644b059a944c8d4ba31a36a38c84c471",
+  "nfe": 11520,
+  "panel": "F",
+  "raw": "d4d68ada205bd0f31a4e8ca8ca9190abd4764d8ab14cde744211b96ea7c92585",
+  "replay": [
+    {
+      "changed": 0,
+      "forecast_max": 3.008216109545714e-08,
+      "n": 1848,
+      "stage": "U"
+    },
+    {
+      "changed": 0,
+      "forecast_max": 7.746711050415911e-09,
+      "n": 648,
+      "stage": "S"
+    }
+  ],
+  "rows": {
+    "calibration": 96,
+    "calls": 40,
+    "changes": 1920,
+    "deletions": 28889,
+    "groups": 19496,
+    "links": 33105,
+    "paths": 274936,
+    "poles": 25591,
+    "probe": 18460,
+    "reference": 23400,
+    "scores": 3840
+  },
+  "seconds": 603.6049635410309,
+  "site": "D3_p3",
+  "uid": 9
+}
