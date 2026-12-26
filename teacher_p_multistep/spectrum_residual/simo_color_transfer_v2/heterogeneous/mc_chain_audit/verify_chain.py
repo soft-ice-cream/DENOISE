@@ -40,10 +40,33 @@ def inspect(path,old,smoke=False):
     now=ln[(ln.arm=='end')&ln.method.isin(prior.method)]
     join=prior.merge(now,on=k+['j'],suffixes=('_then',''),validate='1:1')
     assert len(join)==len(prior)==len(now)
-    for col in ['chain','length','order','joint']:
+    for col in ['chain','length','joint']:
         assert join[col].eq(join[col+'_then']).all(),(path.name,col)
     assert join.paired.eq(join.assigned).all() and join.ref.fillna(-1).eq(join.ref_then.fillna(-1)).all()
     drift=abs(join.hz-join.hz_then).max()
+    # Compare the full membership and both choices of median, not merely the selected order.
+    different=join[join.order!=join.order_then]
+    discrepancies=[]
+    if len(different):
+        paths=load(old,'paths')
+        with np.load(path/'roots.npz') as data:
+            for v in different.itertuples():
+                a=paths[(paths.case==v.case)&(paths.holdout==v.holdout)&(paths.method==v.method)&(paths.chain==v.chain)].sort_values('order')
+                b={o:(f,d) for o,_,nodes,_ in track(data[v.trace_id],panel=='F') for f,d,j in nodes if j==v.chain}
+                assert list(b)==a.order.tolist() and len(b)==v.length
+                assert a.loc[a.representative==1,'order'].tolist()==[v.order_then]
+                match=h.loc[(h.case==v.case)&(h.method==v.method),'match'].iat[0]
+                shift=max(abs(r.hz-b[r.order][0]) for r in a.itertuples())
+                dz=max(abs(r.zeta-b[r.order][1]) for r in a.itertuples())
+                msg=f'{panel}/{path.name} {v.case} {v.method} {v.j} order {v.order_then}->{v.order} outputMatch={match} shift={shift:.5g} dz={dz:.5g} leader={v.hz-v.hz_then:.5g}'
+                print('::notice::'+msg,flush=True)
+                for r in a.itertuples():
+                    discrepancies.append(dict(panel=panel,uid=path.name,case=v.case,holdout=v.holdout,method=v.method,
+                        chain=v.chain,j=v.j,ref=v.ref,joint=v.joint,match=match,order=r.order,old_hz=r.hz,
+                        new_hz=b[r.order][0],old_z=r.zeta,new_z=b[r.order][1],was_leader=r.representative,
+                        leader=int(v.order==r.order),old_mac=v.mac_then,new_mac=v.mac))
+                # Reporting check only. Never modify any proposed pole, score, margin or membership.
+                assert shift<.001 and dz<1e-5 and abs(v.hz-v.hz_then)<.001,msg
     # Decode independently, including empty diagrams and source order in median ties.
     norders=0
     with np.load(path/'roots.npz') as disk:
@@ -68,4 +91,5 @@ def inspect(path,old,smoke=False):
                 assert a[0]==j and abs(a[1]-v[0])<1e-11 and a[3]==v[2] and a[4]==len(r) and state==a[5],(name,j,v,a)
             assert len(accepted)==row.P
     return c,ln,g,dict(uid=path.name,panel=panel,changed=int((h.match==0).sum()),old_outputs=int(h.match.count()),
-        max_hz=drift,forecast_max=c.history_error.max(),orders=norders,calls=len(c),matches=len(join))
+        max_hz=drift,forecast_max=c.history_error.max(),orders=norders,calls=len(c),matches=len(join),
+        order_changes=len(different),details=discrepancies)

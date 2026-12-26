@@ -63,7 +63,16 @@ def main():
     assert [len(t),int((t['add']!=t.remove).sum()),int((t['add']-t.remove).sum())]==[1152,141,53]
     summary=dict(objects=len(objects),rows=nfe,phase_tables=int(c.arm.isin(['common','iid']).sum()),field_bridges=int((c.arm=='bridge').sum()))
     assert summary==cfg['expected'],summary
+    differences=pd.DataFrame([d for v in hashes for d in v.pop('details')])
     emit('drift',pd.DataFrame(hashes))
+    if len(differences):
+        emit('order_drift',differences)
+        assert set(differences.panel)=={'Q'}
+        bad=c.loc[(c.panel=='Q')&c.uid.astype(str).isin(differences.uid),'cluster'].unique()
+        t=c[(c.panel=='Q')&~c.cluster.isin(bad)].copy()
+        t['changed']=t['add']!=t.remove
+        t['model']=family(t.method)
+        emit('sensitivity',pooled(t,['arm','model','alpha'],['changed','swap','J','extra','seeds','merged','ambiguous','unmatched','held','weak']))
     print('Validated',summary,flush=True)
     summary.update(diagrams=len(c),object_seconds=seconds,orders=sum(v['orders'] for v in hashes),
           bytes=sum(f.stat().st_size for f in OUT.rglob('*') if f.is_file()))

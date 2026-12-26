@@ -17,7 +17,7 @@
 1. 只在 GitHub Actions 的干净检出工作。使用[专用工作流](../../../../../.github/workflows/audit-spectrum-simoc2-chain.yml)锁定依赖和线程。原始数据源和既有权重按上轮仓库及授权源读取。无训练和推理权重修改。头的两个种子为 294101、294102，既有第 512 步的文件由上游校验。源和权重索引见[上轮来源](../mc_pole_support/sources.json)和[保护实验清单](../mc_guard/MANIFEST.json)。
 2. archive 在零教师前向下运行旧 verify.py 与 archive.py。compute 依赖预检、12 个仿真块、6 个实物块依次通过。reduce 固定读取对应两次的 Actions 产物并执行独立验证和测试。提交前用 check_release.py 逐文件复查。已发布版本不覆盖已有 artifacts 或 summary。重算须在独立检出中保留脚本及输入，写入空的输出目录并把工作流下载编号指向新运行。Actions 临时副本有保留期，Git 中的版本是持久副本。
 3. 已发布资料只读校验可在该目录的 Actions 步骤中执行 `env -u GITHUB_SHA python check_release.py`。GITHUB_SHA 的严格比对用于原发布作业。重新生成统计表时在独立副本中只带原 artifacts 和代码，采用工作流的轻量依赖及 reduce.py，输出到新 summary 和清单。计时与运行编号以原清单为准。
-4. [数值复现](summary/drift.csv)按对象记录旧输出 SHA-256 不一致次数、最大频移、留锤评分偏差及核对根数。输入信号、力、噪声协方差、模型和仿真父结构均做身份校验。原端点计数、阶次、链号、配频或命中变化会停止发布。
+4. [数值复现](summary/drift.csv)按对象记录旧输出 SHA-256 不一致次数、最大频移、留锤评分偏差及核对根数。输入信号、力、噪声协方差、模型和仿真父结构均做身份校验。原端点计数、链号、链长、配频或命中变化会停止发布。代表阶次变化另查整条链的成员、最大数值偏移和去除相关力源簇的敏感性，详见报告。
 
 ## 每块的字段
 
