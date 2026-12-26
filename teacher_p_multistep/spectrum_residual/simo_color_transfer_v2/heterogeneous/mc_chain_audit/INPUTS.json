@@ -1,0 +1,27 @@
+{
+  "base": "86abe8c07d59aa749d6e2a641f6c7db2ed2c5273",
+  "plan_blob": "188889322a9028be10588a8990937eb517c73674",
+  "manifest_blob": "483b6ec431c761b4defaf9bab673c600c69ac565",
+  "source_blob": "aa0c893dffa8961032877f3c5b5e97d4bbaa0a1a",
+  "prior_run": 51946059407,
+  "updates": 0,
+  "teacher": "63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f",
+  "head_seeds": [
+    294101,
+    294102
+  ],
+  "head_step": 512,
+  "simulation_group_range": [
+    80700,
+    80711
+  ],
+  "quiet_keys": "mc_pole_support/sources.json parents.shots.quiet_key plus historical T/F keys",
+  "phase_seed": 298011,
+  "bootstrap": 298021,
+  "expected": {
+    "objects": 118,
+    "rows": 148608,
+    "phase_tables": 73728,
+    "field_bridges": 8316
+  }
+}
