@@ -1,0 +1,178 @@
+[
+  {
+    "cluster": 12,
+    "force": "f033e8248c23cd6fe25187f692499bfafa2ae08f2cd2bb6c67cc102903d30e00",
+    "inference": 87,
+    "nfe": 44160,
+    "panel": "F",
+    "raw": "2baf78c8dc05b73e5a6d94a103f7d8abaf9da28aac9bd7ede04cceb78383bdc5",
+    "replication": {
+      "above": 0,
+      "count_changed": 0,
+      "hashes": {
+        "A0": 87,
+        "A1": 87,
+        "K_used": 0,
+        "MC": 87,
+        "Wjoint": 0,
+        "Y": 0
+      },
+      "matched": 1755,
+      "maxima": {
+        "J": 0.0,
+        "P": 0.0,
+        "R": 0.0,
+        "f1": 4.815037257799304e-13,
+        "forecast": 2.292847456342173e-08,
+        "frf": 1.3703599976988556e-08,
+        "modal_frf": 1.9587534039189336e-08,
+        "paired": 0.0,
+        "wave_nmse": 5.172585172685817e-10
+      }
+    },
+    "rows": {
+      "calibration": 72,
+      "calls": 87,
+      "drive": 261,
+      "energy": 1218,
+      "impact": 522,
+      "native": 1,
+      "scores": 8022
+    },
+    "seconds": 1248.5764517784119,
+    "site": "U_p1",
+    "uid": 12
+  },
+  {
+    "cluster": 13,
+    "force": "66e800e5d2c69cd589b9dc78caeeff93ce7dca668f2a1b59f3e18ac570d5556c",
+    "inference": 87,
+    "nfe": 41472,
+    "panel": "F",
+    "raw": "6a409fad8e79576198a843b068c51a8a23f3060de1496a957e1326710f16dd27",
+    "replication": {
+      "above": 0,
+      "count_changed": 0,
+      "hashes": {
+        "A0": 87,
+        "A1": 87,
+        "K_used": 0,
+        "MC": 87,
+        "Wjoint": 0,
+        "Y": 0
+      },
+      "matched": 1755,
+      "maxima": {
+        "J": 0.0,
+        "P": 0.0,
+        "R": 0.0,
+        "f1": 4.815037257799304e-13,
+        "forecast": 2.6473121472747607e-08,
+        "frf": 1.6979536276995333e-08,
+        "modal_frf": 2.861369241546896e-08,
+        "paired": 0.0,
+        "wave_nmse": 1.8690538561294545e-09
+      }
+    },
+    "rows": {
+      "calibration": 72,
+      "calls": 87,
+      "drive": 261,
+      "energy": 1218,
+      "impact": 522,
+      "native": 1,
+      "scores": 8022
+    },
+    "seconds": 1191.1464080810547,
+    "site": "U_p3",
+    "uid": 13
+  },
+  {
+    "cluster": 14,
+    "force": "f48c0cf1f4530d0574bdd172b880a231e3a1c86198fb458202debbe92e844581",
+    "inference": 87,
+    "nfe": 42624,
+    "panel": "F",
+    "raw": "3ecdd993e6c5839a532464876d31f692f8d2fbda4521b4d51be423ef5ab28893",
+    "replication": {
+      "above": 0,
+      "count_changed": 0,
+      "hashes": {
+        "A0": 87,
+        "A1": 87,
+        "K_used": 0,
+        "MC": 87,
+        "Wjoint": 0,
+        "Y": 0
+      },
+      "matched": 1755,
+      "maxima": {
+        "J": 0.0,
+        "P": 0.0,
+        "R": 0.0,
+        "f1": 4.827804822582493e-13,
+        "forecast": 3.653235491896112e-08,
+        "frf": 2.1026317853500842e-08,
+        "modal_frf": 4.259738783929379e-08,
+        "paired": 0.0,
+        "wave_nmse": 1.8835855306043037e-09
+      }
+    },
+    "rows": {
+      "calibration": 72,
+      "calls": 87,
+      "drive": 261,
+      "energy": 1218,
+      "impact": 522,
+      "native": 1,
+      "scores": 8022
+    },
+    "seconds": 1215.5616612434387,
+    "site": "U_p4",
+    "uid": 14
+  },
+  {
+    "cluster": 15,
+    "force": "93a1a548df2c820fc39b593878fbc2c174fb86916fdda1f934d1773fc0003491",
+    "inference": 87,
+    "nfe": 46080,
+    "panel": "F",
+    "raw": "5827091a3926ac8d787338f9e2d8758c4deefe17da8171ebced8e595a8d86c54",
+    "replication": {
+      "above": 0,
+      "count_changed": 0,
+      "hashes": {
+        "A0": 87,
+        "A1": 87,
+        "K_used": 0,
+        "MC": 87,
+        "Wjoint": 0,
+        "Y": 0
+      },
+      "matched": 1755,
+      "maxima": {
+        "J": 0.0,
+        "P": 0.0,
+        "R": 0.0,
+        "f1": 4.815037257799304e-13,
+        "forecast": 1.757749557018684e-08,
+        "frf": 1.643792474359529e-08,
+        "modal_frf": 2.174397573107001e-08,
+        "paired": 0.0,
+        "wave_nmse": 2.4948651629851104e-10
+      }
+    },
+    "rows": {
+      "calibration": 72,
+      "calls": 87,
+      "drive": 261,
+      "energy": 1218,
+      "impact": 522,
+      "native": 1,
+      "scores": 8022
+    },
+    "seconds": 1276.6558227539062,
+    "site": "U_p5",
+    "uid": 15
+  }
+]

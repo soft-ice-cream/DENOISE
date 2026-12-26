@@ -1,0 +1,346 @@
+[
+  {
+    "cluster": 80607,
+    "force": "84057ada1caf42dd5ac08cf67466bff36fc5f5ab5cf2adc572995faa1316a4bd",
+    "inference": 86,
+    "nfe": 27264,
+    "panel": "Q",
+    "raw": "58f4af5c619c89a1353c1bf6b92cd16d172538a77bed4badb07e5d0cdb89a30c",
+    "replication": {
+      "above": 2,
+      "count_changed": 0,
+      "hashes": {
+        "A0": 86,
+        "A1": 86,
+        "K_used": 0,
+        "MC": 86,
+        "Wjoint": 0,
+        "Y": 0
+      },
+      "matched": 580,
+      "maxima": {
+        "J": 0.0,
+        "P": 0.0,
+        "R": 0.0,
+        "f1": 4.4442227675745016e-13,
+        "forecast": 1.178093850806583e-07,
+        "frf": 1.6991600071403212e-08,
+        "modal_frf": 1.2354469114406186e-07,
+        "paired": 0.0,
+        "wave_nmse": 8.251887922972045e-09
+      }
+    },
+    "rows": {
+      "calibration": 192,
+      "calls": 86,
+      "drive": 688,
+      "energy": 1204,
+      "impact": 1376,
+      "scores": 2644
+    },
+    "seconds": 739.508508682251,
+    "site": "80607",
+    "uid": 644856
+  },
+  {
+    "cluster": 80607,
+    "force": "84057ada1caf42dd5ac08cf67466bff36fc5f5ab5cf2adc572995faa1316a4bd",
+    "inference": 86,
+    "nfe": 27264,
+    "panel": "Q",
+    "raw": "874b7b92f616272ee9ddba341294155dad3344983fd90e952261da68d721b3da",
+    "replication": {
+      "above": 2,
+      "count_changed": 0,
+      "hashes": {
+        "A0": 86,
+        "A1": 86,
+        "K_used": 0,
+        "MC": 86,
+        "Wjoint": 0,
+        "Y": 0
+      },
+      "matched": 580,
+      "maxima": {
+        "J": 0.0,
+        "P": 0.0,
+        "R": 0.0,
+        "f1": 4.546363285840016e-13,
+        "forecast": 9.541954698599753e-08,
+        "frf": 1.229616231057662e-08,
+        "modal_frf": 1.0351548168641145e-07,
+        "paired": 0.0,
+        "wave_nmse": 6.0603812523929435e-09
+      }
+    },
+    "rows": {
+      "calibration": 192,
+      "calls": 86,
+      "drive": 688,
+      "energy": 1204,
+      "impact": 1376,
+      "scores": 2644
+    },
+    "seconds": 695.3163828849792,
+    "site": "80607",
+    "uid": 644860
+  },
+  {
+    "cluster": 80607,
+    "force": "84057ada1caf42dd5ac08cf67466bff36fc5f5ab5cf2adc572995faa1316a4bd",
+    "inference": 86,
+    "nfe": 24960,
+    "panel": "Q",
+    "raw": "e9cc222e7d12a6b1328649dc4c9c3b742f64a0e38a3eb1b2507765cb6a9d604f",
+    "replication": {
+      "above": 0,
+      "count_changed": 0,
+      "hashes": {
+        "A0": 86,
+        "A1": 86,
+        "K_used": 0,
+        "MC": 86,
+        "Wjoint": 0,
+        "Y": 0
+      },
+      "matched": 580,
+      "maxima": {
+        "J": 0.0,
+        "P": 0.0,
+        "R": 0.0,
+        "f1": 3.6848302187308946e-13,
+        "forecast": 6.248181960710752e-08,
+        "frf": 1.491777062989641e-08,
+        "modal_frf": 5.5779125984756206e-08,
+        "paired": 0.0,
+        "wave_nmse": 1.7191643525427125e-08
+      }
+    },
+    "rows": {
+      "calibration": 192,
+      "calls": 86,
+      "drive": 688,
+      "energy": 1204,
+      "impact": 1376,
+      "scores": 2644
+    },
+    "seconds": 671.917906999588,
+    "site": "80607",
+    "uid": 644857
+  },
+  {
+    "cluster": 80607,
+    "force": "84057ada1caf42dd5ac08cf67466bff36fc5f5ab5cf2adc572995faa1316a4bd",
+    "inference": 86,
+    "nfe": 24960,
+    "panel": "Q",
+    "raw": "dcfb10ae3d94680ab3d34e0b1cd3578a9b8bb63cb85710f58ed729256603ecd6",
+    "replication": {
+      "above": 0,
+      "count_changed": 0,
+      "hashes": {
+        "A0": 86,
+        "A1": 86,
+        "K_used": 0,
+        "MC": 86,
+        "Wjoint": 0,
+        "Y": 0
+      },
+      "matched": 580,
+      "maxima": {
+        "J": 0.0,
+        "P": 0.0,
+        "R": 0.0,
+        "f1": 4.546363285840016e-13,
+        "forecast": 4.43187732623862e-08,
+        "frf": 1.6835790039859688e-08,
+        "modal_frf": 3.976728479848646e-08,
+        "paired": 0.0,
+        "wave_nmse": 1.8182777478115142e-08
+      }
+    },
+    "rows": {
+      "calibration": 192,
+      "calls": 86,
+      "drive": 688,
+      "energy": 1204,
+      "impact": 1376,
+      "scores": 2644
+    },
+    "seconds": 678.2054402828217,
+    "site": "80607",
+    "uid": 644861
+  },
+  {
+    "cluster": 80607,
+    "force": "84057ada1caf42dd5ac08cf67466bff36fc5f5ab5cf2adc572995faa1316a4bd",
+    "inference": 86,
+    "nfe": 24960,
+    "panel": "Q",
+    "raw": "aa114baf1f6aa7c4ddd3851c8eea9abc767eb5e0138f8dfa6a404d9c1889713b",
+    "replication": {
+      "above": 5,
+      "count_changed": 0,
+      "hashes": {
+        "A0": 86,
+        "A1": 86,
+        "K_used": 0,
+        "MC": 86,
+        "Wjoint": 0,
+        "Y": 0
+      },
+      "matched": 580,
+      "maxima": {
+        "J": 0.0,
+        "P": 0.0,
+        "R": 0.0,
+        "f1": 4.782840790085174e-13,
+        "forecast": 3.259930456758764e-07,
+        "frf": 7.835905702080481e-09,
+        "modal_frf": 2.868503485159435e-07,
+        "paired": 0.0,
+        "wave_nmse": 7.912498434237136e-09
+      }
+    },
+    "rows": {
+      "calibration": 192,
+      "calls": 86,
+      "drive": 688,
+      "energy": 1204,
+      "impact": 1376,
+      "scores": 2644
+    },
+    "seconds": 671.7287886142731,
+    "site": "80607",
+    "uid": 644858
+  },
+  {
+    "cluster": 80607,
+    "force": "84057ada1caf42dd5ac08cf67466bff36fc5f5ab5cf2adc572995faa1316a4bd",
+    "inference": 86,
+    "nfe": 24960,
+    "panel": "Q",
+    "raw": "0fa4a2d2d898705bd1ce28ca2dd41e230150f612705a09ee7e6b0619bead9a7f",
+    "replication": {
+      "above": 1,
+      "count_changed": 0,
+      "hashes": {
+        "A0": 86,
+        "A1": 86,
+        "K_used": 0,
+        "MC": 86,
+        "Wjoint": 0,
+        "Y": 0
+      },
+      "matched": 580,
+      "maxima": {
+        "J": 0.0,
+        "P": 0.0,
+        "R": 0.0,
+        "f1": 4.615752224879088e-13,
+        "forecast": 8.515761629884766e-08,
+        "frf": 8.530894823888246e-09,
+        "modal_frf": 1.0054659431435464e-07,
+        "paired": 0.0,
+        "wave_nmse": 4.67523844638329e-09
+      }
+    },
+    "rows": {
+      "calibration": 192,
+      "calls": 86,
+      "drive": 688,
+      "energy": 1204,
+      "impact": 1376,
+      "scores": 2644
+    },
+    "seconds": 680.591299533844,
+    "site": "80607",
+    "uid": 644862
+  },
+  {
+    "cluster": 80607,
+    "force": "84057ada1caf42dd5ac08cf67466bff36fc5f5ab5cf2adc572995faa1316a4bd",
+    "inference": 86,
+    "nfe": 24960,
+    "panel": "Q",
+    "raw": "4873cc7d56bc98ceccb42dfcef6395a40807664f25446804a58b349dd7303910",
+    "replication": {
+      "above": 1,
+      "count_changed": 0,
+      "hashes": {
+        "A0": 86,
+        "A1": 86,
+        "K_used": 0,
+        "MC": 86,
+        "Wjoint": 0,
+        "Y": 0
+      },
+      "matched": 580,
+      "maxima": {
+        "J": 0.0,
+        "P": 0.0,
+        "R": 0.0,
+        "f1": 4.761746552617296e-13,
+        "forecast": 1.626436570423273e-07,
+        "frf": 1.2522051617835928e-08,
+        "modal_frf": 1.4859626686070104e-07,
+        "paired": 0.0,
+        "wave_nmse": 1.694136503305188e-08
+      }
+    },
+    "rows": {
+      "calibration": 192,
+      "calls": 86,
+      "drive": 688,
+      "energy": 1204,
+      "impact": 1376,
+      "scores": 2644
+    },
+    "seconds": 673.84357213974,
+    "site": "80607",
+    "uid": 644859
+  },
+  {
+    "cluster": 80607,
+    "force": "84057ada1caf42dd5ac08cf67466bff36fc5f5ab5cf2adc572995faa1316a4bd",
+    "inference": 86,
+    "nfe": 24960,
+    "panel": "Q",
+    "raw": "2f638b74951b2c4f38bfc1688ab2154d0bf13a12e6d65211129b2f3e1ecc24a7",
+    "replication": {
+      "above": 1,
+      "count_changed": 0,
+      "hashes": {
+        "A0": 86,
+        "A1": 86,
+        "K_used": 0,
+        "MC": 86,
+        "Wjoint": 0,
+        "Y": 0
+      },
+      "matched": 580,
+      "maxima": {
+        "J": 0.0,
+        "P": 0.0,
+        "R": 0.0,
+        "f1": 4.761746552617296e-13,
+        "forecast": 1.3888959420060853e-07,
+        "frf": 1.2146553540759442e-08,
+        "modal_frf": 1.5825337655595018e-07,
+        "paired": 0.0,
+        "wave_nmse": 8.93598245399474e-09
+      }
+    },
+    "rows": {
+      "calibration": 192,
+      "calls": 86,
+      "drive": 688,
+      "energy": 1204,
+      "impact": 1376,
+      "scores": 2644
+    },
+    "seconds": 673.9601898193359,
+    "site": "80607",
+    "uid": 644863
+  }
+]
