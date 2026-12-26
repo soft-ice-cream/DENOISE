@@ -55,7 +55,7 @@ jobs:
           export PYTHONPATH="$PWD/$A:$PWD/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_fidelity:$PWD/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/cc_readout:$PWD/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/headchoice:$PWD/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/windowhead:$PWD/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/windowhead/controls:$PWD/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/crosshammer:$PWD/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/residue:$PWD/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/timing:$PWD/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/spatial:$PWD/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous:$PWD/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/:$PWD:$PWD/teacher_p_multistep/spectrum_residual/:$PWD/teacher_p_multistep/spectrum_residual/simo_color_transfer_v1:$PWD/teacher_p_multistep/spectrum_residual/p1_simo_validation_v1:$PWD/teacher_p_multistep/spectrum_residual/p1_white_simo_v1:$PWD/teacher_p_multistep/spectrum_residual/frozen_audit_v1:$PWD/scripts"
           echo "connect-timeout = 12" > ~/.curlrc
           cd "$A"
-          python -u qe_run.py "$PART"  2>&1 | tee "artifacts/$PART/console.log"
+          python -u qe_panel.py "$PART"  2>&1 | tee "artifacts/$PART/console.log"
           test -f "artifacts/$PART/OK.json"
       - uses: actions/upload-artifact@v4
         with:
