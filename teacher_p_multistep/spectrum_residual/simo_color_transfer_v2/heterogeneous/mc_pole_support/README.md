@@ -1,5 +1,7 @@
 # 冻结 SIMO 逐极点诊断
 
+[主报告](RESULTS_REPORT.md) · [决策](DECISION.md) · [验证清单](MANIFEST.json) · [成功归档](https://github.com/soft-ice-cream/DENOISE/actions/runs/51949126877)
+
 [事前方案](PROTOCOL.md) · [上轮结论](../mc_guard/DECISION.md) · [计算工作流](../../../../../.github/workflows/audit-spectrum-simoc2-poles.yml) · [汇总工作流](../../../../../.github/workflows/audit-spectrum-simoc2-poles-summary.yml)
 
 本轮检查少次冲击下去噪是否帮助辨识可重复模态。模型只处理本次同步响应和标定，预测支持只作离线诊断。没有训练或试件专用阈值。QN 在文件中保留内部面板键 Q，以便复用原识别和加噪接口。uid 为 645600–645695，区别于历史 Q。T、F 仍只代表两件实物。
@@ -26,6 +28,8 @@
 | changes、links | 同一参考下真阶或实物参考阶的新增和丢失，以及方法间频率一一匹配与多邻居数 |
 
 原始实物与未授权源记录不随提交发布。复数归档支持离线振型、极点和留数复查。独立重建原生时序与整套拟合需要按源哈希重取数据。
+
+恢复工作流专供本次运行，在原分块临时产物有效期内使用。长期复核直接在 Actions 上检出封存提交，运行本目录 verify.py 即可，不依赖临时产物。要重算汇总，使用未含 summary 的独立临时副本，保留原 sources、MANIFEST 与全部 artifacts，运行 aggregate.py。verify.py 锁定本轮原始运行号和计算提交，新实验在独立目录使用新身份。
 
 ## 统计口径
 
