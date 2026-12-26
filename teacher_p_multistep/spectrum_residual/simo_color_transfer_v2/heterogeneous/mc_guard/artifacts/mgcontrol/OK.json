@@ -1,0 +1,30 @@
+{
+  "base": "7c09bcbaebb4f841a24f625efbcc463247380ec2",
+  "code": {
+    "DIAGNOSTIC_PLAN.md": "6290f5e97e2e05a5f427a8b84552f0398075e1cc04b1b806cbcb671c13540529",
+    "GATES.md": "380fcd92553cf6ed7104a260d31a6ba8984b99224c2cbb3cba581761a2350382",
+    "PROTOCOL.md": "44eb0013ac390cf0d3c4c8963722c020e09c6c51f6dd68432772918752c43e53",
+    "mg_control.py": "a92bf5c290e11a19121824395501bf4f0a8ef4b6a2bf297169b32678932efeb4",
+    "mg_csd.py": "039148537b03455eec441247e7479a8757d2aa17a51019d21fadf6f5d4865230",
+    "mg_gate.py": "8dd934836c4e0cbb7a37d42a5c8b8b35a0f09ddd5b63976b4e3c82c720ed8fa9",
+    "mg_io.py": "cf9e79aa99139ed700b9fcb131c3a1886b2da0517a0fd53afe485f4fa5a33441",
+    "mg_local.py": "282324861c2600cca933f31fa9a8e61e7dd11de4a9b5d78b030e5a6bb9ac2f2b",
+    "mg_phys.py": "69b778696aa3dffc688fe5bad2c6dbaf703fec241ef0168f35db3d10034ce373",
+    "mg_score.py": "1dca0320434031168beddca17157eceedc78e9561bf5f2dc3cb0d63413834955",
+    "mg_testwhite.py": "8ee6fed7b5789b55c2549ce5b1aaaee46e96f608deb67f2061f036fede0a58d9",
+    "mg_white.py": "d529eb5f49aaff74cee446e25e4a3b944fc3ecc0e5222cda5aee1d8024ae23a5"
+  },
+  "files": {
+    "control.json": "bd585072c982b61eb7cc003563a53a0fc1b6f6f1f4325dffdb5f8f9a96db35cb",
+    "source.txt": "6471af8194a13f49c8e05817af7786ad6fdd0351981f443c2ae13d59887c0259",
+    "white_null.csv": "dffd277fe077307a9f1016362b7a27b500a288b93a9a879694ad650f10669de2"
+  },
+  "head": "7d091b4b18de70f895ec0d18e20eb45955f7cbe1",
+  "nfe": 2304,
+  "part": "mgcontrol",
+  "pre": "6bab1106de4a594d20354d1b4bfdddfebf32e18d0c5507a0938c43ba6b931310",
+  "previous": "f15e61483018927b7e136d4ec7e14accbdfe147a5d7560497b9063ec4b5d06ea",
+  "run": "51905268857",
+  "teacher": "63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f",
+  "updates": 0
+}
