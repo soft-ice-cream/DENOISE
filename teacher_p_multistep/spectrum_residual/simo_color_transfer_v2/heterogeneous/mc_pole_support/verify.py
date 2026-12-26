@@ -10,6 +10,11 @@ def table(d,name):
     with gzip.open(d/(name+'.csv.gz'),'rt') as fp:
         yield from csv.DictReader(fp)
 def key(r):return (r['case'],r['holdout'],r['method'],r['reference'])
+def flag(s):
+    if s in ('True','1','1.0'):return 1
+    if s in ('False','0','0.0',''):return 0
+    raise ValueError(s)
+
 def inspect(d):
     ledger=read(d/'ledger.json')
     calls=list(table(d,'calls'))
@@ -24,7 +29,7 @@ def inspect(d):
     W=Counter()
     for r in table(d,'reference'):
         R[key(r)]+=1
-        W[key(r)]+=int(float(r['weak'] or 0))*int(float(r['joint']))
+        W[key(r)]+=flag(r['weak'])*flag(r['joint'])
     for p in table(d,'poles'):
         P[key(p)]+=1
         J[key(p)]+=int(p['joint'])
@@ -50,6 +55,8 @@ def inspect(d):
 
 def main():
     sources=read(base/'sources.json')
+    assert sources['commit']=='41c80e3eed11b1ea84ec207c53c7711b4814c11b'
+    assert str(sources['run'])=='51946059407' and sources['protocol']==sha(base/'PROTOCOL.md')
     parts=['Q%02d'%i for i in range(12)]+['T0','T1','F0','F1','F2','F3']
     hashes={}
     total=Counter()

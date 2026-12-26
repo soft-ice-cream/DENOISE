@@ -1,0 +1,54 @@
+name: Aggregate sealed SIMO pole diagnostics
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/audit-spectrum-simoc2-poles-summary.yml'
+      - 'teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support/aggregate.py'
+permissions:
+  contents: write
+  actions: read
+env:
+  A: teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support
+  OPENBLAS_NUM_THREADS: 1
+jobs:
+  summarize:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support
+      - run: git pull --ff-only origin main && test -z "$(git status --porcelain)" && test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/download-artifact@v4
+        with:
+          run-id: 51946059407
+          github-token: ${{ github.token }}
+          pattern: poles-*
+          path: ${{ runner.temp }}/poles/
+      - shell: bash
+        run: |
+          test ! -e "$A/artifacts"
+          mkdir "$A/artifacts"
+          cp "$RUNNER_TEMP/poles/poles-inputs/sources.json" "$A/"
+          for part in Q00 Q01 Q02 Q03 Q04 Q05 Q06 Q07 Q08 Q09 Q10 Q11 T0 T1 F0 F1 F2 F3; do
+            cp -R "$RUNNER_TEMP/poles/poles-block-$part" "$A/artifacts/$part"
+          done
+          test ! -e "$A/summary"
+          python -m pip install -q numpy==2.2.6 pandas==2.2.3
+          cd "$A"
+          python -u checked.py aggregate.py
+          echo "$GITHUB_SHA $GITHUB_RUN_ID" > summary/source.txt
+          sha256sum summary/*.csv > summary/SHA256SUMS
+          sha256sum -c summary/SHA256SUMS
+          git add --sparse -f artifacts MANIFEST.json sources.json summary
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Summarize paired pole support, reference bias and cluster intervals $GITHUB_RUN_ID"
+          git push origin HEAD:main
+          test "$(git rev-parse HEAD)" = "$(git ls-remote origin refs/heads/main | cut -f1)"
