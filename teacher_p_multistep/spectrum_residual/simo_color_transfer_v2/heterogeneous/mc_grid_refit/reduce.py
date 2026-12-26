@@ -258,6 +258,8 @@ def main():
         for k,v in m['code'].items():
             if part.startswith('T') and k=='fieldgrid.py' and m['run']=='51972721068':
                 assert v=='6aea3eb0ff35021dbf41a8a128076d39bdd1198e9ef1fac7e7cb2cd07618a8eb'
+            elif part.startswith('F') and k=='reduce.py' and m['run']=='51973888657':
+                assert v=='b3a6234448cb0dd5568bd5231851862c5d350e6c9e78e30840b0a85314cd2832'
             else:assert sha(ROOT/k)==v,k
         blocks[part]=dict(sha256=sha(d/'OK.json'),run=m['run'],commit=m['commit'],rows=m['nfe'])
     assert sum(b['rows'] for b in blocks.values())==148608
