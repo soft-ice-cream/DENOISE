@@ -1,0 +1,31 @@
+Train coordinate levels {'rms': {0: 0.03854327790489129, 5: 0.053210425562253305}, 'peak': {0: 0.5951029930654304, 5: 0.9098128097693954}, 'peak95': {0: 0.46228559745908987, 5: 0.7922139613628698}}
+M1 https://info.ippt.gov.pl/~ljank/benchmark/modified_M1.7z 457692dffb0e0350a59fa84ccce27e46f1ed0750ed4eb083adb1b5fe611ada8d 36 ['M1_E1Z_S1Z_Test_1.txt', 'M1_E1Z_S1Z_Test_2.txt', 'M1_E1Z_S1Z_Test_3.txt']
+M3 https://info.ippt.gov.pl/~ljank/benchmark/modified_M3.7z 4e4dd37d605bd43b114047ee013cf2b57ba7f3f8fe477080b853bf152d122467 36 ['M3_E1Z_S1Z_Test_1.txt', 'M3_E1Z_S1Z_Test_2.txt', 'M3_E1Z_S1Z_Test_3.txt']
+M4 https://info.ippt.gov.pl/~ljank/benchmark/modified_M4.7z d0a6b82286cd93b67f94a585d9b3cb2ff51b4fc1c7cc587303eb14c35a46d786 36 ['M4_E1Z_S1Z_Test_1.txt', 'M4_E1Z_S1Z_Test_2.txt', 'M4_E1Z_S1Z_Test_3.txt']
+M2-M5 https://info.ippt.gov.pl/~ljank/benchmark/modified_M2-M5.7z ccba9fbed1c644cd2a8e15d25f1326c4af7dd834c8caf1e57f93e8448b3e6b4f 36 ['M2-M5_E1Z_S1Z_Test_1.txt', 'M2-M5_E1Z_S1Z_Test_2.txt', 'M2-M5_E1Z_S1Z_Test_3.txt']
+M3-M4 https://info.ippt.gov.pl/~ljank/benchmark/modified_M3-M4.7z bce234f1d45b2a32bce49c1027c97c0db3aa1caf94f4674363cfa12b7231faf6 36 ['M3-M4_E1Z_S1Z_Test_1.txt', 'M3-M4_E1Z_S1Z_Test_2.txt', 'M3-M4_E1Z_S1Z_Test_3.txt']
+M3-M5 https://info.ippt.gov.pl/~ljank/benchmark/modified_M3-M5.7z 89d5e261a662e4611de44b1a0aa5392d0d90a5299061f909956234766c0b8f0c 36 ['M3-M5_E1Z_S1Z_Test_1.txt', 'M3-M5_E1Z_S1Z_Test_2.txt', 'M3-M5_E1Z_S1Z_Test_3.txt']
+initial Q 644000 3456
+initial Q 644009 6912
+initial T 0 12096
+initial F 0 17280
+panel  kind  db    ratio  top_frac      rms      peak    peak95
+    F Added   5 0.305393  0.500894 0.210504  3.842431  3.164859
+    F Added  10 0.449105  0.430811 0.370743  6.769623  5.593687
+    F Added  20 0.873214  0.279366 1.169105 21.458756 17.687215
+    F Added  30 1.402045  0.199262 3.696099 67.909871 55.950236
+    F Probe  20 0.646959  0.309545 1.168793 21.482493 17.696747
+    F Probe  30 0.843127  0.239568 3.696048 67.933609 55.962027
+    Q Added   5 0.135818  0.423569 0.064190  0.857904  0.747338
+    Q Added  10 0.174013  0.368689 0.104678  1.488291  1.330657
+    Q Added  20 0.309699  0.256858 0.318004  4.655043  4.227272
+    Q Added  30 0.550397  0.184945 1.001466 14.698199 13.394790
+    Q Probe  20 0.105026  0.257212 0.316558  4.644712  4.239750
+    Q Probe  30 0.154773  0.220452 1.001044 14.687868 13.407268
+    T Added   5 0.569660  0.270462 0.049079  0.446021  0.393074
+    T Added  10 0.882540  0.206539 0.074992  0.762053  0.675687
+    T Added  20 1.616886  0.142322 0.218862  2.355027  2.117911
+    T Added  30 2.342476  0.120927 0.685571  7.396771  6.677470
+    T Probe  20 1.240454  0.148381 0.216487  2.334445  2.109016
+    T Probe  30 1.648887  0.131944 0.684593  7.382162  6.669295
+Verified outputs mgdiag 7

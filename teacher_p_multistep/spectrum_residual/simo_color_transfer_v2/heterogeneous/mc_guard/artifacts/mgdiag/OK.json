@@ -1,0 +1,27 @@
+{
+  "base": "7c09bcbaebb4f841a24f625efbcc463247380ec2",
+  "code": {
+    "DIAGNOSTIC_PLAN.md": "6290f5e97e2e05a5f427a8b84552f0398075e1cc04b1b806cbcb671c13540529",
+    "mg_diag.py": "cc6c018b534e92ec30c9b76627d630258d3cda3285e886aefcad3e9b619e23a2",
+    "mg_io.py": "cf9e79aa99139ed700b9fcb131c3a1886b2da0517a0fd53afe485f4fa5a33441",
+    "mg_phys.py": "69b778696aa3dffc688fe5bad2c6dbaf703fec241ef0168f35db3d10034ce373"
+  },
+  "files": {
+    "dynamic.csv.gz": "4317d74db68c4adbf80b3a2ed9630cea2e7834516af461256cfb04b187806e81",
+    "energy.csv.gz": "98d0c473bdd99816e2357528b77cd5edc2aee47ce797cfe9eb75231c5b978019",
+    "impact.csv.gz": "08b02a01f93f6db53fc0bce21a38f126a1444c832e1a2bdc49e7ee4aa39625dc",
+    "location.csv": "a3ed0743d0c24f0b8f810ef5c0026983e2b5551dced3ce9efb710560a12b255a",
+    "preview.csv": "3386545a6aeb62c4235e47995c7dab79fcffd1b22a78f66322316905f4fb2ba6",
+    "source.txt": "f5ea667eb82bc4ec2a82f939fcb3ca896a7b14f4b069d1eba17ba1dae96cabc1",
+    "train.csv": "6cb79996014ac805066adebfc62f647e08a6c4f7c3b7649639b0cb08b46a1eb7"
+  },
+  "head": "5700f8057daa206609898e5479c3c666abf2155b",
+  "nfe": 17280,
+  "parents": 4,
+  "part": "mgdiag",
+  "previous": "f15e61483018927b7e136d4ec7e14accbdfe147a5d7560497b9063ec4b5d06ea",
+  "previous_files": 809,
+  "run": "51903679008",
+  "teacher": "63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f",
+  "updates": 0
+}
