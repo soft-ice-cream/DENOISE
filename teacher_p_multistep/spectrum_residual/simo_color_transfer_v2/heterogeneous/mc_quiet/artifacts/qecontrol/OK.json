@@ -1,0 +1,20 @@
+{
+  "base": "be770015d46523c06bfae5be406521e58056c302",
+  "code": {
+    "PROTOCOL.md": "7b6256fa3d9fc80d67724b4f706db365462a1287524f6405e7e8e231210b6a86",
+    "qe_core.py": "86c8f13a8af0052bd23405b1d133043c000d46cdc82622850425b1f6d8ab6fd7",
+    "qe_pre.py": "b29c1c01a60ac22ccfba74b82a04de088377d7f717374b9ec89750b20a639999"
+  },
+  "controls": 4,
+  "files": {
+    "controls.json": "a377fc8fae8b3b0ce19ac89a53cbad231ee5b165c43ecc9548049552c042a45e",
+    "source.txt": "7a01b4762bfec5ead59d0010fffa75c2e31739dbd4794fde4111fc6dcc8d9954"
+  },
+  "head": "0b488ecc3ee59fb4ecad7fbf28e4faccfc4ffd01",
+  "machine": "x86_64",
+  "part": "qecontrol",
+  "previous": "222ef229f2960e016f3516ea540242b7c72a2bf4ea23e2973744db8d52c06e92",
+  "teacher": "63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f",
+  "tests": "pass",
+  "updates": 0
+}

@@ -1,0 +1,4 @@
+3 0 {'raw': np.float64(0.0), 'Wjoint': np.float64(0.0), 'MC': np.float64(0.0), 'A0': np.float64(0.0), 'A1': np.float64(0.0), 'B0': np.float64(0.0), 'B1': np.float64(0.0)}
+3 1 {'raw': np.float64(0.0), 'Wjoint': np.float64(0.0), 'MC': np.float64(0.0), 'A0': np.float64(0.0), 'A1': np.float64(0.0), 'B0': np.float64(0.0), 'B1': np.float64(0.0)}
+12 0 {'raw': np.float64(0.0), 'Wjoint': np.float64(0.0), 'MC': np.float64(0.0), 'A0': np.float64(0.0), 'A1': np.float64(0.0), 'B0': np.float64(0.0), 'B1': np.float64(0.0)}
+12 1 {'raw': np.float64(0.0), 'Wjoint': np.float64(0.0), 'MC': np.float64(0.0), 'A0': np.float64(0.0), 'A1': np.float64(0.0), 'B0': np.float64(0.0), 'B1': np.float64(0.0)}
