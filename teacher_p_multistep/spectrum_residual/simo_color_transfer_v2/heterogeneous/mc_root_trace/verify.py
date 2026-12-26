@@ -9,12 +9,17 @@ def model(g):
     g['model']=g.method.replace({'Tune0':'Tune','Tune1':'Tune'})
     return g
 def qn():
-    e=model(gather('events',96));x=model(gather('members',96));c=model(gather('cases',96))
+    e=model(gather('events',96));x=model(gather('members',None));c=model(gather('cases',96))
+    # run.py writes no member file for a parent without any new unassigned proposals.
+    assert set(x.uid)==set(e.loc[e.role=='added','uid'])
+    assert set(e.uid)==set(c.uid)==set(range(645600,645696))
     key=['uid','trace','j']
     assert len(c)==2304 and not c.duplicated(key[:2]).any()
     assert not e.duplicated(key).any() and not x.duplicated(key+['order']).any()
     t=e[e.role=='added'].copy()
     assert len(t)==c.extra.sum() and len(x)==t.length.sum()
+    case_counts=t.groupby(key[:2]).size().reindex(c.set_index(key[:2]).index,fill_value=0)
+    assert np.array_equal(case_counts.to_numpy(),c.extra.to_numpy())
     for name,n in [('MC',[576,77,8,72,4,12,56,48]),('Tune',[1152,141,22,126,32,31,63,60])]:
         a=c[c.model==name];b=t[t.model==name]
         assert [len(a),a.changed.sum(),a.swap.sum(),len(b),*(sum(b.status==s) for s in ['short','ambiguous','none']),sum(b.status.eq('none')&b.freq_only.eq('none'))]==n
