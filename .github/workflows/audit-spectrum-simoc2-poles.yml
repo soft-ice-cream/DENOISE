@@ -1,0 +1,143 @@
+name: Frozen SIMO pole support
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/audit-spectrum-simoc2-poles.yml'
+      - 'teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support/STAGE'
+permissions:
+  contents: read
+  actions: read
+defaults:
+  run:
+    shell: bash
+env:
+  A: teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support
+  OPENBLAS_CORETYPE: Haswell
+  OMP_NUM_THREADS: 1
+  OPENBLAS_NUM_THREADS: 1
+  MKL_NUM_THREADS: 1
+  MPLBACKEND: Agg
+  NPY_DISABLE_CPU_FEATURES: AVX512F,AVX512_SKX,AVX512_CLX,AVX512_CNL,AVX512_ICL
+jobs:
+  validate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            teacher_p
+            teacher_p_multistep/spectrum_residual/train_v2/artifacts/fit
+            teacher_p_multistep/spectrum_residual/frozen_audit_v1
+            teacher_p_multistep/covariance_pilot/modal_readout_pair
+            teacher_p_multistep/spectrum_residual/p1_simo_validation_v1/artifacts/field
+            teacher_p_multistep/spectrum_residual/simo_color_transfer_v1/artifacts/selection
+            teacher_p_multistep/spectrum_residual/simo_color_transfer_v2
+            teacher_p_multistep/spectrum_residual/p1_simo_validation_v1/artifacts
+            teacher_p_multistep/spectrum_residual/run01
+            scripts
+            outputs/mandi/pilot
+            outputs/mandi/inventory.csv
+            unconditional_score/experiments/mechanical_score_tail_coverage_dsm/acceleration_transfer/dense_modal_pilot
+            unconditional_score/experiments/mechanical_score_tail_coverage_dsm/acceleration_transfer/modal_research_program/spectral_dictionary_synthesis
+      - run: git pull --ff-only origin main && test -z "$(git status --porcelain)" && test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          python -m pip install -q torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -q numpy==2.2.6 scipy==1.15.3 threadpoolctl==3.6.0 pandas==2.2.3 matplotlib==3.10.3 openpyxl==3.1.5
+          export PYTHONPATH="$PWD/$A:$PWD/$A/../mc_guard:$PWD/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_quiet:$PWD/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_fidelity:$PWD/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/cc_readout:$PWD/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/headchoice:$PWD/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/windowhead:$PWD/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/windowhead/controls:$PWD/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/crosshammer:$PWD/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/residue:$PWD/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/timing:$PWD/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/spatial:$PWD/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous:$PWD/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/:$PWD:$PWD/teacher_p_multistep/spectrum_residual/:$PWD/teacher_p_multistep/spectrum_residual/simo_color_transfer_v1:$PWD/teacher_p_multistep/spectrum_residual/p1_simo_validation_v1:$PWD/teacher_p_multistep/spectrum_residual/p1_white_simo_v1:$PWD/teacher_p_multistep/spectrum_residual/frozen_audit_v1:$PWD/scripts"
+          echo "connect-timeout = 12" > ~/.curlrc
+          cd "$A"
+          python -u checked.py sources.py
+          python -u checked.py panel.py smoke
+      - uses: actions/upload-artifact@v4
+        with:
+          name: poles-inputs
+          path: ${{ env.A }}/sources.json
+          if-no-files-found: error
+          overwrite: true
+  panel:
+    needs: validate
+    runs-on: ubuntu-24.04
+    timeout-minutes: 110
+    strategy:
+      fail-fast: false
+      matrix:
+        part: ["Q00","Q01","Q02","Q03","Q04","Q05","Q06","Q07","Q08","Q09","Q10","Q11","T0","T1","F0","F1","F2","F3"]
+    env:
+      PART: ${{ matrix.part }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            teacher_p
+            teacher_p_multistep/spectrum_residual/train_v2/artifacts/fit
+            teacher_p_multistep/spectrum_residual/frozen_audit_v1
+            teacher_p_multistep/covariance_pilot/modal_readout_pair
+            teacher_p_multistep/spectrum_residual/p1_simo_validation_v1/artifacts/field
+            teacher_p_multistep/spectrum_residual/simo_color_transfer_v1/artifacts/selection
+            teacher_p_multistep/spectrum_residual/simo_color_transfer_v2
+            teacher_p_multistep/spectrum_residual/p1_simo_validation_v1/artifacts
+            teacher_p_multistep/spectrum_residual/run01
+            scripts
+            outputs/mandi/pilot
+            outputs/mandi/inventory.csv
+            unconditional_score/experiments/mechanical_score_tail_coverage_dsm/acceleration_transfer/dense_modal_pilot
+            unconditional_score/experiments/mechanical_score_tail_coverage_dsm/acceleration_transfer/modal_research_program/spectral_dictionary_synthesis
+      - run: git pull --ff-only origin main && test -z "$(git status --porcelain)" && test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+      - uses: actions/download-artifact@v4
+        with:
+          name: poles-inputs
+          path: ${{ env.A }}
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          python -m pip install -q torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -q numpy==2.2.6 scipy==1.15.3 threadpoolctl==3.6.0 pandas==2.2.3 matplotlib==3.10.3 openpyxl==3.1.5
+          export PYTHONPATH="$PWD/$A:$PWD/$A/../mc_guard:$PWD/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_quiet:$PWD/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_fidelity:$PWD/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/cc_readout:$PWD/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/headchoice:$PWD/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/windowhead:$PWD/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/windowhead/controls:$PWD/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/crosshammer:$PWD/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/residue:$PWD/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/timing:$PWD/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/spatial:$PWD/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous:$PWD/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/:$PWD:$PWD/teacher_p_multistep/spectrum_residual/:$PWD/teacher_p_multistep/spectrum_residual/simo_color_transfer_v1:$PWD/teacher_p_multistep/spectrum_residual/p1_simo_validation_v1:$PWD/teacher_p_multistep/spectrum_residual/p1_white_simo_v1:$PWD/teacher_p_multistep/spectrum_residual/frozen_audit_v1:$PWD/scripts"
+          echo "connect-timeout = 12" > ~/.curlrc
+          cd "$A"
+          python -u checked.py panel.py "$PART"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: poles-block-${{ env.PART }}
+          path: ${{ env.A }}/artifacts/${{ env.PART }}
+          if-no-files-found: error
+          overwrite: true
+          retention-days: 14
+  publish:
+    needs: panel
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support
+      - run: git pull --ff-only origin main && test -z "$(git status --porcelain)" && test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: poles-*
+          path: ${{ runner.temp }}/poles/
+      - run: |
+          test ! -e "$A/artifacts"
+          mkdir "$A/artifacts"
+          cp "$RUNNER_TEMP/poles/poles-inputs/sources.json" "$A/"
+          for part in Q00 Q01 Q02 Q03 Q04 Q05 Q06 Q07 Q08 Q09 Q10 Q11 T0 T1 F0 F1 F2 F3; do
+            cp -R "$RUNNER_TEMP/poles/poles-block-$part" "$A/artifacts/$part"
+          done
+          python "$A/checked.py" "$A/verify.py"
+          git add --sparse -f "$A/sources.json" "$A/artifacts" "$A/MANIFEST.json"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Archive paired SIMO poles, complex residues, refits and independent verification $GITHUB_RUN_ID"
+          git push origin HEAD:main
+          test "$(git rev-parse HEAD)" = "$(git ls-remote origin refs/heads/main | cut -f1)"
