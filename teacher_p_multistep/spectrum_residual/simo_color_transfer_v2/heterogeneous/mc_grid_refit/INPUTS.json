@@ -1,0 +1,48 @@
+{
+  "plan": "79368f83b9cb22557050fa960b933b069e2fed90",
+  "blobs": {
+    "PLAN.md": "fc584c0dcdaf6c6d453fb45b033c9bd8e0fc0e2e",
+    "../mc_root_trace/MANIFEST.json": "2d2ff372b693370a4d8258ab70e9886091388c13",
+    "../mc_guard/MANIFEST.json": "635cc80c5102079e41b6ceb589cf906f8aac9c5d",
+    "../mc_pole_support/sources.json": "aa0c893dffa8961032877f3c5b5e97d4bbaa0a1a",
+    "../../../../../scripts/ippt_plscf.py": "7da9f109b55e10a77a96a92985915d72fa9a4ffc",
+    "../crosshammer/cross_validation.py": "1dc1e73fd9a13d06e7d3831666be1224133ce059"
+  },
+  "cache": "Rebuild H from registered inputs. No historical cross-fit vectors.",
+  "seeds": [
+    294101,
+    294102
+  ],
+  "step": 512,
+  "updates": 0,
+  "PCG64": 299011,
+  "bootstrap": [
+    298021,
+    4000
+  ],
+  "rows": [
+    110592,
+    10368,
+    27648
+  ],
+  "parts": [
+    "Q00",
+    "Q01",
+    "Q02",
+    "Q03",
+    "Q04",
+    "Q05",
+    "Q06",
+    "Q07",
+    "Q08",
+    "Q09",
+    "Q10",
+    "Q11",
+    "T0",
+    "T1",
+    "F0",
+    "F1",
+    "F2",
+    "F3"
+  ]
+}
