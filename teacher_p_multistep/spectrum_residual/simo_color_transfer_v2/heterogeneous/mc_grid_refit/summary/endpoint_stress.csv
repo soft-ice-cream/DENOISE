@@ -1,0 +1,17 @@
+model,kind,identical,new,lost,swap,J_change,extra_change,rank
+MC,down,0,0,0,0,0,0,0
+MC,quant,0,0,0,0,0,0,0
+MC,repeat,576,0,0,0,0,0,0
+MC,up,0,0,0,0,0,0,0
+Tune,down,0,0,0,0,0,0,0
+Tune,quant,0,0,0,0,0,0,0
+Tune,repeat,1152,0,0,0,0,0,0
+Tune,up,0,0,0,0,0,0,0
+Wjoint,down,0,0,0,0,0,0,0
+Wjoint,quant,0,0,0,0,0,0,0
+Wjoint,repeat,576,0,0,0,0,0,0
+Wjoint,up,0,0,0,0,0,0,0
+raw,down,0,0,0,0,0,0,0
+raw,quant,0,0,0,0,0,0,0
+raw,repeat,576,0,0,0,0,0,0
+raw,up,0,0,0,0,0,0,0

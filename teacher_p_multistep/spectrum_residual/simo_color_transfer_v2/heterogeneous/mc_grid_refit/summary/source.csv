@@ -1,0 +1,10 @@
+model,status,n,linked,old_conflict,old8,old4,old2,old1,strict8,strict4,strict2,strict1,conflict4,conflict2,conflict1,direct_disagree,decision_n,decision_filtered,window,decision_lo,decision_hi,distance_n,distance_lo,distance_hi
+MC,ambiguous,12,12,0,12,12,12,12,12,12,12,12,0,0,0,0,12,0,0,0,0,12,0,0
+MC,none,56,56,29,0,0,0,0,7,9,16,22,22,37,29,49,16,22,20,14,54,16,14,54
+MC,short,4,4,0,2,2,2,2,2,2,4,4,2,0,0,2,4,0,4,0,0,4,0,0
+Tune,ambiguous,31,31,0,31,31,31,31,31,31,31,31,0,0,0,0,31,2,0,2,2,31,2,2
+Tune,none,63,63,17,15,15,15,15,16,24,31,52,27,23,8,43,31,9,47,4,36,31,4,36
+Tune,short,32,32,13,15,15,15,15,15,23,24,29,4,8,2,17,23,15,18,13,22,24,14,22
+Wjoint,ambiguous,12,12,0,12,12,12,12,12,12,12,12,0,0,0,0,12,0,2,0,0,12,0,0
+Wjoint,none,56,56,0,6,6,6,6,9,12,16,27,29,27,21,43,15,14,32,5,46,16,5,45
+Wjoint,short,15,15,0,6,6,6,6,9,9,9,9,5,4,4,6,9,3,6,3,9,9,3,9

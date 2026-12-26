@@ -1,0 +1,83 @@
+{
+  "code": {
+    "INPUTS.json": "f0ba9df406ec984d4a9b0978cf7a851528bd1054f3f40159de99b283b4e4425c",
+    "PLAN.md": "ecd1a650335c17bd76985c09b1da8e5b3fbc76b0c71689578bd3bb952fc8acea",
+    "PROTOCOL.md": "fcb3d087b9d38e859f395175ab73245842a2e5a939604b90b810530dbf45110a",
+    "build.py": "215352f954ec3d042f8f4241378c3c185e425ffd03a3987b24b255fdd55d1db5",
+    "compute.py": "9bd4ab1e8992d73537da77da7db89e1feaedead093cb1d84f77ca84a065262ca",
+    "fieldcheck.py": "5169816d2ebcd9d8c5fb62a351ac0b7eafbceb3d2aa9ed2d56c8cd20600a5925",
+    "fieldgrid.py": "9f8974790e25c0cc38c8f5f848cc6decd83c101c38d47ee9f97431b12d481223",
+    "nested.py": "b25416f941bcb3e6ce0183077bdfb6486d0f13704044f6dc62abbb41522441e5",
+    "preflight.py": "bce768cfeaec565113619260704a58e18253a60b603f5efa46be09f136db46ff",
+    "reduce.py": "b3a6234448cb0dd5568bd5231851862c5d350e6c9e78e30840b0a85314cd2832",
+    "spectral.py": "f8eb5073314e0364af8314b5e416823e63fa9a3d18b8582123ab36813af80ceb"
+  },
+  "commit": "ec09263e2f9f2572e0cbc7f0f26e096df5395114",
+  "files": {
+    "4/candidates.csv.gz": "152be5fbf5547a3ba47b93f6f91f2a1d31a629d2eba6c2b510bd96564eb2881e",
+    "4/fits.csv.gz": "84062b7e9933f811a42ff000588628d2db5d85302e4dd9176d7dc25988202f8c",
+    "4/fits.npz": "c56f5a120b45bbcebfe76f87327a30bee51af23b044d211cd2a51ea52faaadde",
+    "4/groups.csv.gz": "ae02c9740b1498499cfe975bfeac4f39c78f6ed567d45c6826def42dfaa021e3",
+    "4/hashes.csv.gz": "cc876072875146f1aa4651d0b3f09958fc5782ed611bb236bbdb064c00dfaf8b",
+    "4/references.csv.gz": "9d86b73b7bbefb26ba2fe9110ee69cc4e37802767c37481d13c0b070f2b05177",
+    "4/switches.csv.gz": "10d0085e71727096a512e8edb09f61811d7cab9d3d61a66ac4748efef09ae1ec",
+    "5/candidates.csv.gz": "eb32650b41567481bfbbe7df370f41248985d50cf7615291559c1f12269ab501",
+    "5/fits.csv.gz": "a113acc46c18afd60931926b6b897d0781717ba6920c97e8cd8228934f0bae33",
+    "5/fits.npz": "43641a33c7e950417759de7730043f2f66521675a25243a4ebeee73880392b8b",
+    "5/groups.csv.gz": "64c5219d29ddb92397422ff7563e5beb55ac3cad9d898aec62997ec601925676",
+    "5/hashes.csv.gz": "39f16c0f87d2e62758844b20b6d7014421cafa4c506439ee3f539e4a4b630c20",
+    "5/references.csv.gz": "9b172840c24110234a852717d75013306af2ebdd0a57ba09e68f7935a9d6acac",
+    "5/switches.csv.gz": "a75b10278dfe38e44c9dc68767021f007adb53c98e777adcbcbd755eb3ff76e7",
+    "6/candidates.csv.gz": "a8f4c49fbcdc93e6d39ab8264684bf91ef818c07995910f84edddf544452f2e6",
+    "6/fits.csv.gz": "07b006f13c37ad3da6049ffddf69ee70d12b3fb777b6bc459e18b5579e14e4b7",
+    "6/fits.npz": "cbc5a38c416541d779b078e2ce5069656424280ba5366266a2a3ae2d2a192971",
+    "6/groups.csv.gz": "5aa1297f77b1c1e2bb1089bd24592d702af04edb5b99d8a23f9dcf6f73fce11e",
+    "6/hashes.csv.gz": "f47cd52ac8ad15445cec9b5a02df8b065c6f3ca2cc77ea2f754d354c6a9f8372",
+    "6/references.csv.gz": "26a451f9ec59035b3f21e78c45954bf4f379c3e492fef4d8fb95560ed700179f",
+    "6/switches.csv.gz": "7c8ea7010fd408d9c2e218eff345a56e6382665fe19e9be91185f1710a8e6b0b",
+    "7/candidates.csv.gz": "3e626114e529b1145d8c837f85dd42ba005cf2262592599afc4b8f7defe5bc1f",
+    "7/fits.csv.gz": "c8a863833a9c5f1402a9f24857a395c09ad97ec99f93563f452dd02abcfceebd",
+    "7/fits.npz": "70a9f3742723d8079fca335d343267dc649f0789f227aabec5f3898fefcd5ac4",
+    "7/groups.csv.gz": "f8f2a7e313cc45dfdf27bdc493d9fa8486a125110877b10dfe021e3608f1b445",
+    "7/hashes.csv.gz": "ba25ba843d7161fb108ecb6cba5703653dce6d667aa5165ad3b0671de58c21c9",
+    "7/references.csv.gz": "4b899ce9b8439ed7f645619ce8ffd8117be267513d44efe035854efa0b28ebec",
+    "7/switches.csv.gz": "e41d146f1f52e6a7413985278543aaed2cbc750b502be933278ef417ac610a1f"
+  },
+  "ledger": [
+    {
+      "bytes": 2283076,
+      "cpu": 37.48085058,
+      "hashes": 6,
+      "nfe": 1728,
+      "seconds": 35.524698972702026,
+      "uid": 4
+    },
+    {
+      "bytes": 2250024,
+      "cpu": 37.555182153,
+      "hashes": 6,
+      "nfe": 1728,
+      "seconds": 35.58759307861328,
+      "uid": 5
+    },
+    {
+      "bytes": 2174032,
+      "cpu": 37.634702881,
+      "hashes": 6,
+      "nfe": 1728,
+      "seconds": 35.64285492897034,
+      "uid": 6
+    },
+    {
+      "bytes": 2335205,
+      "cpu": 37.42402291,
+      "hashes": 6,
+      "nfe": 1728,
+      "seconds": 35.7001690864563,
+      "uid": 7
+    }
+  ],
+  "nfe": 6912,
+  "run": "51973888657",
+  "updates": 0
+}

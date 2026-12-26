@@ -1,0 +1,7 @@
+panel,subset,category,n,safe,same,eligible,competition,nomination,fit,both,either,nomination_low,nomination_high,fit_low,fit_high,both_low,both_high,either_low,either_high
+F,all,gain,473,473,399,255,236,408,0,30,35,408,408,0,0,30,30,35,35
+F,all,lost,104,104,79,49,58,99,0,2,3,99,99,0,0,2,2,3,3
+T,M4,gain,5,5,5,5,0,4,0,1,0,4,4,0,0,1,1,0,0
+T,M4,lost,26,26,24,12,16,19,0,7,0,19,19,0,0,7,7,0,0
+T,other5,gain,46,46,41,28,16,38,0,5,3,38,38,0,0,5,5,3,3
+T,other5,lost,104,104,85,31,58,77,3,17,7,77,77,3,3,17,17,7,7

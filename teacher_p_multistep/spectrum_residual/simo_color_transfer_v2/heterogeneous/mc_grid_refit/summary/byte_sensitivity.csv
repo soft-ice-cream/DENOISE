@@ -1,0 +1,5 @@
+panel,category,n,byte_safe,nomination_low,nomination_high,fit_low,fit_high,both_low,both_high,either_low,either_high
+F,gain,473,126,103,447,0,323,13,333,10,357
+F,lost,104,27,27,104,0,73,0,77,0,73
+T,gain,51,25,24,49,0,21,1,22,0,26
+T,lost,130,86,62,106,3,39,19,59,2,42

@@ -1,0 +1,97 @@
+{
+  "code": {
+    "INPUTS.json": "f0ba9df406ec984d4a9b0978cf7a851528bd1054f3f40159de99b283b4e4425c",
+    "PLAN.md": "ecd1a650335c17bd76985c09b1da8e5b3fbc76b0c71689578bd3bb952fc8acea",
+    "PROTOCOL.md": "fcb3d087b9d38e859f395175ab73245842a2e5a939604b90b810530dbf45110a",
+    "build.py": "215352f954ec3d042f8f4241378c3c185e425ffd03a3987b24b255fdd55d1db5",
+    "preflight.py": "bce768cfeaec565113619260704a58e18253a60b603f5efa46be09f136db46ff"
+  },
+  "commit": "460124c093555158000b2c34cd430fa51342db26",
+  "files": {
+    "645616/hashes.csv.gz": "a4116f00c9583c6f10782446a0be2388700d6c1c6d1309f85fd834a2355ba734",
+    "645616/input.npz": "dde7bc57559497144db081950210c6f67b0d203f0c1817b2976a726981e746ac",
+    "645617/hashes.csv.gz": "46438474e9b31ac77528f257049b1d311c44dd9823327b2fcc65530180e0a292",
+    "645617/input.npz": "8ae8da3376b38dfc88f095c4e73b8f9383ecc667760028f056cb3d6cd133292d",
+    "645618/hashes.csv.gz": "bea7b70b0c068bdbb3b65f783392f319516f4b084d62cbeeb22ddaf4e809ee86",
+    "645618/input.npz": "9cd2c9834e19a8a8fd1e9425cb120c8d892fd8766f504261355256f90230d66d",
+    "645619/hashes.csv.gz": "b52ff742decff241d0e1ef0b640607706804f21a95e38ac3ef373d99a29b469d",
+    "645619/input.npz": "4ed551e4d1659b1f8726569617bcb5e58fa80a0cdf399fdddff7486c1a46d5dd",
+    "645620/hashes.csv.gz": "b090ee41ec882867845f591d35ef724b1fa440dc633a8188ebad616f5ef40248",
+    "645620/input.npz": "43231e103bd596108c4efc7e430543930c5e044105808bd777f00564e9698116",
+    "645621/hashes.csv.gz": "c5d54f851df321c35ea9670eef70b0230240f31ba3f24d740f56dbd3db2edac5",
+    "645621/input.npz": "1f74b34f7466ceabfdce32cc0914761eb5a258b273c2a6217dfd0c7144ff6633",
+    "645622/hashes.csv.gz": "09d09388d7786b7d52cee54cd74d7f282476f231d52b7f25d6d9ed87a29f9d18",
+    "645622/input.npz": "0cc129f05b360dc876a502a993887d34e17732b42b082b3900e03421cfe7f101",
+    "645623/hashes.csv.gz": "1472b4f9eb0b6e1ebeb923a6abc327b3d4f5e9edf464321d24a60689ebc3a2ec",
+    "645623/input.npz": "3dba67746680e5d8f17b410aa57e727ba760f88a5600166ea50c3fed36747b74"
+  },
+  "ledger": [
+    {
+      "bytes": 1518437,
+      "cpu": 31.469877727,
+      "hashes": 30,
+      "nfe": 1152,
+      "seconds": 28.858554363250732,
+      "uid": 645616
+    },
+    {
+      "bytes": 1520570,
+      "cpu": 59.615680339,
+      "hashes": 30,
+      "nfe": 1152,
+      "seconds": 28.52627468109131,
+      "uid": 645620
+    },
+    {
+      "bytes": 1522443,
+      "cpu": 32.295472403,
+      "hashes": 30,
+      "nfe": 1152,
+      "seconds": 29.701913595199585,
+      "uid": 645617
+    },
+    {
+      "bytes": 1522336,
+      "cpu": 59.517585324,
+      "hashes": 30,
+      "nfe": 1152,
+      "seconds": 27.541754007339478,
+      "uid": 645621
+    },
+    {
+      "bytes": 1515588,
+      "cpu": 31.255046436,
+      "hashes": 30,
+      "nfe": 1152,
+      "seconds": 28.69489574432373,
+      "uid": 645618
+    },
+    {
+      "bytes": 1515952,
+      "cpu": 58.780168009,
+      "hashes": 30,
+      "nfe": 1152,
+      "seconds": 27.891481637954712,
+      "uid": 645622
+    },
+    {
+      "bytes": 1518754,
+      "cpu": 31.841770186,
+      "hashes": 30,
+      "nfe": 1152,
+      "seconds": 29.456849098205566,
+      "uid": 645619
+    },
+    {
+      "bytes": 1519405,
+      "cpu": 59.352119066,
+      "hashes": 30,
+      "nfe": 1152,
+      "seconds": 28.043577432632446,
+      "uid": 645623
+    }
+  ],
+  "nfe": 9216,
+  "run": "51970114482",
+  "updates": 0
+}

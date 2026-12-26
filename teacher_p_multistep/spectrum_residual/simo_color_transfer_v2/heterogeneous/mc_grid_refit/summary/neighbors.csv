@@ -1,0 +1,13 @@
+panel,subset,group,pole,both_valid,both,either
+F,all,gain,U,255,96,139
+F,all,gain,W,255,136,177
+F,all,lost,U,49,36,42
+F,all,lost,W,49,39,42
+T,M4,gain,U,5,4,5
+T,M4,gain,W,5,4,5
+T,M4,lost,U,12,5,12
+T,M4,lost,W,12,6,11
+T,other5,gain,U,28,19,24
+T,other5,gain,W,28,23,27
+T,other5,lost,U,31,20,26
+T,other5,lost,W,31,19,27

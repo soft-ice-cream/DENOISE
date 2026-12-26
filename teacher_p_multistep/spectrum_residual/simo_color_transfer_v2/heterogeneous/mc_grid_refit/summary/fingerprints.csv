@@ -1,0 +1,12 @@
+panel,method,n,compared,equal
+F,Tune0,96,96,24
+F,Tune1,96,96,24
+F,Wjoint,96,96,96
+Q,MC,576,576,144
+Q,Tune0,576,576,144
+Q,Tune1,576,576,144
+Q,Wjoint,576,576,576
+Q,raw,576,576,576
+T,Tune0,36,36,18
+T,Tune1,36,36,18
+T,Wjoint,36,36,36

@@ -1,0 +1,5 @@
+panel,category,n,safe,same,eligible,competition,nomination,fit,both,either,nomination_low,nomination_high,fit_low,fit_high,both_low,both_high,either_low,either_high
+F,gain,473,473,399,255,236,408,0,30,35,408,408,0,0,30,30,35,35
+F,lost,104,104,79,49,58,99,0,2,3,99,99,0,0,2,2,3,3
+T,gain,51,51,46,33,16,42,0,6,3,42,42,0,0,6,6,3,3
+T,lost,130,130,109,43,74,96,3,24,7,96,96,3,3,24,24,7,7
