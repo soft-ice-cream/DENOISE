@@ -1,0 +1,40 @@
+{
+  "P0": {
+    "cells": 546,
+    "folds": 353808,
+    "max_closure": 9.619860463772056e-12,
+    "sha": "4a379dc2bc196363abfa1325424825df59ad519989d8b899d146c6ce8ca5d29d"
+  },
+  "P1": {
+    "cells": 630,
+    "folds": 408240,
+    "max_closure": 9.618084106932656e-12,
+    "sha": "c6ed568c141d93adb6cbce8b6c8cdc2618fd8a9c2487a19c2d79dfa6f7f845cc"
+  },
+  "base": "7c09bcbaebb4f841a24f625efbcc463247380ec2",
+  "code": {
+    "CREDIT_RULE.md": "b76bc52dfb70a671a5b80d6707f3ed927e337cd57bcb40942f400ddc57b11c04",
+    "DIAGNOSTIC_PLAN.md": "6290f5e97e2e05a5f427a8b84552f0398075e1cc04b1b806cbcb671c13540529",
+    "mg_credit.py": "c10e624b68a74849c86f0d97c2e11b98da1cdbbe78e8deda47038b69835ef716",
+    "mg_io.py": "cf9e79aa99139ed700b9fcb131c3a1886b2da0517a0fd53afe485f4fa5a33441",
+    "mg_tables.py": "8ec6deb546a98e90658e2dc35fc66059716cba1392283d4b6275a6b280c58fc8"
+  },
+  "files": {
+    "attribution.csv": "5e214805429a6318d846f4d2a8a4e2dab74bed7639b54a2417beb7a97691408c",
+    "source.txt": "febd658043e1ddac1bf71caf92a987121a42f14b6f954e33c9039ec256e80289",
+    "units.csv.gz": "1adbbc0bd24366c4858d60b963340944d3ee1dda57c4a07e3eb3094094fbbb49"
+  },
+  "gap": 2.644995333866973e-12,
+  "head": "4a78b3e0f1ef33bc68a9a3a7736521eebf41cbec",
+  "inputs": {
+    "mgdrift": "c6ed568c141d93adb6cbce8b6c8cdc2618fd8a9c2487a19c2d79dfa6f7f845cc",
+    "mgread": "38d1015fc1742fb6abe392ae5da9435f113c5e47db379d2072919fd2e553467d",
+    "mgustats": "4a379dc2bc196363abfa1325424825df59ad519989d8b899d146c6ce8ca5d29d"
+  },
+  "nfe": 0,
+  "part": "mgcredit",
+  "previous": "f15e61483018927b7e136d4ec7e14accbdfe147a5d7560497b9063ec4b5d06ea",
+  "rows": 1960,
+  "run": "51922462868",
+  "updates": 0
+}

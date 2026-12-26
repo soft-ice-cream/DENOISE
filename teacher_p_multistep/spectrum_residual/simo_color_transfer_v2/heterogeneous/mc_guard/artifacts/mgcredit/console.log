@@ -1,0 +1,2 @@
+Verified outputs mgcredit 3
+Scored existing folds {'folds': 353808, 'cells': 546, 'max_closure': 9.619860463772056e-12, 'sha': '4a379dc2bc196363abfa1325424825df59ad519989d8b899d146c6ce8ca5d29d'} {'folds': 408240, 'cells': 630, 'max_closure': 9.618084106932656e-12, 'sha': 'c6ed568c141d93adb6cbce8b6c8cdc2618fd8a9c2487a19c2d79dfa6f7f845cc'} 1960 2.644995333866973e-12
