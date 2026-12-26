@@ -7,8 +7,10 @@ CONDS=['L4','L1','Half','Quarter','Cool','Hot','Tilt']
 def summary(u,name,dest):
     lookup=estimate(u)
     pairs=[];screen=[];levels=[]
-    for (p,t,d,c,w,g),v in u[u.spectrum.isin(['Color','W'])].groupby(KEYS[:-1]):
-        assert t=='Added' and c in CONDS
+    fields=['panel','kind','db','cal','spectrum','gate']
+    assert set(fields)==set(KEYS[:-1])
+    for (p,t,d,c,w,g),v in u[u.spectrum.isin(['Color','W'])].groupby(fields):
+        assert t=='Added' and c in CONDS and w in ['Color','W'],(p,t,d,c,w,g)
         base=dict(panel=p,kind=t,db=int(d),cal=c,spectrum=w,gate=int(g))
         def arm(m,k=c):return lookup(p,t,d,k,w,g,m)
         for m in sorted(v.method.unique()):
