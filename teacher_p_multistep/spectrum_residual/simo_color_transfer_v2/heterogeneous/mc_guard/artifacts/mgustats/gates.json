@@ -1,0 +1,119 @@
+{
+  "bootstrap": 4000,
+  "candidate": "Tune",
+  "checks": 33,
+  "errors": [
+    {
+      "cal": "L4",
+      "db": 0,
+      "failed": "weak",
+      "kind": "Added",
+      "panel": "Q",
+      "point_passed": false,
+      "test": "Low"
+    },
+    {
+      "cal": "L4",
+      "db": 5,
+      "failed": "f1",
+      "kind": "Added",
+      "panel": "Q",
+      "point_passed": false,
+      "test": "Low"
+    },
+    {
+      "cal": "K",
+      "db": 30,
+      "failed": "f1+held",
+      "kind": "Probe",
+      "panel": "Q",
+      "point_passed": false,
+      "test": "Probe"
+    },
+    {
+      "cal": "L16",
+      "db": 30,
+      "failed": "f1+held",
+      "kind": "Probe",
+      "panel": "Q",
+      "point_passed": false,
+      "test": "Probe"
+    },
+    {
+      "cal": "L4",
+      "db": 5,
+      "failed": "f1",
+      "kind": "Added",
+      "panel": "T",
+      "point_passed": false,
+      "test": "Low"
+    },
+    {
+      "cal": "K",
+      "db": 20,
+      "failed": "f1",
+      "kind": "Added",
+      "panel": "T",
+      "point_passed": false,
+      "test": "High"
+    },
+    {
+      "cal": "L16",
+      "db": 20,
+      "failed": "f1",
+      "kind": "Added",
+      "panel": "T",
+      "point_passed": false,
+      "test": "High"
+    },
+    {
+      "cal": "K",
+      "db": 30,
+      "failed": "f1",
+      "kind": "Added",
+      "panel": "T",
+      "point_passed": false,
+      "test": "High"
+    },
+    {
+      "cal": "L16",
+      "db": 30,
+      "failed": "f1",
+      "kind": "Added",
+      "panel": "T",
+      "point_passed": false,
+      "test": "High"
+    },
+    {
+      "cal": "K",
+      "db": 30,
+      "failed": "f1",
+      "kind": "Probe",
+      "panel": "T",
+      "point_passed": false,
+      "test": "Probe"
+    },
+    {
+      "cal": "L16",
+      "db": 30,
+      "failed": "f1",
+      "kind": "Probe",
+      "panel": "T",
+      "point_passed": false,
+      "test": "Probe"
+    }
+  ],
+  "failed": 11,
+  "fails_by_test": {
+    "High": 4,
+    "Low": 3,
+    "Probe": 4,
+    "White": 0
+  },
+  "legacy_fail": 2,
+  "needs_head_trial": false,
+  "opened": false,
+  "pass_legacy": false,
+  "pass_primary": false,
+  "proceed_instrument": false
+}
