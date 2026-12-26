@@ -1,0 +1,63 @@
+name: Transfer SIMO v2 qefield
+on: workflow_dispatch
+permissions:
+  contents: write
+  actions: read
+defaults:
+  run:
+    shell: bash
+env:
+  A: teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_quiet
+  OPENBLAS_CORETYPE: Haswell
+  OMP_NUM_THREADS: 1
+  OPENBLAS_NUM_THREADS: 1
+  MKL_NUM_THREADS: 1
+  MPLBACKEND: Agg
+  NPY_DISABLE_CPU_FEATURES: AVX512F,AVX512_SKX,AVX512_CLX,AVX512_CNL,AVX512_ICL
+jobs:
+  run:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 32
+    env:
+      PART: qefield
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_quiet
+            teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_fidelity
+      - run: git pull --ff-only origin main && test -z "$(git status --porcelain)" && test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: '51891264931'
+          pattern: simoc2-qepanel-[FT]*
+          path: ${{ runner.temp }}/staged/
+      - run: |
+          for part in T0 T1 F0 F1 F2 F3; do
+            test ! -e "$A/artifacts/$part"
+            test -f "$RUNNER_TEMP/staged/simoc2-qepanel-$part/OK.json"
+            cp -R "$RUNNER_TEMP/staged/simoc2-qepanel-$part" "$A/artifacts/$part"
+          done
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          test ! -e "$A/artifacts/$PART"
+          mkdir -p "$A/artifacts/$PART"
+          echo "$GITHUB_SHA $GITHUB_RUN_ID $(git rev-parse HEAD)" > "$A/artifacts/$PART/source.txt"
+          python -m pip install -q numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 matplotlib==3.10.3
+          echo "connect-timeout = 12" > ~/.curlrc
+          cd "$A"
+          python -u qe_field.py "$PART"  2>&1 | tee "artifacts/$PART/console.log"
+          test -f "artifacts/$PART/OK.json"
+      - run: |
+          git pull --ff-only origin main
+          git add --sparse -f "$A/artifacts/$PART"
+          for part in T0 T1 F0 F1 F2 F3; do git add --sparse -f "$A/artifacts/$part"; done
+          git diff --cached --check -- . ":!*.csv" ":!*.csv.gz" ":!*.log"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Verify and publish the six completed physical shards and truss attribution $GITHUB_RUN_ID"
+          git push origin HEAD:main
+          test "$(git rev-parse HEAD)" = "$(git ls-remote origin refs/heads/main | cut -f1)"
