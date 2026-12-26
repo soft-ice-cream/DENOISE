@@ -1,0 +1,74 @@
+name: Transfer SIMO v2 qemerge
+on: workflow_dispatch
+permissions:
+  contents: read
+  actions: read
+defaults:
+  run:
+    shell: bash
+env:
+  A: teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_quiet
+  OPENBLAS_CORETYPE: Haswell
+  OMP_NUM_THREADS: 1
+  OPENBLAS_NUM_THREADS: 1
+  MKL_NUM_THREADS: 1
+  MPLBACKEND: Agg
+  NPY_DISABLE_CPU_FEATURES: AVX512F,AVX512_SKX,AVX512_CLX,AVX512_CNL,AVX512_ICL
+jobs:
+  publish:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 25
+    permissions:
+      contents: write
+      actions: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_quiet
+      - run: git pull --ff-only origin main && test -z "$(git status --porcelain)" && test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: '51891264931'
+          pattern: simoc2-qepanel-Q*
+          path: ${{ runner.temp }}/staged/
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: '51896087583'
+          name: simoc2-qepanel-Q10
+          path: ${{ runner.temp }}/staged/simoc2-qepanel-Q10
+      - run: |
+          for part in Q00 Q01 Q02 Q03 Q04 Q05 Q06 Q07 Q08 Q09 Q10 Q11; do
+            test ! -e "$A/artifacts/$part"
+            test -f "$RUNNER_TEMP/staged/simoc2-qepanel-$part/OK.json"
+            cp -R "$RUNNER_TEMP/staged/simoc2-qepanel-$part" "$A/artifacts/$part"
+            git add --sparse -f "$A/artifacts/$part"
+          done
+          python - <<'PY'
+          from pathlib import Path
+          import os,json,hashlib
+          r=Path(os.environ['A'])
+          def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
+          for part in 'Q00 Q01 Q02 Q03 Q04 Q05 Q06 Q07 Q08 Q09 Q10 Q11'.split():
+              t=r/'artifacts'/part
+              a=json.loads((t/'OK.json').read_text())
+              src,num=(('71e5db448c72829b9985ed80e8589286d4cd53fc','51896087583') if part=='Q10' else ('18365be051ed6d80d64186ca181138617fda6bb5','51891264931'))
+              assert a['part']==part and a['head']==src and a['updates']==0 and a['verified']==8*124
+              assert (t/'source.txt').read_text().split()==[src,num,src]
+              if part=='Q10':
+                  f=json.loads((t/'fingerprint.json').read_text())
+                  assert f['head']==src and f['run']==num and f['uid']==644880
+                  assert f['qualified'] and f['mismatches']==0 and len(f['checks'])==112
+                  assert all(x['equal'] and x['legacy_max_abs']==0 and x['historical']==x['observed'] for x in f['checks'])
+              assert a['controls']==sha(r/'artifacts/qecontrol/OK.json')
+              for name,v in a['files'].items():assert sha(t/name)==v
+              for name,v in a['code'].items():assert sha(r/name)==v
+          PY
+          git diff --cached --check -- . ":!*.csv" ":!*.csv.gz" ":!*.log"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m "Verify twelve simulation blocks including the historical numerical fingerprint $GITHUB_RUN_ID"
+          git push origin HEAD:main
+          test "$(git rev-parse HEAD)" = "$(git ls-remote origin refs/heads/main | cut -f1)"
