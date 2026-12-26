@@ -1,0 +1,22 @@
+step 1 seconds 7.6
+step 32 seconds 73.2
+step 64 seconds 145.9
+step 96 seconds 218.2
+step 128 seconds 290.7
+step 160 seconds 362.3
+step 192 seconds 434.9
+step 224 seconds 507.5
+reloaded {'arm': 'Tune0', 'seed': 294101, 'step': 256, 'seen': 98304, 'source_step': 512, 'source': '14e340d3a8c29b98cfd08624eafa432a9df08b48e42a803dbf677d37f47cce9e', 'teacher': '63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f', 'model_hash': 'd8de7ee700a21056919c17451525da1b8134ff35f99ba71009c40b9a616683d9', 'parameters': 5707, 'inputs_sha256': 'bbc2b93544a28e0b9ddc3868265f4dc4c48da07539474888ec3e1241b6c15220', 'path': 'Tune0/weights_0256.pt', 'sha256': '05cafe5d1f006d94a531e45673fce54d07882efc6adb7a3d8650a7e78a54ad21', 'reload_verified': True}
+reloaded {'arm': 'Tune1', 'seed': 294102, 'step': 256, 'seen': 98304, 'source_step': 512, 'source': '76d4e4d1a0a1447124ce4a8203f20865177987e2cc7f4d432e2d9825f3e7149f', 'teacher': '63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f', 'model_hash': 'd2e85be21ba0558cfc2adcb159edca7e07474301484380b9554d8b27a4eb63fd', 'parameters': 5707, 'inputs_sha256': 'bbc2b93544a28e0b9ddc3868265f4dc4c48da07539474888ec3e1241b6c15220', 'path': 'Tune1/weights_0256.pt', 'sha256': 'ac9e1e6b24f1d64d1dcca5a027b25764470d16db2747974f99102d59909223d2', 'reload_verified': True}
+step 256 seconds 581.9
+step 288 seconds 655.4
+step 320 seconds 729.5
+step 352 seconds 804.5
+step 384 seconds 876.9
+step 416 seconds 949.0
+step 448 seconds 1021.8
+step 480 seconds 1094.8
+reloaded {'arm': 'Tune0', 'seed': 294101, 'step': 512, 'seen': 196608, 'source_step': 512, 'source': '14e340d3a8c29b98cfd08624eafa432a9df08b48e42a803dbf677d37f47cce9e', 'teacher': '63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f', 'model_hash': '17e948c51a0d399f01ece1c805d594661fd5db3d7e9f0124383d64626aff56b1', 'parameters': 5707, 'inputs_sha256': '7e9e36863126b490bb35df60626a3f30521eb4c6b4ce3192b1e3aac15813ae24', 'path': 'Tune0/weights_0512.pt', 'sha256': '05f521baf73da0d72d8571e1ab23c9fde976209b0f597994efb7b0ca38e7b56d', 'reload_verified': True}
+reloaded {'arm': 'Tune1', 'seed': 294102, 'step': 512, 'seen': 196608, 'source_step': 512, 'source': '76d4e4d1a0a1447124ce4a8203f20865177987e2cc7f4d432e2d9825f3e7149f', 'teacher': '63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f', 'model_hash': '99b791a9133bef7a802fe0fced0f349dfea70c3cf9e2bb8ad4f1635a2d88ebe5', 'parameters': 5707, 'inputs_sha256': '7e9e36863126b490bb35df60626a3f30521eb4c6b4ce3192b1e3aac15813ae24', 'path': 'Tune1/weights_0512.pt', 'sha256': 'ece5feb52ca3bfd75774fe7d787bb0c6315639086de60f1782978a9abd1dd8ba', 'reload_verified': True}
+step 512 seconds 1168.0
+Verified outputs mgtrain 9
