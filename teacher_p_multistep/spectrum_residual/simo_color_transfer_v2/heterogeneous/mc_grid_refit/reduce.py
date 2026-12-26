@@ -294,7 +294,9 @@ def main():
         print('fixed',read_table('fixed_design')[['design','eig']].max().tolist(),file=report)
     print('::notice::'+str(stats),flush=True)
     dump(ROOT/'MANIFEST.json',dict(inputs=C,run=os.environ['GITHUB_RUN_ID'],commit=os.environ['GITHUB_SHA'],
-        failed_grid_runs=[51970838080,51971114361],blocks=blocks,bytes=size,totals=stats,
+        failed_grid_runs=[51970838080,51971114361],failed_frame_attempt=dict(run=51972721068,
+            reason='single-column singular spectrum',extra_teacher_rows_upper=4608,complete_truss_reused=True),
+        blocks=blocks,bytes=size,totals=stats,
         code={f.name:sha(f) for f in ROOT.iterdir() if f.suffix=='.py' or f.name in ['INPUTS.json','PROTOCOL.md','PLAN.md']},
         tables={f.name:sha(f) for f in D.iterdir()}))
 if __name__=='__main__':main()

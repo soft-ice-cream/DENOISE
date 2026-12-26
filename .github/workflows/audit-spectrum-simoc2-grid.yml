@@ -256,9 +256,15 @@ jobs:
           path: ${{ runner.temp }}/grid/
       - uses: actions/download-artifact@v4
         with:
-          pattern: grid-*
+          pattern: grid-T*
           github-token: ${{ github.token }}
-          run-id: undefined
+          run-id: 51972721068
+          path: ${{ runner.temp }}/grid/
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: grid-F*
+          github-token: ${{ github.token }}
+          run-id: 51973888657
           path: ${{ runner.temp }}/grid/
       - run: |
           test ! -e "$A/artifacts"
