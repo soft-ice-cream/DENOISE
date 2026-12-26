@@ -1,0 +1,93 @@
+{
+  "base": "7c09bcbaebb4f841a24f625efbcc463247380ec2",
+  "code": {
+    "DIAGNOSTIC_PLAN.md": "6290f5e97e2e05a5f427a8b84552f0398075e1cc04b1b806cbcb671c13540529",
+    "DRIFT_PROTOCOL.md": "a72b8197450225c95c902d01a25a3d191a7b5d5e7b67df3d480f9d0728acb407",
+    "mg_drift.py": "e031a0a696212923602fee75174fda34ca96a4ca38d0ae6a4d63b409ffc857af",
+    "mg_io.py": "cf9e79aa99139ed700b9fcb131c3a1886b2da0517a0fd53afe485f4fa5a33441",
+    "mg_risks.py": "a0f2ac6604defd600d4ea46aa209bee5dd39162f00bcd979eaf0047d71dc849c",
+    "mg_split.py": "a422d78dcaf260384091c75aea1f0a4cd6ed7bf61ae3a36b567f28bfab436f4f",
+    "mg_stats.py": "7ec4f8996d8f67ef3fbdb146d43b6a153f63d430ce184e5988e9978020181e53",
+    "mg_tables.py": "8ec6deb546a98e90658e2dc35fc66059716cba1392283d4b6275a6b280c58fc8"
+  },
+  "conditions": [
+    "L4",
+    "L1",
+    "Half",
+    "Quarter",
+    "Cool",
+    "Hot",
+    "Tilt"
+  ],
+  "files": {
+    "activation.csv": "c03394704685e30d0feffd074b080a524dd843c64ad4e6ae46224bc1bf235607",
+    "drift_pairs.csv.gz": "21f5388107534a1eaf1c7d5d35c8aca898d02db5b722b17c7cb04594ee4e984b",
+    "exposure.csv": "cc7397fd7a2ae38d4cbb61c5ed2a4e65743ff2a0f77baede55de2eebf8df3cf4",
+    "field_detail.csv.gz": "b7e17838c9d8e808bf07ca24a0f79e23a1fc755e137bfadeeb7eace74f4f2ea6",
+    "gates.json": "c5b7954091c897724472aed2bce4ff76cbf4b2ded967c4a7f8871381d85dd812",
+    "headline.csv": "ba45a0850b3c85e375f4f03a976f082994510ee9b8bc21434564c4950956fa13",
+    "ledger.csv": "78d175992d872627ace706ae8fde3f71162bb4aa2b64db5ca3df68f58fdea178",
+    "levels.csv": "b4b46dd8593ffa9e1d8cf409c1d8b98803499d2b5399274b0677dfc9ab249c2d",
+    "match_gaps.csv.gz": "14a6acb3b900f27a38586fd0040f06d86d4d5c8a2af925f1869e4768c81bd77f",
+    "parents.csv.gz": "7128cb52cb785be85a334010c70cc170754b4c32795aa656b1527630b60f3daf",
+    "screens.csv": "df0b1273f058027c02efa5e26112fa4abd40663c2f4a0e2057d80c0276ad6a6a",
+    "seeds.csv": "1b43224dc150d36f1567c9e518dcc113fcbb811f5608774df3040af80938e81d",
+    "source.txt": "805c980a263ea64f899297a4aaf48071dbba011ab3adacb63d31726fb18c64a7",
+    "spectra.csv": "e6908ce13ea680f16d81674ed016bf64834a0ac58e80093d4389bde9a016026a"
+  },
+  "head": "e59db0a34d0541d65db835f0b0efa53af6ddb7aa",
+  "inputs": {
+    "SF0": "0fc70d0deab23939f13eb4f12cec843db15c705dfa5ff82c8a2bec43fad532eb",
+    "SF1": "0aaf7ac10b1a381041a5b167ff05ab8640d64ae189135dae7550f2276bcd22a4",
+    "SF2": "ae27e97b9b196aa5ab3e9b67a89db41f3caf8f670455f763ec492af453844541",
+    "SF3": "6b1709326e54197042a556ee2c5b75bc99f4947bdd2302029c25f7df506fef31",
+    "SQ00": "b92a76e6dc6e02afc8ff5c810763022a46c030dacd054af50b7bcc141b4beace",
+    "SQ01": "06ef8a502b0b29e8051abe9ce211a26f04f94f74b1b1aa5f81d167cfef6ad51b",
+    "SQ02": "e8cf3e4b16f483ae54490a2c66c1600e68833953e570c03d81150020c71f44f3",
+    "SQ03": "9a0bff07e451f492697daf00f5b3898d5dcf90ab50bc4045cd5fdecb9b24b94b",
+    "SQ04": "6ac43e8c7e4a7eb29cd9182be78e109375e46c4cfb9897af5a50fe0b94217aca",
+    "SQ05": "ccf8a7442a507062701d149d94e600885efd6fd6a2d00a76ba04fc101d27fcf1",
+    "SQ06": "93aecd9ce61b96acc5f603c3e69f9dd3b42ea62ac19c4a810fd0705fae8d9dd1",
+    "SQ07": "1b8f80dbc6d59361d6536054a4004407873ad0b4d54d50090c56d541cf636b81",
+    "SQ08": "ec9c24029b0cba97543d489ee146a6bfb36b37514e46a197484550451446ba1f",
+    "SQ09": "b5680c0698b1446005af0d3e2918931dd4f019adf31e5a6973a683bc0f3e1492",
+    "SQ10": "844d919eb0a4f38e8abccb766234aedcc26f769d2eccf6986d31ed99c9bd5aa1",
+    "SQ11": "a1dcf470b1c016e9e9bd9542c71b8e85b3998383a76bcc1939b8e3bf35cd52ff",
+    "ST0": "0e9a45b86399d61bd96ebd1e7a0ca29180d2fdd12afa8121a0d720253a116447",
+    "ST1": "d8fbe61e1a60681cd1698ebd5364d68a8a1f1f3874fe2d5e5a5634007d7bbd2a"
+  },
+  "p0_sha": "4a379dc2bc196363abfa1325424825df59ad519989d8b899d146c6ce8ca5d29d",
+  "part": "mgdrift",
+  "previous": "f15e61483018927b7e136d4ec7e14accbdfe147a5d7560497b9063ec4b5d06ea",
+  "reproduction": {
+    "assignments_changed": 0,
+    "cells": 12744,
+    "maxgap": {
+      "J": 4.444444812179427e-12,
+      "P": 4.444444812179427e-12,
+      "f1": 5.00155472593633e-14,
+      "forecast": 4.0509299997770754e-08,
+      "frf": 1.643638336545905e-08,
+      "modal_frf": 3.9365200016350244e-08,
+      "wave_nmse": 1.1843316771731338e-08
+    },
+    "pre_cast_same_type": 2376
+  },
+  "result": {
+    "all_p0": false,
+    "failures": 23,
+    "failures_by_test": {
+      "High": 7,
+      "Low": 16
+    },
+    "model": "Tune",
+    "opened": false,
+    "p0": "mgustats",
+    "pass_stress": false,
+    "primary_tests": 57,
+    "specimen_requirement": "Additional eligibility check; never auto-open based on scores"
+  },
+  "run": "51921896426",
+  "scores": 408240,
+  "updates": 0
+}

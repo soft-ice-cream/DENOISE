@@ -1,0 +1,8 @@
+stress Tune 118 408240
+Overlap before identifier serialization 2376 12744
+Site types {'F': ['str'], 'Q': ['int'], 'T': ['str']}
+Site types {'F': ['str'], 'Q': ['str'], 'T': ['str']}
+Overlap with identical printed site IDs 12744 12744
+replication {'maxgap': {'f1': 5.00155472593633e-14, 'P': 4.444444812179427e-12, 'J': 4.444444812179427e-12, 'forecast': 4.0509299997770754e-08, 'frf': 1.643638336545905e-08, 'modal_frf': 3.9365200016350244e-08, 'wave_nmse': 1.1843316771731338e-08}, 'pre_cast_same_type': 2376, 'cells': 12744, 'assignments_changed': 0}
+P1 {'model': 'Tune', 'pass_stress': False, 'failures': 23, 'failures_by_test': {'High': 7, 'Low': 16}, 'primary_tests': 57, 'p0': 'mgustats', 'all_p0': False, 'opened': False, 'specimen_requirement': 'Additional eligibility check; never auto-open based on scores'}
+Verified outputs mgdrift 14

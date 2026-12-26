@@ -1,0 +1,14 @@
+{
+  "all_p0": false,
+  "failures": 23,
+  "failures_by_test": {
+    "High": 7,
+    "Low": 16
+  },
+  "model": "Tune",
+  "opened": false,
+  "p0": "mgustats",
+  "pass_stress": false,
+  "primary_tests": 57,
+  "specimen_requirement": "Additional eligibility check; never auto-open based on scores"
+}
