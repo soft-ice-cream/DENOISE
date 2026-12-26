@@ -1,0 +1,75 @@
+{
+  "adopt4": false,
+  "blind_failed": 1,
+  "blind_pass": false,
+  "bootstrap": {
+    "draws": 4000,
+    "interval": "paired percentile by force source",
+    "n": 12,
+    "seed": 295021
+  },
+  "breaks": {
+    "clusters": 10,
+    "events": 69,
+    "length": {
+      "1": 19,
+      "2": 50
+    },
+    "n_short": 197,
+    "parents": 15
+  },
+  "chain": {
+    "F": true,
+    "Q": true,
+    "Q_weak": false,
+    "T_gain": true,
+    "T_vs_W": true
+  },
+  "harm_failed": 10,
+  "harm_pass": false,
+  "intervention": "no_augmentation",
+  "phase2_numeric": false,
+  "third_specimen_opened": false,
+  "training": {
+    "drop_A": {
+      "cal": "L4",
+      "comp": "drop_A",
+      "db": 5,
+      "estimate": 0.07436137585236091,
+      "hi": 0.35301203441518547,
+      "kind": "Added",
+      "lo": -0.19098869255517653,
+      "method": "A",
+      "metric": "f1_pp",
+      "panel": "Q",
+      "unit": "force"
+    },
+    "drop_Wjoint": {
+      "cal": "L4",
+      "comp": "drop_Wjoint",
+      "db": 5,
+      "estimate": 1.3666686853756826,
+      "hi": 1.9337258173396839,
+      "kind": "Added",
+      "lo": 0.8121965082942326,
+      "method": "A",
+      "metric": "f1_pp",
+      "panel": "Q",
+      "unit": "force"
+    },
+    "extra": {
+      "cal": "L4",
+      "comp": "drop_A_minus_drop_Wjoint",
+      "db": 5,
+      "estimate": -1.2923073095233217,
+      "hi": -0.7105579126961244,
+      "kind": "Added",
+      "lo": -1.8701126353973176,
+      "method": "A",
+      "metric": "f1_pp",
+      "panel": "Q",
+      "unit": "force"
+    },
+    "trigger": false
+  }
+}

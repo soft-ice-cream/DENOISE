@@ -1,0 +1,56 @@
+{
+  "count_unresolved_by_print": 0,
+  "counts": {
+    "A0": {
+      "n": 949,
+      "negative": 0,
+      "positive": 949,
+      "zero": 0
+    },
+    "A0_W": {
+      "n": 949,
+      "negative": 0,
+      "positive": 949,
+      "zero": 0
+    },
+    "A1": {
+      "n": 953,
+      "negative": 0,
+      "positive": 953,
+      "zero": 0
+    },
+    "A1_W": {
+      "n": 953,
+      "negative": 0,
+      "positive": 953,
+      "zero": 0
+    },
+    "MC": {
+      "n": 845,
+      "negative": 34,
+      "positive": 811,
+      "zero": 0
+    },
+    "Wjoint": {
+      "n": 787,
+      "negative": 0,
+      "positive": 787,
+      "zero": 0
+    },
+    "raw": {
+      "n": 717,
+      "negative": 80,
+      "positive": 637,
+      "zero": 0
+    }
+  },
+  "extrema": [
+    -0.0015663390750000339,
+    0.13282937555500007
+  ],
+  "historical_max": 4.63200000577757e-09,
+  "median_gap_to_fit": 0.015132874149899944,
+  "reconstruction_max": 1.0000611450067254e-12,
+  "rows": 6153,
+  "tasks": 756
+}

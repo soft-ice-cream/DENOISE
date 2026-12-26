@@ -1,0 +1,15 @@
+{
+  "aggregates": 295,
+  "columns": 12,
+  "hash": "7a22e5cd11259a3ce6989306b050330a2ad399b0d2f03215c02144d9ba84b174",
+  "reproduced": [
+    "truss_split",
+    "truss_counts",
+    "replica_summary",
+    "root_profile",
+    "assignment_changes",
+    "replica_counts"
+  ],
+  "staged": true,
+  "units": 6
+}

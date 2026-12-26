@@ -1,0 +1,6 @@
+Validated source identities and all ledgers
+CSD checks complete
+Grouped panel 447246 11376
+Chain audit {'T_vs_W': np.True_, 'T_gain': np.True_, 'Q': np.True_, 'F': np.True_, 'Q_weak': np.False_}
+Gate audit {'bootstrap': {'seed': 295021, 'draws': 4000, 'n': 12, 'interval': 'paired percentile by force source'}, 'harm_pass': False, 'blind_pass': False, 'harm_failed': 10, 'blind_failed': 1, 'training': {'drop_A': {'panel': 'Q', 'db': 5, 'kind': 'Added', 'cal': 'L4', 'method': 'A', 'comp': 'drop_A', 'metric': 'f1_pp', 'estimate': np.float64(0.07436137585236091), 'unit': 'force', 'lo': np.float64(-0.19098869255517653), 'hi': np.float64(0.35301203441518547)}, 'drop_Wjoint': {'panel': 'Q', 'db': 5, 'kind': 'Added', 'cal': 'L4', 'method': 'A', 'comp': 'drop_Wjoint', 'metric': 'f1_pp', 'estimate': np.float64(1.3666686853756826), 'unit': 'force', 'lo': np.float64(0.8121965082942326), 'hi': np.float64(1.9337258173396839)}, 'extra': {'panel': 'Q', 'db': 5, 'kind': 'Added', 'cal': 'L4', 'method': 'A', 'comp': 'drop_A_minus_drop_Wjoint', 'metric': 'f1_pp', 'estimate': np.float64(-1.2923073095233217), 'unit': 'force', 'lo': np.float64(-1.8701126353973176), 'hi': np.float64(-0.7105579126961244)}, 'trigger': False}}
+Original short losses {'events': 69, 'parents': 15, 'clusters': 10, 'n_short': 197, 'length': {2: 50, 1: 19}}
