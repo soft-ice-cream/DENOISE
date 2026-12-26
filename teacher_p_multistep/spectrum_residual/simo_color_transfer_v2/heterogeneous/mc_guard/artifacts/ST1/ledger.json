@@ -1,0 +1,146 @@
+[
+  {
+    "cluster": 3,
+    "force": "011d20f39c3f1d1c75aa7b9caf7c00a9733769eaabd2e5a40985697b9b28e0f4",
+    "inference": 140,
+    "nfe": 40320,
+    "panel": "T",
+    "raw": "e3d03bae5e37a7408098c88c53f99f0e06d1fc338808621f685e099516d40d1d",
+    "replication": {},
+    "rows": {
+      "calibration": 864,
+      "calls": 140,
+      "drive": 1680,
+      "energy": 1960,
+      "impact": 3360,
+      "scores": 7560
+    },
+    "samejob": {
+      "changes": 0,
+      "checked": 756,
+      "maxgap": {
+        "J": 0.0,
+        "P": 0.0,
+        "R": 0.0,
+        "f1": 0.0,
+        "forecast": 9.52169998402752e-09,
+        "frf": 1.866799992367163e-08,
+        "modal_frf": 7.79440001430487e-09,
+        "paired": 0.0,
+        "wave_nmse": 1.77691000802227e-08
+      },
+      "mismatch": {
+        "A0": 14,
+        "A1": 14,
+        "Guard0": 14,
+        "Guard1": 14,
+        "K_used": 0,
+        "MC": 14,
+        "Tune0": 14,
+        "Tune1": 14,
+        "Wjoint": 0,
+        "Y": 0
+      },
+      "same_source": 14
+    },
+    "seconds": 1089.3691425323486,
+    "site": "M2-M5",
+    "uid": 3
+  },
+  {
+    "cluster": 4,
+    "force": "8eddf8588835e7004dab1aad9a5eebda662d64b26e4e2f8fef6eba3d650e6d2e",
+    "inference": 140,
+    "nfe": 40320,
+    "panel": "T",
+    "raw": "3d206829dd2cf7f2af3f956f3e7da5f7ece14a82c097d0746737598b7961bdf5",
+    "replication": {},
+    "rows": {
+      "calibration": 864,
+      "calls": 140,
+      "drive": 1680,
+      "energy": 1960,
+      "impact": 3360,
+      "scores": 7560
+    },
+    "samejob": {
+      "changes": 0,
+      "checked": 756,
+      "maxgap": {
+        "J": 0.0,
+        "P": 0.0,
+        "R": 0.0,
+        "f1": 0.0,
+        "forecast": 2.072549998288764e-08,
+        "frf": 2.4134099996242497e-08,
+        "modal_frf": 3.1073900008671274e-08,
+        "paired": 0.0,
+        "wave_nmse": 1.398159998888815e-08
+      },
+      "mismatch": {
+        "A0": 14,
+        "A1": 14,
+        "Guard0": 14,
+        "Guard1": 14,
+        "K_used": 0,
+        "MC": 14,
+        "Tune0": 14,
+        "Tune1": 14,
+        "Wjoint": 0,
+        "Y": 0
+      },
+      "same_source": 14
+    },
+    "seconds": 1204.2832245826721,
+    "site": "M3-M4",
+    "uid": 4
+  },
+  {
+    "cluster": 5,
+    "force": "919f853e71c27bcfd17b8c9b9db24cbd663a977a1613b7f41dfb517e98dcc774",
+    "inference": 140,
+    "nfe": 40320,
+    "panel": "T",
+    "raw": "4dfb40e106a97449699a51236c54b3807ae7fdcedd12a817539249693c9441dd",
+    "replication": {},
+    "rows": {
+      "calibration": 864,
+      "calls": 140,
+      "drive": 1680,
+      "energy": 1960,
+      "impact": 3360,
+      "scores": 7560
+    },
+    "samejob": {
+      "changes": 0,
+      "checked": 756,
+      "maxgap": {
+        "J": 0.0,
+        "P": 0.0,
+        "R": 0.0,
+        "f1": 0.0,
+        "forecast": 5.946300007941829e-09,
+        "frf": 1.8988700056787877e-08,
+        "modal_frf": 5.135600056327405e-09,
+        "paired": 0.0,
+        "wave_nmse": 1.610119992889736e-08
+      },
+      "mismatch": {
+        "A0": 14,
+        "A1": 14,
+        "Guard0": 14,
+        "Guard1": 14,
+        "K_used": 0,
+        "MC": 14,
+        "Tune0": 14,
+        "Tune1": 14,
+        "Wjoint": 0,
+        "Y": 0
+      },
+      "same_source": 14
+    },
+    "seconds": 1002.0881707668304,
+    "site": "M3-M5",
+    "uid": 5
+  }
+]

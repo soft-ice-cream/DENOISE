@@ -1,0 +1,194 @@
+[
+  {
+    "cluster": 0,
+    "force": "dfc2be580dadf7ae28537da4a8d36a005cfd38cf20c7612b247edc119385f5ea",
+    "inference": 140,
+    "nfe": 40320,
+    "panel": "F",
+    "raw": "6895a67df12cfee79bdbcf49a6df65ae3477243305b1fac50204bb1f784b43ab",
+    "replication": {},
+    "rows": {
+      "calibration": 216,
+      "calls": 140,
+      "drive": 420,
+      "energy": 1960,
+      "impact": 840,
+      "scores": 7560
+    },
+    "samejob": {
+      "changes": 0,
+      "checked": 756,
+      "maxgap": {
+        "J": 0.0,
+        "P": 0.0,
+        "R": 0.0,
+        "f1": 0.0,
+        "forecast": 3.4889900080159464e-08,
+        "frf": 1.3640099993939003e-08,
+        "modal_frf": 3.915619994909747e-08,
+        "paired": 0.0,
+        "wave_nmse": 7.215199999965893e-10
+      },
+      "mismatch": {
+        "A0": 14,
+        "A1": 14,
+        "Guard0": 14,
+        "Guard1": 14,
+        "K_used": 0,
+        "MC": 14,
+        "Tune0": 14,
+        "Tune1": 14,
+        "Wjoint": 0,
+        "Y": 0
+      },
+      "same_source": 14
+    },
+    "seconds": 1611.3991448879242,
+    "site": "D1_p1",
+    "uid": 0
+  },
+  {
+    "cluster": 1,
+    "force": "4e14d8fb5c30a15f6c33b05cc7e76a1707bdabc66c28775bb472d02aa095c2fd",
+    "inference": 140,
+    "nfe": 40320,
+    "panel": "F",
+    "raw": "e4d5f42a30afece0077f30b040292d3f9c9a3de22bef648de598f2fae36fc1bd",
+    "replication": {},
+    "rows": {
+      "calibration": 216,
+      "calls": 140,
+      "drive": 420,
+      "energy": 1960,
+      "impact": 840,
+      "scores": 7560
+    },
+    "samejob": {
+      "changes": 0,
+      "checked": 756,
+      "maxgap": {
+        "J": 0.0,
+        "P": 0.0,
+        "R": 0.0,
+        "f1": 0.0,
+        "forecast": 4.16629000188351e-08,
+        "frf": 2.0464899996852637e-08,
+        "modal_frf": 4.712489998226488e-08,
+        "paired": 0.0,
+        "wave_nmse": 2.5279600010530423e-09
+      },
+      "mismatch": {
+        "A0": 14,
+        "A1": 14,
+        "Guard0": 14,
+        "Guard1": 14,
+        "K_used": 0,
+        "MC": 14,
+        "Tune0": 14,
+        "Tune1": 14,
+        "Wjoint": 0,
+        "Y": 0
+      },
+      "same_source": 14
+    },
+    "seconds": 1614.1538033485413,
+    "site": "D1_p3",
+    "uid": 1
+  },
+  {
+    "cluster": 2,
+    "force": "9ceeb0943f740f4618d317adf8c469ddea9f3249b1f2d92d0dad616a8329d91c",
+    "inference": 140,
+    "nfe": 40320,
+    "panel": "F",
+    "raw": "afa71d4c8d5fd36b154c188863fc6b0bbe458066e369d0dadd0026aec0f0fbfb",
+    "replication": {},
+    "rows": {
+      "calibration": 216,
+      "calls": 140,
+      "drive": 420,
+      "energy": 1960,
+      "impact": 840,
+      "scores": 7560
+    },
+    "samejob": {
+      "changes": 0,
+      "checked": 756,
+      "maxgap": {
+        "J": 0.0,
+        "P": 0.0,
+        "R": 0.0,
+        "f1": 0.0,
+        "forecast": 3.4471100085475825e-08,
+        "frf": 1.543690003602549e-08,
+        "modal_frf": 3.335390008629702e-08,
+        "paired": 0.0,
+        "wave_nmse": 1.8530099954450208e-09
+      },
+      "mismatch": {
+        "A0": 14,
+        "A1": 14,
+        "Guard0": 14,
+        "Guard1": 14,
+        "K_used": 0,
+        "MC": 14,
+        "Tune0": 14,
+        "Tune1": 14,
+        "Wjoint": 0,
+        "Y": 0
+      },
+      "same_source": 14
+    },
+    "seconds": 1615.916664838791,
+    "site": "D1_p4",
+    "uid": 2
+  },
+  {
+    "cluster": 3,
+    "force": "7ad37e0b514a2983aa8c9ff9a11931e06adb1b0c58f02b4b706f6d046d832896",
+    "inference": 140,
+    "nfe": 40320,
+    "panel": "F",
+    "raw": "6c6cc091f18af27723125ed83b2d5d13249e95b476205e4b8dc164461fbf96bb",
+    "replication": {},
+    "rows": {
+      "calibration": 216,
+      "calls": 140,
+      "drive": 420,
+      "energy": 1960,
+      "impact": 840,
+      "scores": 7560
+    },
+    "samejob": {
+      "changes": 0,
+      "checked": 756,
+      "maxgap": {
+        "J": 0.0,
+        "P": 0.0,
+        "R": 0.0,
+        "f1": 0.0,
+        "forecast": 1.2994400000465589e-08,
+        "frf": 1.6282199977180056e-08,
+        "modal_frf": 1.490819995231263e-08,
+        "paired": 0.0,
+        "wave_nmse": 5.384030001345796e-10
+      },
+      "mismatch": {
+        "A0": 14,
+        "A1": 14,
+        "Guard0": 14,
+        "Guard1": 14,
+        "K_used": 0,
+        "MC": 14,
+        "Tune0": 14,
+        "Tune1": 14,
+        "Wjoint": 0,
+        "Y": 0
+      },
+      "same_source": 14
+    },
+    "seconds": 1643.2474060058594,
+    "site": "D1_p5",
+    "uid": 3
+  }
+]

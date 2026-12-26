@@ -1,0 +1,194 @@
+[
+  {
+    "cluster": 12,
+    "force": "f033e8248c23cd6fe25187f692499bfafa2ae08f2cd2bb6c67cc102903d30e00",
+    "inference": 140,
+    "nfe": 40320,
+    "panel": "F",
+    "raw": "2baf78c8dc05b73e5a6d94a103f7d8abaf9da28aac9bd7ede04cceb78383bdc5",
+    "replication": {},
+    "rows": {
+      "calibration": 216,
+      "calls": 140,
+      "drive": 420,
+      "energy": 1960,
+      "impact": 840,
+      "scores": 7560
+    },
+    "samejob": {
+      "changes": 0,
+      "checked": 756,
+      "maxgap": {
+        "J": 0.0,
+        "P": 0.0,
+        "R": 0.0,
+        "f1": 0.0,
+        "forecast": 0.0,
+        "frf": 0.0,
+        "modal_frf": 0.0,
+        "paired": 0.0,
+        "wave_nmse": 0.0
+      },
+      "mismatch": {
+        "A0": 0,
+        "A1": 0,
+        "Guard0": 0,
+        "Guard1": 0,
+        "K_used": 0,
+        "MC": 0,
+        "Tune0": 0,
+        "Tune1": 0,
+        "Wjoint": 0,
+        "Y": 0
+      },
+      "same_source": 14
+    },
+    "seconds": 1138.4640929698944,
+    "site": "U_p1",
+    "uid": 12
+  },
+  {
+    "cluster": 13,
+    "force": "66e800e5d2c69cd589b9dc78caeeff93ce7dca668f2a1b59f3e18ac570d5556c",
+    "inference": 140,
+    "nfe": 40320,
+    "panel": "F",
+    "raw": "6a409fad8e79576198a843b068c51a8a23f3060de1496a957e1326710f16dd27",
+    "replication": {},
+    "rows": {
+      "calibration": 216,
+      "calls": 140,
+      "drive": 420,
+      "energy": 1960,
+      "impact": 840,
+      "scores": 7560
+    },
+    "samejob": {
+      "changes": 0,
+      "checked": 756,
+      "maxgap": {
+        "J": 0.0,
+        "P": 0.0,
+        "R": 0.0,
+        "f1": 0.0,
+        "forecast": 0.0,
+        "frf": 0.0,
+        "modal_frf": 0.0,
+        "paired": 0.0,
+        "wave_nmse": 0.0
+      },
+      "mismatch": {
+        "A0": 0,
+        "A1": 0,
+        "Guard0": 0,
+        "Guard1": 0,
+        "K_used": 0,
+        "MC": 0,
+        "Tune0": 0,
+        "Tune1": 0,
+        "Wjoint": 0,
+        "Y": 0
+      },
+      "same_source": 14
+    },
+    "seconds": 1136.2450897693634,
+    "site": "U_p3",
+    "uid": 13
+  },
+  {
+    "cluster": 14,
+    "force": "f48c0cf1f4530d0574bdd172b880a231e3a1c86198fb458202debbe92e844581",
+    "inference": 140,
+    "nfe": 40320,
+    "panel": "F",
+    "raw": "3ecdd993e6c5839a532464876d31f692f8d2fbda4521b4d51be423ef5ab28893",
+    "replication": {},
+    "rows": {
+      "calibration": 216,
+      "calls": 140,
+      "drive": 420,
+      "energy": 1960,
+      "impact": 840,
+      "scores": 7560
+    },
+    "samejob": {
+      "changes": 0,
+      "checked": 756,
+      "maxgap": {
+        "J": 0.0,
+        "P": 0.0,
+        "R": 0.0,
+        "f1": 0.0,
+        "forecast": 0.0,
+        "frf": 0.0,
+        "modal_frf": 0.0,
+        "paired": 0.0,
+        "wave_nmse": 0.0
+      },
+      "mismatch": {
+        "A0": 0,
+        "A1": 0,
+        "Guard0": 0,
+        "Guard1": 0,
+        "K_used": 0,
+        "MC": 0,
+        "Tune0": 0,
+        "Tune1": 0,
+        "Wjoint": 0,
+        "Y": 0
+      },
+      "same_source": 14
+    },
+    "seconds": 1134.1598389148712,
+    "site": "U_p4",
+    "uid": 14
+  },
+  {
+    "cluster": 15,
+    "force": "93a1a548df2c820fc39b593878fbc2c174fb86916fdda1f934d1773fc0003491",
+    "inference": 140,
+    "nfe": 40320,
+    "panel": "F",
+    "raw": "5827091a3926ac8d787338f9e2d8758c4deefe17da8171ebced8e595a8d86c54",
+    "replication": {},
+    "rows": {
+      "calibration": 216,
+      "calls": 140,
+      "drive": 420,
+      "energy": 1960,
+      "impact": 840,
+      "scores": 7560
+    },
+    "samejob": {
+      "changes": 0,
+      "checked": 756,
+      "maxgap": {
+        "J": 0.0,
+        "P": 0.0,
+        "R": 0.0,
+        "f1": 0.0,
+        "forecast": 0.0,
+        "frf": 0.0,
+        "modal_frf": 0.0,
+        "paired": 0.0,
+        "wave_nmse": 0.0
+      },
+      "mismatch": {
+        "A0": 0,
+        "A1": 0,
+        "Guard0": 0,
+        "Guard1": 0,
+        "K_used": 0,
+        "MC": 0,
+        "Tune0": 0,
+        "Tune1": 0,
+        "Wjoint": 0,
+        "Y": 0
+      },
+      "same_source": 14
+    },
+    "seconds": 1140.0490772724152,
+    "site": "U_p5",
+    "uid": 15
+  }
+]
