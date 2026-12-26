@@ -1,0 +1,26 @@
+{
+  "base": "be770015d46523c06bfae5be406521e58056c302",
+  "cases": 3,
+  "code": {
+    "PROTOCOL.md": "7b6256fa3d9fc80d67724b4f706db365462a1287524f6405e7e8e231210b6a86",
+    "qe_core.py": "86c8f13a8af0052bd23405b1d133043c000d46cdc82622850425b1f6d8ab6fd7",
+    "qe_data.py": "aa755b4e3320e2c694c72bfc85d0a58ce7b3d8accf3cb046db666f862cf99d3a",
+    "qe_eval.py": "afa1f66fbbb20045d087eab7777f9f2af2d4a64b682cbfa5b57487bb7d548dba",
+    "qe_run.py": "f313f40e017e784ecb88a8bd796472699606c587c24d42565a30b0541d8c252d",
+    "qe_truss.py": "e068e9127e0881dc64912c1c4b717050b112c0d0d959954d2bb931f4ebe974ee",
+    "qe_weak.py": "225759b7d19b0cafcdd60ffd6c1c5a9b1eb97581911f98589aeb7d4eabbfabc0"
+  },
+  "controls": "b32aa9309c18a93e47d7c3c28eef2541541c74b54f6cf4674e67f363f5663b45",
+  "files": {
+    "ledger.json": "7542f6989509a5b1c60f40c7e10fcb3f41e1270df94e368b25dd4b896608bf60",
+    "source.txt": "ded43672c48d3cc4c0be2a49b5c280acad681f02fa73a30408a96e85a5ad44ef"
+  },
+  "head": "2f5bfc59800d4674e7d00b8d49990750cb62236b",
+  "machine": "x86_64",
+  "nfe": 9504,
+  "part": "qesmoke",
+  "previous": "222ef229f2960e016f3516ea540242b7c72a2bf4ea23e2973744db8d52c06e92",
+  "teacher": "63e57da0f39f9443a00bd1f30a9e4657f5aad1bedda87b3ed976afcd0b116a8f",
+  "updates": 0,
+  "verified": 114
+}

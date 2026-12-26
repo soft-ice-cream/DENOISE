@@ -1,0 +1,105 @@
+[
+  {
+    "cluster": 80600,
+    "exact1e8": 30,
+    "force": "59340b79297255fd82b08bda434217bd0a48114efce4da8f7f2722d0a417c54a",
+    "gap": {
+      "J": 0.0,
+      "P": 0.0,
+      "R": 0.0,
+      "f1": 4.285460875053104e-14,
+      "forecast": 4.057865155004947e-14,
+      "frf": 4.901634653720066e-14,
+      "modal_frf": 4.901634653720066e-14,
+      "paired": 0.0,
+      "rejected": 0.0,
+      "wave_nmse": 9.525713551283843e-14
+    },
+    "inference": 13,
+    "nfe": 2304,
+    "panel": "Q",
+    "raw": "7ed9b4141072eb53d681307e5637d402a6d8905643b3aff49b6a2b4f335c0a49",
+    "rows": {
+      "calls": 13,
+      "chain": 56,
+      "csd": 80,
+      "inputs": 32,
+      "scores": 149
+    },
+    "seconds": 30.676,
+    "site": "80600",
+    "uid": 644800,
+    "verified": 30,
+    "white": 16
+  },
+  {
+    "cluster": 0,
+    "exact1e8": 42,
+    "force": "0ad7bd067a22a35e2a81e40f497be5585920aff7d0852a05867e1d2ad3062b7c",
+    "gap": {
+      "J": 0.0,
+      "P": 0.0,
+      "R": 0.0,
+      "f1": 4.6157522248790883e-14,
+      "forecast": 4.6851411639181606e-14,
+      "frf": 4.785061236134425e-14,
+      "modal_frf": 4.8627768478581856e-14,
+      "paired": 0.0,
+      "rejected": 0.0,
+      "wave_nmse": 4.134470543704083e-13
+    },
+    "inference": 13,
+    "nfe": 3456,
+    "panel": "T",
+    "raw": "7b953f87c1b5514e251da0bf5be8eaa2079f6462117b26c0d44429fc7de9ab8a",
+    "rows": {
+      "calls": 13,
+      "chain": 168,
+      "csd": 120,
+      "inputs": 48,
+      "refs": 126,
+      "roots": 161,
+      "scores": 441,
+      "share": 21
+    },
+    "seconds": 48.427,
+    "site": "M1",
+    "uid": 0,
+    "verified": 42,
+    "white": 24
+  },
+  {
+    "cluster": 0,
+    "exact1e8": 42,
+    "force": "dfc2be580dadf7ae28537da4a8d36a005cfd38cf20c7612b247edc119385f5ea",
+    "gap": {
+      "J": 0.0,
+      "P": 0.0,
+      "R": 0.0,
+      "f1": 4.835021272242557e-14,
+      "forecast": 4.54081217071689e-14,
+      "frf": 4.596323321948148e-14,
+      "modal_frf": 4.9404924595819466e-14,
+      "paired": 0.0,
+      "rejected": 0.0,
+      "wave_nmse": 4.704570066849101e-15
+    },
+    "inference": 14,
+    "nfe": 3744,
+    "panel": "F",
+    "raw": "6895a67df12cfee79bdbcf49a6df65ae3477243305b1fac50204bb1f784b43ab",
+    "rows": {
+      "calls": 14,
+      "chain": 168,
+      "csd": 30,
+      "inputs": 12,
+      "native": 1,
+      "scores": 462
+    },
+    "seconds": 63.717,
+    "site": "D1_p1",
+    "uid": 0,
+    "verified": 42,
+    "white": 6
+  }
+]
