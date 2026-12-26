@@ -1,0 +1,184 @@
+{
+  "blocks": {
+    "F0": {
+      "commit": "57ca1886f3877ddbd13a4c5f8d0f54799636cbe1",
+      "nfe": 6912,
+      "run": "51954574799",
+      "sha256": "e475c255c3afa874b6d5f002a5bfdeb88ec953a1d94d39153db06760ab9b0930"
+    },
+    "F1": {
+      "commit": "57ca1886f3877ddbd13a4c5f8d0f54799636cbe1",
+      "nfe": 6912,
+      "run": "51954574799",
+      "sha256": "9f17ec0ec46eae4b705da71d85455fd25ec5d88247674731c53670064b9bc356"
+    },
+    "F2": {
+      "commit": "57ca1886f3877ddbd13a4c5f8d0f54799636cbe1",
+      "nfe": 6912,
+      "run": "51954574799",
+      "sha256": "d90364c3f5633f6926a013bd099c4ccef804862db2e779ecbfa6f3b105d92273"
+    },
+    "F3": {
+      "commit": "57ca1886f3877ddbd13a4c5f8d0f54799636cbe1",
+      "nfe": 6912,
+      "run": "51954574799",
+      "sha256": "bebb489777273e2dc731f6676226a9fab1c77dacd656c91192bc55561fdc68c7"
+    },
+    "Q00": {
+      "commit": "57ca1886f3877ddbd13a4c5f8d0f54799636cbe1",
+      "nfe": 9216,
+      "run": "51954574799",
+      "sha256": "917fab713a6fd74852b9e008ba96d7c09957723e20d39c07190c13f1cb093f15"
+    },
+    "Q01": {
+      "commit": "57ca1886f3877ddbd13a4c5f8d0f54799636cbe1",
+      "nfe": 9216,
+      "run": "51954574799",
+      "sha256": "92e1af786d7cd4a793e2dd25a34f4026e6a882032e50c281fc04b8d67692b0e5"
+    },
+    "Q02": {
+      "commit": "57ca1886f3877ddbd13a4c5f8d0f54799636cbe1",
+      "nfe": 9216,
+      "run": "51954574799",
+      "sha256": "038ead65b538610d537bb40b460e9f8e8fd5ce2d8bb829a0673b7b12ac656800"
+    },
+    "Q03": {
+      "commit": "57ca1886f3877ddbd13a4c5f8d0f54799636cbe1",
+      "nfe": 9216,
+      "run": "51954574799",
+      "sha256": "662ad0efc0e6f33bafb2e7505a303810070bc501e85897e787d9623a5d5d487c"
+    },
+    "Q04": {
+      "commit": "57ca1886f3877ddbd13a4c5f8d0f54799636cbe1",
+      "nfe": 9216,
+      "run": "51954574799",
+      "sha256": "430fef7e2924f5f08dcbf5a87369fd20397f2e665a09ae8a7eb94d03d1deebd3"
+    },
+    "Q05": {
+      "commit": "57ca1886f3877ddbd13a4c5f8d0f54799636cbe1",
+      "nfe": 9216,
+      "run": "51954574799",
+      "sha256": "6554c698f9d86d10fa2b94b6a46300decb943d23b03c3fa3c1be6cb6b2fdb24d"
+    },
+    "Q06": {
+      "commit": "57ca1886f3877ddbd13a4c5f8d0f54799636cbe1",
+      "nfe": 9216,
+      "run": "51954574799",
+      "sha256": "5c42549c7a5090b43a34d2f02d54b6abae4bd34627fbb21d58ab1d8b272a6878"
+    },
+    "Q07": {
+      "commit": "57ca1886f3877ddbd13a4c5f8d0f54799636cbe1",
+      "nfe": 9216,
+      "run": "51954574799",
+      "sha256": "675492f65cb748989f5f36189abde14eedce5a6cc5c42372725be3635c0a2815"
+    },
+    "Q08": {
+      "commit": "57ca1886f3877ddbd13a4c5f8d0f54799636cbe1",
+      "nfe": 9216,
+      "run": "51954574799",
+      "sha256": "7455f322ea05df46d5ba63d3e6c6b16b723d992b966dac71bf8b0a7745e39faa"
+    },
+    "Q09": {
+      "commit": "57ca1886f3877ddbd13a4c5f8d0f54799636cbe1",
+      "nfe": 9216,
+      "run": "51954574799",
+      "sha256": "cd1973f047c96c3c58527b2608a6c51d781f79156d556a0ece46827227d65ba4"
+    },
+    "Q10": {
+      "commit": "57ca1886f3877ddbd13a4c5f8d0f54799636cbe1",
+      "nfe": 9216,
+      "run": "51954574799",
+      "sha256": "e848a178935a666f4219f0edab87ccc4b021caffe0d4a7449398f1a076dac54d"
+    },
+    "Q11": {
+      "commit": "57ca1886f3877ddbd13a4c5f8d0f54799636cbe1",
+      "nfe": 9216,
+      "run": "51954574799",
+      "sha256": "201329e51acc2c465095a749388f1a00d0f36140fd6a8b18cc6051ea679cee5b"
+    },
+    "T0": {
+      "commit": "57ca1886f3877ddbd13a4c5f8d0f54799636cbe1",
+      "nfe": 5184,
+      "run": "51954574799",
+      "sha256": "adb3da5c8971bfeb13ead8ad945e42f032169b7600d241bcfed2a49730838262"
+    },
+    "T1": {
+      "commit": "57ca1886f3877ddbd13a4c5f8d0f54799636cbe1",
+      "nfe": 5184,
+      "run": "51954574799",
+      "sha256": "3ef4ba5c4285c926b9fd81c9e191d136b4007f9c52c5b5d1ab39aed54326b2e8"
+    },
+    "archive": {
+      "commit": "1797f442a030bf534d325da3d9a7084385c66c4d",
+      "nfe": 0,
+      "run": "51953651324",
+      "sha256": "ca139e9b8f8132609646aff2ad7079d594c9d5dabebf4796e4b5776e8277f850"
+    },
+    "smoke": {
+      "commit": "57ca1886f3877ddbd13a4c5f8d0f54799636cbe1",
+      "nfe": 192,
+      "run": "51954574799",
+      "sha256": "d521604b11f28615b786ae087f1c80074c7d166c0f9be55d50576eb65ed5ba22"
+    }
+  },
+  "commit": "7cf2bcd9349f88c29b89c72fb9fe8ab36801ace0",
+  "head_seeds": [
+    294101,
+    294102
+  ],
+  "inputs": "c4edfa05489b69462ffedbfe4ad2e4d46072a71c8e5086e7915d6403a990d1ed",
+  "protocol": "7510f04f76a9c21a7383f20ea1ab0f28f8fcc10af430fe496ed068992b3e73d6",
+  "run": "51959088417",
+  "step": 512,
+  "summary": {
+    "bytes": 448570009,
+    "cards": 72,
+    "comparisons": 129600,
+    "diagrams": 128628,
+    "field_bridges": 8316,
+    "object_seconds": 11740.26571893692,
+    "objects": 118,
+    "orders": 663012,
+    "phase_tables": 73728,
+    "rows": 148608
+  },
+  "tables": {
+    "account.csv": "ea80248f66c0983a61e8e9d5fe6f9083287532d42746fab7fc85c6a4199a096e",
+    "breakpoint_counts.csv": "78dfc0741b6cef20b176c431f002b794cd8270a43a90c15710ad1854bd15e7e9",
+    "breakpoints.csv.gz": "7a993b47e896776480b791f9a362c17bf2475ce75e89d9422694bb70c4466a27",
+    "bridges_site.csv": "d5cf922f6eb144a70c952930f5e5d3e5bcd5caa5183bca9f6db2e82e71b6894d",
+    "by_parent.csv": "5a38f0348d27261fc1c58b22fa3d3657c4e11a31806e069d20170c44735118c0",
+    "by_site.csv": "ac3a5c50df827efb4d3487b33f26a81c0ebcddf45e7f3d49309acad95f664d50",
+    "candidate.csv": "42bc8cc5cf2b6b6b30fe5ff63719c085c4ae885b7c5d5f6266afd3a720589f76",
+    "candidate_site.csv": "4e04f41bd4450a5cd3075fa0b25de73f2fa184f27ae0b8bd482dbd2957ef85ab",
+    "cards.csv": "0e49ef83063b7735be0baf6187ed8929f935de44e09eb37277fe11c1237244f0",
+    "cards.html": "0ebe39277d286dc9ed8dba2f404dc004e501840dc0a3a969ae53500f9b41e79b",
+    "clusters.csv": "396d5c7a831349910745a7f6e596c0efd8505b7592b3f9292dfe9c1b18e8fb4c",
+    "digest.txt": "54eb5654108f468a68cb8d48970c902a6fb752af5795bfe39857d89fb8f39869",
+    "drift.csv": "b0c7536c9a7f2ccd55c2cb4e5efe34eabcb5acf271a5097f3f7c59a1ee323ffd",
+    "exposure.csv": "4415c3feaae9281d1604ae953ae372b696913405e4f61f6791a98af6733fff69",
+    "exposure_site.csv": "217c394b14995bff39cdff4716e507e1777124fb4c0f740bcbafc45eecaae455",
+    "field_drift.csv": "8bda7f5fc73d9ee183eeef666ec16edec61d701457ff1815d2ea05feb54e328e",
+    "flip_counts.csv": "23266a12d04613bcb9c7e995f30c278d34a6a5a25765a437398cb2d7da911d4d",
+    "geometry.csv": "15dcf662b73438a1c20d225acdc704c7c74c98c74670c8708a6ce934b68dc4b5",
+    "geometry_summary.csv": "b024b5675fa2bae6c90e8b6647d71065abd54f4b28c162d2da4835f975f280de",
+    "historical.csv": "41402a6be4b8239325ebee6e473e97b796f79cc981b924ce86cd134c796dc14c",
+    "interval.csv": "2ea52b85e2627b480a6406a453886bfc6e944141e1fd796986ff5e7806475bf9",
+    "means.csv": "eade20420320d5e99cac0ff7422d9e8f03010d0105143ef17700e72022807158",
+    "order_drift.csv": "4054e50810b1154a837151ed7b069317cca7e24431ccddae790ecade94991a92",
+    "proposal_paths.csv.gz": "93297a12de201bf9596803b7fdd65a381fd260a6eaf035b60207bd3e6390ec57",
+    "readout.csv": "e2a4ca342ae9883ef3f0e535856db6e68c4b3c396e16822ff690fe3302e1019d",
+    "readout_site.csv": "c321817c756c9a12c4f966b6c2bb43896d4a62668d6e3e05da2f910789681c5a",
+    "reference.csv": "a62c9beb007999577f96c78d98be4da6c2afb471dabd53c31453ecf1dfbdea01",
+    "reference_paths.csv.gz": "a4dc5e24130f56b045ff4f8ab9a818cab88ca4ca969f541a2822c2ccd5221064",
+    "reference_site.csv": "cc5dcbc2f90e44146ebaf796900c1c6ce15e268c84b04a51a9a4788d9d33aaa1",
+    "sensitivity.csv": "88999a2620d3180d131dd1f970c04353842b30694e6dc759ff8001abad64aa25",
+    "support.csv": "e4208f282cd1cec2f4ce9498248eea6bb3405cb9d286ead7172fc1a555bdeed9",
+    "support_events.csv.gz": "85504336a04058f920a6c538d12ae6f008e96b7aaaa8cfaaba5582ad956c8c04",
+    "switch.csv": "e32bedf7fb09dcb1c449dcc378a05737df0044022b341c441be91ceb6c6ccfe3",
+    "switch_site.csv": "f7112b06ac5735f4704afd3bb715198f186e38282ea76fb1fc1ba35f73598fe7",
+    "transitions.csv": "dc3a91e983e82f7625e7b53f853d4910745946610d0f013a5b3e95d465213597",
+    "transitions.csv.gz": "cf5f2f092e551acd819ac6ee53c5cf22629936efb5c2c620a426ce606cc910d4"
+  },
+  "updates": 0
+}

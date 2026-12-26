@@ -1,0 +1,117 @@
+{
+  "code": {
+    "INPUTS.json": "c4edfa05489b69462ffedbfe4ad2e4d46072a71c8e5086e7915d6403a990d1ed",
+    "PLAN.md": "3e359734e9691ec7f812b3a8528c0c180faaef6dc271a4bbd0024f637054f858",
+    "PROTOCOL.md": "7510f04f76a9c21a7383f20ea1ab0f28f8fcc10af430fe496ed068992b3e73d6",
+    "archive.py": "b8f3c08c61c8f1645241912e503bea08e98f53e5c60236bfad7e01f8c740f3f1",
+    "book.py": "b5da38c62acd561c6a52f3d8105622d9cbb77bdf029d8931aae38e68b157dd49",
+    "edges.py": "00ce54bc42e5d58e93baaac3b76e1a8afebbccdc18ef7a2bf4fb4c29a9b8cb65",
+    "experiments.py": "99ed37803a73668bce2489434ff7b9aee09a056ab79f8d5997f83e0c1e2c3496",
+    "paths.py": "86b5f04b27beeedd3909a22e684ed0600051bfd503fb7007b11e2d17ff611c69",
+    "replay.py": "0b6c829e8004a8f82fd49e46f2f37f8c4ac09483414a4f5dba95a597aff9be33"
+  },
+  "commit": "57ca1886f3877ddbd13a4c5f8d0f54799636cbe1",
+  "files": {
+    "645688/counts.csv.gz": "bbcffa3f23f795f0c6d739f920c2e5b0f2201dd7dd8fec2ac16433f68bf6ce21",
+    "645688/gate.csv.gz": "bfec9d72bd4ac3f592991db1606b28a6c73987b667ac794a0dccf0975a82a4f0",
+    "645688/hashes.csv.gz": "d85178ffa767702c0301f925795e8f9310ece690e30b42219e5e57e4a8788a8c",
+    "645688/lineage.csv.gz": "7dc49a7b957fe957a911bc89463461927a75a122e1e96a0ff7ca70c4def20f64",
+    "645688/roots.npz": "0617e61e786b7d9302bf22894ddb5c94edded1ef114867a8ea99c6ed042d6652",
+    "645689/counts.csv.gz": "1ff513f07f3cfc1c4c53d7ed3c142b8b9d9db9d810cf0e9c72a63e9ba495faa7",
+    "645689/gate.csv.gz": "f10fe7bac39c598ab3abf7d7d4a90d0e1ad683b4c0b791936eb0484da1c90261",
+    "645689/hashes.csv.gz": "29f2bea8085e131503f3656b07e46a1255dc5efb5aed82ed6cb9f98b0fc7c093",
+    "645689/lineage.csv.gz": "40b7b1aa0cdbac160c1faede05a4b65f43426980b848c5dec51d8eda3eb85bab",
+    "645689/roots.npz": "975c4714569d8706818bd7ab2ed4c549716bbe20f879776b9033e82c9551ee5b",
+    "645690/counts.csv.gz": "749308927e42166e26ace328b617b320ce1b6479b5a8887c20a3a2dd0da97ad2",
+    "645690/gate.csv.gz": "a55ac9d23871c9939a8ce80e522f6e2d895486527a01962fd7f2ae1eef26e62f",
+    "645690/hashes.csv.gz": "7bb3fce8bd90039294389aaefb5707cfe2393079f9ddd955ba843d2aaee756c8",
+    "645690/lineage.csv.gz": "2b194edfcb03dfe262c181b8c46ea35dc06ad16212022c23b1904ff454c7da72",
+    "645690/roots.npz": "99080feed69d8cc3ce631ecceb6d3237331f98e2a8ab7a95e48c58a40f3d8396",
+    "645691/counts.csv.gz": "506db66b1dd03ee6ac1d53a19350349f517dcd8f682e16cfe1c1bd6a400b25ab",
+    "645691/gate.csv.gz": "79933d2e17a3b6fa94c27be0b5a745c777f488c229fc3df93500b40cb8e05139",
+    "645691/hashes.csv.gz": "c363a2376cf88f465b10b6ac42f3d0211170fa3306fa4493df6070c62d9cdf54",
+    "645691/lineage.csv.gz": "61c7165e5da2c95edd4ef3e96f9dd903964381fc9fddc3a417f917e1d57344f1",
+    "645691/roots.npz": "9f072555f5b3b6ab975ade7ebfc1a4d8b9df5ed98fd950a5b471f63d8c3ecf41",
+    "645692/counts.csv.gz": "ec1a6c2c4e73b37752dfab8ad17dd7bfc827f2239665e1e829c9b209d8529889",
+    "645692/gate.csv.gz": "5fe6e4ca2714129ba72922c18314d39f706fa2e439396558e9bd16be355a41e2",
+    "645692/hashes.csv.gz": "ba37d0726062e4e9de02cc21cfc2a2732dd6679c335fae94eac930c52fc202ca",
+    "645692/lineage.csv.gz": "25268ae9c49c67675812853f2f84698f1c2244da5f376d121710e7934f98c87a",
+    "645692/roots.npz": "cffa963d22a2723da9b6c00bc29a5aa68eeda23af155ef3fe8b40b4824b86f23",
+    "645693/counts.csv.gz": "8d31997a0aeb5852272f2fadbf311bcdf67164d232394fb44fce81bb9423fd0b",
+    "645693/gate.csv.gz": "687f269c64302271640235d6175e25f9344203bf8bb608b339f3cebe2db83960",
+    "645693/hashes.csv.gz": "71cce11deaa42e1dc5307d86bfad1eeec0dfcb53f7226f9d5de549e6d1b02a85",
+    "645693/lineage.csv.gz": "e580499ccb78601c69e51d7876977aa25eb8aef1fa152483570be6f1b33edad5",
+    "645693/roots.npz": "84c80b24d101369af3134800496c8b59483cf6f2d61918bb2dcf76a91965dbbe",
+    "645694/counts.csv.gz": "5899da61f9bcf7c32e767913bf4affeb0d0f3c31c96a7570efffa8736de4077a",
+    "645694/gate.csv.gz": "0c65cd9d8ec8133302c9c93acb2ae237c9ed08b4bd38d75ee0b445a13853652b",
+    "645694/hashes.csv.gz": "f70bba42950ec3592767a35917643d9ab97af513a40e2376778ae67fc1a40831",
+    "645694/lineage.csv.gz": "69afb976d1c0e84a442567204a19630387be4e0bd72c53ae89af7687e8205fc2",
+    "645694/roots.npz": "86a16b7116fb9caa48b20854a590dcfe8394d0c368e25a0f8b495e3105698d58",
+    "645695/counts.csv.gz": "033a843068f91574cb2b2b146b8703531774c47f1cbbd52d849fe4749b47eb75",
+    "645695/gate.csv.gz": "ec77e4ced67c526b9259fb108f9bc447724044a8992aa3736cc30944bda2b22e",
+    "645695/hashes.csv.gz": "b2a3bf02b4a3e4998f93482aa42fd5a1bef39cf934beeea9ee33d890af7f06b3",
+    "645695/lineage.csv.gz": "05ceea077e833f470699b48f2e36532945cbacf424ab93dfd1ed82f7b0bedbeb",
+    "645695/roots.npz": "a5d5eddfb02fa28e4d3a8a9206775cb0e0562341ae28e0d3ecd60c39ce5619c9"
+  },
+  "ledger": [
+    {
+      "calls": 1146,
+      "drift": 0,
+      "nfe": 1152,
+      "seconds": 79.46955561637878,
+      "uid": 645688
+    },
+    {
+      "calls": 1146,
+      "drift": 0,
+      "nfe": 1152,
+      "seconds": 78.93588066101074,
+      "uid": 645692
+    },
+    {
+      "calls": 1146,
+      "drift": 0,
+      "nfe": 1152,
+      "seconds": 80.47947239875793,
+      "uid": 645689
+    },
+    {
+      "calls": 1146,
+      "drift": 0,
+      "nfe": 1152,
+      "seconds": 79.37076044082642,
+      "uid": 645693
+    },
+    {
+      "calls": 1146,
+      "drift": 0,
+      "nfe": 1152,
+      "seconds": 77.6855001449585,
+      "uid": 645690
+    },
+    {
+      "calls": 1146,
+      "drift": 0,
+      "nfe": 1152,
+      "seconds": 77.61271548271179,
+      "uid": 645694
+    },
+    {
+      "calls": 1146,
+      "drift": 0,
+      "nfe": 1152,
+      "seconds": 80.08779191970825,
+      "uid": 645691
+    },
+    {
+      "calls": 1146,
+      "drift": 0,
+      "nfe": 1152,
+      "seconds": 77.71577525138855,
+      "uid": 645695
+    }
+  ],
+  "nfe": 9216,
+  "run": "51954574799",
+  "updates": 0
+}
