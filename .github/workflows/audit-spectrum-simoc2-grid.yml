@@ -5,7 +5,7 @@ on:
       stage:
         type: choice
         required: true
-        options: [infer, compute, field, frame, reduce]
+        options: [infer, compute, field, frame, reduce, layers]
 permissions:
   contents: read
   actions: read
@@ -283,6 +283,40 @@ jobs:
           test "$(git rev-parse HEAD)" = "$(git ls-remote origin refs/heads/main | cut -f1)"
           git add --sparse -f "$A/artifacts" "$A/summary" "$A/MANIFEST.json"
           git commit -m "Seal nested QN and fixed field diagnostics $GITHUB_RUN_ID"
+          git -c http.postBuffer=524288000 push origin HEAD:main
+          test "$(git rev-parse HEAD)" = "$(git ls-remote origin refs/heads/main | cut -f1)"
+          echo "::notice::Released $(git rev-parse HEAD)"
+  layers:
+    if: inputs.stage == 'layers'
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_grid_refit
+            teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_guard
+            teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/crosshammer
+            scripts
+            teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_root_trace
+            teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_chain_audit
+            teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support
+      - run: git pull --ff-only origin main && test -z "$(git status --porcelain)" && test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: |
+          python -m pip install -q numpy==2.2.6 pandas==2.2.3 scipy==1.15.3
+          cd "$A"
+          export PYTHONPATH=.:../mc_chain_audit:../mc_root_trace:../mc_pole_support
+          python -P -u ../mc_pole_support/checked.py layers.py
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          test "$(git rev-parse HEAD)" = "$(git ls-remote origin refs/heads/main | cut -f1)"
+          git add --sparse -f "$A/layers"
+          git commit -m "Verify every archived QN layer mask $GITHUB_RUN_ID"
           git -c http.postBuffer=524288000 push origin HEAD:main
           test "$(git rev-parse HEAD)" = "$(git ls-remote origin refs/heads/main | cut -f1)"
           echo "::notice::Released $(git rev-parse HEAD)"
