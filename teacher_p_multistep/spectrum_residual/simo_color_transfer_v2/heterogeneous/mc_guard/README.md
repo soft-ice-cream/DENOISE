@@ -49,3 +49,5 @@
 - [控制任务第一次](https://github.com/soft-ice-cream/DENOISE/actions/runs/51904857725)在入口提交校验时发现主分支已前移，尚未运行控制。保留失败运行，重新从同一已提交计算规则启动。
 - [背景压力表第一次](https://github.com/soft-ice-cream/DENOISE/actions/runs/51921265451)停在与上一步计分表的交叉检查。单独读取的仿真分块将纯数字布置编号解析成整数，而包含实物命名的总表将它解析成字符串。[修正](https://github.com/soft-ice-cream/DENOISE/commit/563797774a98d11bc26b4269eed78260d1d8e9f2)保留原始编号的完整文本，严格要求所有字段一对一匹配。没有改模型、预测、标定、评分或样本，也没有重复运行压力推理。
 - [压力统计第二次](https://github.com/soft-ice-cream/DENOISE/actions/runs/51921732052)已匹配全部 12,744 个共同单元，随后因分组键把谱种和标定方式的顺序颠倒而在断言处中止。[修正](https://github.com/soft-ice-cream/DENOISE/commit/e59db0a34d0541d65db835f0b0efa53af6ddb7aa)明确列名和解包顺序，仍要求所有观察配对、各方法计数和原始输入逐项通过。三次统计调用都只读取同一批冻结结果。
+
+- [独立校验第一次](https://github.com/soft-ice-cream/DENOISE/actions/runs/51923618926)尝试在实物逐折文件中读取仿真专有的 weak 列，因该列不存在停止。校验器现在要求仿真弱阶字段存在、实物弱阶真值缺省，实物汇总弱阶召回为空。只重读封存数据，不填零，不重训或重跑推理。

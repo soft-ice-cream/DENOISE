@@ -70,7 +70,13 @@ def recompute(pre,summary,model):
                 for w in ([spec,'Color'] if spec in ('R','Mx','X') else [spec]):
                     z=values[key(r,m,w)]
                     z[0]+=1;z[1]+=ff;z[2]+=float(r['forecast'])
-                    z[3]+=number(r['weak']);z[4]+=number(r['weak_joint'])
+                    if r['panel']=='Q':
+                        assert r['weak']!='' and r['weak_joint']!=''
+                        assert 0<=number(r['weak_joint'])<=number(r['weak'])<=R
+                        z[3]+=number(r['weak']);z[4]+=number(r['weak_joint'])
+                    else:
+                        # No weak-order ground truth exists in either measured panel.
+                        assert r['panel'] in ('T','F') and not r.get('weak') and not r.get('weak_joint')
                     z[5]+=float(r['err_energy']);z[6]+=float(r['matched_energy']);z[7]+=float(r['frf'])
     assert Counter(p[0] for p in seen)==dict(T=6,F=16,Q=96)
     assert n==read(S/'OK.json')['scores']
@@ -85,7 +91,10 @@ def recompute(pre,summary,model):
             gaps['f1'].append(abs(f/count-float(r['f1'])))
             gaps['forecast'].append(same(h/count,float(r['forecast'])))
             gaps['frf'].append(same(z/count,float(r['frf'])))
-            if w:gaps['weak_recall'].append(abs(j/w-float(r['weak_recall'])))
+            if r['panel']=='Q':
+                assert w>0
+                gaps['weak_recall'].append(abs(j/w-float(r['weak_recall'])))
+            else:assert not r['weak_recall']
             if b:gaps['energy'].append(same(e/b,float(r['over_pair'])))
     assert cells==set(values)
     # Rebuild the candidate's point decisions by referencing only the fold counts.
