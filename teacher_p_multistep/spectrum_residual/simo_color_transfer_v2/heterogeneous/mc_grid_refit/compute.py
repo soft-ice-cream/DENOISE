@@ -47,6 +47,8 @@ def simulate(d):
     old=BASE/'artifacts'/part/d.name
     c=load(old,'counts')
     hist=load(TRACE/part/d.name,'events')
+    labels=load(OLD/'artifacts'/part/d.name,'reference')
+    labels=labels[(labels.reference=='truth')&(labels.method=='raw')]
     book=defaultdict(list)
     with np.load(d/'input.npz') as data,np.load(old/'roots.npz') as prior,np.load(OLD/'artifacts'/part/d.name/'complex.npz') as truth:
         f=data['f'];X=data['heldX'];F=data['heldF'];h=int(data['holdout'])
@@ -55,7 +57,8 @@ def simulate(d):
             r=group[(group.arm=='end')&(group.method=='raw')].iloc[0]
             tag=dict(uid=uid,cluster=uid//8,case=case,spectrum=r.spectrum,batch=r.batch,holdout=h)
             prefix=f'{case}_{h}_truth'
-            ref=[dict(f=a,z=b,shape=v,weak=w) for (a,b),v,w in zip(truth[prefix+'_p'],truth[prefix+'_v'],data['weak'],strict=True)]
+            near=labels[labels.case==case].sort_values('ref').drop_duplicates('ref')
+            ref=[dict(f=a,z=b,shape=v,weak=w,near=n) for (a,b),v,w,n in zip(truth[prefix+'_p'],truth[prefix+'_v'],data['weak'],near.near,strict=True)]
             raw=data[f'{case}_raw'];mag=norm(raw)
             assert raw.shape[0]==4 and raw.dtype==np.complex128
             endpoints={};scales={}
