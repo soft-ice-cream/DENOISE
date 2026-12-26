@@ -41,9 +41,18 @@ def consistency(u,dest,parts,tuned):
     prev='mgustats' if tuned else 'mgstats'
     r=csv(OUT/prev/'parents.csv.gz')
     keys=KEYS+UNIT
-    sub=u[(u.cal=='L4')&(u.db!=30)]
-    v=sub.merge(r,on=keys,suffixes=('','_previous'),validate='one_to_one')
-    assert len(v)==len(sub)
+    sub=u[(u.cal=='L4')&(u.db!=30)].copy()
+    # Individual Q shards infer an integer site, panels joined in one CSV infer a string.
+    # Count the pre-cast differences, then require the exact same printed identifiers.
+    old=sub.merge(r[keys],on=keys,validate='one_to_one')
+    print('Overlap before identifier serialization',len(old),len(sub),flush=True)
+    for panel in (sub,r):
+        print('Site types',panel.groupby('panel').site.apply(lambda c:sorted(set(type(s).__name__ for s in c))).to_dict())
+        panel['site']=panel['site'].astype(str)
+    v=sub.merge(r,on=keys,suffixes=('','_previous'),validate='one_to_one',how='left',indicator=True)
+    missing=v.loc[v['_merge']!='both',keys]
+    print('Overlap with identical printed site IDs',len(v)-len(missing),len(sub),flush=True)
+    assert len(v)==len(sub) and missing.empty,missing.head().to_dict('records')
     k=['f1','P','J','forecast','frf','modal_frf','wave_nmse']
     gap=(v[k]-v[[c+'_previous' for c in k]].set_axis(k,axis=1)).abs()
     write(dest,'match_gaps',pd.concat([v[keys],gap],axis=1))
@@ -56,7 +65,7 @@ def consistency(u,dest,parts,tuned):
     k0=['panel','db','spectrum','cal']
     ss=grouped(dd,k0,['rms','peak','beta','untouched','protected','active','snr95'])
     write(dest,'exposure',ss,False)
-    return dict(maxgap=gap.max().to_dict(),cells=len(gap),assignments_changed=int((gap[['P','J']].max(1)>1.e-7).sum()))
+    return dict(maxgap=gap.max().to_dict(),pre_cast_same_type=len(old),cells=len(gap),assignments_changed=int((gap[['P','J']].max(1)>1.e-7).sum()))
 
 def main(task):
     dest=OUT/task
