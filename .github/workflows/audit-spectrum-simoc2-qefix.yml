@@ -57,7 +57,15 @@ jobs:
           export PYTHONPATH="$PWD/$A:$PWD/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_fidelity:$PWD/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/cc_readout:$PWD/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/headchoice:$PWD/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/windowhead:$PWD/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/windowhead/controls:$PWD/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/crosshammer:$PWD/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/residue:$PWD/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/timing:$PWD/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/spatial:$PWD/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous:$PWD/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/:$PWD:$PWD/teacher_p_multistep/spectrum_residual/:$PWD/teacher_p_multistep/spectrum_residual/simo_color_transfer_v1:$PWD/teacher_p_multistep/spectrum_residual/p1_simo_validation_v1:$PWD/teacher_p_multistep/spectrum_residual/p1_white_simo_v1:$PWD/teacher_p_multistep/spectrum_residual/frozen_audit_v1:$PWD/scripts"
           echo "connect-timeout = 12" > ~/.curlrc
           cd "$A"
-          python -u qe_fingerprint.py "$PART"
+          if python -u qe_fingerprint.py "$PART"; then
+            echo "Original CPU profile verified"
+          else
+            rc=$?
+            test "$rc" -eq 3
+            cp "$RUNNER_TEMP/fingerprint.json" "artifacts/$PART/native_fingerprint.json"
+            export ATEN_CPU_CAPABILITY=avx2 ONEDNN_MAX_CPU_ISA=AVX2 MKL_ENABLE_INSTRUCTIONS=AVX2
+            python -u qe_fingerprint.py "$PART"
+          fi
           cp "$RUNNER_TEMP/fingerprint.json" "artifacts/$PART/fingerprint.json"
           python -u qe_panel.py "$PART"  2>&1 | tee "artifacts/$PART/console.log"
           test -f "artifacts/$PART/OK.json"

@@ -11,7 +11,7 @@ def main(part):
     net,heads=models(pn=='Q');modelcheck(net,heads)
     info=dict(part=part,uid=uid,machine=platform.machine(),isa=torch.backends.cpu.get_cpu_capability(),
         cpu=next(k.split(':',1)[1].strip() for k in Path('/proc/cpuinfo').read_text().splitlines() if k.startswith('model name')),
-        head=os.environ['GITHUB_SHA'],run=os.environ['GITHUB_RUN_ID'],teacher=ps.teacher,updates=0,checks=[],nfe=0)
+        head=os.environ['GITHUB_SHA'],run=os.environ['GITHUB_RUN_ID'],teacher=ps.teacher,updates=0,isa_settings={n:os.environ.get(n) for n in ['ATEN_CPU_CAPABILITY','ONEDNN_MAX_CPU_ISA','MKL_ENABLE_INSTRUCTIONS']},checks=[],nfe=0)
     sub=2 if pn=='F' else 8
     for w in (['R','W'] if pn=='Q' else ['R','Mx']):
         jobs,rows=shots(pn,uid,site,x,'O',5,w)
