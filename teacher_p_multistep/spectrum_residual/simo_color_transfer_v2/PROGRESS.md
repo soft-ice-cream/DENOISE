@@ -1,5 +1,11 @@
 # 白噪声模型迁移到低信噪比多测点有色噪声 · 进展简报
 
+[高信噪比与背景漂移验证](heterogeneous/mc_guard/RESULTS_REPORT.md) · [决定](heterogeneous/mc_guard/DECISION.md) · [可复现数据](heterogeneous/mc_guard/README.md) · [训练及断点](heterogeneous/mc_guard/HEAD_TRAINING.md)
+
+**mc_guard**　在 96 个仿真父结构、两个实物的相同布置上，完成三阶段共 1,145,568 条逐折评分。白模型冻结，颜色头从种子 294101、294102 各续训 512 步。5 dB 四窗的仿真弱阶召回较联合维纳高 24.52 pp，框架联合 F1 高 12.84 pp，桁架低 9.44 pp。已核算配频、振型拒绝和额外提名的贡献。
+
+## 以往阶段记录
+
 [互谱盲估与高信噪比](heterogeneous/mc_quiet/RESULTS_REPORT.md) · [模态诊断](heterogeneous/mc_quiet/MODAL_AUDIT.md) · [决策](heterogeneous/mc_quiet/DECISION.md) · [公式](heterogeneous/mc_quiet/METHODS.md) · [数据、脚本和运行](heterogeneous/mc_quiet/README.md) · [清单](heterogeneous/mc_quiet/MANIFEST.json)
 
 **第二阶段已汇总 96 个仿真父、同一桁架的 6 个布置和同一框架的 16 组记录。** 5 dB 四窗标定，仿真弱阶召回 A 58.81%、联合维纳 33.81%。桁架已知谱收紧到四级可提高 F1，但留锤预测误差增加。安静段模拟和原生框架预触发结果分开报告。

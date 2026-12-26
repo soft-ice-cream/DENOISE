@@ -1,5 +1,11 @@
 # 研究判定 · 白噪声模型如何迁移到有色噪声下的多测点锤击
 
+[高信噪比与背景漂移验证](heterogeneous/mc_guard/RESULTS_REPORT.md) · [决定](heterogeneous/mc_guard/DECISION.md) · [可复现数据](heterogeneous/mc_guard/README.md) · [训练及断点](heterogeneous/mc_guard/HEAD_TRAINING.md)
+
+**本轮暂缓第三件实物和等价锤数验证。** 预先冻结的保护要求中，无训练 Guard 与微调 Tune 各通过 22/33 项，Tune 的背景压力通过 34/57 项。高估背景功率 3 dB 后，30 dB 桁架的能量比 1.194，联合 F1 低于原始记录 2.32 pp。下一项建议在新的开发样本上检查新增极点与振型拒绝是否有独立锤击支持。
+
+## 以往阶段记录
+
 [互谱盲估与高信噪比](heterogeneous/mc_quiet/RESULTS_REPORT.md) · [模态诊断](heterogeneous/mc_quiet/MODAL_AUDIT.md) · [决策](heterogeneous/mc_quiet/DECISION.md) · [公式](heterogeneous/mc_quiet/METHODS.md) · [数据、脚本和运行](heterogeneous/mc_quiet/README.md) · [清单](heterogeneous/mc_quiet/MANIFEST.json)
 
 **本次按新的事先约定完成未知互谱评估。高信噪比保护未通过，第三试件保持封存。** 四窗标定未通过 1/19 项，高信噪比与原生未通过 10/24 组。没有达到谱扰动训练触发条件。下一步优先分离白模型与有色头在小噪声下的改动方向和幅度。

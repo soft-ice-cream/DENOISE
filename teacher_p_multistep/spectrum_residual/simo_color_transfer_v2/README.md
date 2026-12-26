@@ -1,5 +1,11 @@
 # 白噪声模型向有色噪声迁移 · 多测点锤击
 
+[高信噪比与背景漂移验证](heterogeneous/mc_guard/RESULTS_REPORT.md) · [决定](heterogeneous/mc_guard/DECISION.md) · [可复现数据](heterogeneous/mc_guard/README.md) · [训练及断点](heterogeneous/mc_guard/HEAD_TRAINING.md)
+
+**本轮完成了对照、两套轻量有色修正头的微调和背景标定压力测试。** 30 dB 桁架的带内误差能量比由 2.337 降至 1.015，联合 F1 仍比原始记录低 2.35 个百分点。保留既有模型和研究权重，暂不默认启用。
+
+## 以往阶段记录
+
 [互谱盲估与高信噪比](heterogeneous/mc_quiet/RESULTS_REPORT.md) · [模态诊断](heterogeneous/mc_quiet/MODAL_AUDIT.md) · [决策](heterogeneous/mc_quiet/DECISION.md) · [公式](heterogeneous/mc_quiet/METHODS.md) · [数据、脚本和运行](heterogeneous/mc_quiet/README.md) · [清单](heterogeneous/mc_quiet/MANIFEST.json)
 
 **第二阶段已完成，保留 A 为低信噪比候选。** 独立安静段四窗估谱，多测点联合 F1 在 5 dB 仿真、桁架、框架分别为 84.48%、35.16%、58.45%。A 在桁架和框架的 30 dB 带内误差大于直接使用原始记录，没有切换默认算法。
