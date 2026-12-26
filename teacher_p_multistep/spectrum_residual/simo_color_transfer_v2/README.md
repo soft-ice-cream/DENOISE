@@ -1,5 +1,11 @@
 # 白噪声模型向有色噪声迁移 · 多测点锤击
 
+[互谱盲估与高信噪比](heterogeneous/mc_quiet/RESULTS_REPORT.md) · [模态诊断](heterogeneous/mc_quiet/MODAL_AUDIT.md) · [决策](heterogeneous/mc_quiet/DECISION.md) · [公式](heterogeneous/mc_quiet/METHODS.md) · [数据、脚本和运行](heterogeneous/mc_quiet/README.md) · [清单](heterogeneous/mc_quiet/MANIFEST.json)
+
+**第二阶段已完成，保留 A 为低信噪比候选。** 独立安静段四窗估谱，多测点联合 F1 在 5 dB 仿真、桁架、框架分别为 84.48%、35.16%、58.45%。A 在桁架和框架的 30 dB 带内误差大于直接使用原始记录，没有切换默认算法。
+
+## 第一阶段历史记录
+
 [第一阶段报告](heterogeneous/mc_fidelity/RESULTS_REPORT.md) · [同阶诊断](heterogeneous/mc_fidelity/MECHANISM.md) · [分谱及逐布置](heterogeneous/mc_fidelity/ENDPOINTS.md) · [理论](heterogeneous/mc_fidelity/THEORY.md) · [运行与断点](heterogeneous/mc_fidelity/README.md) · [判定](heterogeneous/mc_fidelity/DECISION.md)
 
 **轻量有色修正头已完成双种子配对训练。** 5 dB 独立新仿真上，响应损失 A 的联合 F1 为 84.56%，联合维纳为 82.84%。保幅项 B 提高已知极点下的幅值投影，但盲 F1 为 80.91%。两臂在框架上超过联合维纳，在桁架上落后。没有切换默认模型。

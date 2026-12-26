@@ -1,5 +1,11 @@
 # 白噪声模型迁移到低信噪比多测点有色噪声 · 进展简报
 
+[互谱盲估与高信噪比](heterogeneous/mc_quiet/RESULTS_REPORT.md) · [模态诊断](heterogeneous/mc_quiet/MODAL_AUDIT.md) · [决策](heterogeneous/mc_quiet/DECISION.md) · [公式](heterogeneous/mc_quiet/METHODS.md) · [数据、脚本和运行](heterogeneous/mc_quiet/README.md) · [清单](heterogeneous/mc_quiet/MANIFEST.json)
+
+**第二阶段已汇总 96 个仿真父、同一桁架的 6 个布置和同一框架的 16 组记录。** 5 dB 四窗标定，仿真弱阶召回 A 58.81%、联合维纳 33.81%。桁架已知谱收紧到四级可提高 F1，但留锤预测误差增加。安静段模拟和原生框架预触发结果分开报告。
+
+## 第一阶段历史记录
+
 [第一阶段报告](heterogeneous/mc_fidelity/RESULTS_REPORT.md) · [同阶诊断](heterogeneous/mc_fidelity/MECHANISM.md) · [分谱及逐布置](heterogeneous/mc_fidelity/ENDPOINTS.md) · [理论](heterogeneous/mc_fidelity/THEORY.md) · [运行与断点](heterogeneous/mc_fidelity/README.md) · [判定](heterogeneous/mc_fidelity/DECISION.md)
 
 **新仿真与两件实物已完成配对评估。** 两个随机种子各 512 步，A、B 共 2,048 次更新，白模型冻结。新仿真 96 父中 B 相对 A 的保幅与正交离散同时增加。A 通过而 B 漏掉的 82 次弱阶判定中，69 次未形成足够长的稳定链，其中 50 次固定极点投影反而更准。保留全部有利与不利结果。

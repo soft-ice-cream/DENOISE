@@ -1,5 +1,11 @@
 # 研究判定 · 白噪声模型如何迁移到有色噪声下的多测点锤击
 
+[互谱盲估与高信噪比](heterogeneous/mc_quiet/RESULTS_REPORT.md) · [模态诊断](heterogeneous/mc_quiet/MODAL_AUDIT.md) · [决策](heterogeneous/mc_quiet/DECISION.md) · [公式](heterogeneous/mc_quiet/METHODS.md) · [数据、脚本和运行](heterogeneous/mc_quiet/README.md) · [清单](heterogeneous/mc_quiet/MANIFEST.json)
+
+**本次按新的事先约定完成未知互谱评估。高信噪比保护未通过，第三试件保持封存。** 四窗标定未通过 1/19 项，高信噪比与原生未通过 10/24 组。没有达到谱扰动训练触发条件。下一步优先分离白模型与有色头在小噪声下的改动方向和幅度。
+
+## 第一阶段历史记录
+
 [第一阶段报告](heterogeneous/mc_fidelity/RESULTS_REPORT.md) · [同阶诊断](heterogeneous/mc_fidelity/MECHANISM.md) · [分谱及逐布置](heterogeneous/mc_fidelity/ENDPOINTS.md) · [理论](heterogeneous/mc_fidelity/THEORY.md) · [运行与断点](heterogeneous/mc_fidelity/README.md) · [判定](heterogeneous/mc_fidelity/DECISION.md)
 
 **暂不进入未知互谱与第三试件阶段。** A 出现一项低于 raw，B 的仿真盲辨识与留锤预测均落后 A。两者都没有在桁架上超过联合维纳。A 的仿真优势使联合停止条件没有整体触发，但仍没有合格直读候选。下一项只建议查稳定链的中断位置和未配极点的跨锤证据。
