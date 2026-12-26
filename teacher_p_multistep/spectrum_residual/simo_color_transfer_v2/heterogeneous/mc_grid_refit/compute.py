@@ -54,7 +54,7 @@ def simulate(d):
         f=data['f'];X=data['heldX'];F=data['heldF'];h=int(data['holdout'])
         disks=[];ranks=[]
         for case,group in c.groupby('case'):
-            r=group[(group.arm=='end')&(group.method=='raw')].iloc[0]
+            r,=group[(group.arm=='end')&(group.method=='raw')].itertuples()
             tag=dict(uid=uid,cluster=uid//8,case=case,spectrum=r.spectrum,batch=r.batch,holdout=h)
             prefix=f'{case}_{h}_truth'
             near=labels[labels.case==case].sort_values('ref').drop_duplicates('ref')
@@ -88,7 +88,7 @@ def simulate(d):
                     assert len(after['kept'])==len(L)
                     book['history'].append(dict(row,trace=prior_row.id,paired=len(links),old=prior_row.P,current=len(L),
                         exact=int(np.array_equal(before['disk'],disk)),miss=prior_row.P-len(links),fresh=len(L)-len(links),
-                        mismatch=int(any(entry[n]!=prior_row[n] for n in ['P','J','extra','add','remove','unmatched','swap','weak'])),
+                        mismatch=int(any(entry[n]!=getattr(prior_row,n) for n in ['P','J','extra','add','remove','unmatched','swap','weak'])),
                         held_diff=abs(entry['held']-prior_row.held)))
                     if node in [0,80]:endpoints[m]=(z,L,after,rank,links)
                 elif kind in ['repeat','up','down','quant']:
