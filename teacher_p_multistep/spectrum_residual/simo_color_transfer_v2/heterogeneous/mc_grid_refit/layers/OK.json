@@ -1,0 +1,12 @@
+{
+  "commit": "00cb523770ded415fdac8580263349caeaba4f2b",
+  "files": {
+    "all.csv": "05c6988ad6097b0d7f6efa894ae4479b8f00c52079cc8aa34668b43cc0dc6264",
+    "detail.csv": "ddaf72b6fb5d643254c8fe932b45f7d737c769d2fe4f21e1ae031f6a0ad8f064",
+    "none.csv": "fd11b8a7faa4ab08e441eaa13d9ec703df26cb2ec6f737147c300dd3e2ed4403"
+  },
+  "nfe": 0,
+  "run": "51975565845",
+  "script": "5e9d555f9e0844d4cc85784c87bcac612f13be54444efd92e10ebc1b47df6d4a",
+  "source": "1400f414e740081c0d5a8e347099a09b1b3c3447827b1b418251876bd2dade0d"
+}
