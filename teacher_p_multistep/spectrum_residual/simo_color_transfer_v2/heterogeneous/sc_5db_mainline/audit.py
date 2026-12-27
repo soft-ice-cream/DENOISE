@@ -134,7 +134,9 @@ def main():
                                      root_delta_evidence=bool(np.isfinite([du, de]).all() and du > 0 and de > 0)))
     route_a = pd.DataFrame(route_a_rows)
     route_a_candidate = bool(route_a.root_delta_evidence.any())
-    t_gap = mean_delta('T', 'W', 'SC-A', 'f1')
+    t_gaps = {s: mean_delta('T', s, 'SC-A', 'f1') for s in SPECTRA}
+    finite_t = [v for v in t_gaps.values() if np.isfinite(v)]
+    t_gap = float(np.mean(finite_t)) if finite_t else np.nan
     color_vals = root_delta[(root_delta.panel == 'contrast') &
                             (root_delta.metric == 'f1') &
                             (root_delta.spectrum.str.startswith(('delta_color_', 'delta_structure_', 'delta_window_')))]
@@ -150,7 +152,7 @@ def main():
         branch = 'unresolved'
     decision = dict(branch=branch, evidence_scope='root_delta_and_score_only', residual_available=False,
                     route_a_candidate=route_a_candidate, route_b_candidate=route_b,
-                    T_SC_A_minus_Wsingle=t_gap,
+                    T_SC_A_minus_Wsingle=t_gap, T_SC_A_minus_Wsingle_by_spectrum=t_gaps,
                     route_a_root_rows=route_a.to_dict(orient='records'),
                     snr_status=snr)
     (OUT / 'decision.json').write_text(json.dumps(decision, ensure_ascii=False, indent=2) + '\n')
@@ -168,3 +170,4 @@ def main():
 
 if __name__ == '__main__':
     main()
+
