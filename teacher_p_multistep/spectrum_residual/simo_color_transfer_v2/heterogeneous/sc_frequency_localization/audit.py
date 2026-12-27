@@ -44,7 +44,7 @@ def verify_inputs():
     OUT.mkdir(exist_ok=True);(OUT/'inputs.json').write_text(json.dumps(ident,sort_keys=True,indent=2)+'\n')
 def endpoint(d,calls,scores,bank,truth,batch,method,holdout):
     c=calls[(calls.batch==batch)&(calls.spectrum.isin(SPEC))].iloc[0]
-    s=scores[(scores.method==method)&(scores.gate==3)&(scores.archive==0)].iloc[0]
+    s=scores[(scores.method==method)&(scores.batch==batch)&(scores.gate==3)&(scores.archive==0)].iloc[0]
     key=f'{int(c.case)}_{int(holdout)}_';f=bank[key+method+'_p'][:,0]
     raw=bank[key+'raw_p'][:,0];true=truth[key+'truth_p'][:,0]
     old=pair(raw,f);ref=pair(true,f);new=set(range(len(f)))-set(old.values());free=set(range(len(f)))-set(ref.values())
