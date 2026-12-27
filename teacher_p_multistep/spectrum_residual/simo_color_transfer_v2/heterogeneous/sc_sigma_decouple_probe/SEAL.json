@@ -10,11 +10,11 @@
     "PLAN.md": "3a7e3ba30b3f89dcab7ea2f84b9f90c393cc8d9f03da11e78101f540055c7687",
     "RESULTS_REPORT.md": "716c112063cb5bea1a4aeed5bf63f80414b0ffd301e2a7a78fc6ea6c27e6414f",
     "audit.py": "b0251430098238174ab92a70e975467dfe243b7ba2ffdb7e8dc0f78415cc0e0d",
-    "inspect_teacher.py": "027897f45cab5f5500015bbb243efaa772210fe694672e44a3ada92dd6e46acf",
+    "inspect_teacher.py": "56625e0aa89bf51c056572d80908a56a8c3184351c1124fd49393ca831988c90",
     "run_probe.py": "1d8acbe3b015ae17c7cb773f06da8cb2893f26e75b37ad5ae26d2698fdee7efa",
     "verify.py": "831c0bfa63367e016618ff668861a585f4882d3e25c5d6fe19ae950f7dc80f29"
   },
-  "commit": "556707b77a6e7d4bb61988c920ff2421b0e1ff15",
+  "commit": "dacd32cf6201930a5f5860a685f44e2ed50600af",
   "files": {
     "decision.json": "5f61cdac5d5dbd424a4160f423a71ccfdcc8a081df57d400b7296d9bcfa479d7",
     "delta_summary.csv": "b2e9fbde022db97290fe0d2b832dc5f988d8a2def9d3b5dd2c44c287078a25a3",
@@ -28,7 +28,7 @@
   "h1": 0,
   "lsfd": 0,
   "plscf": 0,
-  "run": "52126025608",
+  "run": "52126732299",
   "strict_single_channel": true,
   "teacher_updates": 0,
   "training": 0
