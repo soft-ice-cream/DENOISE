@@ -65,7 +65,7 @@ def main():
     result = dict(status=status, variants=rows,
                   primary_spectra=["W", "Mx", "X"], appendix_spectra=["R"], gates=[3, 4],
                   training=0, strict_single_channel=True,
-                  note="No variant scores are emitted when the frozen Teacher P interface cannot accept the registered sigma schedule.")
+                  note="No variant scores are emitted when the sealed archive lacks the required single-channel waveforms and quiet S_nn arrays.")
     (RESULTS / "probe_status.json").write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8")
     print("::notice::operator_smoke=passed", flush=True)
     print("::notice::variants=" + result["status"], flush=True)

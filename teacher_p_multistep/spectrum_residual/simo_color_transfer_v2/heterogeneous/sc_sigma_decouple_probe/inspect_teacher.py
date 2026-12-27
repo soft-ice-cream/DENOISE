@@ -20,12 +20,9 @@ def parseval_test():
     quiet = rng.normal(0.0, np.sqrt(sigma2), size=(256, N))
     y = np.fft.rfft(quiet, axis=-1, norm="ortho")
     raw = np.mean(np.abs(y) ** 2, axis=0)
-    corrected = raw.copy()
-    if N % 2 == 0:
-        corrected[1:-1] *= 2.0
-    else:
-        corrected[1:] *= 2.0
-    ratio = float(np.mean(corrected) / sigma2)
+    # S_nn is E|N(f)|^2 under the orthonormal one-sided rfft convention.
+    # The factor two belongs only to the real-series energy identity below.
+    ratio = float(np.mean(raw) / sigma2)
     energy_lhs = np.sum(quiet * quiet, axis=-1)
     energy_rhs = np.abs(y[:, 0]) ** 2 + np.abs(y[:, -1]) ** 2 + 2.0 * np.sum(np.abs(y[:, 1:-1]) ** 2, axis=-1)
     energy_error = float(np.max(np.abs(energy_lhs - energy_rhs) / np.maximum(energy_lhs, 1e-15)))
