@@ -1,0 +1,82 @@
+name: Sigma decouple probe
+on:
+  workflow_dispatch:
+    inputs:
+      stage:
+        type: choice
+        required: true
+        options: [release, verify]
+permissions:
+  contents: read
+env:
+  A: teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_sigma_decouple_probe
+defaults:
+  run:
+    shell: bash
+jobs:
+  audit:
+    if: inputs.stage == 'release'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_sigma_decouple_probe/
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_5db_mainline/results/method_ledger.csv
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/single.py
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_quiet/qe_core.py
+            /teacher_p_multistep/sampler.py
+            /teacher_p/model.py
+      - run: git pull --ff-only origin main && test -z "$(git status --porcelain)" && test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install -q numpy==2.2.6 pandas==2.2.3
+      - run: |
+          cd "$A"
+          python -P -u inspect_teacher.py
+          python -P -u run_probe.py
+          python -P -u audit.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: sigma-decouple-probe
+          path: ${{ env.A }}
+          if-no-files-found: error
+          retention-days: 30
+          overwrite: true
+  proof:
+    needs: audit
+    if: always() && (inputs.stage == 'verify' || (needs.audit.result == 'success' && inputs.stage == 'release'))
+    permissions:
+      contents: write
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_sigma_decouple_probe/
+      - run: git pull --ff-only origin main && test -z "$(git status --porcelain)" && test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install -q numpy==2.2.6 pandas==2.2.3
+      - uses: actions/download-artifact@v4
+        if: inputs.stage == 'release'
+        with:
+          name: sigma-decouple-probe
+          path: ${{ env.A }}
+      - run: |
+          cd "$A"
+          python -P -u verify.py ${{ inputs.stage }}
+      - if: inputs.stage == 'release'
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$GITHUB_SHA"
+          git add -f --sparse "$A/results" "$A/SEAL.json" "$A/RESULTS_REPORT.md" "$A/DECISION.md"
+          git diff --cached --check
+          git commit -m "Publish sigma decouple probe preflight"
+          git push origin HEAD:main
+          test "$(git rev-parse HEAD)" = "$(git ls-remote origin refs/heads/main | cut -f1)"
