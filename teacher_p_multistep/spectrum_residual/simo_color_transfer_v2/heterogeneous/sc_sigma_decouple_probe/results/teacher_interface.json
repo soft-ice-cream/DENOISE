@@ -17,7 +17,7 @@
     "sampler_steps": 4
   },
   "frozen_scmc_adapter": {
-    "fixed_sigma_003": false,
+    "fixed_sigma_003": true,
     "sigma_argument": false
   },
   "data_inventory": {
