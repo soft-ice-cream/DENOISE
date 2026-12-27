@@ -119,7 +119,13 @@ def verify():
         close(weak.size().reindex(w.fid,fill_value=0),w[side+'weak'])
         close(weak['h'+side].sum().reindex(w.fid,fill_value=0),w[side+'weak_joint'])
     probe=q[(q.kind=='Probe')&(q.contrast=='ST-Ws')]
-    assert len(probe)==1152 and (probe.UJ==8).all() and (probe.BJ==8).all()
+    # Eight is a panel mean. Each parent has its own truth set.
+    assert len(probe)==1152 and probe.R.mean()==8
+    all_probe=q[q.kind=='Probe']
+    close(all_probe.UJ,all_probe.R)
+    close(all_probe.BJ,all_probe.R)
+    truth_counts=probe.groupby('uid').R.first().value_counts().sort_index()
+    assert probe.groupby('uid').R.nunique().eq(1).all()
     for row in earlier('all_probe').itertuples():
         if row.model in ['ST','Ws','raw']:
             x=q[(q.kind=='Probe')&(q.contrast==('ST-raw' if row.model=='ST' else 'Ws-raw'))]
@@ -127,6 +133,7 @@ def verify():
             close([x[c+'unmatched'].mean(),x[c+'extra'].mean()],[row.unmatched,row.extra])
     err=abs(pp-(d.same+d.switch+d.entry+d.free)).max()
     return dict(folds=len(d),references=len(r),flow_rows=len(e),fixed_rows=len(f),events=events,
+                probe_parents_by_R={str(k):int(n) for k,n in truth_counts.items()},
                 input_files=len(inputs),original_intervals=matched,max_abs_error_pp=float(err))
 
 if __name__=='__main__':
