@@ -5,7 +5,7 @@ on:
       stage:
         type: choice
         required: true
-        options: [core, field, frame, stress]
+        options: [core, field, frame, stress, reduce]
 permissions:
   contents: read
   actions: read
@@ -289,3 +289,55 @@ jobs:
           if-no-files-found: error
           overwrite: true
           retention-days: 30
+  reduce:
+    if: inputs.stage == 'reduce'
+    runs-on: ubuntu-24.04
+    permissions:
+      actions: read
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_chain_audit/book.py
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_root_trace/*.py
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_root_trace/INPUTS.json
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support/checked.py
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support/artifacts/[TF]*/*/complex.npz
+      - run: git pull --ff-only origin main && test -z "$(git status --porcelain)" && test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: sc-*
+          github-token: ${{ github.token }}
+          run-id: 52063523948
+          path: ${{ runner.temp }}/blocks/
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: sc-*
+          github-token: ${{ github.token }}
+          run-id: 52064054316
+          path: ${{ runner.temp }}/blocks/
+      - run: |
+          mkdir "$A/artifacts"
+          for src in "$RUNNER_TEMP"/blocks/sc-*; do
+            mv "$src" "$A/artifacts/${src##*sc-}"
+          done
+          python -m pip install -q numpy==2.2.6 pandas==2.2.3 scipy==1.15.3
+          cd "$A"
+          export PYTHONPATH=.:../mc_chain_audit:../mc_root_trace:../mc_pole_support
+          python -P -u ../mc_pole_support/checked.py aggregate_sc.py
+          du -sh artifacts summary
+      - run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          test "$(git rev-parse HEAD)" = "$(git ls-remote origin refs/heads/main | cut -f1)"
+          git add --sparse -f "$A/artifacts" "$A/summary" "$A/MANIFEST.json"
+          git commit -m "Seal scalar inference and joint EMA factorial results $GITHUB_RUN_ID"
+          git -c http.postBuffer=524288000 push origin HEAD:main
+          test "$(git rev-parse HEAD)" = "$(git ls-remote origin refs/heads/main | cut -f1)"
+          echo "::notice::Released $(git rev-parse HEAD)"
