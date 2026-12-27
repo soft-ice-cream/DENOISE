@@ -1,0 +1,8 @@
+{
+  "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/MANIFEST.json": "484b329dcf0caa4e3b67d9e9dd799b983b66541300d180c9a03b630c357086b0",
+  "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/INPUTS.json": "26fe21c7fb78ef74ffb297f3ee811662e20ce667c0c80d2ea4c559a0d2f3fbfe",
+  "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/summary/conditions.csv": "7aecf5157b113f34bfc8c88dd53f2126968bb24d6fdf4e59ee76c972740147ec",
+  "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/summary/intervals.csv": "534252b584ca2b05698ed51c5095c25b88ef83614b958b5b627f2677b0e5fba0",
+  "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/summary/flat.csv": "f79f4756baaa10e2569be89238743575398be5b196dcffea2b06d5e0419c3a7a",
+  "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/summary/guard.csv": "c8b0e7db78ec4fe7bdcd17ce86b662065bace3006ca8cc8c65c7ed2654d7dcdd"
+}

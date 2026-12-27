@@ -1,0 +1,29 @@
+{
+  "checks": {
+    "branch": "route_A_candidate",
+    "residual_available": false,
+    "rows": 120
+  },
+  "code": {
+    "PLAN.md": "ad7598aed9ab990c1945314ddbb096112be27af608bbe822c3f87b5838d76fd6",
+    "audit.py": "04a466ee66cb5fb52e26f54dd219d7396d2acdc5abf4f1897b302a4011ce4da4",
+    "verify.py": "6dd0d99904227f9fbe84948369f8463bd2e78dbca93496cc7c45074ebad501f2"
+  },
+  "commit": "aac2ae21c6c4330a3737fbfa863222148a508ff8",
+  "files": {
+    "decision.json": "8e74dedf5ddc9795060b52ac16ff91bc5d7e633367a2363e344157b2514eaaf7",
+    "inputs.json": "6e66cec499bd7196a9a7230f19651da30fa970247edc965bb2e727b2ab393c58",
+    "method_ledger.csv": "962a09437fa73fbb5ffefebd401ecdb7ba169bce1723e37e27a68dd3f661d65d",
+    "residual_features.csv": "8d5eb8fa5d09a90d43ebfcc7a6cfa317b5c64536f41185546398b5881a873505",
+    "root_delta.csv": "cd2b819b86fa6a9a9ac89c907e8f04cb9afeb1a395c84380acfaff7bc70ea95e",
+    "snr_status.csv": "3a8cf20e56b9fdd21ef7eafa3f5148cd5c2054bae62dfd217ac2503dc2f2dadb",
+    "spectrum_summary.csv": "9bdd6f43a11abc5225c55f791765de74ad7cf1c0aef0fefe03c795078e103164"
+  },
+  "forward": 0,
+  "h1": 0,
+  "lsfd": 0,
+  "plscf": 0,
+  "run": "52115945423",
+  "teacher": 0,
+  "training": 0
+}

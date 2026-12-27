@@ -1,0 +1,4 @@
+db,status,rows
+10,not_archived,0
+20,archived,72
+30,archived,216
