@@ -84,8 +84,8 @@ def one(uid,spectrum,holdout,calls,scores):
                drift=abs(a['freq'][i]-b['freq'][j]),exclusive=1,group='Ws_repeat')
         r['truth_dist']=nearest(r['fmid'],a['true']);r['raw_dist']=nearest(r['fmid'],a['raw'])
         r.update(band=band(r['fmid']),ws_all_dist=np.nan,truth_bin=distbin(r['truth_dist']),raw_bin=distbin(r['raw_dist']),
-        rows.append(r)
                  ws_near_bin='self',drift_bin='[0,2)' if r['drift']<2 else '[2,4)' if r['drift']<4 else '[4,8]')
+        rows.append(r)
     for side in 'OV':
         for method in METHODS:
             ep=e[side,method]
