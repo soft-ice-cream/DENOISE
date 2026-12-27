@@ -46,7 +46,7 @@ jobs:
         if: inputs.stage == 'release'
         with:
           name: localization
-          path: \$\{\{ env.A \}\}/results
+          path: ${{ env.A }}/results
           if-no-files-found: error
           retention-days: 10
           overwrite: true
@@ -74,10 +74,10 @@ jobs:
         if: inputs.stage == 'release'
         with:
           name: localization
-          path: \$\{\{ env.A \}\}/results
+          path: ${{ env.A }}/results
       - run: |
           cd "$A"
-          python -P -u verify.py \$\{\{ inputs.stage \}\}
+          python -P -u verify.py ${{ inputs.stage }}
       - if: inputs.stage == 'release'
         run: |
           git config user.name 'github-actions[bot]'
