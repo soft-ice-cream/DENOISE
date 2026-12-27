@@ -85,8 +85,12 @@ def one(uid,spectrum,holdout,calls,scores):
         r['truth_dist']=nearest(r['fmid'],a['true']);r['raw_dist']=nearest(r['fmid'],a['raw'])
         r.update(band=band(r['fmid']),ws_all_dist=np.nan,truth_bin=distbin(r['truth_dist']),raw_bin=distbin(r['raw_dist']),
                  ws_near_bin='self',drift_bin='[0,2)' if r['drift']<2 else '[2,4)' if r['drift']<4 else '[4,8]')
-        rows.append(r)
-    return rows
+    for side in 'OV':
+        for method in METHODS:
+            ep=e[side,method]
+            for k in sorted(ep['extra']):
+                cands.append(dict(uid=uid,spectrum=spectrum,holdout=holdout,cluster=uid//8,model=method,side=side,index=k,freq=float(ep['freq'][k]),truth_dist=nearest(ep['freq'][k],ep['true']),raw_dist=nearest(ep['freq'][k],ep['raw'])))
+    return rows,cands
 def main():
     verify_inputs();rows=[];cands=[]
     for uid in range(645600,645696):
