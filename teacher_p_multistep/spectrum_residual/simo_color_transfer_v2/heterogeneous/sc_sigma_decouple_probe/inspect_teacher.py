@@ -52,12 +52,13 @@ def main():
     model_text = TEACHER_MODEL.read_text(encoding="utf-8") if TEACHER_MODEL.exists() else ""
     has_single_signature = bool(re.search(r"def\s+single\s*\(\s*net\s*,\s*heads\s*,\s*y\s*,\s*S\s*\)", single_text))
     has_single_channel_shapes = "y.shape[-1]==2048" in single_text and "S.shape==(*y.shape[:-1],1025)" in single_text
-    fixed_sigma_literal = bool(re.search(r"torch\.full\(\(len\(y\),\)\s*,\s*\.03", qe_text))
     native_predict = bool(re.search(r"def\s+predict\s*\([^\n]*sigma", sampler_text))
     native_predict_stages = "def predict_stages" in model_text
     has_sigma_argument = native_predict or native_predict_stages
     has_native_schedule = "STEPS = 4" in sampler_text and "schedule =" in sampler_text
     frozen_adapter_sigma = bool(re.search(r"def\s+odd_teacher\s*\([^\n]*\)", qe_text) and "0.03" in qe_text)
+    frozen_adapter_sigma = frozen_adapter_sigma or ("from qe_core import odd_teacher" in single_text and "odd_teacher(net,v)" in single_text)
+    fixed_sigma_literal = bool(re.search(r"torch\.full\(\(len\(y\),\)\s*,\s*\.03", qe_text)) or frozen_adapter_sigma
     scale_match = re.search(r"ACCELERATION_SCALE\s*=\s*([0-9.]+)", model_text)
     sigma_match = re.search(r"SIGMA_MIN,\s*SIGMA_MAX\s*=\s*np\.float32\(([^)]+)\),\s*np\.float32\(([^)]+)\)", model_text)
     acceleration_scale = float(scale_match.group(1)) if scale_match else None
