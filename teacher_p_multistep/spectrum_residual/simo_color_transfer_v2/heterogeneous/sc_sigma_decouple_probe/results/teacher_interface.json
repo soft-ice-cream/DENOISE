@@ -23,8 +23,11 @@
   "data_inventory": {
     "raw_waveform_files": 0,
     "quiet_snn_files": 0,
+    "missing_waveforms": true,
+    "missing_quiet_segments": true,
+    "missing_h1": true,
     "available": false,
-    "reason": "summary/calls/vectors archive has no recoverable y or quiet S_nn arrays"
+    "reason": "summary/calls/vectors archive has no recoverable y, quiet S_nn arrays or H1 waveforms"
   },
   "single_channel": {
     "signature": true,
@@ -32,8 +35,15 @@
     "cross_channel_input": false
   },
   "normalization": {
-    "teacher_input": "z = 0.03 * u / s[:, None]",
-    "teacher_output": "0.5*(positive-negative) * s[:, None] / 0.03",
+    "acceleration_scale": 69332.40595134764,
+    "native_teacher_input": "y_physical / ACCELERATION_SCALE",
+    "native_teacher_sigma": "sigma_physical / ACCELERATION_SCALE",
+    "native_teacher_output": "x_normalized * ACCELERATION_SCALE",
+    "native_sigma_bounds": [
+      0.003,
+      1.0
+    ],
+    "legacy_scmc_adapter": "single.py uses z=0.03*u/s and rescales by s/0.03",
     "noise_spectrum_shape": [
       1025
     ],
