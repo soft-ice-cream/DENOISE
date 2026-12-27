@@ -54,8 +54,8 @@ def endpoint(d,calls,scores,bank,truth,batch,method,holdout):
 def one(uid,spectrum,holdout,calls,scores):
     part=f'Q{uid//8-80700:02d}';d=SC/'artifacts'/part/str(uid);old=OLD/'artifacts'/part/str(uid)
     calls=calls[(calls.uid==uid)&(calls.kind=='Probe')&(calls.db==30)&(calls.cal=='L16')&(calls.spectrum==spectrum)]
-    scores=scores[(scores.uid==uid)&(scores.kind=='Probe')&(scores.db==30)&(scores.cal=='L16')&(scores.spectrum==spectrum)]
-    assert set(calls.batch)=={'O','V'} and len(scores)==4, (uid,spectrum,sorted(calls.batch.unique()),len(scores),scores[['method','gate','archive']].to_dict('records'))
+    scores=scores[(scores.uid==uid)&(scores.kind=='Probe')&(scores.db==30)&(scores.cal=='L16')&(scores.spectrum==spectrum)&(scores.gate==3)&(scores.archive==0)]
+    assert set(calls.batch)=={'O','V'} and len(scores)==4
     with np.load(d/'vectors.npz') as z,np.load(old/'complex.npz') as truth:
         e={(b,m):endpoint(d,calls,scores,z,truth,b,m,holdout) for b in 'OV' for m in METHODS}
     rows=[];cands=[];maps={}
