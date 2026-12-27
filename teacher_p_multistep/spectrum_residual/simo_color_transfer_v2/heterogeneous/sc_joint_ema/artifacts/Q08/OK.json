@@ -1,0 +1,113 @@
+{
+  "code": {
+    "INPUTS.json": "26fe21c7fb78ef74ffb297f3ee811662e20ce667c0c80d2ea4c559a0d2f3fbfe",
+    "PLAN.md": "0b6a7ab109ecb4e6df7d18c50771d016939aa7968537844e40f6cb86d6b7f11a",
+    "PROTOCOL.md": "ec0e24eae9d189518d25ad6ef5d682491642ff3820c410bc57d03019cf4e5e2e",
+    "bench.py": "8c18288ab6a81f3a70c36579cc1eafe5259d71d57bcc1eb183796510908cdf49",
+    "single.py": "3c778beed9ae3f225863cd134fb803c326d3f506ab38f8c3dc3188ee678d279b"
+  },
+  "commit": "54f91e88480930bd0af1c337a69e8f1ab53904b2",
+  "files": {
+    "645664/calls.csv.gz": "97344f2c30fb777c34b03bc386d386f0896484b0e89bc2e36534afe034134631",
+    "645664/flat.csv.gz": "5fcbb7d760b513a4c95293fefd58438cc682e27b9da7e1ee598bdd6574337ad0",
+    "645664/poles.csv.gz": "8bb640e233c651968cb7b9d6af22a7da915797f6cfa7827b15d75a1cd33124d9",
+    "645664/reference.csv.gz": "275e1163c0915526dfab4d411720f0ccc417be6a9de74bd6855c44acffc79f60",
+    "645664/scores.csv.gz": "026b19b5f847927d30f880a62a3d22eef55d1bccca965e70712770de1ab4a625",
+    "645664/vectors.npz": "7edc18510d4eef586ec9d9ec9c6fcd88a92b359d305bf1302c4f548cf89418a4",
+    "645665/calls.csv.gz": "7ee36b3ebf4106b7160d32f0a093145aabfb97d1d2a87ab9c0786e5187f89525",
+    "645665/flat.csv.gz": "8436d58e0d8920db7bdf4f6b82456d081b7c819f2e43066bc135574b78ae408b",
+    "645665/poles.csv.gz": "f5f5482b108b53154917c3cbbd2e6727bd45591d139f0666459e0f3e65494fee",
+    "645665/reference.csv.gz": "c49c4d074dc05d0d24094c247f723c975719104e13d025727b2ca6472dbabbb7",
+    "645665/scores.csv.gz": "2b5c1bfc2c40b3236c80b672c8946a373cc39551a52200105db1c8c1e7bccbc4",
+    "645665/vectors.npz": "01273ef9bce98ba793033f17049e816710b2c6a57bf15aedcdf27a7ad1680ab5",
+    "645666/calls.csv.gz": "e3a60a4f8338e080faa60ea29e0ac8e16a63c8a69795121870b78f51aefdab45",
+    "645666/flat.csv.gz": "c2ce5eb8cbdd0ba5e355182365ba5dda5f9e68ddc199cae09c28082c10f56a19",
+    "645666/poles.csv.gz": "4697cdf923198bd75c8f153ad24b951740b321d7b43494767f11aab6b0444535",
+    "645666/reference.csv.gz": "2b5806fcd8753c93d0991c7366e5ce8f92f6a5219cabbca7bf68c1e0fcd6d06e",
+    "645666/scores.csv.gz": "f179b7665d2b977c4b8083618b11c454e9d663712b437b342a16588e510d0354",
+    "645666/vectors.npz": "f43376260129ccaaa08ee9e079de3fb82bbdd6bf4a6bcf885bb740d9d0392fde",
+    "645667/calls.csv.gz": "50ad1204c5180263d973b6a38d891bde8dff8576597d20ec109729fff9801eb2",
+    "645667/flat.csv.gz": "a6990fe35664ab849799787e87ae08c4dac5fceb3bf7f67beb1c901a59376ffb",
+    "645667/poles.csv.gz": "72a0212884af4d182c1dd9df0bcb9e8b34fd8f5f8077425c2df2ca9f453583c8",
+    "645667/reference.csv.gz": "b5711296af19bae56e426d2dc3f7ea36626b0217412159aeb65ee8a93392d409",
+    "645667/scores.csv.gz": "8b17ff9f2ad52b02214da96ef52047511873ff3938951289bf528479a0265dc5",
+    "645667/vectors.npz": "b799d3dde191e0c9ea24e31b1dae2d8088433b6996113579cbe4626288bb4364",
+    "645668/calls.csv.gz": "0b9be99b9a10965995d2a4d3b920fe3db3e4b81acae2edfc54de003954ca0398",
+    "645668/flat.csv.gz": "656673acf8f68cc5301d2dc2791918fb635a75b804a7a59bea42f0dd40e3a201",
+    "645668/poles.csv.gz": "7eb5554c1d20d680eaefc74be7ac93788c1fc89124b817a6f6034b8a0a8d7cbd",
+    "645668/reference.csv.gz": "c2ebd478fbfd695210ca841e5b84e0e7703d58da5952d56cd7df9511023aae95",
+    "645668/scores.csv.gz": "49a6be9c6013755d24da6878748f694baf90d4cfd512716ca8b1e1e88fcebca1",
+    "645668/vectors.npz": "6dfd6761e811f8bd0c3da173f2eb52f1551a577f2d75ce0730b380bc4b7b1224",
+    "645669/calls.csv.gz": "4081bec4a9b3ae03aabdde4cc0dc0eecec01eba424eff04701d30c017fa2a64c",
+    "645669/flat.csv.gz": "6b8cfa9f4d7d838ab28807e3963297157d2ec5b852a0d2e81f36c8a9bc5f7fe0",
+    "645669/poles.csv.gz": "5f8027bf925e216165b2bfc1e13d611c3ffa93b483bca986e1c8b017b0af9c33",
+    "645669/reference.csv.gz": "c59bb0e4b606c9b857ce8d3d7d6d79f41456fb2ac6bfd8bda18a78ae046e5ce1",
+    "645669/scores.csv.gz": "38da7af882548436ae0f60fcc236b47f9427fd79ffdd6f45901b6f74e0007b00",
+    "645669/vectors.npz": "c0af653a5e554699889e656bfcaca4e4dc0dd8d5f4826a13926b3c99250dec8d",
+    "645670/calls.csv.gz": "5d8449fb58d6347fe2f2e31dd09ceacde2507952188b3f55c31408b1855b881b",
+    "645670/flat.csv.gz": "ddfde29c2104cb92389c40289520020672356868576d800e3ef447ca14b1621a",
+    "645670/poles.csv.gz": "70bdcf8b3961f5fb889dec4d8a520f0e8ef6e36e830cdc2144c3264ddc2debcc",
+    "645670/reference.csv.gz": "f5ccf9404c4b6d7270110ccd8fe1ef73995eb6ef57832e6f7685f97700b88d35",
+    "645670/scores.csv.gz": "ec9bba856737a8258785095f1a36f6f796b423e14aee20a361509136e29d7f2f",
+    "645670/vectors.npz": "7765569c8a842a6f8ec6fd0ba41a2bda34ed4c429dbf0b8fd2f6ba489edf2272",
+    "645671/calls.csv.gz": "2192bf4deddaec5b6ee0bbce2cdce42f8b837d169631ac7e6852662d617802e5",
+    "645671/flat.csv.gz": "0e1c0db2c20706fd75802783eb9077e557122d4075e2b5054b6527b8a5ad79ea",
+    "645671/poles.csv.gz": "1dbdc9df4221767263cb8da282fb77b849bf42dfd15183a5660b2e8d8aa84389",
+    "645671/reference.csv.gz": "a4f4fa0d12f6baee42225e4f85714be49efbdc2e9fcbf66289c5dfe216b718ec",
+    "645671/scores.csv.gz": "8769911ccae8e80347b3208486814fe0463ed79c6bfe0eba63ff8b82d87f442b",
+    "645671/vectors.npz": "f4240e90f0e701664352feb8a935000d4ea605ff1421d2400d2f4f9bbaac3e16"
+  },
+  "ledger": [
+    {
+      "cpu": 30.178491166000004,
+      "nfe": 672,
+      "seconds": 31.384145498275757,
+      "uid": 645664
+    },
+    {
+      "cpu": 29.547598883999996,
+      "nfe": 672,
+      "seconds": 30.052708864212036,
+      "uid": 645668
+    },
+    {
+      "cpu": 29.566668846999995,
+      "nfe": 672,
+      "seconds": 30.33842706680298,
+      "uid": 645665
+    },
+    {
+      "cpu": 29.624828526,
+      "nfe": 672,
+      "seconds": 30.16378140449524,
+      "uid": 645669
+    },
+    {
+      "cpu": 29.397589821,
+      "nfe": 672,
+      "seconds": 30.062795877456665,
+      "uid": 645666
+    },
+    {
+      "cpu": 29.359657112,
+      "nfe": 672,
+      "seconds": 29.98826241493225,
+      "uid": 645670
+    },
+    {
+      "cpu": 30.520506477999998,
+      "nfe": 672,
+      "seconds": 30.928366899490356,
+      "uid": 645667
+    },
+    {
+      "cpu": 30.011487600000002,
+      "nfe": 672,
+      "seconds": 30.580979585647583,
+      "uid": 645671
+    }
+  ],
+  "nfe": 5376,
+  "run": "52063523948",
+  "updates": 0
+}

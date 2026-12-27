@@ -1,0 +1,17 @@
+panel,method,n,mismatch
+F,A0,288,0
+F,A1,288,0
+F,MC,288,0
+F,Tune0,288,0
+F,Tune1,288,0
+F,Wjoint,384,0
+F,raw,384,0
+Q,Wjoint,3840,0
+Q,raw,3840,0
+T,A0,108,0
+T,A1,108,0
+T,MC,108,0
+T,Tune0,108,0
+T,Tune1,108,0
+T,Wjoint,144,0
+T,raw,144,0

@@ -1,0 +1,327 @@
+{
+  "blocks": {
+    "F0": {
+      "bytes": 25468603,
+      "commit": "7723bece0cb0590dca61c6dd90b4903e5feca9f4",
+      "rows": 9216,
+      "run": "52064054316",
+      "sha256": "2b4c4ae9497764f50abfdf6e6a09fc2ab88d426589cf60900baa07b625b25168"
+    },
+    "F1": {
+      "bytes": 27451790,
+      "commit": "7723bece0cb0590dca61c6dd90b4903e5feca9f4",
+      "rows": 9216,
+      "run": "52064054316",
+      "sha256": "887ff3e6804bbcd8026b92d6c37d2bda667b4625fd88258b933288902f6ccc0c"
+    },
+    "F2": {
+      "bytes": 26862071,
+      "commit": "7723bece0cb0590dca61c6dd90b4903e5feca9f4",
+      "rows": 9216,
+      "run": "52064054316",
+      "sha256": "387cf6bae7a5735b8231c2a9d93f2d6d88c9b2fe02543bae640cb5f075a66018"
+    },
+    "F3": {
+      "bytes": 25486464,
+      "commit": "7723bece0cb0590dca61c6dd90b4903e5feca9f4",
+      "rows": 9216,
+      "run": "52064054316",
+      "sha256": "2a0c801755f1b78df5fb3db9e1fe61c7a53380e0b1e5a510e44dbbd8cc246c52"
+    },
+    "Q00": {
+      "bytes": 38572889,
+      "commit": "54f91e88480930bd0af1c337a69e8f1ab53904b2",
+      "rows": 5376,
+      "run": "52063523948",
+      "sha256": "b77fedcbfdf4541155014e046aa7326a2881dedb948c9474749dee8c8b5e7564"
+    },
+    "Q01": {
+      "bytes": 38715153,
+      "commit": "54f91e88480930bd0af1c337a69e8f1ab53904b2",
+      "rows": 5376,
+      "run": "52063523948",
+      "sha256": "6403e52340c56abdb05f124a22a3ccb324169df042d358742b5821568903f3b1"
+    },
+    "Q02": {
+      "bytes": 38675194,
+      "commit": "54f91e88480930bd0af1c337a69e8f1ab53904b2",
+      "rows": 5376,
+      "run": "52063523948",
+      "sha256": "424c0ac033482c9f2922ad99b478545296b97148035f2a81f7942d44a25a2ff3"
+    },
+    "Q03": {
+      "bytes": 38717231,
+      "commit": "54f91e88480930bd0af1c337a69e8f1ab53904b2",
+      "rows": 5376,
+      "run": "52063523948",
+      "sha256": "8ad204dfd5fa946bf2038c805b48abffa898c8638f23de7981546c5a35f0a7fe"
+    },
+    "Q04": {
+      "bytes": 38608124,
+      "commit": "54f91e88480930bd0af1c337a69e8f1ab53904b2",
+      "rows": 5376,
+      "run": "52063523948",
+      "sha256": "b2a252fc8a2d2b0d9886cf433292da3703cc40b9977b301ee81b12f0a90b75ae"
+    },
+    "Q05": {
+      "bytes": 38680419,
+      "commit": "54f91e88480930bd0af1c337a69e8f1ab53904b2",
+      "rows": 5376,
+      "run": "52063523948",
+      "sha256": "77bbccc6faf700f9b1a46f16bb47f3d172cb9c015a4281c1b9031fde01e2f2fc"
+    },
+    "Q06": {
+      "bytes": 38706827,
+      "commit": "54f91e88480930bd0af1c337a69e8f1ab53904b2",
+      "rows": 5376,
+      "run": "52063523948",
+      "sha256": "934dff3b4a5293bc98833b693294e6a9c0e0440a7127be424e678065e9702787"
+    },
+    "Q07": {
+      "bytes": 38693558,
+      "commit": "54f91e88480930bd0af1c337a69e8f1ab53904b2",
+      "rows": 5376,
+      "run": "52063523948",
+      "sha256": "4a6c433ee2278c213bea4fb29c221593ce0c7f890a0c13a66e8b1b7eca18500c"
+    },
+    "Q08": {
+      "bytes": 38610574,
+      "commit": "54f91e88480930bd0af1c337a69e8f1ab53904b2",
+      "rows": 5376,
+      "run": "52063523948",
+      "sha256": "74c8787b77d3f8ccd146999693440d18fd7e75c2b0b8233fc8af5df1eff277b8"
+    },
+    "Q09": {
+      "bytes": 38721113,
+      "commit": "54f91e88480930bd0af1c337a69e8f1ab53904b2",
+      "rows": 5376,
+      "run": "52063523948",
+      "sha256": "735109d23dbf5c7605319582453d9a6b74d3edc12466f8d86a36e2f326e732be"
+    },
+    "Q10": {
+      "bytes": 38608135,
+      "commit": "54f91e88480930bd0af1c337a69e8f1ab53904b2",
+      "rows": 5376,
+      "run": "52063523948",
+      "sha256": "0551ecd8338c8593b0a9f5b7681fcd6d1ead4e02a82b16ad630e66b1513977a8"
+    },
+    "Q11": {
+      "bytes": 38608570,
+      "commit": "54f91e88480930bd0af1c337a69e8f1ab53904b2",
+      "rows": 5376,
+      "run": "52063523948",
+      "sha256": "b6c92c55c40ec5bd8963baab0d82d1e8f64f8e407543f58b2ca7dbef9a0e4137"
+    },
+    "S00": {
+      "bytes": 71527675,
+      "commit": "7723bece0cb0590dca61c6dd90b4903e5feca9f4",
+      "rows": 9984,
+      "run": "52064054316",
+      "sha256": "78fcd75992dbeb44811e6fc3a6a842a78275914ff60d4de77f6bab28b5a46b90"
+    },
+    "S01": {
+      "bytes": 71540885,
+      "commit": "7723bece0cb0590dca61c6dd90b4903e5feca9f4",
+      "rows": 9984,
+      "run": "52064054316",
+      "sha256": "8daa908a5b180da37194abb94a8a5bea0c57744544ee3ca43701a8bc49fd5864"
+    },
+    "S02": {
+      "bytes": 71559116,
+      "commit": "7723bece0cb0590dca61c6dd90b4903e5feca9f4",
+      "rows": 9984,
+      "run": "52064054316",
+      "sha256": "f179094de03dba9b011dbda3936714de0e879624fb3b561648c41c61e9fc0082"
+    },
+    "S03": {
+      "bytes": 71648386,
+      "commit": "7723bece0cb0590dca61c6dd90b4903e5feca9f4",
+      "rows": 9984,
+      "run": "52064054316",
+      "sha256": "8ee6409903a2f82824088e459ff1b24ab0307370ca8867289a318f0ff5cf0b36"
+    },
+    "S04": {
+      "bytes": 71370288,
+      "commit": "7723bece0cb0590dca61c6dd90b4903e5feca9f4",
+      "rows": 9984,
+      "run": "52064054316",
+      "sha256": "8e648ddcefb990544efd7a71689f6e9f96e5b419c3416f1e9dcf13914a452de7"
+    },
+    "S05": {
+      "bytes": 71593175,
+      "commit": "7723bece0cb0590dca61c6dd90b4903e5feca9f4",
+      "rows": 9984,
+      "run": "52064054316",
+      "sha256": "d24604bff35126915798cff0f18268078c13e48b5e5198d1e032efdb3ee1e3a2"
+    },
+    "S06": {
+      "bytes": 71557437,
+      "commit": "7723bece0cb0590dca61c6dd90b4903e5feca9f4",
+      "rows": 9984,
+      "run": "52064054316",
+      "sha256": "f6c6014902a0119525a4a36cfac6af388d6d5590d14da03df24c8f1201153861"
+    },
+    "S07": {
+      "bytes": 71428567,
+      "commit": "7723bece0cb0590dca61c6dd90b4903e5feca9f4",
+      "rows": 9984,
+      "run": "52064054316",
+      "sha256": "8b92e3868c0172a298c8bb22d0eb75a5efa99466c58b2e06deee4cc6d48c9932"
+    },
+    "S08": {
+      "bytes": 71339959,
+      "commit": "7723bece0cb0590dca61c6dd90b4903e5feca9f4",
+      "rows": 9984,
+      "run": "52064054316",
+      "sha256": "6ceb6947c59239f22c96c63a12a327558403e54adab5886f0b435beba48b6e44"
+    },
+    "S09": {
+      "bytes": 71505327,
+      "commit": "7723bece0cb0590dca61c6dd90b4903e5feca9f4",
+      "rows": 9984,
+      "run": "52064054316",
+      "sha256": "0d771dea5cd4b54f215633d12c09aa353687aab671e0c03ae80f92887c5baf4b"
+    },
+    "S10": {
+      "bytes": 71516182,
+      "commit": "7723bece0cb0590dca61c6dd90b4903e5feca9f4",
+      "rows": 9984,
+      "run": "52064054316",
+      "sha256": "c6fdde9f65222c7c39dc9266875bd200b56e23c4f75759339c431a48aa6db048"
+    },
+    "S11": {
+      "bytes": 71368264,
+      "commit": "7723bece0cb0590dca61c6dd90b4903e5feca9f4",
+      "rows": 9984,
+      "run": "52064054316",
+      "sha256": "1f6bf7b576a757399942c137b6f11a00e51cb7604f42730dac6a25ade87169f2"
+    },
+    "T0": {
+      "bytes": 9242368,
+      "commit": "7723bece0cb0590dca61c6dd90b4903e5feca9f4",
+      "rows": 6912,
+      "run": "52064054316",
+      "sha256": "beb1385c601b3e952d546bd9628389ff7bc599c6f216f539c7b864de6796429b"
+    },
+    "T1": {
+      "bytes": 8987131,
+      "commit": "7723bece0cb0590dca61c6dd90b4903e5feca9f4",
+      "rows": 6912,
+      "run": "52064054316",
+      "sha256": "60bf61696228d73638d53e4a7f92a854f1083c8c48876d56ad19eb2177b9dd59"
+    }
+  },
+  "code": {
+    "INPUTS.json": "26fe21c7fb78ef74ffb297f3ee811662e20ce667c0c80d2ea4c559a0d2f3fbfe",
+    "PLAN.md": "0b6a7ab109ecb4e6df7d18c50771d016939aa7968537844e40f6cb86d6b7f11a",
+    "PROTOCOL.md": "ec0e24eae9d189518d25ad6ef5d682491642ff3820c410bc57d03019cf4e5e2e",
+    "aggregate_sc.py": "585b20dfb666dc58c6db55cfc18a82f502deec4bff8186757c83c9670b12bdda",
+    "bench.py": "8c18288ab6a81f3a70c36579cc1eafe5259d71d57bcc1eb183796510908cdf49",
+    "factors.py": "3316fcdb5f33ba19567d5403233065e4f34a74bc5687cdbe07588f061efb049d",
+    "single.py": "3c778beed9ae3f225863cd134fb803c326d3f506ab38f8c3dc3188ee678d279b"
+  },
+  "commit": "a10e4658649439a3dcefaae1ac817c2dc8c9a5d8",
+  "controls": 18,
+  "formal": 235008,
+  "plan": {
+    "blobs": {
+      "../../../../../scripts/ippt_plscf.py": "7da9f109b55e10a77a96a92985915d72fa9a4ffc",
+      "../crosshammer/cross_validation.py": "1dc1e73fd9a13d06e7d3831666be1224133ce059",
+      "../mc_grid_refit/MANIFEST.json": "56c086dc675a495949026ea29ec2da116a0e654e",
+      "../mc_guard/MANIFEST.json": "635cc80c5102079e41b6ceb589cf906f8aac9c5d",
+      "../mc_pole_support/MANIFEST.json": "483b6ec431c761b4defaf9bab673c600c69ac565",
+      "../mc_pole_support/sources.json": "aa0c893dffa8961032877f3c5b5e97d4bbaa0a1a",
+      "PLAN.md": "bdc1f9452d6bef8cabe8221306b9b259e59bae5c"
+    },
+    "bootstrap": [
+      298021,
+      4000
+    ],
+    "head_seeds": [
+      294101,
+      294102
+    ],
+    "mask": 299021,
+    "nfe": [
+      64512,
+      50688,
+      119808
+    ],
+    "parts": [
+      "Q00",
+      "Q01",
+      "Q02",
+      "Q03",
+      "Q04",
+      "Q05",
+      "Q06",
+      "Q07",
+      "Q08",
+      "Q09",
+      "Q10",
+      "Q11",
+      "T0",
+      "T1",
+      "F0",
+      "F1",
+      "F2",
+      "F3",
+      "S00",
+      "S01",
+      "S02",
+      "S03",
+      "S04",
+      "S05",
+      "S06",
+      "S07",
+      "S08",
+      "S09",
+      "S10",
+      "S11"
+    ],
+    "plan": "19a9308366b889a31b3a5bd8899ecc5540d3e30f",
+    "step": 512,
+    "updates": 0
+  },
+  "run": "52065609924",
+  "stats": {
+    "eligible": 11749,
+    "folds": 4368,
+    "lsfd": 1453329,
+    "scores": 155640,
+    "targets": 27684
+  },
+  "summary": {
+    "RX.csv": "73b51950c169c73ddb6b3f95e1260febff5aff95b1377d3960a9b037941de330",
+    "all_probe.csv": "12ff95bd3d75e6a0131a8cc46a6d08d11a3d5abd5ece7bd800a28717fd5431bc",
+    "archive.csv": "91ede9b9f670ce44e969b9bc5fa92e27f52839a6afe19b0916ea0e979051b95b",
+    "bands.csv": "3a41ba0d67e796eab1cd3c9b37ce9733af651b38ce3605ca8716da470d8a1157",
+    "by_seed.csv": "0bc6f608fbaeeff0fbefaaeb96f009e83f4ef33c716001b74bce8b8a8e3c5274",
+    "cells.csv": "879dedeceb016614f83a62284a9bca6945de6de44cab554b120a483e052410f3",
+    "clusters.csv": "dd472155c51d4b4e8b8a332a0e2a93a74972a3c3a834c9b226480788575e1bb3",
+    "conditions.csv": "7aecf5157b113f34bfc8c88dd53f2126968bb24d6fdf4e59ee76c972740147ec",
+    "continuous.csv": "7fe6ab38aceb3ca44837004c94a27ce11f74779afe4ca34e0c26e1112300b32d",
+    "cost.csv": "93970b7b84f5d29b02b64d3054abbe3496e0ede43db32cd3c4ffb625d8fc339e",
+    "effects.csv.gz": "441f6a345321e4394e6c7604aef0a3171b150a8b063d8ea4d267d713decc294c",
+    "event_sites.csv": "8d54afdbe786f70fabb54762fef8e1b224937642e910e2f38ea8d6f9bff8954a",
+    "events.csv": "ce19909e05125d516ef2a77add437144654d35730ba54c7799f2c49e00cbd7fa",
+    "factor_delta.csv": "546609bd8fc0118606d421f97c957ffefe2e30b53690b79e33038ae84a2d5a70",
+    "factor_panel.csv": "e46e60ebac5c3c286b394dd58b9fb0210949ada67fb2fb8d0090b1ab9239755a",
+    "factor_site.csv": "b5d478c00780f0f32c53e1cea8fc2f32db126c320c115241a23711ebfa5a3805",
+    "factor_subset.csv": "8a3b969d369053586aa553b6f030f0c89144faa55de8fc679295fe00b82bc479",
+    "factor_targets.csv": "8194c268f0f3821db434dfeab8e1009b7786b1ab84e28dcea0f43c3cbfe716ba",
+    "field.csv": "2f95d982eb7703616ec82e57c2e659ee8519b6f94cc178704e922e330150a875",
+    "flat.csv": "f79f4756baaa10e2569be89238743575398be5b196dcffea2b06d5e0419c3a7a",
+    "guard.csv": "c8b0e7db78ec4fe7bdcd17ce86b662065bace3006ca8cc8c65c7ed2654d7dcdd",
+    "intervals.csv": "534252b584ca2b05698ed51c5095c25b88ef83614b958b5b627f2677b0e5fba0",
+    "maxima.csv.gz": "e5f4877350ccbcfafacb227de6874a4398b17d5c8eea70cd99c2307e98aaa114",
+    "overview.txt": "e6eae241f05e5a91573685de59dc67190b251a469703c5d2c713f33900dcfb35",
+    "parents.csv": "d4b678d4c52c4d07143618303a13e1c6e5ec5458f9ce1038680ba38811c674a4",
+    "recount.csv": "f4f4618b30c7647a0896a6d5d1dac1e2857dc43d79afd36654e5adc04b1bb69c",
+    "replay.csv": "40edf3ffaa8e4ff170f2378a4ae9d6716d3d4e7f369c38f52cadc22c3aa81290",
+    "shape.csv": "580b2d8d23d6376b17f2f79712bfc05e7d6358a8bb6adb09b27eedf21a15db10",
+    "sites.csv": "d01398a839872321881a34ddc77bddf6c34bf2f675726aa8b349edf4ee9b1400",
+    "subsets.csv": "7926da7ce098181a1be00bf5ad8fa15ae1ca58f93bdc0dcf179011bce52afaf6"
+  },
+  "updates": 0
+}

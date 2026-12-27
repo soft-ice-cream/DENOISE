@@ -1,0 +1,13 @@
+panel,family,category,both,either,fit,nomination
+F,joint,gain,34,35,1,414
+F,joint,lost,13,5,0,87
+F,legacy,gain,30,35,0,408
+F,legacy,lost,2,3,0,99
+F,single,gain,35,56,56,238
+F,single,lost,28,30,21,143
+T,joint,gain,11,5,0,47
+T,joint,lost,11,8,5,87
+T,legacy,gain,6,3,0,42
+T,legacy,lost,24,7,3,96
+T,single,gain,8,7,4,36
+T,single,lost,5,4,4,79
