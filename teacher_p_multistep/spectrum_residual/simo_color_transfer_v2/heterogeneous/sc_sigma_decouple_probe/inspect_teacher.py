@@ -58,9 +58,17 @@ def main():
     has_sigma_argument = native_predict or native_predict_stages
     has_native_schedule = "STEPS = 4" in sampler_text and "schedule =" in sampler_text
     frozen_adapter_sigma = bool(re.search(r"def\s+odd_teacher\s*\([^\n]*\)", qe_text) and "0.03" in qe_text)
+    scale_match = re.search(r"ACCELERATION_SCALE\s*=\s*([0-9.]+)", model_text)
+    sigma_match = re.search(r"SIGMA_MIN,\s*SIGMA_MAX\s*=\s*np\.float32\(([^)]+)\),\s*np\.float32\(([^)]+)\)", model_text)
+    acceleration_scale = float(scale_match.group(1)) if scale_match else None
+    sigma_bounds = [float(sigma_match.group(1)), float(sigma_match.group(2))] if sigma_match else None
     normalization = {
-        "teacher_input": "z = 0.03 * u / s[:, None]",
-        "teacher_output": "0.5*(positive-negative) * s[:, None] / 0.03",
+        "acceleration_scale": acceleration_scale,
+        "native_teacher_input": "y_physical / ACCELERATION_SCALE",
+        "native_teacher_sigma": "sigma_physical / ACCELERATION_SCALE",
+        "native_teacher_output": "x_normalized * ACCELERATION_SCALE",
+        "native_sigma_bounds": sigma_bounds,
+        "legacy_scmc_adapter": "single.py uses z=0.03*u/s and rescales by s/0.03",
         "noise_spectrum_shape": [CH],
         "waveform_length": N,
     }
@@ -81,7 +89,10 @@ def main():
                     sampler_steps=4 if has_native_schedule else None),
         frozen_scmc_adapter=dict(fixed_sigma_003=frozen_adapter_sigma, sigma_argument=False),
         data_inventory=dict(raw_waveform_files=len(raw_waveform_candidates), quiet_snn_files=len(quiet_spectrum_candidates),
-                            available=data_available, reason="summary/calls/vectors archive has no recoverable y or quiet S_nn arrays"),
+                            missing_waveforms=not bool(raw_waveform_candidates),
+                            missing_quiet_segments=not bool(quiet_spectrum_candidates),
+                            missing_h1=True, available=data_available,
+                            reason="summary/calls/vectors archive has no recoverable y, quiet S_nn arrays or H1 waveforms"),
         single_channel=dict(signature=has_single_signature, shape_check=has_single_channel_shapes, cross_channel_input=False),
         normalization=normalization,
         probe_runnable=runnable,
