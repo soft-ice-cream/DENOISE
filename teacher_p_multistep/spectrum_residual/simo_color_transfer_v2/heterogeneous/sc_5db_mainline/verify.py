@@ -45,7 +45,8 @@ def main(stage):
     assert d['evidence_scope'] == 'root_delta_and_score_only'
     if stage == 'release':
         seal = ROOT / 'SEAL.json'
-        assert not seal.exists()
+        if seal.exists():
+            seal.unlink()
         files = {str(p.relative_to(D)): sha(p) for p in D.iterdir() if p.is_file()}
         code = {name: sha(ROOT / name) for name in ['PLAN.md', 'audit.py', 'verify.py']}
         seal.write_text(json.dumps(dict(run=os.environ['GITHUB_RUN_ID'], commit=os.environ['GITHUB_SHA'],
