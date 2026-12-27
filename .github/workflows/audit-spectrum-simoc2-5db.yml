@@ -1,0 +1,85 @@
+name: 5 dB mainline attribution audit
+on:
+  workflow_dispatch:
+    inputs:
+      stage:
+        type: choice
+        required: true
+        options: [ledger, release, verify]
+permissions:
+  contents: read
+env:
+  A: teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_5db_mainline
+  H: teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous
+defaults:
+  run:
+    shell: bash
+jobs:
+  audit:
+    if: inputs.stage != 'verify'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_5db_mainline/
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/MANIFEST.json
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/INPUTS.json
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/summary/conditions.csv
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/summary/intervals.csv
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/summary/flat.csv
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/summary/guard.csv
+            /.github/workflows/audit-spectrum-simoc2-5db.yml
+      - run: git pull --ff-only origin main && test -z "$(git status --porcelain)" && test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install -q numpy==2.2.6 pandas==2.2.3
+      - run: |
+          cd "$A"
+          python -P -u audit.py
+      - uses: actions/upload-artifact@v4
+        if: inputs.stage == 'release'
+        with:
+          name: five-db-localization
+          path: ${{ env.A }}/results
+          if-no-files-found: error
+          retention-days: 10
+          overwrite: true
+  proof:
+    needs: audit
+    if: always() && (inputs.stage == 'verify' || (needs.audit.result == 'success' && inputs.stage == 'release'))
+    permissions:
+      contents: write
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_5db_mainline/
+            /.github/workflows/audit-spectrum-simoc2-5db.yml
+      - run: git pull --ff-only origin main && test -z "$(git status --porcelain)" && test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install -q numpy==2.2.6 pandas==2.2.3
+      - uses: actions/download-artifact@v4
+        if: inputs.stage == 'release'
+        with:
+          name: five-db-localization
+          path: ${{ env.A }}/results
+      - run: |
+          cd "$A"
+          python -P -u verify.py ${{ inputs.stage }}
+      - if: inputs.stage == 'release'
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$GITHUB_SHA"
+          git add -f --sparse "$A/results" "$A/SEAL.json"
+          git diff --cached --check
+          git commit -m "Publish 5 dB attribution audit"
+          git push origin HEAD:main
+          test "$(git rev-parse HEAD)" = "$(git ls-remote origin refs/heads/main | cut -f1)"
