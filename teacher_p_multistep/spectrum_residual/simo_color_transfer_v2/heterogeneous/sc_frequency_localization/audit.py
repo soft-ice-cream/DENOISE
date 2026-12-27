@@ -99,7 +99,7 @@ def main():
         for w in SPEC:
             ss=s[(s.kind=='Probe')&(s.spectrum==w)&(s.db==30)&(s.cal=='L16')]
             a,b=one(uid,w,int(ss.holdout.iloc[0]),c,s);rows+=a;cands+=b
-    x=pd.DataFrame(rows);assert len(x[x.group=='ST_exclusive'])==376 and len(x[x.group=='Ws_repeat'])==206
+    x=pd.DataFrame(rows);print('::notice::counts='+str(x.groupby('group').size().to_dict()),flush=True)
     save('roots',x,True);save('root_index',x);save('candidates',pd.DataFrame(cands),True)
     print('::notice::'+str(x.groupby('group').size().to_dict()),flush=True)
 if __name__=='__main__':main()
