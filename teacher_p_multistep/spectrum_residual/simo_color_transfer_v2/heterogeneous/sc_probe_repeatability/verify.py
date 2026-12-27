@@ -131,7 +131,10 @@ def proof():
     assert matched==len(links)
     assert len(expected)==len(repeated)
     assert expected==set(repeated[['uid','spectrum','model','jO','jV','exclusive']].itertuples(index=False,name=None))
-    assert pairs.changedExtra.sum()==0 or not read_branch()['branch']=='locate' or read_branch()['reverse_above']
+    valid=repeated[repeated.valid==1]
+    assert valid.groupby('model').exclusive.sum().to_dict()==read_branch()['exclusive']
+    assert ids[ids.valid==1].calibration.value_counts().to_dict()==read_branch()['calibration']
+    assert pairs.changedExtra.sum()==0 or read_branch()['branch']!='locate' or read_branch()['reverse_above']
     return dict(inputs=len(hashes),groups=len(ids),qualified=int(ids.valid.sum()),calls=len(calls),OV=864,
            cross=1152,links=matched,source_roots=len(roots),shared=dict(common),repeated=len(expected),
            exclusive=read_branch()['exclusive'],changed_full=int(pairs.changed.sum()),
@@ -149,7 +152,8 @@ def check_intervals():
     err=0.
     total=0
     for (scope,model,batch,compare),rows in c.groupby(['scope','model','batch','compare']):
-        x=df[(df.model==model)&(df.batch==batch)&(df.compare==compare)]
+        x=df[(df.model==model)&(df.batch==batch)&(df['compare']==compare)]
+        assert len(x)==len(df)//8,(scope,model,batch,compare)
         if scope=='available':x=x[(x.toBatch>0)&(x.toMethod>0)]
         if scope=='equalS':x=x[x.calibration=='equal']
         if scope=='changedS':x=x[x.calibration=='changed']
