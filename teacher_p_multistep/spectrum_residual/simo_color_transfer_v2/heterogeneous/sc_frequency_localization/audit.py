@@ -49,7 +49,7 @@ def endpoint(d,calls,scores,bank,truth,batch,method,holdout):
     raw=bank[key+'raw_p'][:,0];true=truth[key+'truth_p'][:,0]
     old=pair(raw,f);ref=pair(true,f);new=set(range(len(f)))-set(old.values());free=set(range(len(f)))-set(ref.values())
     extra=new&free
-    assert len(f)==s.P and len(extra)==s.extra and len(free)==s.unmatched
+    assert len(f)==s.P and len(extra)==s.extra and len(free)==s.unmatched, (c.batch,method,len(f),s.P,len(extra),s.extra,len(free),s.unmatched)
     return dict(case=int(c.case),freq=f,raw=raw,true=true,extra=extra,free=free)
 def one(uid,spectrum,holdout,calls,scores):
     part=f'Q{uid//8-80700:02d}';d=SC/'artifacts'/part/str(uid);old=OLD/'artifacts'/part/str(uid)
