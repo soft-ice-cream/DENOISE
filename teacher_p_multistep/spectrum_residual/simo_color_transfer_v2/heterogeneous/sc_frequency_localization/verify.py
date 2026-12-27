@@ -6,8 +6,8 @@ D=Path('results')
 def sha(p):return hashlib.sha256(p.read_bytes()).hexdigest()
 def read(n):return pd.read_csv(D/(n+'.csv.gz' if (D/(n+'.csv.gz')).exists() else n+'.csv'),low_memory=False)
 def main(stage):
-    roots=read('roots');assert len(roots)==582
-    assert roots.groupby('group').size().to_dict()=={'ST_common':42,'ST_exclusive':376,'Ws_repeat':206}
+    roots=read('roots');assert len(roots)==624
+    assert roots.groupby('group').size().to_dict()=={'ST_common':382,'ST_exclusive':36,'Ws_repeat':206}
     assert roots.groupby(['spectrum','model']).size().ge(1).all()
     assert roots.band.notna().all() and roots.truth_bin.notna().all()
     for n in ['band_stats','truth_bin_stats','raw_bin_stats','drift_bin_stats','contrast','loo','near_ws']:
