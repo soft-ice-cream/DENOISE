@@ -49,11 +49,11 @@ def main():
 
     core = cond[cond['score_root_comparable']].copy()
     core.to_csv(OUT / 'spectrum_summary.csv', index=False, float_format='%.15g')
-    group_cols = ['panel', 'spectrum', 'method']
+    group_cols = ['panel', 'spectrum', 'gate', 'method']
     agg = core.groupby(group_cols, as_index=False)[METRICS].mean()
 
-    def value(panel, spectrum, method, metric):
-        q = agg[(agg.panel == panel) & (agg.spectrum == spectrum) & (agg.method == method)]
+    def value(panel, spectrum, method, metric, gate=3):
+        q = agg[(agg.panel == panel) & (agg.spectrum == spectrum) & (agg.gate == gate) & (agg.method == method)]
         if len(q) == 0 or metric not in q:
             return np.nan
         return float(q.iloc[0][metric])
@@ -67,15 +67,16 @@ def main():
         ('delta_vs_wsingle', 'SC-A', 'Wsingle'),
         ('delta_tune_vs_wsingle', 'SC-Tune', 'Wsingle'),
     ]
-    for panel in PANELS:
-        for spectrum in SPECTRA:
-            for name, left, right in contrasts:
-                for metric in ['f1', 'unmatched', 'extra', 'weak_pct', 'forecast', 'energy']:
-                    a, b = value(panel, spectrum, left, metric), value(panel, spectrum, right, metric)
-                    rows.append(dict(panel=panel, spectrum=spectrum, contrast=name, metric=metric,
-                                     left=left, right=right, left_value=a, right_value=b,
-                                     delta=a - b if np.isfinite(a) and np.isfinite(b) else np.nan,
-                                     comparable=bool(np.isfinite(a) and np.isfinite(b))))
+    for gate in sorted(core.gate.dropna().unique()):
+        for panel in PANELS:
+            for spectrum in SPECTRA:
+                for name, left, right in contrasts:
+                    for metric in ['f1', 'unmatched', 'extra', 'weak_pct', 'forecast', 'energy']:
+                        a, b = value(panel, spectrum, left, metric, gate), value(panel, spectrum, right, metric, gate)
+                        rows.append(dict(gate=int(gate), panel=panel, spectrum=spectrum, contrast=name, metric=metric,
+                                         left=left, right=right, left_value=a, right_value=b,
+                                         delta=a - b if np.isfinite(a) and np.isfinite(b) else np.nan,
+                                         comparable=bool(np.isfinite(a) and np.isfinite(b))))
     root_delta = pd.DataFrame(rows)
 
     for method in ['SC-MC', 'SC-A', 'SC-Tune']:
@@ -97,7 +98,7 @@ def main():
             for name, delta in [('delta_color_Mx', color), ('delta_color_X', color_x),
                                 ('delta_structure_T', structure), ('delta_window_F', window)]:
                 root_delta = pd.concat([root_delta, pd.DataFrame([dict(
-                    panel='contrast', spectrum=name, contrast=method, metric=metric,
+                    gate=3, panel='contrast', spectrum=name, contrast=method, metric=metric,
                     left=method, right='Wsingle', left_value=np.nan, right_value=np.nan,
                     delta=delta, comparable=np.isfinite(delta))])], ignore_index=True)
     root_delta.to_csv(OUT / 'root_delta.csv', index=False, float_format='%.15g')
@@ -134,7 +135,9 @@ def main():
                                      root_delta_evidence=bool(np.isfinite([du, de]).all() and du > 0 and de > 0)))
     route_a = pd.DataFrame(route_a_rows)
     route_a_candidate = bool(route_a.root_delta_evidence.any())
-    t_gaps = {s: mean_delta('T', s, 'SC-A', 'f1') for s in SPECTRA}
+    main_spectra = ['W', 'Mx', 'X']
+    t_gaps = {s: mean_delta('T', s, 'SC-A', 'f1') for s in main_spectra}
+    r_gap = mean_delta('T', 'R', 'SC-A', 'f1')
     finite_t = [v for v in t_gaps.values() if np.isfinite(v)]
     t_gap = float(np.mean(finite_t)) if finite_t else np.nan
     color_vals = root_delta[(root_delta.panel == 'contrast') &
@@ -152,7 +155,7 @@ def main():
         branch = 'unresolved'
     decision = dict(branch=branch, evidence_scope='root_delta_and_score_only', residual_available=False,
                     route_a_candidate=route_a_candidate, route_b_candidate=route_b,
-                    T_SC_A_minus_Wsingle=t_gap, T_SC_A_minus_Wsingle_by_spectrum=t_gaps,
+                    T_SC_A_minus_Wsingle=t_gap, T_SC_A_minus_Wsingle_by_spectrum=t_gaps, appendix_R_T_SC_A_minus_Wsingle=r_gap,
                     route_a_root_rows=route_a.to_dict(orient='records'),
                     snr_status=snr)
     (OUT / 'decision.json').write_text(json.dumps(decision, ensure_ascii=False, indent=2) + '\n')
