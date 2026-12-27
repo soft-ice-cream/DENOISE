@@ -1,0 +1,35 @@
+{
+  "checks": {
+    "branch": "unresolved",
+    "roots": 624
+  },
+  "code": {
+    "../../../../../.github/workflows/audit-spectrum-simoc2-fl.yml": "10a4430f4cc530e27b13bde1cc98947483d31bbdbb1ea6aaa3fbf0b53a97fd78",
+    "PLAN.md": "afa259ae63901a9caf664d56ec0ca98d0947c9aa25aa96991e05730cda19e13c",
+    "audit.py": "1aa777dd3bb0470d2bb225f41fd2a1da594e6ee7c96e705b96c0f019f11f028f",
+    "summarize.py": "4f00533a7d46214797c7b9502e301e8a1213da69be206febe2a4fde36f947e17",
+    "verify.py": "2f932e05252f55467424c7ceab97c2a42081ed9ff5cf1bb5db829ea7f22b467f"
+  },
+  "commit": "4e7b5592a11cd2aff0a70b18d9e813bb3ed18881",
+  "files": {
+    "band_stats.csv": "042b24b01c556f2f122d2285d2a534f94fdb2d25d2dfca38554f58897c931fbe",
+    "candidates.csv.gz": "6f89db8a83ed31be1f7f87030215c2f3cdeb5264e2b4cbfee0bb6412b87e16c6",
+    "contrast.csv": "816c9707ae888aebb0bb309fd54c73e20eee9112b83feece24eb3e33664aa28d",
+    "decision.json": "092f1b1effbdf61117df5451bccc8792a6b9d37d7ca89b0183e85eb9e2bc0f0d",
+    "drift_bin_stats.csv": "a8162c0f6b9fe56db5cf09ab0a6d763a9016d143f289859f6cfcc9cebabee88c",
+    "inputs.json": "243e16c47f67c5c3a2400c0938026a67aef9abc045ec98ec550b8deebf55e5ac",
+    "loo.csv": "dbf413af8bd33503dda2ec2a6ec5cb9895e096fb94090c9e522292eabad715f6",
+    "near_ws.csv": "816f1616b6156430e81caafc32eca7b1029b4112dbbf766caa44eab2049cb086",
+    "raw_bin_stats.csv": "661e71418787ff553bb02eed9bcb368a38c107623ffb2d2980862a42e67be176",
+    "root_index.csv": "e3e0570093c7e51a55f4d35eb17f2f693b52e0e7524e2868e2d8ef965bdcf0cc",
+    "roots.csv.gz": "45f26527bece8cd032f56eac491a4b69800f3926e7c8bec5dd0163dbbf69c202",
+    "truth_bin_stats.csv": "abf7d005e5e6d225c4a87ee85f19e6c0c272bfc7b043421a1443bae5baf79219"
+  },
+  "forward": 0,
+  "h1": 0,
+  "lsfd": 0,
+  "plscf": 0,
+  "run": "52094320211",
+  "teacher": 0,
+  "training": 0
+}
