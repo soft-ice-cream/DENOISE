@@ -1,0 +1,60 @@
+{
+  "plan": "19a9308366b889a31b3a5bd8899ecc5540d3e30f",
+  "blobs": {
+    "PLAN.md": "bdc1f9452d6bef8cabe8221306b9b259e59bae5c",
+    "../mc_grid_refit/MANIFEST.json": "56c086dc675a495949026ea29ec2da116a0e654e",
+    "../mc_guard/MANIFEST.json": "635cc80c5102079e41b6ceb589cf906f8aac9c5d",
+    "../mc_pole_support/MANIFEST.json": "483b6ec431c761b4defaf9bab673c600c69ac565",
+    "../mc_pole_support/sources.json": "aa0c893dffa8961032877f3c5b5e97d4bbaa0a1a",
+    "../../../../../scripts/ippt_plscf.py": "7da9f109b55e10a77a96a92985915d72fa9a4ffc",
+    "../crosshammer/cross_validation.py": "1dc1e73fd9a13d06e7d3831666be1224133ce059"
+  },
+  "parts": [
+    "Q00",
+    "Q01",
+    "Q02",
+    "Q03",
+    "Q04",
+    "Q05",
+    "Q06",
+    "Q07",
+    "Q08",
+    "Q09",
+    "Q10",
+    "Q11",
+    "T0",
+    "T1",
+    "F0",
+    "F1",
+    "F2",
+    "F3",
+    "S00",
+    "S01",
+    "S02",
+    "S03",
+    "S04",
+    "S05",
+    "S06",
+    "S07",
+    "S08",
+    "S09",
+    "S10",
+    "S11"
+  ],
+  "head_seeds": [
+    294101,
+    294102
+  ],
+  "step": 512,
+  "bootstrap": [
+    298021,
+    4000
+  ],
+  "mask": 299021,
+  "nfe": [
+    64512,
+    50688,
+    119808
+  ],
+  "updates": 0
+}
