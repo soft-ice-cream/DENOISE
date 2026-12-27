@@ -1,0 +1,40 @@
+{
+  "status": "blocked_missing_waveforms",
+  "variants": [
+    {
+      "variant": "DC_Y_outZ",
+      "status": "blocked_missing_waveforms",
+      "reason": "Raw single-channel waveforms and quiet-segment S_nn arrays are absent from the sealed sc_joint_ema checkout"
+    },
+    {
+      "variant": "DC_Y_outX",
+      "status": "blocked_missing_waveforms",
+      "reason": "Raw single-channel waveforms and quiet-segment S_nn arrays are absent from the sealed sc_joint_ema checkout"
+    },
+    {
+      "variant": "DC_W_outZ",
+      "status": "blocked_missing_waveforms",
+      "reason": "Raw single-channel waveforms and quiet-segment S_nn arrays are absent from the sealed sc_joint_ema checkout"
+    },
+    {
+      "variant": "DC_W_outX",
+      "status": "blocked_missing_waveforms",
+      "reason": "Raw single-channel waveforms and quiet-segment S_nn arrays are absent from the sealed sc_joint_ema checkout"
+    }
+  ],
+  "primary_spectra": [
+    "W",
+    "Mx",
+    "X"
+  ],
+  "appendix_spectra": [
+    "R"
+  ],
+  "gates": [
+    3,
+    4
+  ],
+  "training": 0,
+  "strict_single_channel": true,
+  "note": "No variant scores are emitted when the sealed archive lacks the required single-channel waveforms and quiet S_nn arrays."
+}

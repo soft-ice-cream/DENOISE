@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "seed": 299031,
+  "n": 2048,
+  "windows": 256,
+  "sigma2": 0.37,
+  "fft": "rfft_norm_ortho",
+  "boundary_correction": "double interior one-sided bins",
+  "mean_snn_over_sigma2": 0.9968415309378027,
+  "max_parseval_relative_error": 4.752387938183367e-16,
+  "threshold": 0.15
+}

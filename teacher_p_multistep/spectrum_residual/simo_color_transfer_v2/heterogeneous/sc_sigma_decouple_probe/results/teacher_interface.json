@@ -1,0 +1,45 @@
+{
+  "source_files": {
+    "single.py": "heterogeneous/sc_joint_ema/single.py",
+    "qe_core.py": "heterogeneous/mc_quiet/qe_core.py",
+    "sampler.py": "teacher_p_multistep/sampler.py",
+    "model.py": "teacher_p/model.py"
+  },
+  "mode_A": {
+    "available": true,
+    "arbitrary_sigma": true,
+    "native_predict_stages": true
+  },
+  "mode_B": {
+    "available": true,
+    "fixed_sigma_literal": true,
+    "native_schedule_exposed": true,
+    "sampler_steps": 4
+  },
+  "frozen_scmc_adapter": {
+    "fixed_sigma_003": false,
+    "sigma_argument": false
+  },
+  "data_inventory": {
+    "raw_waveform_files": 0,
+    "quiet_snn_files": 0,
+    "available": false,
+    "reason": "summary/calls/vectors archive has no recoverable y or quiet S_nn arrays"
+  },
+  "single_channel": {
+    "signature": true,
+    "shape_check": true,
+    "cross_channel_input": false
+  },
+  "normalization": {
+    "teacher_input": "z = 0.03 * u / s[:, None]",
+    "teacher_output": "0.5*(positive-negative) * s[:, None] / 0.03",
+    "noise_spectrum_shape": [
+      1025
+    ],
+    "waveform_length": 2048
+  },
+  "probe_runnable": false,
+  "blocked_reason": "Raw single-channel waveforms and quiet-segment S_nn arrays are absent from the sealed sc_joint_ema checkout",
+  "training": 0
+}

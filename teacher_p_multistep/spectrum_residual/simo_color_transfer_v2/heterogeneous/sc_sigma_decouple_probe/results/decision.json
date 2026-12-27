@@ -1,0 +1,30 @@
+{
+  "branch": "unresolved",
+  "decision_status": "blocked_missing_waveforms",
+  "evidence_scope": "phase0_interface_and_parseval_only",
+  "primary_spectra": [
+    "W",
+    "Mx",
+    "X"
+  ],
+  "appendix_R": {
+    "status": "not_in_primary_decision",
+    "spectrum": "R"
+  },
+  "gate_policy": {
+    "primary": 3,
+    "diagnostic": 4
+  },
+  "probe_status": "blocked_missing_waveforms",
+  "best_variant": null,
+  "b1_criteria": {
+    "evaluated": false,
+    "reason": "No registered variant score exists while raw waveforms and quiet S_nn are absent"
+  },
+  "b2_candidate": false,
+  "next_action": "Recover the sealed single-channel y and quiet-segment S_nn arrays, then rerun the four registered variants before choosing B1 or B2.",
+  "training": 0,
+  "strict_single_channel": true,
+  "baseline_source": "sc_5db_mainline/results/method_ledger.csv",
+  "rows": 216
+}

@@ -1,0 +1,7 @@
+{
+  "passed": true,
+  "max_abs": 2.816705834314914,
+  "input_channels": 1,
+  "output_channels": 1,
+  "fft": "rfft_norm_ortho"
+}

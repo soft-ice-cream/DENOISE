@@ -1,0 +1,35 @@
+{
+  "checks": {
+    "decision": "unresolved",
+    "parseval": true,
+    "probe_status": "blocked_missing_waveforms",
+    "rows": 216
+  },
+  "code": {
+    "DECISION.md": "b0c8f225280e91bc0356fbc749ba98af6305e331412215bfe87f5a62630ca4bc",
+    "PLAN.md": "3a7e3ba30b3f89dcab7ea2f84b9f90c393cc8d9f03da11e78101f540055c7687",
+    "RESULTS_REPORT.md": "716c112063cb5bea1a4aeed5bf63f80414b0ffd301e2a7a78fc6ea6c27e6414f",
+    "audit.py": "b0251430098238174ab92a70e975467dfe243b7ba2ffdb7e8dc0f78415cc0e0d",
+    "inspect_teacher.py": "3be78ed4644786a985ca48b7d40e0916f0d324697e90f3a923159add44fbd3b4",
+    "run_probe.py": "1d8acbe3b015ae17c7cb773f06da8cb2893f26e75b37ad5ae26d2698fdee7efa",
+    "verify.py": "831c0bfa63367e016618ff668861a585f4882d3e25c5d6fe19ae950f7dc80f29"
+  },
+  "commit": "f2e703207736ab761e2ed71bb9095a8fc1a80508",
+  "files": {
+    "decision.json": "5f61cdac5d5dbd424a4160f423a71ccfdcc8a081df57d400b7296d9bcfa479d7",
+    "delta_summary.csv": "b2e9fbde022db97290fe0d2b832dc5f988d8a2def9d3b5dd2c44c287078a25a3",
+    "method_ledger.csv": "57fd5bdef2408295dc9c00768d0abd0706e05c95fa84dbc5ab3b9d7c8eecaae2",
+    "operator_smoke.json": "06209d3686bbab2252cd2290a7eeed270a22d674f7376e1c12d27c61e8087243",
+    "probe_status.json": "0b4ca8914f57d98eeec8009ad4e6347fe44e4dfaa80b34205e7131fe08fc3542",
+    "teacher_interface.json": "fe38211ee3216b123f8e456ba848e57b9fdb2055ef1f8da0d68f2e6bba02db05",
+    "unit_test_parseval.json": "69c9f28613eeeff6414216ef210d22bb5f3b8e8ea1f268b311c4171fec16b295"
+  },
+  "forward": 0,
+  "h1": 0,
+  "lsfd": 0,
+  "plscf": 0,
+  "run": "52125366983",
+  "strict_single_channel": true,
+  "teacher_updates": 0,
+  "training": 0
+}
