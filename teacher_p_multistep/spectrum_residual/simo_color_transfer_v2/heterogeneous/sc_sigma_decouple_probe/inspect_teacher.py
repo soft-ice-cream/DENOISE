@@ -52,7 +52,7 @@ def main():
     model_text = TEACHER_MODEL.read_text(encoding="utf-8") if TEACHER_MODEL.exists() else ""
     has_single_signature = bool(re.search(r"def\s+single\s*\(\s*net\s*,\s*heads\s*,\s*y\s*,\s*S\s*\)", single_text))
     has_single_channel_shapes = "y.shape[-1]==2048" in single_text and "S.shape==(*y.shape[:-1],1025)" in single_text
-    fixed_sigma_literal = bool(re.search(r"torch\.full\(\(len\(y\),\),\.03", qe_text))
+    fixed_sigma_literal = bool(re.search(r"torch\.full\(\(len\(y\),\)\s*,\s*\.03", qe_text))
     native_predict = bool(re.search(r"def\s+predict\s*\([^\n]*sigma", sampler_text))
     native_predict_stages = "def predict_stages" in model_text
     has_sigma_argument = native_predict or native_predict_stages
