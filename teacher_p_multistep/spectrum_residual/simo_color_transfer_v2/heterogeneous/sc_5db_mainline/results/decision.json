@@ -1,99 +1,99 @@
 {
-  "branch": "route_A_candidate",
+  "branch": "route_A_plus_B",
   "evidence_scope": "root_delta_and_score_only",
   "residual_available": false,
   "route_a_candidate": true,
-  "route_b_candidate": false,
-  "T_SC_A_minus_Wsingle": 0.6576124069250007,
+  "route_b_candidate": true,
+  "T_SC_A_minus_Wsingle": -5.007507005400001,
   "T_SC_A_minus_Wsingle_by_spectrum": {
-    "W": 0.5649132429000048,
-    "Mx": -0.3352442656999983,
-    "X": -1.3359320907000054,
-    "R": 3.7367127412000016
+    "W": -3.651125586799999,
+    "Mx": -4.2210005194,
+    "X": -7.150394910000003
   },
+  "appendix_R_T_SC_A_minus_Wsingle": -0.8517315683000035,
   "route_a_root_rows": [
     {
       "panel": "Q",
       "spectrum": "W",
-      "unmatched_delta": 0.036458333334999926,
-      "extra_delta": 0.06901041666499996,
+      "unmatched_delta": 0.049479166670000074,
+      "extra_delta": 0.09114583332999993,
       "root_delta_evidence": true
     },
     {
       "panel": "Q",
       "spectrum": "Mx",
-      "unmatched_delta": 0.08984375,
-      "extra_delta": 0.13151041666499985,
+      "unmatched_delta": 0.1171875,
+      "extra_delta": 0.19270833332999993,
       "root_delta_evidence": true
     },
     {
       "panel": "Q",
       "spectrum": "X",
-      "unmatched_delta": 0.11848958333500015,
-      "extra_delta": 0.12109374999850009,
+      "unmatched_delta": 0.1953125,
+      "extra_delta": 0.20052083333000015,
       "root_delta_evidence": true
     },
     {
       "panel": "Q",
       "spectrum": "R",
-      "unmatched_delta": 0.014322916666499985,
-      "extra_delta": 0.03385416666849994,
+      "unmatched_delta": 0.03125,
+      "extra_delta": 0.08854166666999985,
       "root_delta_evidence": true
     },
     {
       "panel": "T",
       "spectrum": "W",
-      "unmatched_delta": 0.041666666665000296,
-      "extra_delta": 0.01388888888999995,
-      "root_delta_evidence": true
+      "unmatched_delta": -0.04166666666999985,
+      "extra_delta": -0.0972222222200001,
+      "root_delta_evidence": false
     },
     {
       "panel": "T",
       "spectrum": "Mx",
-      "unmatched_delta": 0.07638888888499995,
-      "extra_delta": 0.0555555555549998,
+      "unmatched_delta": 0.0972222222200001,
+      "extra_delta": 0.04166666666999985,
       "root_delta_evidence": true
     },
     {
       "panel": "T",
       "spectrum": "X",
-      "unmatched_delta": 0.04861111111000005,
-      "extra_delta": 0.10416666666999985,
+      "unmatched_delta": 0.125,
+      "extra_delta": 0.1527777777799999,
       "root_delta_evidence": true
     },
     {
       "panel": "T",
       "spectrum": "R",
-      "unmatched_delta": 0.1527777777749999,
-      "extra_delta": 0.1666666666700003,
+      "unmatched_delta": 0.25,
+      "extra_delta": 0.23611111111000005,
       "root_delta_evidence": true
     },
     {
       "panel": "F",
       "spectrum": "W",
-      "unmatched_delta": 0.01041666666700003,
-      "extra_delta": 0.036458333333500015,
-      "root_delta_evidence": true
+      "unmatched_delta": -0.046875,
+      "extra_delta": 0.0,
+      "root_delta_evidence": false
     },
     {
       "panel": "F",
       "spectrum": "Mx",
-      "unmatched_delta": -0.007812500001999956,
-      "extra_delta": 0.01302083333299997,
+      "unmatched_delta": -0.10416666666999985,
+      "extra_delta": -0.0625,
       "root_delta_evidence": false
     },
     {
       "panel": "F",
       "spectrum": "X",
-      "unmatched_delta": 0.04166666666499985,
-      "extra_delta": 0.052083333333500015,
-      "root_delta_evidence": true
+      "unmatched_delta": -0.026041666670000074,
+      "extra_delta": 0.0,
+      "root_delta_evidence": false
     },
     {
       "panel": "F",
       "spectrum": "R",
-      "unmatched_delta": 0.08593750000299982,
-      "extra_delta": 0.08333333333700033,
+      "unmatched_delta": 0.0833333333399997,
+      "extra_delta": 0.08333333334000015,
       "root_delta_evidence": true
     }
   ],

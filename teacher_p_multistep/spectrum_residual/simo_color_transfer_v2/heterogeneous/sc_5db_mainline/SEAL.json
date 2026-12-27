@@ -1,21 +1,21 @@
 {
   "checks": {
-    "branch": "route_A_candidate",
+    "branch": "route_A_plus_B",
     "residual_available": false,
     "rows": 120
   },
   "code": {
     "PLAN.md": "ad7598aed9ab990c1945314ddbb096112be27af608bbe822c3f87b5838d76fd6",
-    "audit.py": "04a466ee66cb5fb52e26f54dd219d7396d2acdc5abf4f1897b302a4011ce4da4",
-    "verify.py": "6dd0d99904227f9fbe84948369f8463bd2e78dbca93496cc7c45074ebad501f2"
+    "audit.py": "1c8c3bb667c3a8e44b450e4c78e672a025bab0b8038fe3772d9928e4ab334314",
+    "verify.py": "f705030c3c2067db34dd0370865f69d8eb52da85c4c233ab58c6115f50fc8ba6"
   },
-  "commit": "aac2ae21c6c4330a3737fbfa863222148a508ff8",
+  "commit": "e060fdf032e3b3d8efa988b9f180cf322b099ae4",
   "files": {
-    "decision.json": "8e74dedf5ddc9795060b52ac16ff91bc5d7e633367a2363e344157b2514eaaf7",
+    "decision.json": "14600daeb94f0cecfc81b2ed8cd0118edf5c8f18d5053eb44d257781c9ec13b5",
     "inputs.json": "6e66cec499bd7196a9a7230f19651da30fa970247edc965bb2e727b2ab393c58",
     "method_ledger.csv": "962a09437fa73fbb5ffefebd401ecdb7ba169bce1723e37e27a68dd3f661d65d",
     "residual_features.csv": "8d5eb8fa5d09a90d43ebfcc7a6cfa317b5c64536f41185546398b5881a873505",
-    "root_delta.csv": "cd2b819b86fa6a9a9ac89c907e8f04cb9afeb1a395c84380acfaff7bc70ea95e",
+    "root_delta.csv": "c8cc3dacb1a1d8c6c6c6247c4e2ab6754221516b17c7caea64e90f1806dad980",
     "snr_status.csv": "3a8cf20e56b9fdd21ef7eafa3f5148cd5c2054bae62dfd217ac2503dc2f2dadb",
     "spectrum_summary.csv": "9bdd6f43a11abc5225c55f791765de74ad7cf1c0aef0fefe03c795078e103164"
   },
@@ -23,7 +23,7 @@
   "h1": 0,
   "lsfd": 0,
   "plscf": 0,
-  "run": "52115945423",
+  "run": "52120477675",
   "teacher": 0,
   "training": 0
 }
