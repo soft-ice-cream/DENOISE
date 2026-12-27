@@ -1,0 +1,15 @@
+{
+  "above": true,
+  "branch": "locate",
+  "calibration": {
+    "changed": 288
+  },
+  "control_sign_reversal": false,
+  "coverage": true,
+  "exclusive": {
+    "ST0": 191,
+    "ST1": 185
+  },
+  "low": false,
+  "reverse_above": true
+}

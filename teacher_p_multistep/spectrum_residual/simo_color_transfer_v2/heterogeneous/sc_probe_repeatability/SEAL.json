@@ -1,0 +1,64 @@
+{
+  "attempt": "1",
+  "checks": {
+    "OV": 864,
+    "branch": "locate",
+    "calibration": {
+      "changed": 288
+    },
+    "calls": 576,
+    "changed_extra": 0,
+    "changed_full": 0,
+    "cross": 1152,
+    "exclusive": {
+      "ST0": 191,
+      "ST1": 185
+    },
+    "groups": 288,
+    "inputs": 606,
+    "interval_slots": 640,
+    "links": 16857,
+    "max_quantile_error_pp": 1.4210854715202004e-14,
+    "qualified": 288,
+    "repeated": 418,
+    "shared": {
+      "Mx": 15,
+      "R": 35,
+      "X": 40
+    },
+    "source_roots": 2362
+  },
+  "code": {
+    "../../../../../.github/workflows/audit-spectrum-simoc2-ov.yml": "94953cb816ab6a0672e263486e3163d24daaa09cf61843c85863fb2435e1de78",
+    "PLAN.md": "c0e14b006b3f88ccfc29dd7d12719d8dc8749a75d36c2e996ca5395e95c28773",
+    "audit.py": "6f37642012b45d081849716de9f090a847d658e58b1cbb85fd231a354a1896bf",
+    "summarize.py": "9b17e85846d9ae720bfb00d6166d020f18208f36a7f555600c3bd587135d345b",
+    "verify.py": "42db9b7e4787fcc8c81e74701d646b99f48d19bcbc1e293ba68b9f0fa6aa0292"
+  },
+  "commit": "f1cca6fa9100f6df6b151e470962d162d5dd3735",
+  "files": {
+    "results/calibration_contrast.csv": "f317f4e10badcaa8e386dd9c6d4d56d131487e4d5d92e4ab4677be0a91597bd0",
+    "results/calls.csv.gz": "897e1b1c8073bf3cfca5cc698b0d07c63fd3877552199ac02355019d4ca35c74",
+    "results/clusters.csv.gz": "5ab258ef0e0a39b015e3074b33b49407329104377b29b0fc659e9c6f22703169",
+    "results/counts.csv.gz": "be041382b8ca0c3168850caff194b1f1292103d9aac79072d4f2010079337e95",
+    "results/decision.json": "9a18063d618e273ffe96d3934a78b13809ad4f2fd93ee9ad79a51073a4bce3bd",
+    "results/exceptions.csv": "599185e16d5e0f2f30cb0c07beb9ff349fb847f431f2da84e2e9fb64b32d4b5c",
+    "results/identity.csv": "8226ea10fb9eb2e7d5125f206ccdc722fc5febba4900351b5b1657967022b21c",
+    "results/inputs.json": "344011392dcb9dd9bd405b5d536624697dc9a5a06fb2329dca6c7588f1211a9f",
+    "results/intervals.csv": "83a76001547d96e1c4190084fbad7b6428122c398686a3623fe9a12550ac7af6",
+    "results/links.csv.gz": "001931996605ac4838acde42b29f9904f3e1d664268ea7d73a416d04e58d77a2",
+    "results/pair_summary.csv": "70477ab784abe4314761f83bacae2da0805aa5247692478adc7c8db5029ed157",
+    "results/pairs.csv": "00498f6bf41c023fd833773fe873b411fc78f5b146376b5a6795535e8e2deae2",
+    "results/repeat.csv": "952c276fe6e6b34d2e8f232e3f9afd838a2253e810ea8d0b98dedb658c38b3a5",
+    "results/repeat_summary.csv": "aab6d85491aefc98a22da8b3295bd8e062e27c85b541bf9fee965689345117c4",
+    "results/roots.csv.gz": "7ba29fb24e3558befe88c31f8328792e6ce223cb36463882bce011ff7d7c619b",
+    "results/support.csv": "0dc6b7e9ae8a0da3ea5e833a160692fb6c3c5df8cb14b9d2af8c6f2c9bc76f1d"
+  },
+  "forward": 0,
+  "lsfd": 0,
+  "new_H1": 0,
+  "plscf": 0,
+  "run": "52081536683",
+  "teacher": 0,
+  "training": 0
+}
