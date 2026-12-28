@@ -1,0 +1,119 @@
+{
+  "batch": 32,
+  "code": {
+    "audit.py": "bbadca3ba0561266994719888a5a5bbb9aa71785246b1420e4b92b394cebbb93",
+    "losses.py": "b766580943c61f2fef1dff12561358abfb15d2a4685ec88c97b8d0447fd838a2",
+    "model.py": "559e4718a034a55e22bb14399bb8599ef522904a36b0da2cd81c035a16d161c6",
+    "synth_data.py": "2d7c404f6fcf5807bdbc596f8d4b1f9975623e65ec69b7c39357328ae19aa138",
+    "train.py": "553b8a0e75a60b379a91cad87e762f3ff0d8b94af6368db646ee34721f2f7acf"
+  },
+  "environment": {
+    "cuda": "12.4",
+    "device": "NVIDIA GeForce RTX 3070",
+    "platform": "win32",
+    "precision": "fp32",
+    "python": "3.10.6 (tags/v3.10.6:9c7b4bd, Aug  1 2022, 21:53:49) [MSC v.1932 64 bit (AMD64)]",
+    "torch": "2.6.0+cu124"
+  },
+  "generator": {
+    "calls": [
+      "((bumps * (2 * rand(3) - 1) * 4)[..., None] * (-0.5 * offset.square()).exp()).sum",
+      "((normal(12) * active)[..., None] * (-damping[..., None] * phase).exp() * (phase * (1 - damping.square()).sqrt()[..., None] + phi[..., None]).cos()).sum",
+      "((time - onset) / width).clamp",
+      "(-0.5 * offset.square()).exp",
+      "(-damping[..., None] * phase).exp",
+      "(1 + 7 * rand(1)).floor",
+      "(1 + 7 * rand(1)).floor().int",
+      "(1 - damping.square()).sqrt",
+      "(12 * rand(1)).floor",
+      "(3 * rand(1)).floor",
+      "(freq[:, :1] + (0.5 + 4 * rand(1)) / 2048).clamp_max",
+      "(math.pi * ((time - onset) / width).clamp(0, 1)).sin",
+      "(math.pi * ((time - onset) / width).clamp(0, 1)).sin().relu",
+      "(math.pi * torch.arange(1, 7, device=device)[:, None] * grid).cos",
+      "(phase * (1 - damping.square()).sqrt()[..., None] + phi[..., None]).cos",
+      "(time == onset.round()).float",
+      "ValueError",
+      "clean.square",
+      "clean.square().mean",
+      "clean.square().mean(1, keepdim=True).sqrt",
+      "clean.square().mean(1, keepdim=True).sqrt().clamp_min",
+      "damping.square",
+      "draws[:, 1:].transpose",
+      "draws[:, 1:].transpose(0, 1).double",
+      "draws[:, 1:].transpose(0, 1).double().cpu",
+      "draws[:, 1:].transpose(0, 1).double().cpu().numpy",
+      "grid.clamp_min",
+      "grid.clamp_min(1 / 1024).log",
+      "log_power.clamp",
+      "log_power.median",
+      "math.log",
+      "math.sqrt",
+      "normal",
+      "offset.square",
+      "onset.round",
+      "permutation",
+      "rand",
+      "scalar",
+      "shape.sum",
+      "smooth.amax",
+      "smooth.amin",
+      "smooth.mean",
+      "torch.arange",
+      "torch.as_tensor",
+      "torch.fft.irfft",
+      "torch.fft.rfft",
+      "torch.linspace",
+      "torch.no_grad",
+      "torch.rand",
+      "torch.randn",
+      "torch.randperm",
+      "torch.where",
+      "torch.where(white, 0.0, log_power.clamp(-4.5, 4.5)).exp",
+      "truth[:, None].sqrt"
+    ],
+    "core_sha256": "86c8f13a8af0052bd23405b1d133043c000d46cdc82622850425b1f6d8ab6fd7",
+    "imports": [
+      "import math",
+      "import torch",
+      "from single import scalar"
+    ],
+    "scalar_max_error": 0.0,
+    "single_sha256": "3c778beed9ae3f225863cd134fb803c326d3f506ab38f8c3dc3188ee678d279b",
+    "source_sha256": "2d7c404f6fcf5807bdbc596f8d4b1f9975623e65ec69b7c39357328ae19aa138"
+  },
+  "initial": {
+    "outX": {
+      "endpoint": "outX",
+      "mixed_active_error": 0.0,
+      "mixed_zero_max": 0.0,
+      "neighbor_change": 0.0,
+      "off_row_gradient": 0.0,
+      "relative_odd": 0.0,
+      "relative_scale": {
+        "-3.7": 5.92978381064313e-07,
+        "0.001": 5.544936243495613e-07,
+        "1000.0": 5.510614755621646e-07
+      },
+      "single_vs_batch": 0.0,
+      "zero_noise_max": 0.0
+    },
+    "outZ": {
+      "endpoint": "outZ",
+      "mixed_active_error": 0.0,
+      "mixed_zero_max": 0.0,
+      "neighbor_change": 0.0,
+      "off_row_gradient": 0.0,
+      "relative_odd": 0.0,
+      "relative_scale": {
+        "-3.7": 6.168273785078782e-07,
+        "0.001": 5.847706461281632e-07,
+        "1000.0": 5.526100608221896e-07
+      },
+      "single_vs_batch": 0.0,
+      "zero_noise_max": 0.0
+    }
+  },
+  "seed": 0,
+  "steps": 3000
+}

@@ -1,4 +1,8 @@
-"""M0 only. Ten common synthetic batches, with one optimizer per loss arm."""
+"""Seed-matched two-arm T probe. No real records used in training."""
+import argparse
+import csv
+import hashlib
+import math
 import copy
 import json
 from pathlib import Path
@@ -11,14 +15,14 @@ from losses import components
 from audit import audit_generator, digest, invariants
 
 HERE = Path(__file__).resolve().parent
-OUT = HERE/"results"
+OUT = HERE/"results/probe3k"
 sys.path.insert(0, str(HERE.parent/"sc_sigma_decouple_probe"))
 import runtime
 
 
-def main():
+def initialize():
     if not __debug__ or not torch.cuda.is_available():
-        raise RuntimeError("M0 timing requires CUDA and assertions")
+        raise RuntimeError("Probe training requires CUDA and assertions")
     torch.set_num_threads(1)
     torch.backends.cudnn.benchmark = False
     torch.backends.cudnn.deterministic = True
@@ -29,70 +33,87 @@ def main():
     print(env, flush=True)
     runtime.backend()
     import single, qe_core, synth_data
-    OUT.mkdir(exist_ok=True)
-    leakage = audit_generator(synth_data, single, qe_core)
-    runtime.save(OUT/"zero_leak.json", leakage)
-    print("scalar equality", leakage["scalar_max_error"], flush=True)
-    batch_size = 16
-    seed = 0
-    torch.manual_seed(seed)
-    rng = torch.Generator(device="cuda").manual_seed(seed)
-    test = synth_data.batch(8, torch.Generator(device="cuda").manual_seed(999))
+    OUT.mkdir(exist_ok=True, parents=True)
+    return env, synth_data, audit_generator(synth_data, single, qe_core)
+
+
+def learning_rate(step, steps):
+    if step <= 500:
+        return 3e-4 * step/500
+    return 1e-5 + .5*(3e-4-1e-5)*(1+math.cos(math.pi*(step-500)/(steps-500)))
+
+
+def check(net, test):
+    return {key: invariants(net, *test[:2], endpoint=key) for key in ("outZ", "outX")}
+
+
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--arm", action="append", choices=["B2-Base", "B2-Full"], required=True)
+    parser.add_argument("--steps", type=int, default=3000, choices=[3000])
+    parser.add_argument("--batch-size", type=int, default=32)
+    parser.add_argument("--seed", type=int, default=0)
+    args = parser.parse_args()
+    assert len(set(args.arm)) == len(args.arm)
+    env, synth, audit = initialize()
+    torch.manual_seed(args.seed)
+    rng = torch.Generator(device="cuda").manual_seed(args.seed)
+    test = synth.batch(8, torch.Generator(device="cuda").manual_seed(999))
     proto = NativeColoredUnrollNet().cuda()
-    count = sum(p.numel() for p in proto.parameters())
-    assert 150000 <= count <= 400000
-    summary = dict(environment=env, seed=seed, batch=batch_size, scope="M0", arms={},
-                   initial=invariants(proto, *test[:2]), synthesis_ms=[])
+    report = dict(environment=env, seed=args.seed, batch=args.batch_size, steps=args.steps,
+                  initial=check(proto, test), generator=audit,
+                  code={f: digest(HERE/f) for f in ["model.py", "losses.py", "synth_data.py",
+                                                       "audit.py", "train.py"]})
+    runtime.save(OUT/"preflight.json", report)
     arms = {}
-    for name, weight in [("B2-Base", 0.), ("B2-Full", .05)]:
+    for name in args.arm:
         net = copy.deepcopy(proto).train()
         opt = torch.optim.AdamW(net.parameters(), lr=3e-4)
         ema = copy.deepcopy(proto).eval().requires_grad_(False)
+        weight = .05 if name == "B2-Full" else 0.
         arms[name] = net, opt, ema, weight
-        summary["arms"][name] = dict(parameters=count, w_stft=.5, w_ripple=weight, steps=[])
-        print(name, count, "parameters", flush=True)
-    for step in range(1, 11):
-        torch.cuda.synchronize()
-        start = time.perf_counter()
-        y, psd, target, truth = synth_data.batch(batch_size, rng)
-        torch.cuda.synchronize()
-        summary["synthesis_ms"].append((time.perf_counter()-start)*1000)
-        assert torch.isfinite(psd).all() and psd.min() > 0 and not torch.equal(psd, truth)
-        for name, (net, opt, ema, weight) in arms.items():
-            opt.zero_grad(set_to_none=True)
-            torch.cuda.synchronize()
-            torch.cuda.reset_peak_memory_stats()
-            start = time.perf_counter()
-            parts = components(net(y, psd), target, psd, truth)
-            loss = parts["L_wave"] + .5*parts["L_stft"] + weight*parts["L_ripple"]
-            assert torch.isfinite(torch.stack([loss, *parts.values()])).all()
-            loss.backward()
-            assert all(p.grad is not None for p in net.parameters())
-            norm = torch.nn.utils.clip_grad_norm_(net.parameters(), 1., error_if_nonfinite=True)
-            assert norm > 0
-            opt.step()
-            with torch.no_grad():
-                torch._foreach_lerp_(list(ema.parameters()), list(net.parameters()), .001)
-            torch.cuda.synchronize()
-            elapsed = (time.perf_counter()-start)*1000
-            row = dict(step=step, loss=loss.item(), grad_norm=norm.item(), ms=elapsed,
-                       peak_MiB=torch.cuda.max_memory_allocated()/2**20,
-                       **{k: v.item() for k, v in parts.items()})
-            summary["arms"][name]["steps"].append(row)
-            print(name, json.dumps(row, allow_nan=False), flush=True)
-    for name, (net, opt, ema, _) in arms.items():
-        entry = summary["arms"][name]
-        assert all(torch.isfinite(p).all() for p in net.parameters())
-        assert all(int(v["step"].item()) == 10 for v in opt.state.values())
-        entry["update_norm"] = sum((a-b).square().sum() for a,b in
-                                   zip(net.parameters(), proto.parameters(), strict=True)).sqrt().item()
-        assert entry["update_norm"] > 0
-        entry["updated"] = invariants(net, *test[:2])
-        entry["ema"] = invariants(ema, *test[:2])
-        path = OUT/(name+"-smoke-ema-s0-step10.pt")
-        torch.save({k: v.cpu() for k, v in ema.state_dict().items()}, path)
-        entry.update(file=path.name, sha256=digest(path))
-    runtime.save(OUT/"train_summary.json", summary)
+    fingerprint = hashlib.sha256()
+    start = time.perf_counter()
+    path = OUT/("-".join(args.arm)+"-losses.csv")
+    with path.open("w", encoding="utf-8", newline="") as log:
+        writer = csv.writer(log, lineterminator="\n")
+        writer.writerow(["step","arm","lr","loss","L_wave","L_stft","L_ripple","grad_norm"])
+        for step in range(1, args.steps+1):
+            y, psd, target, truth = synth.batch(args.batch_size, rng)
+            lr = learning_rate(step, args.steps)
+            if step == 1 or step % 100 == 0:
+                for t in (y, psd, target, truth):
+                    fingerprint.update(t.cpu().numpy().tobytes())
+            for name, (net, opt, ema, weight) in arms.items():
+                opt.param_groups[0]["lr"] = lr
+                opt.zero_grad(set_to_none=True)
+                parts = components(net(y, psd), target, psd, truth)
+                loss = parts["L_wave"] + .5*parts["L_stft"] + weight*parts["L_ripple"]
+                loss.backward()
+                norm = torch.nn.utils.clip_grad_norm_(net.parameters(), 1., error_if_nonfinite=True)
+                opt.step()
+                with torch.no_grad():
+                    torch._foreach_lerp_(list(ema.parameters()), list(net.parameters()), .001)
+                metrics = torch.stack([loss, *parts.values(), norm]).detach().tolist()
+                assert all(map(math.isfinite, metrics)) and metrics[-1] > 0
+                writer.writerow([step, name, lr, *metrics])
+                if step == 1 or step % 100 == 0:
+                    print(name, step, "lr", lr, "metrics", metrics, "seconds",
+                          round(time.perf_counter()-start, 2), flush=True)
+                    log.flush()
+    elapsed = time.perf_counter()-start
+    for name, (net, opt, ema, weight) in arms.items():
+        assert all(int(v["step"].item()) == args.steps for v in opt.state.values())
+        assert all(torch.isfinite(p).all() for p in ema.parameters())
+        dest = OUT/f"{name}-ema-s{args.seed}-step{args.steps}.pt"
+        torch.save({k: v.cpu() for k, v in ema.state_dict().items()}, dest)
+        meta = dict(arm=name, steps=args.steps, seed=args.seed, batch=args.batch_size,
+                    w_ripple=weight, w_stft=.5, warmup=500, ema_decay=.999, grad_clip=1.,
+                    stream_sample_sha256=fingerprint.hexdigest(), file=dest.name, sha256=digest(dest),
+                    log=path.name, log_sha256=digest(path), elapsed_shared_seconds=elapsed,
+                    peak_MiB=torch.cuda.max_memory_allocated()/2**20, final=check(ema, test))
+        runtime.save(OUT/(name+".json"), meta)
+        print(dest.name, meta["sha256"], flush=True)
 
 
 if __name__ == "__main__":

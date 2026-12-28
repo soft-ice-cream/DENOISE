@@ -29,9 +29,10 @@ def batch(size, rng):
     fast = permutation() < size//2
     damping = torch.where(fast, .01+.07*rand(12), .0004+.008*rand(12))
     phase = omega[..., None]*time
+    phi = 2 * math.pi * rand(12)
     modes = ((normal(12)*active)[..., None] * (-damping[..., None]*phase).exp()
-             * (phase*(1-damping.square()).sqrt()[..., None]).cos()).sum(1)
-    onset = 8 + 12*rand(1)
+             * (phase*(1-damping.square()).sqrt()[..., None] + phi[..., None]).cos()).sum(1)
+    onset = torch.where(permutation() < size//2, 2*rand(1), 2+18*rand(1))
     width = 2 + 10*rand(1)
     pulse = (math.pi*((time-onset)/width).clamp(0, 1)).sin().relu()
     impulse = (time == onset.round()).float()
@@ -53,10 +54,11 @@ def batch(size, rng):
     band = ((bumps*(2*rand(3)-1)*4)[..., None]*(-.5*offset.square()).exp()).sum(1)
     flags = (1+7*rand(1)).floor().int()
     log_power = slope*(flags & 1) + smooth*((flags >> 1) & 1) + band*((flags >> 2) & 1)
+    log_power = log_power - log_power.median(dim=1, keepdim=True).values
     white = permutation() < size//4
-    shape = torch.where(white, 0., log_power.clamp(-10, 10)).exp()
+    shape = torch.where(white, 0., log_power.clamp(-4.5, 4.5)).exp()
     energy = (2*shape.sum(1, True)-shape[:, :1]-shape[:, -1:])/2048
-    snr = torch.where(rand(1) < .5, 15*rand(1), 2+6*rand(1))
+    snr = torch.where(permutation() < size//2, 2+6*rand(1), -2+30*rand(1))
     truth = shape/energy * 10**(-snr/10)
     draws = torch.fft.irfft(torch.fft.rfft(normal(5, 2048), norm="ortho") *
                             truth[:, None].sqrt(), n=2048, norm="ortho")

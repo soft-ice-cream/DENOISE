@@ -17,9 +17,9 @@ def components(pred, target, estimate, truth):
         terms.append(torch.view_as_real(a-b).abs().mean()
                      + (a.abs().log1p()-b.abs().log1p()).abs().mean())
     mask = spectrum(target).abs().square() < .05*truth
-    power = spectrum(err).abs().square()
+    amp = torch.sqrt(spectrum(err).abs().square() + 1e-8)
     interior = mask[:, :-2] & mask[:, 1:-1] & mask[:, 2:]
-    curvature = power.diff(n=2, dim=-1).abs()
-    ripple = ((mask*power).sum()/mask.sum().clamp_min(1)
+    curvature = amp.diff(n=2, dim=-1).abs()
+    ripple = ((mask*amp).sum()/mask.sum().clamp_min(1)
               + (interior*curvature).sum()/interior.sum().clamp_min(1))
     return dict(L_wave=wave, L_stft=torch.stack(terms).mean(), L_ripple=ripple)

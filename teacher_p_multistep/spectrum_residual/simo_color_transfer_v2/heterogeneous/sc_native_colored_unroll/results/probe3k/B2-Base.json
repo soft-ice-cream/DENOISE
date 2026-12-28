@@ -1,0 +1,50 @@
+{
+  "arm": "B2-Base",
+  "batch": 32,
+  "elapsed_shared_seconds": 744.5999413001118,
+  "ema_decay": 0.999,
+  "file": "B2-Base-ema-s0-step3000.pt",
+  "final": {
+    "outX": {
+      "endpoint": "outX",
+      "mixed_active_error": 0.0,
+      "mixed_zero_max": 0.0,
+      "neighbor_change": 0.0,
+      "off_row_gradient": 0.0,
+      "relative_odd": 0.0,
+      "relative_scale": {
+        "-3.7": 2.9670843559870264e-07,
+        "0.001": 2.96253347187303e-07,
+        "1000.0": 2.9709957516388386e-07
+      },
+      "single_vs_batch": 0.0,
+      "zero_noise_max": 0.0
+    },
+    "outZ": {
+      "endpoint": "outZ",
+      "mixed_active_error": 0.0,
+      "mixed_zero_max": 0.0,
+      "neighbor_change": 0.0,
+      "off_row_gradient": 0.0,
+      "relative_odd": 0.0,
+      "relative_scale": {
+        "-3.7": 3.390912581835437e-07,
+        "0.001": 3.637575218817801e-07,
+        "1000.0": 3.6598220276573556e-07
+      },
+      "single_vs_batch": 0.0,
+      "zero_noise_max": 0.0
+    }
+  },
+  "grad_clip": 1.0,
+  "log": "B2-Base-B2-Full-losses.csv",
+  "log_sha256": "9a2bb6fde95a6cc26d3094840b6cfa9abd28c1bfc254b9b56b5d9834aedbc08c",
+  "peak_MiB": 2991.43505859375,
+  "seed": 0,
+  "sha256": "fff81ccbc30bc6fa92513fd9e21dc384e20716fef7dbff0513bc381e5c5d8b23",
+  "steps": 3000,
+  "stream_sample_sha256": "753bb292175b99a7ce0dfaeaf2bc46d95bb1411239d14a58c3c87e5f63d01463",
+  "w_ripple": 0.0,
+  "w_stft": 0.5,
+  "warmup": 500
+}

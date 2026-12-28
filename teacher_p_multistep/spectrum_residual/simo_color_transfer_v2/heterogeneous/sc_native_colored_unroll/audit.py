@@ -39,12 +39,21 @@ def audit_generator(synth, single, core):
                 core_sha256=digest(Path(core.__file__)), calls=sorted(set(calls)))
 
 
-def invariants(model, y, psd):
-    model.eval()
+def invariants(net, y, psd, endpoint='outZ'):
+    def model(u, k):
+        return net(u, k, endpoint=endpoint)
+    net.eval()
     def relative(a, b):
         return float(((a-b).norm(dim=1)/b.norm(dim=1).clamp_min(1e-20)).max().detach())
     with torch.no_grad():
         base = model(y, psd)
+        empty = model(y, torch.zeros_like(psd))
+        mixed = psd.clone()
+        mixed[::2] = 0
+        result = model(y, mixed)
+        assert torch.equal(empty, y) and torch.equal(result[::2], y[::2])
+        active_error = relative(result[1::2], base[1::2])
+        assert active_error < 1e-4
         odd = relative(model(-y, psd), -base)
         changes = {}
         for factor in (.001, -3.7, 1000.):
@@ -64,7 +73,9 @@ def invariants(model, y, psd):
     grads = torch.autograd.grad(model(u, k)[0].square().sum(), (u, k))
     assert all(g[0].norm() > 0 and torch.isfinite(g).all() for g in grads)
     off = max(float(g[1:].abs().max()) for g in grads)
-    result = dict(relative_scale=changes, relative_odd=odd, neighbor_change=coupling,
+    result = dict(endpoint=endpoint, zero_noise_max=float((empty-y).abs().max()),
+                  mixed_zero_max=float((result[::2]-y[::2]).abs().max()),
+                  mixed_active_error=active_error, relative_scale=changes, relative_odd=odd, neighbor_change=coupling,
                   off_row_gradient=off, single_vs_batch=single)
     print("invariants", result, flush=True)
     assert off == coupling == 0 and max(odd, single, *changes.values()) < 1e-4

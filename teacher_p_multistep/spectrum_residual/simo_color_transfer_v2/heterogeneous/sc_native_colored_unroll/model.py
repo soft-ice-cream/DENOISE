@@ -39,7 +39,7 @@ class Prior(nn.Module):
 
     def forward(self, zf, yf, noise):
         z = wave(zf)
-        residual = wave((yf-zf) / (noise+1e-8).sqrt())
+        residual = wave((yf-zf) / (noise+1e-4).sqrt())
         state = torch.stack((z, residual), 1)
         condition = torch.stack(((noise+1e-6).log(),
                                  (zf.abs().square()/(noise+1e-6)).log1p()), 1)
@@ -62,6 +62,17 @@ class NativeColoredUnrollNet(nn.Module):
             raise ValueError("Expected independent [batch,2048] and [batch,1025] records")
         if endpoint not in ("outZ", "outX"):
             raise ValueError(endpoint)
+        bypass = psd.amax(dim=-1) <= 0
+        if bypass.any():
+            if bypass.all():
+                return y
+            result = y.clone()
+            active = ~bypass
+            result[active] = self._active(y[active], psd[active], endpoint)
+            return result
+        return self._active(y, psd, endpoint)
+
+    def _active(self, y, psd, endpoint):
         sigma = scale(psd)
         yf, noise = spectrum(y/sigma), psd/sigma.square()
         power = yf.abs().square()
