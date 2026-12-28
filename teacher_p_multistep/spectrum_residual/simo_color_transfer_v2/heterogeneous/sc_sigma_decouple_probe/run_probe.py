@@ -1,165 +1,174 @@
-from pathlib import Path
-import hashlib
-import importlib.util
-import json
+"""Replay the frozen benchmarks, then run the registered two-stage experiment."""
 import os
-import sys
-
+from contextlib import nullcontext
 import numpy as np
+import pandas as pd
+from inspect_teacher import inspect_inputs
+from runtime import (H, PRIMARY, RESULTS, VARIANTS, odd_control, read, save, sha)
+from audit import aggregate, baseline_errors, stage_one
 
-ROOT = Path(__file__).resolve().parent
-RESULTS = ROOT / "results"
-RESULTS.mkdir(exist_ok=True)
-N = 2048
-CH = N // 2 + 1
-VARIANTS = ["DC_Y_outZ", "DC_Y_outX", "DC_W_outZ", "DC_W_outX"]
-SPECTRA = ["W", "Mx", "X"]
-SIGMA_ANCHOR = 0.05
-SIGMA_MIN = 0.003
-SIGMA_MAX = 1.0
+COLUMNS = ("panel uid spectrum batch case holdout method gate f1 matched unmatched "
+           "loh_err weak weak_hit waveforms raw force Y S output H1").split()
 
 
-def sha(path):
-    h = hashlib.sha256()
-    with Path(path).open("rb") as stream:
-        for block in iter(lambda: stream.read(1024 * 1024), b""):
-            h.update(block)
-    return h.hexdigest()
+def decouple(net, u, k, init, counts):
+    eff = np.sqrt(np.median(k, axis=1, keepdims=True))
+    c = eff / .05
+    assert (c > 0).all()
+    y = np.fft.rfft(u, norm="ortho")
+    z = init.copy()
+    for step in range(4):
+        sigma = eff * .25**(step/3)
+        level = sigma/c
+        clipped = np.clip(level, .003, 1.)
+        counts["sigma_steps"] += level.size
+        counts["clipped"] += int(np.count_nonzero(clipped != level))
+        assert not counts["clipped"] and np.allclose(level, level[0], rtol=1e-14, atol=0)
+        x = c * odd_control(net, z/c, float(clipped[0, 0]), counts)
+        var = sigma**2
+        eps = 1e-12 * np.maximum(var, 1e-30)
+        z = np.fft.irfft((var*y + k*np.fft.rfft(x, norm="ortho"))/(var+k+eps),
+                         n=2048, norm="ortho")
+        assert np.isfinite(z).all()
+    return z, x
 
 
-def relative_epsilon(sigma):
-    return 1e-12 * max(float(sigma) ** 2, 1e-30)
+def denoise(net, u, k, baseline, counts):
+    from adapter import wiener
+    assert np.isfinite(k).all() and np.isfinite(u).all() and k.min() > 0
+    s = np.sqrt((2*k.sum(1)-k[:, 0]-k[:, -1])/2048)
+    d = k/s[:, None]**2
+    d[np.max(abs(d-1), axis=1) < 1e-12] = 1.
+    ws = wiener(u, s, d)
+    if baseline:
+        sc = odd_control(net, .03*u/s[:, None], .03, counts)*s[:, None]/.03
+        return {"Wsingle": ws, "SC-MC": sc}
+    return dict(zip(VARIANTS, (*decouple(net, u, k, u, counts),
+                               *decouple(net, u, k, ws, counts)), strict=True))
 
 
-def sigma_schedule(sigma_eff):
-    return np.asarray([float(sigma_eff) * (0.25 ** (k / 3.0)) for k in range(4)], dtype=float)
+def observe(b, part, item):
+    pn, uid, site, x, force, modal, ck = item
+    block = b.OLD/"artifacts"/part
+    assert sha(block/"OK.json") == read(b.OLD/"MANIFEST.json")["blocks"][part]
+    files = read(block/"OK.json")["files"]
+    old = block/str(uid)
+    simulated = pn == "Q"
+    names = ["ledger.json", "calls.csv.gz"] + ([] if simulated else ["complex.npz"])
+    for name in names:
+        assert sha(old/name) == files[f"{uid}/{name}"], (part, uid, name)
+    ledger = read(old/"ledger.json")
+    ps = b.ps
+    assert ledger["raw"] == ps.digest(x) and ledger["force"] == ps.digest(force)
+    if simulated:
+        src = read(b.OLD/"sources.json")["parents"][uid-645600]
+        assert all(src[key] == ck[key] for key in ("clean", "force", "eigen", "shape"))
+    calls = b.load(old, "calls")
+    previous = b.load(H/"sc_joint_ema/artifacts"/part/str(uid), "calls")
+    for w in PRIMARY + ([] if pn == "T" else ["R"]):
+        for batch in "OV":
+            jobs, log = b.shots(pn, uid, site, x, batch, 5, w)
+            obs = np.stack([v for v, _ in jobs])
+            S = b.quiet(pn, uid, batch, jobs, log)["L4"]
+            def record(df):
+                r, = df[(df.spectrum == w) & (df.batch == batch) & (df.db == 5)
+                        & (df.cal == "L4") & (df.kind == "Added")].to_dict("records")
+                return r
+            r, sc = record(calls), record(previous)
+            assert ps.digest(obs) == r["Y"] == sc["Y"], (part, uid, w, batch, "Y")
+            assert ps.digest(S) == sc["S"] and r["case"] == sc["case"], (part, uid, w, batch, "S")
+            assert S.shape == (*obs.shape[:-1], 1025)
+            tag = dict(panel=pn, uid=uid, spectrum=w, batch=batch, case=int(r["case"]),
+                       raw=ledger["raw"], force=ledger["force"], Y=r["Y"], S=sc["S"],
+                       waveforms=obs.size//2048)
+            yield (tag, obs.reshape(-1, 2048), S.reshape(-1, 1025), item, old)
 
 
-def static_calibration(snn):
-    snn = np.asarray(snn, dtype=float)
-    if snn.shape != (CH,) or not np.isfinite(snn).all() or (snn < 0).any():
-        raise ValueError("S_nn must be finite, nonnegative and have shape (1025,)")
-    sigma_eff = float(np.sqrt(np.median(snn)))
-    if not np.isfinite(sigma_eff) or sigma_eff <= 0:
-        raise ValueError("S_nn must have positive median power")
-    return sigma_eff, sigma_eff / SIGMA_ANCHOR
+def evaluate(b, net, data, baseline, counts, rows):
+    tag, u, k, item, old = data
+    pn, uid, _, x, force, modal, _ = item
+    sim = pn == "Q"
+    ps = b.ps
+    signals = denoise(net, u, k, baseline, counts)
+    bins = ps.grid(pn)
+    freq = bins*(.25 if pn == "F" else 4.)
+    X, F = ps.tx(x, bins), ps.tx(force, bins)
+    base = x[:, :2] if sim else x
+    with (nullcontext() if sim else np.load(old/"complex.npz")) as archive:
+        for method, output in signals.items():
+            assert np.isfinite(output).all()
+            spectra = ps.tx(output.reshape(base.shape), bins)
+            for i, j, h in (ps.p.folds[:1] if sim else ps.p.folds):
+                a = ps.p.weighted(spectra, F, [i, j])
+                counts["h1"] += 1
+                peaks, _ = b.trace(a, freq, pn == "F")
+                counts["plscf"] += 1
+                for gate in (3, 4):
+                    modes = peaks if gate == 3 else [v for v in peaks if v["orders"] >= 4]
+                    fit, _, resolved = b.estimate_modes(modes, freq, a)
+                    counts["lsfd"] += 1
+                    if sim:
+                        ref = modal[0]
+                    else:
+                        key = f"{tag['case']}_{h}_held"
+                        ref = [dict(f=f, z=z, shape=v) for (f, z), v in
+                               zip(archive[key+"_p"], archive[key+"_v"], strict=True)]
+                    score, _, _, hits = b.grade(ref, resolved, .5 if pn == "F" else 8.)
+                    weak = {n for n, v in enumerate(ref) if v.get("weak")}
+                    rows.append(dict(tag, method=method, holdout=h, gate=gate,
+                        f1=100*score["f1"], matched=score["J"], unmatched=score["unmatched"],
+                        loh_err=b.err(fit*F[:, h, None, :], X[:, h]), weak=len(weak),
+                        weak_hit=len(weak & hits), output=ps.digest(output), H1=ps.digest(a)))
 
 
-def dc_update(y, snn, x, sigma):
-    y = np.asarray(y, dtype=float)
-    snn = np.asarray(snn, dtype=float)
-    x = np.asarray(x, dtype=float)
-    if y.shape != (N,) or x.shape != (N,) or snn.shape != (CH,):
-        raise ValueError("strict single-channel shapes require y/x=(2048,), S_nn=(1025,)")
-    Y = np.fft.rfft(y, n=N, norm="ortho")
-    X = np.fft.rfft(x, n=N, norm="ortho")
-    eps = relative_epsilon(sigma)
-    Z = (sigma * sigma * Y + snn * X) / (sigma * sigma + snn + eps)
-    return np.fft.irfft(Z, n=N, norm="ortho")
+def run():
+    assert __debug__ and os.environ.get("GITHUB_ACTIONS") == "true"
+    net, b, t0 = inspect_inputs()
+    interface = read(RESULTS/"teacher_interface.json")
+    counts = dict(forward=interface["forward"], h1=0, plscf=0, lsfd=0, clipped=0, sigma_steps=0,
+                  training=0, teacher_updates=0, strict_single_channel=True)
+    rows = []
 
+    def finish(status):
+        counts["status"] = status
+        counts["clip_ratio"] = counts["clipped"]/counts["sigma_steps"] if counts["sigma_steps"] else None
+        df = pd.DataFrame(rows, columns=COLUMNS)
+        df.to_csv(RESULTS/"fold_scores.csv", index=False, lineterminator="\n")
+        aggregate(df).to_csv(RESULTS/"probe_scores.csv", index=False, lineterminator="\n")
+        save(RESULTS/"probe_status.json", counts)
+        print(counts, flush=True)
 
-def odd_control(net, value, sigma_norm):
-    """Full-band Teacher P C control with the required odd symmetrization."""
-    import torch
-    value = np.asarray(value, dtype=np.float32)
-    if value.ndim == 1:
-        value = value[None, :]
-    if value.shape[-1] != N:
-        raise ValueError("Teacher P control requires 2048 samples")
-    device = net.templates.device
-    output = []
-    with torch.no_grad():
-        for start in range(0, len(value), 16):
-            batch = torch.from_numpy(np.ascontiguousarray(value[start:start + 16])).to(device)
-            sigma = torch.full((len(batch),), float(sigma_norm), dtype=batch.dtype, device=device)
-            output.append(0.5 * (net._control(batch, sigma) - net._control(-batch, sigma)).cpu().numpy())
-    return np.concatenate(output, axis=0)
-
-
-def decouple(y, snn, prior, init_mode="Y", wsingle=None):
-    sigma_eff, c = static_calibration(snn)
-    z = np.asarray(y if init_mode == "Y" else wsingle, dtype=float).copy()
-    Y = np.fft.rfft(y, n=N, norm="ortho")
-    last_x = z.copy()
-    clip_count = 0
-    for sigma in sigma_schedule(sigma_eff):
-        raw_sigma = sigma / c
-        sigma_norm = float(np.clip(raw_sigma, SIGMA_MIN, SIGMA_MAX))
-        clip_count += int(raw_sigma != sigma_norm)
-        last_x = c * np.asarray(prior(z / c, sigma_norm), dtype=float).reshape(N)
-        X = np.fft.rfft(last_x, n=N, norm="ortho")
-        z = np.fft.irfft((sigma * sigma * Y + snn * X) / (sigma * sigma + snn + relative_epsilon(sigma)), n=N, norm="ortho")
-    return z, last_x, clip_count / 4.0
-
-
-def runtime_inventory():
-    parent = ROOT.parent
-    files = {name: (parent / name).exists() for name in ("sc_joint_ema/single.py", "sc_joint_ema/bench.py", "mc_quiet/qe_core.py", "sc_joint_ema/book.py", "sc_joint_ema/panel.py")}
-    return {"files": files, "missing": [name for name, ok in files.items() if not ok], "bench_backend_ready": all(files.values())}
-
-
-def baseline_inventory():
-    path = ROOT.parent / "sc_5db_mainline" / "results" / "method_ledger.csv"
-    return {"path": str(path), "exists": path.exists(), "sha256": sha(path) if path.exists() else None}
-
-
-def phase0_smoke():
-    rng = np.random.default_rng(299032)
-    y = rng.normal(size=N)
-    x = rng.normal(size=N)
-    snn = np.full(CH, 0.25)
-    smoke = dc_update(y, snn, x, 0.5)
-    sigma_eff, c = static_calibration(snn)
-    schedule = sigma_schedule(sigma_eff)
-    clip_ratio = float(np.mean([np.clip(s / c, SIGMA_MIN, SIGMA_MAX) != s / c for s in schedule]))
-    result = dict(passed=bool(np.isfinite(smoke).all()), input_channels=1, output_channels=1,
-                  fft="rfft_norm_ortho", relative_epsilon=True, sigma_anchor=SIGMA_ANCHOR,
-                  schedule=schedule.tolist(), clip_ratio=clip_ratio)
-    (RESULTS / "operator_smoke.json").write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8")
-    if not result["passed"]:
-        raise SystemExit("operator smoke failed")
-    return result
-
-
-def write_blocked(status, reason, interface, runtime, baseline, smoke):
-    manifest = {"source": "sc_joint_ema/bench.py", "available": False, "records": [],
-                "required_parts": ["T0", "T1", "F0", "F1", "F2", "F3"] + [f"Q{i:02d}" for i in range(12)],
-                "teacher_weights_dir": os.environ.get("TEACHER_WEIGHTS_DIR", ""),
-                "runtime": runtime, "baseline": baseline, "reason": reason}
-    (RESULTS / "input_manifest.json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
-    result = dict(status=status, variants=[{"variant": v, "status": status, "reason": reason} for v in VARIANTS],
-                  primary_spectra=SPECTRA, appendix_spectra=["R"], gates=[3, 4], training=0,
-                  teacher_updates=0, strict_single_channel=True,
-                  data_channel=os.environ.get("SIGMA_DATA_CHANNEL", "none"), clip_ratio=smoke["clip_ratio"],
-                  scmc_repro_max_abs_diff=None, wsingle_repro_max_abs_diff=None,
-                  forward=0, h1=0, plscf=0, lsfd=0,
-                  input_manifest_sha256=sha(RESULTS / "input_manifest.json"), reason=reason,
-                  source="sc_joint_ema/bench.py + mc_quiet/qe_core.py")
-    (RESULTS / "probe_status.json").write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8")
-    return result
-
-
-def main():
-    interface = json.loads((RESULTS / "teacher_interface.json").read_text(encoding="utf-8"))
-    smoke = phase0_smoke()
-    runtime = runtime_inventory()
-    baseline = baseline_inventory()
-    (RESULTS / "input_manifest.json").write_text(json.dumps({"source": "sc_joint_ema/bench.py", "available": False,
-        "required_parts": ["T0", "T1", "F0", "F1", "F2", "F3"] + [f"Q{i:02d}" for i in range(12)],
-        "teacher_weights_dir": os.environ.get("TEACHER_WEIGHTS_DIR", ""), "runtime": runtime, "baseline": baseline}, indent=2) + "\n", encoding="utf-8")
-    if os.environ.get("SIGMA_DATA_CHANNEL") != "self_hosted":
-        result = write_blocked("blocked_missing_inputs", "No self-hosted data channel supplied the original panel.preparation/shots inputs", interface, runtime, baseline, smoke)
-    elif not interface.get("probe_runnable"):
-        result = write_blocked("blocked_teacher_interface", interface.get("blocked_reason", "Teacher P interface is not verified"), interface, runtime, baseline, smoke)
-    elif not runtime["bench_backend_ready"]:
-        result = write_blocked("blocked_runtime_dependencies", "sc_joint_ema bench backend requires book.py and panel.py in the checkout", interface, runtime, baseline, smoke)
-    elif not baseline["exists"]:
-        result = write_blocked("blocked_baseline_missing", "sc_5db_mainline/results/method_ledger.csv is absent", interface, runtime, baseline, smoke)
-    else:
-        raise SystemExit("The registered bench backend is present, but no approved Stage 1 execution adapter is available")
-    print("::notice::operator_smoke=passed", flush=True)
-    print("::notice::variants=" + result["status"], flush=True)
+    if net is None:
+        return finish("blocked_missing_inputs")
+    cache = []
+    for part, items in [("T0", t0), ("T1", b.preparation("T1"))]:
+        assert len(items) == 3
+        for item in items:
+            print("Baseline", part, item[1], flush=True)
+            for data in observe(b, part, item):
+                evaluate(b, net, data, True, counts, rows)
+                cache.append(data)
+    scores = aggregate(pd.DataFrame(rows))
+    errors = baseline_errors(scores)
+    print("Gate 3 replay", errors, flush=True)
+    counts.update(errors)
+    if max(errors.values()) >= .05:
+        return finish("blocked_baseline_mismatch")
+    for data in cache:
+        print("Stage 1", data[0]["uid"], data[0]["spectrum"], data[0]["batch"], flush=True)
+        evaluate(b, net, data, False, counts, rows)
+    if not stage_one(aggregate(pd.DataFrame(rows))):
+        return finish("completed_stage1_stop_b2")
+    for part in [f"Q{i:02}" for i in range(12)] + [f"F{i}" for i in range(4)]:
+        print("Stage 2", part, flush=True)
+        items = ([b.parent(80700+int(part[1:]), i) for i in range(8)]
+                 if part.startswith("Q") else b.preparation(part))
+        assert len(items) == (8 if part.startswith("Q") else 4)
+        for item in items:
+            for data in observe(b, part, item):
+                evaluate(b, net, data, False, counts, rows)
+    finish("completed_full")
 
 
 if __name__ == "__main__":
-    main()
+    run()

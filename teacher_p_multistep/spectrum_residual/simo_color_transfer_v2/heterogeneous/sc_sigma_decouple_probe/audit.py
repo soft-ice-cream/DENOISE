@@ -1,127 +1,148 @@
-from pathlib import Path
-import json
+"""Reduce only within a panel, spectrum, gate and method."""
 import numpy as np
 import pandas as pd
+from runtime import BASELINE, PRIMARY, RESULTS, ROOT, VARIANTS, read, save
 
-ROOT = Path(__file__).resolve().parent
-RESULTS = ROOT / "results"
-BASELINE = ROOT.parent / "sc_5db_mainline" / "results" / "method_ledger.csv"
-PANELS = ["Q", "T", "F"]
-SPECTRA = ["W", "Mx", "X", "R"]
-GATES = [3, 4]
-VARIANTS = ["DC_Y_outZ", "DC_Y_outX", "DC_W_outZ", "DC_W_outX"]
+KEY = ["panel", "spectrum", "gate", "method"]
+METRICS = ["f1", "matched", "unmatched", "loh_err"]
+REFS = ["Wsingle", "SC-MC", "SC-A"]
 
 
-def baseline_rows():
-    if not BASELINE.exists():
-        return []
-    src = pd.read_csv(BASELINE, low_memory=False)
-    src = src[src.panel.isin(PANELS) & src.spectrum.isin(SPECTRA) & src.gate.isin(GATES)].copy()
-    out = []
-    for row in src.to_dict("records"):
-        out.append(dict(panel=row["panel"], spectrum=row["spectrum"], gate=int(row["gate"]), method=row["method"],
-                        f1=row.get("f1", np.nan), matched=row.get("J", row.get("matched", np.nan)),
-                        unmatched=row.get("unmatched", np.nan), loh_err=row.get("loh_err", row.get("forecast", np.nan)),
-                        status="baseline_frozen", source="sc_5db_mainline"))
-    return out
+def aggregate(rows):
+    if rows.empty:
+        return pd.DataFrame(columns=KEY+["n", *METRICS, "weak_pct"])
+    group = rows.groupby(KEY, sort=True)
+    scores = group[METRICS].mean()
+    scores.insert(0, "n", group.size())
+    scores["weak_pct"] = 100*group.weak_hit.sum()/group.weak.sum().replace(0, np.nan)
+    return scores.reset_index()
 
 
-def merge_scores(rows, status):
-    scores = RESULTS / "probe_scores.csv"
-    if not scores.exists():
-        for panel in PANELS:
-            for spectrum in SPECTRA:
-                for gate in GATES:
-                    for method in VARIANTS:
-                        rows.append(dict(panel=panel, spectrum=spectrum, gate=gate, method=method, f1=np.nan,
-                                         matched=np.nan, unmatched=np.nan, loh_err=np.nan, status=status, source="new_probe"))
-        return
-    score = pd.read_csv(scores, low_memory=False)
-    required = {"panel", "spectrum", "gate", "method", "f1", "matched", "unmatched", "loh_err"}
-    missing = required - set(score.columns)
-    if missing:
-        raise SystemExit(f"probe_scores.csv missing columns: {sorted(missing)}")
-    for row in score.to_dict("records"):
-        rows.append(dict(panel=row["panel"], spectrum=row["spectrum"], gate=int(row["gate"]), method=row["method"],
-                         f1=row["f1"], matched=row["matched"], unmatched=row["unmatched"], loh_err=row["loh_err"],
-                         status=status, source="new_probe"))
+def reference():
+    df = pd.read_csv(BASELINE, float_precision="round_trip")
+    assert df.db.eq(5).all() and df.cal.eq("L4").all() and not df.duplicated(KEY).any()
+    return df.rename(columns={"forecast": "loh_err"})
 
 
-def decision_branch(probe, ledger):
-    status = probe["status"]
+def baseline_errors(scores):
+    a = scores.query("panel == 'T' and gate == 3").merge(reference(), on=KEY,
+                                                        suffixes=("", "_ref"), validate="1:1")
+    errors = {}
+    for m, name in zip(REFS[:2], ["wsingle", "scmc"]):
+        sub = a[a.method == m]
+        assert set(sub.spectrum) == set(PRIMARY) and sub.n.eq(36).all()
+        diff = abs(sub.f1-sub.f1_ref)
+        assert np.isfinite(diff).all()
+        errors[name+"_repro_max_abs_diff"] = float(diff.max())
+    return errors
+
+
+def deltas(scores):
+    variants = scores[scores.method.isin(VARIANTS)].copy()
+    base = reference().set_index(KEY)
+    for method in REFS:
+        for metric in ["f1", "unmatched"]:
+            variants[metric+"_vs_"+method] = [
+                getattr(r, metric)-base.loc[(r.panel, r.spectrum, r.gate, method), metric]
+                for r in variants.itertuples()]
+    return variants
+
+
+def stage_one(scores):
+    d = deltas(scores)
+    d = d[(d.panel == "T") & (d.gate == 3)]
+    passed = []
+    for m in VARIANTS:
+        t = d[d.method == m].set_index("spectrum")
+        color = t.loc[["Mx", "X"]].mean(numeric_only=True)
+        if (color["f1_vs_SC-MC"] >= 5 and
+                (color.f1_vs_Wsingle >= -2.5 or color["f1_vs_SC-A"] > 0) and
+                t.loc["W", "f1_vs_Wsingle"] >= 0):
+            passed.append(m)
+    return passed
+
+
+def decision(status, scores):
+    result = dict(status=status, branch="unresolved", gate=3, spectra=PRIMARY)
     if status.startswith("blocked_"):
-        return "unresolved", False, "The probe is blocked before real panel scores were produced"
+        return result
+    passed = stage_one(scores)
+    d = deltas(scores)
+    d = d[(d.gate == 3) & d.spectrum.isin(PRIMARY)]
+    t = d[(d.panel == "T") & (d.spectrum != "W")].groupby("method").f1.mean()
+    best = max(VARIANTS, key=t.get)
+    result.update(stage_one_passed=passed, best_T=best, branch="train_native_colored_base")
     if status == "completed_stage1_stop_b2":
-        return "train_native_colored_base", True, "Stage 1 gate rejected the registered variants"
-    if status != "completed_full":
-        return "unresolved", False, f"Unsupported probe status {status}"
-    primary = ledger[(ledger.gate == 3) & ledger.spectrum.isin(["W", "Mx", "X"]) & ledger.panel.isin(["Q", "T", "F"])]
-    if primary.empty or primary[["f1", "matched", "unmatched", "loh_err"]].isna().any().any():
-        return "unresolved", False, "completed_full requires finite gate=3 W/Mx/X scores"
-    # B1 is evaluated only from registered primary spectra and gate 3.
-    def f1(panel, spectrum, method):
-        hit = primary[(primary.panel == panel) & (primary.spectrum == spectrum) & (primary.method == method)]
-        return float(hit.iloc[0].f1) if len(hit) == 1 else np.nan
-    checks = []
-    for spectrum in ["Mx", "X"]:
-        dc = max([f1("T", spectrum, m) for m in VARIANTS])
-        ws = f1("T", spectrum, "Ws")
-        sca = f1("T", spectrum, "SA0")
-        checks.append((dc - ws >= 5.0 and dc - ws >= -2.5) or (dc >= sca))
-    checks.append(all(f1("T", "W", m) >= f1("T", "W", "Ws") for m in VARIANTS))
-    checks.append(all(f1("Q", spectrum, m) - f1("Q", spectrum, "Ws") >= -2.0 for spectrum in ["Mx", "X"] for m in VARIANTS))
-    checks.append(all(f1("F", spectrum, m) - f1("F", spectrum, "Ws") >= -2.0 for spectrum in ["W", "Mx", "X"] for m in VARIANTS))
-    return ("unroll_from_teacher_p", False, "All registered B1 primary-spectrum thresholds passed") if all(checks) else ("train_native_colored_base", True, "At least one registered B1 threshold failed")
+        assert not passed
+        return result
+    assert status == "completed_full" and passed
+    ws = d[d.method == best].set_index(["panel", "spectrum"]).f1_vs_Wsingle
+    gaps = dict(Q_W=float(ws["Q", "W"]), Q_color=float(ws["Q"].loc[["Mx", "X"]].mean()),
+                F_primary=float(ws["F"].loc[PRIMARY].mean()))
+    result["additional_gaps_pp"] = gaps
+    if best in passed and gaps["Q_W"] >= 0 and min(gaps["Q_color"], gaps["F_primary"]) >= -2:
+        result["branch"] = "unroll_from_teacher_p"
+    return result
 
 
-def main():
-    probe = json.loads((RESULTS / "probe_status.json").read_text(encoding="utf-8"))
-    rows = baseline_rows()
-    merge_scores(rows, probe["status"])
-    ledger = pd.DataFrame(rows, columns=["panel", "spectrum", "gate", "method", "f1", "matched", "unmatched", "loh_err", "status", "source"])
-    ledger.to_csv(RESULTS / "method_ledger.csv", index=False, float_format="%.15g")
+def table(df):
+    lines = ["|面板|谱|方法|gate|折数|F1 %|Δ Ws (pp)|Δ C (pp)|Δ A (pp)|matched|unmatched|Δ unmatched vs Ws|LOH|",
+             "|---|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|"]
+    for r in df.sort_values(["panel", "spectrum", "method", "gate"]).to_dict("records"):
+        values = [str(r[k]) for k in ("panel", "spectrum", "method", "gate", "n")]
+        values += [f"{r[k]:.5f}" for k in ("f1", "f1_vs_Wsingle", "f1_vs_SC-MC", "f1_vs_SC-A",
+                                           "matched", "unmatched", "unmatched_vs_Wsingle", "loh_err")]
+        lines.append("|"+"|".join(values)+"|")
+    return lines if len(df) else []
 
-    delta_rows = []
-    for panel in PANELS:
-        for spectrum in SPECTRA:
-            for gate in GATES:
-                subset = ledger[(ledger.panel == panel) & (ledger.spectrum == spectrum) & (ledger.gate == gate)]
-                ws = subset[subset.method == "Ws"]
-                sc = subset[subset.method == "C"]
-                for method in VARIANTS:
-                    current = subset[subset.method == method]
-                    value = lambda col, frame: float(frame.iloc[0][col]) if len(frame) == 1 and pd.notna(frame.iloc[0][col]) else np.nan
-                    f = value("f1", current)
-                    w = value("f1", ws)
-                    c = value("f1", sc)
-                    u = value("unmatched", current)
-                    uw = value("unmatched", ws)
-                    delta_rows.append(dict(panel=panel, spectrum=spectrum, gate=gate, method=method,
-                                           delta_vs_wsingle=f - w if np.isfinite(f) and np.isfinite(w) else np.nan,
-                                           delta_vs_scmc=f - c if np.isfinite(f) and np.isfinite(c) else np.nan,
-                                           unmatched_delta_vs_wsingle=u - uw if np.isfinite(u) and np.isfinite(uw) else np.nan,
-                                           status=probe["status"]))
-    pd.DataFrame(delta_rows).to_csv(RESULTS / "delta_summary.csv", index=False, float_format="%.15g")
-    branch, b2, reason = decision_branch(probe, ledger)
-    decision = dict(branch=branch, decision_status=probe["status"], evidence_scope="gate=3 primary spectra W/Mx/X",
-                    primary_spectra=["W", "Mx", "X"], appendix_R={"status": "diagnostic_only", "spectrum": "R"},
-                    gate_policy={"primary": 3, "diagnostic": 4}, probe_status=probe["status"], best_variant=None,
-                    b1_criteria={"evaluated": probe["status"] == "completed_full", "reason": reason}, b2_candidate=b2,
-                    next_action=reason, training=0, teacher_updates=0, strict_single_channel=True,
-                    baseline_source=str(BASELINE), rows=len(ledger))
-    (RESULTS / "decision.json").write_text(json.dumps(decision, indent=2) + "\n", encoding="utf-8")
-    report = "\n".join([
-        "# Sigma decouple probe report", "", "## Result", "",
-        f"Probe status is `{probe['status']}`. Data channel is `{probe.get('data_channel', 'none')}`.",
-        f"The automatic branch is `{branch}`. {reason}.",
-        "", "The primary decision scope is gate 3 with spectra W, Mx and X. R remains diagnostic only.",
-        f"Training is {probe.get('training', 0)} and Teacher P updates are {probe.get('teacher_updates', 0)}.", "",
-        "## Method ledger", "", f"The ledger contains {len(ledger)} rows. All rows are written from the frozen baseline or probe_scores.csv.", ""])
-    (ROOT / "RESULTS_REPORT.md").write_text(report, encoding="utf-8")
-    (ROOT / "DECISION.md").write_text(f"# Decision\n\nBranch: `{branch}`\n\nProbe status: `{probe['status']}`\n\n{reason}.\n", encoding="utf-8")
-    print(f"::notice::ledger_rows={len(ledger)}", flush=True)
-    print("::notice::decision=" + branch, flush=True)
+
+def audit():
+    status = read(RESULTS/"probe_status.json")
+    scores = pd.read_csv(RESULTS/"probe_scores.csv", float_precision="round_trip")
+    ref = reference()[KEY+["n", "f1", "unmatched", "loh_err", "weak_pct"]].copy()
+    ref["source"] = "sc_5db_mainline"
+    v = scores[scores.method.isin(VARIANTS)].copy()
+    v["source"] = "probe"
+    ledger = pd.concat([ref, v], ignore_index=True) if len(v) else ref.assign(matched=np.nan)
+    ledger["db"], ledger["cal"] = 5, "L4"
+    delta = deltas(scores)
+    for name, df in [("method_ledger", ledger), ("delta_summary", delta[delta.spectrum != "R"]),
+                     ("appendix_R", delta[delta.spectrum == "R"])]:
+        df.to_csv(RESULTS/(name+".csv"), index=False, lineterminator="\n")
+    dec = decision(status["status"], scores)
+    save(RESULTS/"decision.json", dec)
+    manifest = read(RESULTS/"input_manifest.json")
+    lines = [f"状态 `{dec['status']}`，路线 `{dec['branch']}`。",
+             f"运行 {manifest['run']}，通道 `{manifest['channel']}`。严格单通道、零训练、零权重更新。",
+             "仅 gate 3 的 W、Mx、X 参与判定。gate 4 单列诊断。Ws、C、A 分别为 Wsingle、SC-MC、SC-A。",
+             "Δ 为实测值减同面板、同谱、同 gate 的归档值。unmatched 为每折未匹配极点数，越低越好。",
+             "计数 " + "，".join(f"{k} {status[k]}" for k in ["forward", "h1", "plscf", "lsfd"])]
+    if not len(scores):
+        lines.append("未提供输入，未进行实测，不能选择研究路线。")
+    else:
+        lines += ["## T 双基线复现", "gate 3 最大绝对偏差 " +
+                  "，".join(f"{k} {status[k+'_repro_max_abs_diff']:.9g} pp" for k in ["wsingle", "scmc"]),
+                  "任一偏差达到 0.05 pp 即停止。"]
+        replay = scores[scores.method.isin(REFS)].merge(ref, on=KEY, suffixes=("", "_old"))
+        lines += ["|谱|方法|gate|实测 F1 %|归档 F1 %|实测 unmatched|归档 unmatched|",
+                  "|---|---|---:|---:|---:|---:|---:|"]
+        for r in replay.itertuples():
+            lines.append(f"|{r.spectrum}|{r.method}|{r.gate}|{r.f1:.6f}|{r.f1_old:.6f}|"
+                         f"{r.unmatched:.5f}|{r.unmatched_old:.5f}|")
+    if len(delta):
+        lines += ["## 变体比较", f"裁剪比例 {status['clip_ratio']}。T 有色谱均值最高的是 `{dec['best_T']}`。",
+                  "通过 Stage 1 的变体为 " + (", ".join(dec["stage_one_passed"]) or "无，按止损规则跳过 Q 和 F。")]
+        if "additional_gaps_pp" in dec:
+            lines.append("相对 Ws 的差值 " + "，".join(f"{k} {v:+.4f} pp" for k, v in dec["additional_gaps_pp"].items()))
+        lines += table(delta[delta.spectrum != "R"])
+    for filename, title in [("DECISION.md", "路线判定"), ("RESULTS_REPORT.md", "精确噪声谱解耦实测")]:
+        body = ["# "+title, *lines]
+        if filename == "RESULTS_REPORT.md" and (delta.spectrum == "R").any():
+            body += ["## appendix_R", *table(delta[delta.spectrum == "R"])]
+        (ROOT/filename).write_text("\n".join(x+("\n" if not x.startswith("|") else "") for x in body)+"\n",
+                                  encoding="utf-8", newline="\n")
+    print(dec, flush=True)
 
 
 if __name__ == "__main__":
-    main()
+    audit()
