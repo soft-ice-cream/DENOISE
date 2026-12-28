@@ -1,0 +1,89 @@
+{
+  "arms": {
+    "B2-Base": {
+      "final": {
+        "L_ripple": 3.49348783493042,
+        "L_stft": 0.6009666919708252,
+        "L_wave": 2.3808071613311768
+      },
+      "median_ms": 69.34869999531657,
+      "parameters": 185572,
+      "peak_MiB": 1504.50537109375,
+      "updates": 10
+    },
+    "B2-Full": {
+      "final": {
+        "L_ripple": 3.1073243618011475,
+        "L_stft": 0.5922412276268005,
+        "L_wave": 2.3620846271514893
+      },
+      "median_ms": 69.90569992922246,
+      "parameters": 185572,
+      "peak_MiB": 1504.50537109375,
+      "updates": 10
+    }
+  },
+  "commit": "1bea46262bac2b7d836132c68a22e8f9db6a4e50",
+  "coupling_max": 0.0,
+  "cross_gradient_max": 0.0,
+  "device": "NVIDIA GeForce RTX 3070",
+  "max_abs_pp": 3.212363708371413e-11,
+  "odd_max": 0.0,
+  "run": "52282143586",
+  "scalar_max_error": 0.0,
+  "scale_max": 4.959457555742119e-07,
+  "scope": "M0",
+  "seed": 0,
+  "status": "awaiting_user_review",
+  "synthesis_ms": 5.402999988291413,
+  "wsingle": [
+    {
+      "delta_pp": -3.204547738278052e-11,
+      "f1": 39.429426782367955,
+      "gate": 3,
+      "reference": 39.4294267824,
+      "spectrum": "Mx",
+      "unmatched": 3.5
+    },
+    {
+      "delta_pp": -1.6200374375330284e-12,
+      "f1": 44.21396504729838,
+      "gate": 4,
+      "reference": 44.2139650473,
+      "spectrum": "Mx",
+      "unmatched": 1.0277777777777777
+    },
+    {
+      "delta_pp": -3.212363708371413e-11,
+      "f1": 39.86229728876788,
+      "gate": 3,
+      "reference": 39.8622972888,
+      "spectrum": "W",
+      "unmatched": 3.138888888888889
+    },
+    {
+      "delta_pp": -4.1019632135430584e-11,
+      "f1": 41.89719231385898,
+      "gate": 4,
+      "reference": 41.8971923139,
+      "spectrum": "W",
+      "unmatched": 0.9444444444444444
+    },
+    {
+      "delta_pp": 5.158540261618327e-12,
+      "f1": 42.14353457000516,
+      "gate": 3,
+      "reference": 42.14353457,
+      "spectrum": "X",
+      "unmatched": 3.4166666666666665
+    },
+    {
+      "delta_pp": 3.96980226469168e-11,
+      "f1": 43.8664730331397,
+      "gate": 4,
+      "reference": 43.8664730331,
+      "spectrum": "X",
+      "unmatched": 0.8888888888888888
+    }
+  ]
+}

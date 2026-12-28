@@ -1,0 +1,13 @@
+{
+  "baseline_sha256": "962a09437fa73fbb5ffefebd401ecdb7ba169bce1723e37e27a68dd3f661d65d",
+  "commit": "1bea46262bac2b7d836132c68a22e8f9db6a4e50",
+  "counts": {
+    "forward": 2592,
+    "h1": 216,
+    "lsfd": 432,
+    "plscf": 216
+  },
+  "run": "52282143586",
+  "scmc_repro_max_abs_diff": 1.439914854017843e-11,
+  "wsingle_repro_max_abs_diff": 3.212363708371413e-11
+}

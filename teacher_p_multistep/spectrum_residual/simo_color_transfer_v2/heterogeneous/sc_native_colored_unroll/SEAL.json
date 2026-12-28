@@ -1,0 +1,32 @@
+{
+  "commit": "1bea46262bac2b7d836132c68a22e8f9db6a4e50",
+  "run": "52282143586",
+  "scope": "M0",
+  "sha256": {
+    ".github/workflows/b2-m0.yml": "18634945abd431d8cf84feb87e3584deb18b760d1549fb34ea56eeaf2991d7da",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_quiet/qe_core.py": "86c8f13a8af0052bd23405b1d133043c000d46cdc82622850425b1f6d8ab6fd7",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_5db_mainline/results/method_ledger.csv": "962a09437fa73fbb5ffefebd401ecdb7ba169bce1723e37e27a68dd3f661d65d",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/bench.py": "8c18288ab6a81f3a70c36579cc1eafe5259d71d57bcc1eb183796510908cdf49",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/single.py": "3c778beed9ae3f225863cd134fb803c326d3f506ab38f8c3dc3188ee678d279b",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/M0_REPORT.md": "10bc503139a9071f437e649a4d7ca532189d3ce069f70d5f61a39efc092f37ee",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/PLAN.md": "8ae4b1c8a626ebbed952bc958c6fc034f254aad52acbd355693ee5f4607cb642",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/audit.py": "1f4e4edc6b37d49167512d70ccee62a0e516e929a663a3b0daf91cbe0efbec82",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/eval_ema.py": "8940b89536422661e24e4db08b3a2b02b94147f96f1df99e96b3fc153e789667",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/losses.py": "e16ad2a3b8525e6f7e49751403576346fd998f076ace15ae921a8dcaedea3645",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/model.py": "ee2333dbb2ef7b400ecacf09afa33a513612c7e4e157cf5346b61ac14e0a9db9",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/results/B2-Base-smoke-ema-s0-step10.pt": "88ee8469c5531d761410c50fd38537ba13aefe246333a82cf9eaad6932af96ec",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/results/B2-Full-smoke-ema-s0-step10.pt": "324112a835e720d438c4e1a1a6fe230c144c446482655a5ce66c4a9f00b90d50",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/results/M0.json": "0875052185bb06e4d8069b93af1e6881249112f35d71a086b53fe9fe44a0a46e",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/results/alignment.json": "947f8b89100848a47d4ad60da770439ed168eea2925c352c5e6370194af95892",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/results/baseline_folds.csv": "68846a0fb26ca3a3b198f2892f0997fc5c3d663eb820495294bd70e6a65f0a26",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/results/method_ledger.csv": "2da361e2cb56ee8b719a92f278853c8344d3e9bfb8e3fde0fd7395d93f4554b6",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/results/train_summary.json": "73205bf70ce5a0291bba7041cdcf674a3c954bacbf85c59a4bcd94ecc0be5b5e",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/results/zero_leak.json": "a9aa08e8ea4d6a269a35c2fee8600e6d8223b53e8a4a68b2017ee1ac035686d3",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/synth_data.py": "50a3da37bae3d8317da9315909d84692dde8ccf62f99b8fee918569aff326e88",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/train.py": "7a6ba29a77d9aecf5bb148dca01f66d6d798770ce29425a5cfd648d0e8c8f9b1",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/verify.py": "f8d77dae4de4170903f3a004b02252a04a3fea98d788ce94791fcd2880431ecc",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_sigma_decouple_probe/audit.py": "2ed9b022c4430e63686814cc8b2580902a34a3975acaffbf3679e28f290e9920",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_sigma_decouple_probe/run_probe.py": "acef31ea3b07279e9818e6eacca377ab7814fb989b6dceca12455f85005d6db6",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_sigma_decouple_probe/runtime.py": "32ae59d37cd950efb5d55f39e9ac5ef662480dde36fc34fce48fe50d2db3056a"
+  }
+}
