@@ -27,6 +27,8 @@
     "missing_quiet_segments": true,
     "missing_h1": true,
     "available": false,
+    "input_manifest": "/home/runner/work/DENOISE/DENOISE/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_sigma_decouple_probe/input/input_manifest.json",
+    "data_channel": "none",
     "reason": "summary/calls/vectors archive has no recoverable y, quiet S_nn arrays or H1 waveforms"
   },
   "single_channel": {

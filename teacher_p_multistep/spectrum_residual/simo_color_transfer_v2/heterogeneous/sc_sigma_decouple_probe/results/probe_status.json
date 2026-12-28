@@ -4,22 +4,22 @@
     {
       "variant": "DC_Y_outZ",
       "status": "blocked_missing_waveforms",
-      "reason": "Raw single-channel waveforms and quiet-segment S_nn arrays are absent from the sealed sc_joint_ema checkout"
+      "reason": "No Actions input channel or input_manifest.json is available"
     },
     {
       "variant": "DC_Y_outX",
       "status": "blocked_missing_waveforms",
-      "reason": "Raw single-channel waveforms and quiet-segment S_nn arrays are absent from the sealed sc_joint_ema checkout"
+      "reason": "No Actions input channel or input_manifest.json is available"
     },
     {
       "variant": "DC_W_outZ",
       "status": "blocked_missing_waveforms",
-      "reason": "Raw single-channel waveforms and quiet-segment S_nn arrays are absent from the sealed sc_joint_ema checkout"
+      "reason": "No Actions input channel or input_manifest.json is available"
     },
     {
       "variant": "DC_W_outX",
       "status": "blocked_missing_waveforms",
-      "reason": "Raw single-channel waveforms and quiet-segment S_nn arrays are absent from the sealed sc_joint_ema checkout"
+      "reason": "No Actions input channel or input_manifest.json is available"
     }
   ],
   "primary_spectra": [
@@ -36,5 +36,10 @@
   ],
   "training": 0,
   "strict_single_channel": true,
-  "note": "No variant scores are emitted when the sealed archive lacks the required single-channel waveforms and quiet S_nn arrays."
+  "data_channel": "none",
+  "clip_ratio": 0.0,
+  "scmc_repro_max_abs_diff": null,
+  "wsingle_repro_max_abs_diff": null,
+  "input_manifest_sha256": "06f42bdc55fe1b507667a9c9546e9f593b40362a1d5b8485ad7d8ab72423205e",
+  "note": "Scores remain absent until the Actions input channel supplies y, S_nn and H1 files."
 }

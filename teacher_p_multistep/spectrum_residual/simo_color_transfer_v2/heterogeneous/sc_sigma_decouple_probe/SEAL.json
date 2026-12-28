@@ -6,29 +6,30 @@
     "rows": 216
   },
   "code": {
-    "DECISION.md": "b0c8f225280e91bc0356fbc749ba98af6305e331412215bfe87f5a62630ca4bc",
+    "DECISION.md": "6767093900733af719f3464b89f821ea748820abad62168b32e77544954a2584",
     "PLAN.md": "3a7e3ba30b3f89dcab7ea2f84b9f90c393cc8d9f03da11e78101f540055c7687",
-    "RESULTS_REPORT.md": "716c112063cb5bea1a4aeed5bf63f80414b0ffd301e2a7a78fc6ea6c27e6414f",
-    "audit.py": "b0251430098238174ab92a70e975467dfe243b7ba2ffdb7e8dc0f78415cc0e0d",
-    "inspect_teacher.py": "429d3929e470f67f2e622e9819986274b9883982ad2c4289694fcd30c5e58d5b",
-    "run_probe.py": "1d8acbe3b015ae17c7cb773f06da8cb2893f26e75b37ad5ae26d2698fdee7efa",
-    "verify.py": "831c0bfa63367e016618ff668861a585f4882d3e25c5d6fe19ae950f7dc80f29"
+    "RESULTS_REPORT.md": "3ff357f14d05a994c32e6053962167541bec5df57804c6d43b11034513fd9a9f",
+    "audit.py": "2fff64505ef9185635e2162983c736a84ce072af75668703afb9094d2519570e",
+    "inspect_teacher.py": "dff6ec1a3a9bff787a5897b33a7d932f064742159282948598c10f8b86f7de12",
+    "run_probe.py": "a8fd1ca626a549406fc421b0af4a7cd3b63a808b3a061485d6c82a57f3464e0e",
+    "verify.py": "4c35a6ef27336a14f9be6c6e3e5f30749fbc9d18fa17e36eea248671d35750d9"
   },
-  "commit": "979d4e0ef455eea15529a1a488f94411fe566793",
+  "commit": "49b8b5304e1b07e04441efea33165a906027913e",
   "files": {
     "decision.json": "5f61cdac5d5dbd424a4160f423a71ccfdcc8a081df57d400b7296d9bcfa479d7",
     "delta_summary.csv": "b2e9fbde022db97290fe0d2b832dc5f988d8a2def9d3b5dd2c44c287078a25a3",
+    "input_manifest.json": "06f42bdc55fe1b507667a9c9546e9f593b40362a1d5b8485ad7d8ab72423205e",
     "method_ledger.csv": "57fd5bdef2408295dc9c00768d0abd0706e05c95fa84dbc5ab3b9d7c8eecaae2",
-    "operator_smoke.json": "06209d3686bbab2252cd2290a7eeed270a22d674f7376e1c12d27c61e8087243",
-    "probe_status.json": "0b4ca8914f57d98eeec8009ad4e6347fe44e4dfaa80b34205e7131fe08fc3542",
-    "teacher_interface.json": "71a56230234a5df66494bfca9cd0247ed54dac154b4c3c4cce253e7738634167",
+    "operator_smoke.json": "9efa73486fc359522ce3e1dbcfb8e45e0f3868a3bc868225c7ff2aa29c0bc2a4",
+    "probe_status.json": "e902166c23c2e583a1c779fc359882f109fd0bb8d8b7648558e6fdab204914b3",
+    "teacher_interface.json": "16691ba3b9a4998367afa55158b33013793075df07c6426450194d681e7c1457",
     "unit_test_parseval.json": "69c9f28613eeeff6414216ef210d22bb5f3b8e8ea1f268b311c4171fec16b295"
   },
   "forward": 0,
   "h1": 0,
   "lsfd": 0,
   "plscf": 0,
-  "run": "52216263609",
+  "run": "52217634584",
   "strict_single_channel": true,
   "teacher_updates": 0,
   "training": 0

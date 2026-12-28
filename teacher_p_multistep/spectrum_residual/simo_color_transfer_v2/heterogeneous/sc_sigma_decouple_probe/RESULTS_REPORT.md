@@ -2,9 +2,11 @@
 
 ## Result
 
-Phase 0 passed the orthonormal-FFT Parseval unit test and the single-channel operator smoke test. The native Teacher P interface exposes arbitrary legal sigma values and the published four-step sampler. The probe is still blocked because the sealed `sc_joint_ema` checkout contains calls, scores and pole vectors but no recoverable single-channel waveforms or quiet-segment `S_nn(f)` arrays.
+Phase 0 passed the orthonormal-FFT Parseval unit test and the single-channel operator smoke test. The probe uses the relative epsilon rule, a static sigma anchor of 0.05, and records the clip sentinel. The probe remains blocked because no Actions input channel supplied recoverable single-channel waveforms, quiet-segment `S_nn(f)` arrays, or H1 waveforms.
 
 All four variants are therefore sealed as `blocked_missing_waveforms`. No F1, root count, or LOH score is invented. The exact `S_nn(f)` update is implemented and smoke-tested in `run_probe.py`.
+
+The SC-MC and Wsingle repro fields remain unset until the same reconstructed input package is available. The current data channel is `none`.
 
 ## Decision
 

@@ -1,7 +1,16 @@
 {
   "passed": true,
-  "max_abs": 2.816705834314914,
+  "max_abs": 2.8167058343191385,
   "input_channels": 1,
   "output_channels": 1,
-  "fft": "rfft_norm_ortho"
+  "fft": "rfft_norm_ortho",
+  "relative_epsilon": true,
+  "sigma_anchor": 0.05,
+  "schedule": [
+    0.5,
+    0.3149802624737183,
+    0.19842513149602495,
+    0.125
+  ],
+  "clip_ratio": 0.0
 }
