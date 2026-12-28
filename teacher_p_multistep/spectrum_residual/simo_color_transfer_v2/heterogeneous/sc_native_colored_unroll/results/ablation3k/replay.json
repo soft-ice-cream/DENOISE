@@ -1,0 +1,22 @@
+{
+  "counts": {
+    "b2_waveforms": 7776,
+    "forward": 2592,
+    "h1": 864,
+    "lsfd": 1728,
+    "plscf": 864
+  },
+  "diagnostic_sha256": "bc23ffb555c13eeabae088f1eda79d3ac89c2828f5b49c8e2f46a9ca34c6ebe1",
+  "errors": {
+    "scmc_repro_max_abs_diff": 1.439914854017843e-11,
+    "wsingle_repro_max_abs_diff": 3.212363708371413e-11
+  },
+  "folds_sha256": "93e682a8416dda652d60efac4f0de83bf605cadf53247191cd653368caee052e",
+  "run": "52300077392",
+  "source": "a239e5761d2b2443b023d41813420b6468a51a4f",
+  "weights": {
+    "B2-MMSE-TopK": "e2c302a5631bf71036732d1912c2d5e65dea416f4adfc3f041911ab10490ee69",
+    "B2-SmoothInit": "fe2a72b86a94c11c26cc22e6dcb9344a6ddf41fb791f54412c4059d58a2fb88b",
+    "B2-TimeOnly": "7b515c2096da2296c2dcf2a225c2eb3bd04bf5205b3b9f130096a54114f2cf38"
+  }
+}
