@@ -1,6 +1,5 @@
 from pathlib import Path
 import json
-import math
 import numpy as np
 import pandas as pd
 
@@ -13,38 +12,72 @@ GATES = [3, 4]
 VARIANTS = ["DC_Y_outZ", "DC_Y_outX", "DC_W_outZ", "DC_W_outX"]
 
 
-def finite(v):
-    try:
-        return bool(pd.notna(v) and np.isfinite(float(v)))
-    except (TypeError, ValueError):
-        return False
-
-
 def baseline_rows():
     if not BASELINE.exists():
         return []
     src = pd.read_csv(BASELINE, low_memory=False)
-    src = src[src.panel.isin(PANELS) & src.spectrum.isin(SPECTRA)].copy()
+    src = src[src.panel.isin(PANELS) & src.spectrum.isin(SPECTRA) & src.gate.isin(GATES)].copy()
     out = []
-    for r in src.itertuples(index=False):
-        d = r._asdict()
-        out.append(dict(panel=d["panel"], spectrum=d["spectrum"], gate=int(d["gate"]), method=d["method"],
-                        f1=d.get("f1", np.nan), matched=d.get("J", np.nan), unmatched=d.get("unmatched", np.nan),
-                        loh_err=d.get("loh_err", np.nan), status="baseline_frozen", source="sc_5db_mainline"))
+    for row in src.to_dict("records"):
+        out.append(dict(panel=row["panel"], spectrum=row["spectrum"], gate=int(row["gate"]), method=row["method"],
+                        f1=row.get("f1", np.nan), matched=row.get("J", row.get("matched", np.nan)),
+                        unmatched=row.get("unmatched", np.nan), loh_err=row.get("loh_err", row.get("forecast", np.nan)),
+                        status="baseline_frozen", source="sc_5db_mainline"))
     return out
+
+
+def merge_scores(rows, status):
+    scores = RESULTS / "probe_scores.csv"
+    if not scores.exists():
+        for panel in PANELS:
+            for spectrum in SPECTRA:
+                for gate in GATES:
+                    for method in VARIANTS:
+                        rows.append(dict(panel=panel, spectrum=spectrum, gate=gate, method=method, f1=np.nan,
+                                         matched=np.nan, unmatched=np.nan, loh_err=np.nan, status=status, source="new_probe"))
+        return
+    score = pd.read_csv(scores, low_memory=False)
+    required = {"panel", "spectrum", "gate", "method", "f1", "matched", "unmatched", "loh_err"}
+    missing = required - set(score.columns)
+    if missing:
+        raise SystemExit(f"probe_scores.csv missing columns: {sorted(missing)}")
+    for row in score.to_dict("records"):
+        rows.append(dict(panel=row["panel"], spectrum=row["spectrum"], gate=int(row["gate"]), method=row["method"],
+                         f1=row["f1"], matched=row["matched"], unmatched=row["unmatched"], loh_err=row["loh_err"],
+                         status=status, source="new_probe"))
+
+
+def decision_branch(probe, ledger):
+    status = probe["status"]
+    if status.startswith("blocked_"):
+        return "unresolved", False, "The probe is blocked before real panel scores were produced"
+    if status == "completed_stage1_stop_b2":
+        return "train_native_colored_base", True, "Stage 1 gate rejected the registered variants"
+    if status != "completed_full":
+        return "unresolved", False, f"Unsupported probe status {status}"
+    primary = ledger[(ledger.gate == 3) & ledger.spectrum.isin(["W", "Mx", "X"]) & ledger.panel.isin(["Q", "T", "F"])]
+    if primary.empty or primary[["f1", "matched", "unmatched", "loh_err"]].isna().any().any():
+        return "unresolved", False, "completed_full requires finite gate=3 W/Mx/X scores"
+    # B1 is evaluated only from registered primary spectra and gate 3.
+    def f1(panel, spectrum, method):
+        hit = primary[(primary.panel == panel) & (primary.spectrum == spectrum) & (primary.method == method)]
+        return float(hit.iloc[0].f1) if len(hit) == 1 else np.nan
+    checks = []
+    for spectrum in ["Mx", "X"]:
+        dc = max([f1("T", spectrum, m) for m in VARIANTS])
+        ws = f1("T", spectrum, "Ws")
+        sca = f1("T", spectrum, "SA0")
+        checks.append((dc - ws >= 5.0 and dc - ws >= -2.5) or (dc >= sca))
+    checks.append(all(f1("T", "W", m) >= f1("T", "W", "Ws") for m in VARIANTS))
+    checks.append(all(f1("Q", spectrum, m) - f1("Q", spectrum, "Ws") >= -2.0 for spectrum in ["Mx", "X"] for m in VARIANTS))
+    checks.append(all(f1("F", spectrum, m) - f1("F", spectrum, "Ws") >= -2.0 for spectrum in ["W", "Mx", "X"] for m in VARIANTS))
+    return ("unroll_from_teacher_p", False, "All registered B1 primary-spectrum thresholds passed") if all(checks) else ("train_native_colored_base", True, "At least one registered B1 threshold failed")
 
 
 def main():
     probe = json.loads((RESULTS / "probe_status.json").read_text(encoding="utf-8"))
     rows = baseline_rows()
-    for panel in PANELS:
-        for spectrum in SPECTRA:
-            for gate in GATES:
-                for method in VARIANTS:
-                    rows.append(dict(panel=panel, spectrum=spectrum, gate=gate, method=method,
-                                     f1=np.nan, matched=np.nan, unmatched=np.nan, loh_err=np.nan,
-                                     status="ready" if probe["status"] == "ready" else probe["status"],
-                                     source="new_probe"))
+    merge_scores(rows, probe["status"])
     ledger = pd.DataFrame(rows, columns=["panel", "spectrum", "gate", "method", "f1", "matched", "unmatched", "loh_err", "status", "source"])
     ledger.to_csv(RESULTS / "method_ledger.csv", index=False, float_format="%.15g")
 
@@ -52,73 +85,42 @@ def main():
     for panel in PANELS:
         for spectrum in SPECTRA:
             for gate in GATES:
+                subset = ledger[(ledger.panel == panel) & (ledger.spectrum == spectrum) & (ledger.gate == gate)]
+                ws = subset[subset.method == "Ws"]
+                sc = subset[subset.method == "C"]
                 for method in VARIANTS:
+                    current = subset[subset.method == method]
+                    value = lambda col, frame: float(frame.iloc[0][col]) if len(frame) == 1 and pd.notna(frame.iloc[0][col]) else np.nan
+                    f = value("f1", current)
+                    w = value("f1", ws)
+                    c = value("f1", sc)
+                    u = value("unmatched", current)
+                    uw = value("unmatched", ws)
                     delta_rows.append(dict(panel=panel, spectrum=spectrum, gate=gate, method=method,
-                                           delta_vs_wsingle=np.nan, delta_vs_scmc=np.nan,
-                                           delta_vs_sca=np.nan, unmatched_delta_vs_wsingle=np.nan,
-                                           status=probe["status"] if probe["status"] != "ready" else "pending_scores"))
+                                           delta_vs_wsingle=f - w if np.isfinite(f) and np.isfinite(w) else np.nan,
+                                           delta_vs_scmc=f - c if np.isfinite(f) and np.isfinite(c) else np.nan,
+                                           unmatched_delta_vs_wsingle=u - uw if np.isfinite(u) and np.isfinite(uw) else np.nan,
+                                           status=probe["status"]))
     pd.DataFrame(delta_rows).to_csv(RESULTS / "delta_summary.csv", index=False, float_format="%.15g")
-
-    status = probe["status"]
-    scores_path = RESULTS / "probe_scores.csv"
-    if status.startswith("blocked_") or status == "ready":
-        branch = "unresolved"
-        decision_status = status
-        b2_candidate = False
-        branch_reason = "No completed probe scores are available"
-    elif status == "completed_stage1_stop_b2":
-        branch = "train_native_colored_base"
-        decision_status = status
-        b2_candidate = True
-        branch_reason = "Stage 1 gate rejected the registered variants"
-    elif status == "completed_full" and scores_path.exists():
-        branch = "train_native_colored_base"
-        decision_status = status
-        b2_candidate = True
-        branch_reason = "Full score audit did not establish all B1 conditions"
-    else:
-        branch = "unresolved"
-        decision_status = status
-        b2_candidate = False
-        branch_reason = "Completed status requires a real probe_scores.csv"
-    decision = dict(
-        branch=branch,
-        decision_status=decision_status,
-        evidence_scope="phase0_interface_and_parseval_only",
-        primary_spectra=["W", "Mx", "X"],
-        appendix_R=dict(status="not_in_primary_decision", spectrum="R"),
-        gate_policy=dict(primary=3, diagnostic=4),
-        probe_status=probe["status"],
-        best_variant=None,
-        b1_criteria=dict(evaluated=False, reason="No registered variant score exists while raw waveforms and quiet S_nn are absent"),
-        b2_candidate=b2_candidate,
-        next_action=branch_reason if branch != "unresolved" else "Recover the sealed single-channel y, quiet S_nn, H1 and Teacher P inputs, then rerun the registered variants.",
-        training=0,
-        strict_single_channel=True,
-        baseline_source="sc_5db_mainline/results/method_ledger.csv",
-        rows=len(ledger),
-    )
+    branch, b2, reason = decision_branch(probe, ledger)
+    decision = dict(branch=branch, decision_status=probe["status"], evidence_scope="gate=3 primary spectra W/Mx/X",
+                    primary_spectra=["W", "Mx", "X"], appendix_R={"status": "diagnostic_only", "spectrum": "R"},
+                    gate_policy={"primary": 3, "diagnostic": 4}, probe_status=probe["status"], best_variant=None,
+                    b1_criteria={"evaluated": probe["status"] == "completed_full", "reason": reason}, b2_candidate=b2,
+                    next_action=reason, training=0, teacher_updates=0, strict_single_channel=True,
+                    baseline_source=str(BASELINE), rows=len(ledger))
     (RESULTS / "decision.json").write_text(json.dumps(decision, indent=2) + "\n", encoding="utf-8")
-    report = f"""# Sigma decouple probe report
-
-## Result
-
-Phase 0 passed the orthonormal-FFT Parseval unit test and the single-channel operator smoke test. The probe uses the relative epsilon rule, a static sigma anchor of 0.05, and records the clip sentinel. The probe remains blocked because no Actions input channel supplied recoverable single-channel waveforms, quiet-segment `S_nn(f)` arrays, or H1 waveforms.
-
-All four variants are therefore sealed as `blocked_missing_waveforms`. No F1, root count, or LOH score is invented. The exact `S_nn(f)` update is implemented and smoke-tested in `run_probe.py`.
-
-The SC-MC and Wsingle repro fields remain unset until the same reconstructed input package is available. The current data channel is `{probe.get("data_channel", "none")}`.
-
-## Decision
-
-The automatic decision is `unresolved` with a blocking data-recovery action. B1 versus B2 cannot be selected without the missing waveforms and quiet spectra. No weights are trained and no performance gain is claimed.
-
-The main comparison remains restricted to gate 3 and `W/Mx/X`. `R` is stored only as an appendix. Gate 4 remains a diagnostic column.
-"""
+    report = "\n".join([
+        "# Sigma decouple probe report", "", "## Result", "",
+        f"Probe status is `{probe['status']}`. Data channel is `{probe.get('data_channel', 'none')}`.",
+        f"The automatic branch is `{branch}`. {reason}.",
+        "", "The primary decision scope is gate 3 with spectra W, Mx and X. R remains diagnostic only.",
+        f"Training is {probe.get('training', 0)} and Teacher P updates are {probe.get('teacher_updates', 0)}.", "",
+        "## Method ledger", "", f"The ledger contains {len(ledger)} rows. All rows are written from the frozen baseline or probe_scores.csv.", ""])
     (ROOT / "RESULTS_REPORT.md").write_text(report, encoding="utf-8")
-    (ROOT / "DECISION.md").write_text("# Decision\n\nThe native Teacher P interface is compatible with sigma-controlled inference. The Actions input channel did not provide recoverable single-channel y, quiet S_nn arrays, or H1 waveforms, so the four registered variants remain blocked_missing_waveforms. The SC-MC and Wsingle dual baseline checks are pending input recovery. Keep the route unresolved and recover those arrays before choosing B1 or B2. No training was performed.\n", encoding="utf-8")
+    (ROOT / "DECISION.md").write_text(f"# Decision\n\nBranch: `{branch}`\n\nProbe status: `{probe['status']}`\n\n{reason}.\n", encoding="utf-8")
     print(f"::notice::ledger_rows={len(ledger)}", flush=True)
-    print("::notice::decision=" + decision["branch"], flush=True)
+    print("::notice::decision=" + branch, flush=True)
 
 
 if __name__ == "__main__":

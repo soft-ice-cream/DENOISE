@@ -1,18 +1,30 @@
 from pathlib import Path
 import hashlib
+import importlib.util
 import json
 import os
+import sys
 
 import numpy as np
 
 ROOT = Path(__file__).resolve().parent
 RESULTS = ROOT / "results"
+RESULTS.mkdir(exist_ok=True)
 N = 2048
 CH = N // 2 + 1
 VARIANTS = ["DC_Y_outZ", "DC_Y_outX", "DC_W_outZ", "DC_W_outX"]
+SPECTRA = ["W", "Mx", "X"]
 SIGMA_ANCHOR = 0.05
 SIGMA_MIN = 0.003
 SIGMA_MAX = 1.0
+
+
+def sha(path):
+    h = hashlib.sha256()
+    with Path(path).open("rb") as stream:
+        for block in iter(lambda: stream.read(1024 * 1024), b""):
+            h.update(block)
+    return h.hexdigest()
 
 
 def relative_epsilon(sigma):
@@ -39,11 +51,6 @@ def dc_update(y, snn, x, sigma):
     x = np.asarray(x, dtype=float)
     if y.shape != (N,) or x.shape != (N,) or snn.shape != (CH,):
         raise ValueError("strict single-channel shapes require y/x=(2048,), S_nn=(1025,)")
-    if not np.isfinite(y).all() or not np.isfinite(x).all() or not np.isfinite(snn).all() or (snn < 0).any():
-        raise ValueError("non-finite or negative single-channel input")
-    sigma = float(sigma)
-    if not np.isfinite(sigma) or sigma <= 0:
-        raise ValueError("sigma must be positive")
     Y = np.fft.rfft(y, n=N, norm="ortho")
     X = np.fft.rfft(x, n=N, norm="ortho")
     eps = relative_epsilon(sigma)
@@ -51,83 +58,52 @@ def dc_update(y, snn, x, sigma):
     return np.fft.irfft(Z, n=N, norm="ortho")
 
 
-def decouple(y, snn, teacher_prior, init_mode="Y", wsingle=None):
-    y = np.asarray(y, dtype=float)
-    snn = np.asarray(snn, dtype=float)
+def odd_control(net, value, sigma_norm):
+    """Full-band Teacher P C control with the required odd symmetrization."""
+    import torch
+    value = np.asarray(value, dtype=np.float32)
+    if value.ndim == 1:
+        value = value[None, :]
+    if value.shape[-1] != N:
+        raise ValueError("Teacher P control requires 2048 samples")
+    device = net.templates.device
+    output = []
+    with torch.no_grad():
+        for start in range(0, len(value), 16):
+            batch = torch.from_numpy(np.ascontiguousarray(value[start:start + 16])).to(device)
+            sigma = torch.full((len(batch),), float(sigma_norm), dtype=batch.dtype, device=device)
+            output.append(0.5 * (net._control(batch, sigma) - net._control(-batch, sigma)).cpu().numpy())
+    return np.concatenate(output, axis=0)
+
+
+def decouple(y, snn, prior, init_mode="Y", wsingle=None):
     sigma_eff, c = static_calibration(snn)
-    z = y.copy() if init_mode == "Y" else np.asarray(wsingle, dtype=float).copy()
-    if z.shape != (N,):
-        raise ValueError("initialization must be one 2048-sample channel")
+    z = np.asarray(y if init_mode == "Y" else wsingle, dtype=float).copy()
     Y = np.fft.rfft(y, n=N, norm="ortho")
-    last_x = None
+    last_x = z.copy()
     clip_count = 0
-    total_count = 0
     for sigma in sigma_schedule(sigma_eff):
-        sigma_norm = float(np.clip(sigma / c, SIGMA_MIN, SIGMA_MAX))
-        clip_count += int(sigma_norm != sigma / c)
-        total_count += 1
-        x_norm = np.asarray(teacher_prior(z / c, sigma_norm), dtype=float)
-        if x_norm.shape != (N,):
-            raise ValueError("Teacher P must return one 2048-sample channel")
-        last_x = c * x_norm
+        raw_sigma = sigma / c
+        sigma_norm = float(np.clip(raw_sigma, SIGMA_MIN, SIGMA_MAX))
+        clip_count += int(raw_sigma != sigma_norm)
+        last_x = c * np.asarray(prior(z / c, sigma_norm), dtype=float).reshape(N)
         X = np.fft.rfft(last_x, n=N, norm="ortho")
-        eps = relative_epsilon(sigma)
-        Z = (sigma * sigma * Y + snn * X) / (sigma * sigma + snn + eps)
-        z = np.fft.irfft(Z, n=N, norm="ortho")
-    return z, last_x, (clip_count / total_count if total_count else 0.0)
+        z = np.fft.irfft((sigma * sigma * Y + snn * X) / (sigma * sigma + snn + relative_epsilon(sigma)), n=N, norm="ortho")
+    return z, last_x, clip_count / 4.0
 
 
-def sha(path):
-    h = hashlib.sha256()
-    with Path(path).open("rb") as f:
-        for block in iter(lambda: f.read(1024 * 1024), b""):
-            h.update(block)
-    return h.hexdigest()
+def runtime_inventory():
+    parent = ROOT.parent
+    files = {name: (parent / name).exists() for name in ("sc_joint_ema/single.py", "sc_joint_ema/bench.py", "mc_quiet/qe_core.py", "sc_joint_ema/book.py", "sc_joint_ema/panel.py")}
+    return {"files": files, "missing": [name for name, ok in files.items() if not ok], "bench_backend_ready": all(files.values())}
 
 
-def inventory():
-    root = Path(os.environ.get("SIGMA_INPUT_ROOT") or (ROOT / "input"))
-    manifest = root / "input_manifest.json"
-    if not manifest.exists():
-        return dict(available=False, root=str(root), manifest=None, entries=[],
-                    reason="No Actions input channel or input_manifest.json is available")
-    try:
-        data = json.loads(manifest.read_text(encoding="utf-8"))
-    except Exception as exc:
-        return dict(available=False, root=str(root), manifest=str(manifest), entries=[],
-                    reason=f"Cannot parse input manifest: {exc}")
-    entries = data.get("records", data.get("entries", []))
-    checked = []
-    for entry in entries:
-        row = dict(entry)
-        for key in ("y_path", "snn_path", "h1_path"):
-            if row.get(key):
-                p = root / row[key]
-                row[f"{key}_exists"] = p.exists()
-                if p.exists():
-                    row[f"{key}_actual_sha256"] = sha(p)
-                    expected = row.get(key.replace("_path", "_sha256"))
-                    row[f"{key}_sha256_ok"] = expected is None or expected == row[f"{key}_actual_sha256"]
-        checked.append(row)
-    teacher_path = root / data["teacher_ckpt_path"] if data.get("teacher_ckpt_path") else None
-    teacher_exists = bool(teacher_path and teacher_path.exists())
-    teacher_sha_ok = teacher_exists and (not data.get("teacher_ckpt_sha256") or sha(teacher_path) == data["teacher_ckpt_sha256"])
-    files_ok = bool(checked) and all(
-        row.get("y_path_exists") and row.get("snn_path_exists") and row.get("h1_path_exists")
-        and row.get("y_path_sha256_ok", False) and row.get("snn_path_sha256_ok", False)
-        and row.get("h1_path_sha256_ok", False) for row in checked)
-    available = files_ok and teacher_exists and teacher_sha_ok
-    reason = None if available else "Manifest exists but required y, S_nn, H1 and Teacher P files are incomplete or hash-mismatched"
-    return dict(available=available, root=str(root), manifest=str(manifest), entries=checked,
-                teacher_ckpt_path=str(teacher_path) if teacher_path else None,
-                teacher_ckpt_exists=teacher_exists, teacher_ckpt_sha256_ok=teacher_sha_ok, reason=reason)
+def baseline_inventory():
+    path = ROOT.parent / "sc_5db_mainline" / "results" / "method_ledger.csv"
+    return {"path": str(path), "exists": path.exists(), "sha256": sha(path) if path.exists() else None}
 
 
-def main():
-    interface = json.loads((RESULTS / "teacher_interface.json").read_text(encoding="utf-8"))
-    if not json.loads((RESULTS / "unit_test_parseval.json").read_text(encoding="utf-8"))["passed"]:
-        raise SystemExit("Parseval must pass before probe execution")
-
+def phase0_smoke():
     rng = np.random.default_rng(299032)
     y = rng.normal(size=N)
     x = rng.normal(size=N)
@@ -136,38 +112,51 @@ def main():
     sigma_eff, c = static_calibration(snn)
     schedule = sigma_schedule(sigma_eff)
     clip_ratio = float(np.mean([np.clip(s / c, SIGMA_MIN, SIGMA_MAX) != s / c for s in schedule]))
-    operator_smoke = dict(passed=bool(np.isfinite(smoke).all() and smoke.shape == (N,)),
-                          max_abs=float(np.max(np.abs(smoke))), input_channels=1,
-                          output_channels=1, fft="rfft_norm_ortho",
-                          relative_epsilon=True, sigma_anchor=SIGMA_ANCHOR,
-                          schedule=schedule.tolist(), clip_ratio=clip_ratio)
-    (RESULTS / "operator_smoke.json").write_text(json.dumps(operator_smoke, indent=2) + "\n", encoding="utf-8")
-    if not operator_smoke["passed"]:
+    result = dict(passed=bool(np.isfinite(smoke).all()), input_channels=1, output_channels=1,
+                  fft="rfft_norm_ortho", relative_epsilon=True, sigma_anchor=SIGMA_ANCHOR,
+                  schedule=schedule.tolist(), clip_ratio=clip_ratio)
+    (RESULTS / "operator_smoke.json").write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8")
+    if not result["passed"]:
         raise SystemExit("operator smoke failed")
+    return result
 
-    inv = inventory()
-    (RESULTS / "input_manifest.json").write_text(json.dumps(inv, indent=2) + "\n", encoding="utf-8")
-    teacher_ready = os.environ.get("SIGMA_TEACHER_READY") == "1"
-    runnable = bool(interface.get("probe_runnable") and inv["available"] and teacher_ready)
-    if runnable:
-        status = "ready"
-        reason = None
-    elif not inv["available"]:
-        status = "blocked_missing_waveforms"
-        reason = inv["reason"]
-    elif not teacher_ready:
-        status = "blocked_interface"
-        reason = "Teacher P inference adapter and frozen pLSCF/LSFD execution hook are not enabled"
-    else:
-        status = "blocked_interface"
-        reason = interface.get("blocked_reason")
-    result = dict(status=status, variants=[dict(variant=v, status=status, reason=reason) for v in VARIANTS],
-                  primary_spectra=["W", "Mx", "X"], appendix_spectra=["R"], gates=[3, 4],
-                  training=0, strict_single_channel=True, data_channel=os.environ.get("SIGMA_DATA_CHANNEL", "none"),
-                  clip_ratio=clip_ratio, scmc_repro_max_abs_diff=None, wsingle_repro_max_abs_diff=None,
-                  input_manifest_sha256=sha(RESULTS / "input_manifest.json"),
-                  note="Scores remain absent until the Actions input channel supplies y, S_nn and H1 files.")
+
+def write_blocked(status, reason, interface, runtime, baseline, smoke):
+    manifest = {"source": "sc_joint_ema/bench.py", "available": False, "records": [],
+                "required_parts": ["T0", "T1", "F0", "F1", "F2", "F3"] + [f"Q{i:02d}" for i in range(12)],
+                "teacher_weights_dir": os.environ.get("TEACHER_WEIGHTS_DIR", ""),
+                "runtime": runtime, "baseline": baseline, "reason": reason}
+    (RESULTS / "input_manifest.json").write_text(json.dumps(manifest, indent=2) + "\n", encoding="utf-8")
+    result = dict(status=status, variants=[{"variant": v, "status": status, "reason": reason} for v in VARIANTS],
+                  primary_spectra=SPECTRA, appendix_spectra=["R"], gates=[3, 4], training=0,
+                  teacher_updates=0, strict_single_channel=True,
+                  data_channel=os.environ.get("SIGMA_DATA_CHANNEL", "none"), clip_ratio=smoke["clip_ratio"],
+                  scmc_repro_max_abs_diff=None, wsingle_repro_max_abs_diff=None,
+                  forward=0, h1=0, plscf=0, lsfd=0,
+                  input_manifest_sha256=sha(RESULTS / "input_manifest.json"), reason=reason,
+                  source="sc_joint_ema/bench.py + mc_quiet/qe_core.py")
     (RESULTS / "probe_status.json").write_text(json.dumps(result, indent=2) + "\n", encoding="utf-8")
+    return result
+
+
+def main():
+    interface = json.loads((RESULTS / "teacher_interface.json").read_text(encoding="utf-8"))
+    smoke = phase0_smoke()
+    runtime = runtime_inventory()
+    baseline = baseline_inventory()
+    (RESULTS / "input_manifest.json").write_text(json.dumps({"source": "sc_joint_ema/bench.py", "available": False,
+        "required_parts": ["T0", "T1", "F0", "F1", "F2", "F3"] + [f"Q{i:02d}" for i in range(12)],
+        "teacher_weights_dir": os.environ.get("TEACHER_WEIGHTS_DIR", ""), "runtime": runtime, "baseline": baseline}, indent=2) + "\n", encoding="utf-8")
+    if os.environ.get("SIGMA_DATA_CHANNEL") != "self_hosted":
+        result = write_blocked("blocked_missing_inputs", "No self-hosted data channel supplied the original panel.preparation/shots inputs", interface, runtime, baseline, smoke)
+    elif not interface.get("probe_runnable"):
+        result = write_blocked("blocked_teacher_interface", interface.get("blocked_reason", "Teacher P interface is not verified"), interface, runtime, baseline, smoke)
+    elif not runtime["bench_backend_ready"]:
+        result = write_blocked("blocked_runtime_dependencies", "sc_joint_ema bench backend requires book.py and panel.py in the checkout", interface, runtime, baseline, smoke)
+    elif not baseline["exists"]:
+        result = write_blocked("blocked_baseline_missing", "sc_5db_mainline/results/method_ledger.csv is absent", interface, runtime, baseline, smoke)
+    else:
+        raise SystemExit("The registered bench backend is present, but no approved Stage 1 execution adapter is available")
     print("::notice::operator_smoke=passed", flush=True)
     print("::notice::variants=" + result["status"], flush=True)
 

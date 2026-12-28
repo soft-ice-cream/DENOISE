@@ -150,17 +150,19 @@ class TeacherP(nn.Module):
         return self.predict_stages(y, sigma)["physical_synthesis"]
 
 
-def load_model(device="cpu"):
+def load_model(device="cpu", weights_dir=None):
     """Load the packaged teacher after checking the frozen inference assets."""
     device = torch.device(device)
     if device.type not in ("cpu", "cuda"):
         raise ValueError("Teacher P supports CPU and CUDA")
     root = Path(__file__).resolve().parent
+    weights_root = Path(weights_dir).expanduser() if weights_dir is not None else root / "weights"
     manifest = json.loads((root / "manifest.json").read_text(encoding="utf-8"))
 
     def verified(role):
         spec = manifest["files"][role]
-        path = root / spec["file"]
+        relative = Path(spec["file"])
+        path = weights_root / relative.name if relative.parts and relative.parts[0].lower() == "weights" else root / relative
         with path.open("rb") as stream:
             digest = sha256()
             for chunk in iter(lambda: stream.read(1 << 20), b""):
