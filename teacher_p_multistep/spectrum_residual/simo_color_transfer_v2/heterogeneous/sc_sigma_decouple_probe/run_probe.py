@@ -96,7 +96,7 @@ def inventory():
     except Exception as exc:
         return dict(available=False, root=str(root), manifest=str(manifest), entries=[],
                     reason=f"Cannot parse input manifest: {exc}")
-    entries = data.get("entries", [])
+    entries = data.get("records", data.get("entries", []))
     checked = []
     for entry in entries:
         row = dict(entry)
@@ -105,11 +105,22 @@ def inventory():
                 p = root / row[key]
                 row[f"{key}_exists"] = p.exists()
                 if p.exists():
-                    row[f"{key}_sha256"] = sha(p)
+                    row[f"{key}_actual_sha256"] = sha(p)
+                    expected = row.get(key.replace("_path", "_sha256"))
+                    row[f"{key}_sha256_ok"] = expected is None or expected == row[f"{key}_actual_sha256"]
         checked.append(row)
-    available = bool(checked) and all(row.get("y_path_exists") and row.get("snn_path_exists") for row in checked)
-    reason = None if available else "Manifest exists but required single-channel y and S_nn files are incomplete"
-    return dict(available=available, root=str(root), manifest=str(manifest), entries=checked, reason=reason)
+    teacher_path = root / data["teacher_ckpt_path"] if data.get("teacher_ckpt_path") else None
+    teacher_exists = bool(teacher_path and teacher_path.exists())
+    teacher_sha_ok = teacher_exists and (not data.get("teacher_ckpt_sha256") or sha(teacher_path) == data["teacher_ckpt_sha256"])
+    files_ok = bool(checked) and all(
+        row.get("y_path_exists") and row.get("snn_path_exists") and row.get("h1_path_exists")
+        and row.get("y_path_sha256_ok", False) and row.get("snn_path_sha256_ok", False)
+        and row.get("h1_path_sha256_ok", False) for row in checked)
+    available = files_ok and teacher_exists and teacher_sha_ok
+    reason = None if available else "Manifest exists but required y, S_nn, H1 and Teacher P files are incomplete or hash-mismatched"
+    return dict(available=available, root=str(root), manifest=str(manifest), entries=checked,
+                teacher_ckpt_path=str(teacher_path) if teacher_path else None,
+                teacher_ckpt_exists=teacher_exists, teacher_ckpt_sha256_ok=teacher_sha_ok, reason=reason)
 
 
 def main():
@@ -136,13 +147,17 @@ def main():
 
     inv = inventory()
     (RESULTS / "input_manifest.json").write_text(json.dumps(inv, indent=2) + "\n", encoding="utf-8")
-    runnable = bool(interface.get("probe_runnable") and inv["available"])
+    teacher_ready = os.environ.get("SIGMA_TEACHER_READY") == "1"
+    runnable = bool(interface.get("probe_runnable") and inv["available"] and teacher_ready)
     if runnable:
         status = "ready"
         reason = None
     elif not inv["available"]:
         status = "blocked_missing_waveforms"
         reason = inv["reason"]
+    elif not teacher_ready:
+        status = "blocked_interface"
+        reason = "Teacher P inference adapter and frozen pLSCF/LSFD execution hook are not enabled"
     else:
         status = "blocked_interface"
         reason = interface.get("blocked_reason")

@@ -7,7 +7,7 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parent
 RESULTS = ROOT / "results"
 REQUIRED_RESULTS = ["teacher_interface.json", "unit_test_parseval.json", "operator_smoke.json", "input_manifest.json", "probe_status.json", "method_ledger.csv", "delta_summary.csv", "decision.json"]
-CODE_FILES = ["PLAN.md", "inspect_teacher.py", "run_probe.py", "audit.py", "verify.py", "RESULTS_REPORT.md", "DECISION.md"]
+CODE_FILES = ["PLAN.md", "prepare_inputs.py", "inspect_teacher.py", "run_probe.py", "audit.py", "verify.py", "RESULTS_REPORT.md", "DECISION.md"]
 
 
 def sha(path):
@@ -26,6 +26,7 @@ def main(stage):
     probe = json.loads((RESULTS / "probe_status.json").read_text(encoding="utf-8"))
     assert probe["strict_single_channel"] is True and probe["training"] == 0
     assert "clip_ratio" in probe and 0.0 <= float(probe["clip_ratio"]) <= 1.0
+    assert probe["status"] != "ready", "ready is not a releasable probe status"
     ledger = pd.read_csv(RESULTS / "method_ledger.csv")
     required_cols = {"panel", "spectrum", "gate", "method", "f1", "matched", "unmatched", "loh_err"}
     assert required_cols <= set(ledger.columns)
@@ -41,10 +42,22 @@ def main(stage):
     assert "R" not in decision["primary_spectra"]
     assert "appendix_R" in decision
     assert decision["training"] == 0 and decision["strict_single_channel"] is True
-    if probe["status"] != "ready":
+    if probe["status"].startswith("blocked_"):
         variants = ledger[ledger.method.isin(["DC_Y_outZ", "DC_Y_outX", "DC_W_outZ", "DC_W_outX"])]
         assert variants.f1.isna().all() and variants.unmatched.isna().all()
         assert decision["branch"] == "unresolved"
+    elif probe["status"] == "completed_stage1_stop_b2":
+        assert float(probe["scmc_repro_max_abs_diff"]) < 0.05
+        assert float(probe["wsingle_repro_max_abs_diff"]) < 0.05
+        assert float(probe["clip_ratio"]) == 0.0
+        assert decision["branch"] == "train_native_colored_base"
+    elif probe["status"] == "completed_full":
+        assert float(probe["scmc_repro_max_abs_diff"]) < 0.05
+        assert float(probe["wsingle_repro_max_abs_diff"]) < 0.05
+        assert float(probe["clip_ratio"]) == 0.0
+        assert (RESULTS / "probe_scores.csv").exists()
+    else:
+        raise AssertionError(f"unsupported probe status {probe['status']}")
     if stage == "release":
         seal = ROOT / "SEAL.json"
         if seal.exists():

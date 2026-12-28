@@ -1,4 +1,5 @@
 from pathlib import Path
+import hashlib
 import json
 import os
 import re
@@ -13,6 +14,14 @@ SAMPLER = ROOT.parent.parent.parent.parent / "sampler.py"
 TEACHER_MODEL = ROOT.parent.parent.parent.parent.parent / "teacher_p" / "model.py"
 N = 2048
 CH = N // 2 + 1
+
+
+def sha(path):
+    h = hashlib.sha256()
+    with Path(path).open("rb") as f:
+        for block in iter(lambda: f.read(1024 * 1024), b""):
+            h.update(block)
+    return h.hexdigest()
 
 
 def parseval_test():
@@ -78,9 +87,30 @@ def main():
     mode_b = bool(has_native_schedule)
     input_root = Path(os.environ.get("SIGMA_INPUT_ROOT") or (ROOT / "input"))
     input_manifest = input_root / "input_manifest.json"
+    manifest_data = None
+    manifest_error = None
+    if input_manifest.exists():
+        try:
+            manifest_data = json.loads(input_manifest.read_text(encoding="utf-8"))
+        except Exception as exc:
+            manifest_error = str(exc)
     raw_waveform_candidates = list((ROOT.parent / "sc_joint_ema").glob("**/*wave*.npy")) + list((ROOT.parent / "sc_joint_ema").glob("**/*wave*.npz"))
     quiet_spectrum_candidates = list((ROOT.parent / "sc_joint_ema").glob("**/*quiet*.npy")) + list((ROOT.parent / "sc_joint_ema").glob("**/*snn*.npy"))
-    data_available = bool(raw_waveform_candidates and quiet_spectrum_candidates) or input_manifest.exists()
+    records = (manifest_data or {}).get("records", (manifest_data or {}).get("entries", [])) if manifest_data else []
+    def manifest_file_ok(key):
+        values = []
+        for record in records:
+            rel = record.get(key)
+            expected = record.get(key.replace("_path", "_sha256"))
+            path = input_root / rel if rel else None
+            values.append(bool(path and path.exists() and (expected is None or sha(path) == expected)))
+        return bool(values) and all(values)
+    manifest_inputs_ok = bool(records) and manifest_file_ok("y_path") and manifest_file_ok("snn_path") and manifest_file_ok("h1_path")
+    teacher_ckpt = (manifest_data or {}).get("teacher_ckpt_path") if manifest_data else None
+    teacher_ckpt_path = input_root / teacher_ckpt if teacher_ckpt else None
+    teacher_ckpt_ok = bool(teacher_ckpt_path and teacher_ckpt_path.exists())
+    data_available = bool(raw_waveform_candidates and quiet_spectrum_candidates) or (manifest_inputs_ok and teacher_ckpt_ok)
+    internal_scale_division = bool(re.search(r"/\s*ACCELERATION_SCALE", model_text))
     runnable = bool((mode_a or mode_b) and data_available)
     reason = None if runnable else ("Raw single-channel waveforms and quiet-segment S_nn arrays are absent from the sealed sc_joint_ema checkout"
                                    if not data_available else "Teacher P interface does not expose the registered sigma schedule")
@@ -95,11 +125,14 @@ def main():
         data_inventory=dict(raw_waveform_files=len(raw_waveform_candidates), quiet_snn_files=len(quiet_spectrum_candidates),
                             missing_waveforms=not bool(raw_waveform_candidates),
                             missing_quiet_segments=not bool(quiet_spectrum_candidates),
-                            missing_h1=True, available=data_available,
-                            input_manifest=str(input_manifest), data_channel=os.environ.get("SIGMA_DATA_CHANNEL", "none"),
+                            missing_h1=not manifest_file_ok("h1_path"), available=data_available,
+                            input_manifest=str(input_manifest), manifest_error=manifest_error,
+                            manifest_inputs_ok=manifest_inputs_ok, teacher_ckpt_ok=teacher_ckpt_ok,
+                            data_channel=os.environ.get("SIGMA_DATA_CHANNEL", "none"),
                             reason="summary/calls/vectors archive has no recoverable y, quiet S_nn arrays or H1 waveforms"),
         single_channel=dict(signature=has_single_signature, shape_check=has_single_channel_shapes, cross_channel_input=False),
         normalization=normalization,
+        internal_accel_scale_division=internal_scale_division,
         probe_runnable=runnable,
         blocked_reason=reason,
         training=0,
