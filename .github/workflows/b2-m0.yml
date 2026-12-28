@@ -1,0 +1,121 @@
+name: B2 M0 acceptance
+on:
+  workflow_dispatch:
+    inputs:
+      stage:
+        description: Baseline release or remote verification only
+        type: choice
+        required: true
+        options: [verify, release]
+permissions:
+  contents: read
+defaults:
+  run:
+    shell: bash
+env:
+  A: teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll
+  OPENBLAS_CORETYPE: Haswell
+  OMP_NUM_THREADS: 1
+  OPENBLAS_NUM_THREADS: 1
+  MKL_NUM_THREADS: 1
+  MPLBACKEND: Agg
+  NPY_DISABLE_CPU_FEATURES: AVX512F,AVX512_SKX,AVX512_CLX,AVX512_CNL,AVX512_ICL
+  PYTHONDONTWRITEBYTECODE: '1'
+  STAGE: ${{ inputs.stage }}
+jobs:
+  replay:
+    if: inputs.stage == 'release' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/
+            /.github/workflows/b2-m0.yml
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_sigma_decouple_probe/*.py
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/*.py
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_quiet/qe_core.py
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_5db_mainline/results/method_ledger.csv
+            /teacher_p/*.py
+            /teacher_p/manifest.json
+            /teacher_p/weights/C-ema.pt
+            /teacher_p/weights/physical-input.pt
+            /teacher_p/weights/physical-synthesis.pt
+            /teacher_p/weights/TEMPLATES.npz
+            /teacher_p_multistep/**/*.py
+            /teacher_p_multistep/spectrum_residual/templates.json
+            /teacher_p_multistep/spectrum_residual/frozen_audit_v1/LF.b64
+            /scripts/*.py
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/artifacts/modified/
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/timing/artifacts/T*/
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/windowhead/artifacts/A*/inputs.csv.gz
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support/MANIFEST.json
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support/artifacts/T*/OK.json
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support/artifacts/T*/*/ledger.json
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support/artifacts/T*/*/calls.csv.gz
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support/artifacts/T*/*/complex.npz
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/artifacts/T*/*/calls.csv.gz
+      - run: |
+          git pull --ff-only origin main
+          test -z "$(git status --porcelain)"
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Check M0 snapshots and replay the frozen T baseline
+        run: |
+          python -m pip install -q torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -q numpy==2.2.6 scipy==1.15.3 threadpoolctl==3.6.0 pandas==2.2.3 matplotlib==3.10.3 openpyxl==3.1.5
+          python "$A/verify.py" smoke
+          export TEACHER_WEIGHTS_DIR="$PWD/teacher_p/weights"
+          python -u "$A/eval_ema.py"
+          python "$A/verify.py" check
+      - uses: actions/upload-artifact@v4
+        with:
+          name: b2-m0-alignment
+          if-no-files-found: error
+          path: |
+            ${{ env.A }}/results/baseline_folds.csv
+            ${{ env.A }}/results/method_ledger.csv
+            ${{ env.A }}/results/alignment.json
+  proof:
+    needs: replay
+    if: always() && github.ref == 'refs/heads/main' && (inputs.stage == 'verify' || needs.replay.result == 'success')
+    runs-on: ubuntu-24.04
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/
+            /.github/workflows/b2-m0.yml
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_sigma_decouple_probe/*.py
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/*.py
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_quiet/qe_core.py
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_5db_mainline/results/method_ledger.csv
+      - run: |
+          git pull --ff-only origin main
+          test -z "$(git status --porcelain)"
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - run: python -m pip install -q numpy==2.2.6 pandas==2.2.3
+      - uses: actions/download-artifact@v4
+        if: inputs.stage == 'release'
+        with:
+          name: b2-m0-alignment
+          path: ${{ env.A }}/results
+      - run: python "$A/verify.py" "$STAGE"
+      - name: Publish only the M0 evidence
+        if: inputs.stage == 'release'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f --sparse -- "$A/results/baseline_folds.csv" "$A/results/method_ledger.csv" "$A/results/alignment.json" "$A/results/M0.json" "$A/SEAL.json" "$A/M0_REPORT.md"
+          git commit -m "Publish B2 M0 baseline and acceptance report $GITHUB_RUN_ID"
+          git push origin HEAD:main
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$(git rev-parse HEAD)"
