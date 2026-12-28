@@ -1,0 +1,50 @@
+{
+  "arm": "B2-MMSE-TopK",
+  "batch": 32,
+  "elapsed_seconds": 1063.8135021000635,
+  "ema_decay": 0.999,
+  "extra_weight": 0.05,
+  "file": "B2-MMSE-TopK-ema-s0-step3000.pt",
+  "final": {
+    "outX": {
+      "endpoint": "outX",
+      "mixed_active_error": 0.0,
+      "mixed_zero_max": 0.0,
+      "neighbor_change": 0.0,
+      "off_row_gradient": 0.0,
+      "relative_odd": 0.0,
+      "relative_scale": {
+        "-3.7": 3.811388182839437e-07,
+        "0.001": 3.8123579315652023e-07,
+        "1000.0": 3.8516498079843586e-07
+      },
+      "single_vs_batch": 0.0,
+      "zero_noise_max": 0.0
+    },
+    "outZ": {
+      "endpoint": "outZ",
+      "mixed_active_error": 0.0,
+      "mixed_zero_max": 0.0,
+      "neighbor_change": 0.0,
+      "off_row_gradient": 0.0,
+      "relative_odd": 0.0,
+      "relative_scale": {
+        "-3.7": 3.5827437727675715e-07,
+        "0.001": 3.461539677118708e-07,
+        "1000.0": 3.6268792769078573e-07
+      },
+      "single_vs_batch": 0.0,
+      "zero_noise_max": 0.0
+    }
+  },
+  "grad_clip": 1.0,
+  "log_sha256": "4535cbeecb23d82bb5d1fc68523bff2cb6fbf42bf52d8aca8ab2bcb8a8f94700",
+  "mixed_sample_sha256": "774f33c5978c945d01fc9bd502b193cc5701fc14a745686d93c37b6b28dcfbd0",
+  "negative_rows": 4,
+  "peak_MiB": 2993.349609375,
+  "seed": 0,
+  "sha256": "e2c302a5631bf71036732d1912c2d5e65dea416f4adfc3f041911ab10490ee69",
+  "steps": 3000,
+  "stream_sample_sha256": "753bb292175b99a7ce0dfaeaf2bc46d95bb1411239d14a58c3c87e5f63d01463",
+  "warmup": 500
+}
