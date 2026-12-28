@@ -14,7 +14,7 @@
     "run_probe.py": "1d8acbe3b015ae17c7cb773f06da8cb2893f26e75b37ad5ae26d2698fdee7efa",
     "verify.py": "831c0bfa63367e016618ff668861a585f4882d3e25c5d6fe19ae950f7dc80f29"
   },
-  "commit": "2dd845c3c4e0fdb970f9e0308afa82756a424508",
+  "commit": "979d4e0ef455eea15529a1a488f94411fe566793",
   "files": {
     "decision.json": "5f61cdac5d5dbd424a4160f423a71ccfdcc8a081df57d400b7296d9bcfa479d7",
     "delta_summary.csv": "b2e9fbde022db97290fe0d2b832dc5f988d8a2def9d3b5dd2c44c287078a25a3",
@@ -28,7 +28,7 @@
   "h1": 0,
   "lsfd": 0,
   "plscf": 0,
-  "run": "52127185696",
+  "run": "52216263609",
   "strict_single_channel": true,
   "teacher_updates": 0,
   "training": 0
