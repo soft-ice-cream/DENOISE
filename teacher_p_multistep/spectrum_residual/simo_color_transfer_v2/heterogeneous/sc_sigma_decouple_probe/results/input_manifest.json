@@ -1,7 +1,46 @@
 {
+  "source": "sc_joint_ema/bench.py",
   "available": false,
-  "root": "D:/DENOISE_DATA/sc_sigma_decouple_input",
-  "manifest": null,
-  "entries": [],
-  "reason": "No Actions input channel or input_manifest.json is available"
+  "records": [],
+  "required_parts": [
+    "T0",
+    "T1",
+    "F0",
+    "F1",
+    "F2",
+    "F3",
+    "Q00",
+    "Q01",
+    "Q02",
+    "Q03",
+    "Q04",
+    "Q05",
+    "Q06",
+    "Q07",
+    "Q08",
+    "Q09",
+    "Q10",
+    "Q11"
+  ],
+  "teacher_weights_dir": "C:/Users/89516/Documents/ChatGPT/denoise/.github-delivery-v14/teacher_p/weights",
+  "runtime": {
+    "files": {
+      "sc_joint_ema/single.py": true,
+      "sc_joint_ema/bench.py": true,
+      "mc_quiet/qe_core.py": true,
+      "sc_joint_ema/book.py": false,
+      "sc_joint_ema/panel.py": false
+    },
+    "missing": [
+      "sc_joint_ema/book.py",
+      "sc_joint_ema/panel.py"
+    ],
+    "bench_backend_ready": false
+  },
+  "baseline": {
+    "path": "/home/runner/work/DENOISE/DENOISE/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_5db_mainline/results/method_ledger.csv",
+    "exists": true,
+    "sha256": "962a09437fa73fbb5ffefebd401ecdb7ba169bce1723e37e27a68dd3f661d65d"
+  },
+  "reason": "No self-hosted data channel supplied the original panel.preparation/shots inputs"
 }

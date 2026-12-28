@@ -1,61 +1,105 @@
 {
   "source_files": {
-    "single.py": "heterogeneous/sc_joint_ema/single.py",
-    "qe_core.py": "heterogeneous/mc_quiet/qe_core.py",
-    "sampler.py": "teacher_p_multistep/sampler.py",
-    "model.py": "teacher_p/model.py"
+    "single.py": "/home/runner/work/DENOISE/DENOISE/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/single.py",
+    "qe_core.py": "/home/runner/work/DENOISE/DENOISE/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_quiet/qe_core.py",
+    "bench.py": "/home/runner/work/DENOISE/DENOISE/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/bench.py",
+    "model.py": "/home/runner/work/DENOISE/DENOISE/teacher_p/model.py"
   },
-  "mode_A": {
-    "available": true,
-    "arbitrary_sigma": true,
-    "native_predict_stages": true
-  },
-  "mode_B": {
-    "available": true,
-    "fixed_sigma_literal": true,
-    "native_schedule_exposed": true,
-    "sampler_steps": 4
-  },
-  "frozen_scmc_adapter": {
-    "fixed_sigma_003": true,
-    "sigma_argument": false
-  },
-  "data_inventory": {
-    "raw_waveform_files": 0,
-    "quiet_snn_files": 0,
-    "missing_waveforms": true,
-    "missing_quiet_segments": true,
-    "missing_h1": true,
-    "available": false,
-    "input_manifest": "D:/DENOISE_DATA/sc_sigma_decouple_input/input_manifest.json",
-    "manifest_error": null,
-    "manifest_inputs_ok": false,
-    "teacher_ckpt_ok": false,
-    "data_channel": "none",
-    "reason": "summary/calls/vectors archive has no recoverable y, quiet S_nn arrays or H1 waveforms"
+  "runtime_dependencies": {
+    "single.py": true,
+    "qe_core.py": true,
+    "bench.py": true,
+    "book.py": false,
+    "panel.py": false,
+    "missing": [
+      "book.py",
+      "panel.py"
+    ]
   },
   "single_channel": {
     "signature": true,
-    "shape_check": true,
-    "cross_channel_input": false
-  },
-  "normalization": {
-    "acceleration_scale": 69332.40595134764,
-    "native_teacher_input": "y_physical / ACCELERATION_SCALE",
-    "native_teacher_sigma": "sigma_physical / ACCELERATION_SCALE",
-    "native_teacher_output": "x_normalized * ACCELERATION_SCALE",
-    "native_sigma_bounds": [
-      0.003,
-      1.0
+    "shape": [
+      2048
     ],
-    "legacy_scmc_adapter": "single.py uses z=0.03*u/s and rescales by s/0.03",
-    "noise_spectrum_shape": [
+    "spectrum_shape": [
       1025
     ],
-    "waveform_length": 2048
+    "cross_channel_input": false
+  },
+  "qe_core": {
+    "periodograms_present": true,
+    "orthonormal_fft": true
+  },
+  "weights": {
+    "directory": "C:/Users/89516/Documents/ChatGPT/denoise/.github-delivery-v14/teacher_p/weights",
+    "manifest": "/home/runner/work/DENOISE/DENOISE/teacher_p/manifest.json",
+    "available": false,
+    "files": {
+      "C_checkpoint": {
+        "role": "C_checkpoint",
+        "path": "C:/Users/89516/Documents/ChatGPT/denoise/.github-delivery-v14/teacher_p/weights/C-original.pt",
+        "expected_sha256": "7c6da332386eb1d807f6c82bf6e216f85d9c0df040189d613e9976d0e9205961",
+        "exists": false
+      },
+      "physical_input_checkpoint": {
+        "role": "physical_input_checkpoint",
+        "path": "C:/Users/89516/Documents/ChatGPT/denoise/.github-delivery-v14/teacher_p/weights/physical-input.pt",
+        "expected_sha256": "1bd32d32a92c205df376ddd222dc25c7e1db1d9fb3b37fa00460322b3dc5d125",
+        "exists": false
+      },
+      "physical_synthesis_checkpoint": {
+        "role": "physical_synthesis_checkpoint",
+        "path": "C:/Users/89516/Documents/ChatGPT/denoise/.github-delivery-v14/teacher_p/weights/physical-synthesis.pt",
+        "expected_sha256": "136b4bb2c84e9a854596cb5a704012cd8d2165ef04bc11c577bd42a51459cf5f",
+        "exists": false
+      },
+      "template_file": {
+        "role": "template_file",
+        "path": "C:/Users/89516/Documents/ChatGPT/denoise/.github-delivery-v14/teacher_p/weights/TEMPLATES.npz",
+        "expected_sha256": "d282a73f7dfc4f993db243246d86864fd357f563dbb1d9058e8a06a632a1ebf9",
+        "exists": false
+      },
+      "backbone_definition": {
+        "role": "backbone_definition",
+        "path": "/home/runner/work/DENOISE/DENOISE/teacher_p/backbone.py",
+        "expected_sha256": "ffa8e663eb486103339b022990f521990f15c4027b01d590b3121876fd5c6b0a",
+        "exists": true,
+        "actual_sha256": "ffa8e663eb486103339b022990f521990f15c4027b01d590b3121876fd5c6b0a",
+        "sha256_ok": true
+      },
+      "C_ema": {
+        "role": "C_ema",
+        "path": "C:/Users/89516/Documents/ChatGPT/denoise/.github-delivery-v14/teacher_p/weights/C-ema.pt",
+        "expected_sha256": "bb1149b1357bae0cc61cbf143e1798d2af7a1c1bcbe6e9e29e42b11aae58f559",
+        "exists": false
+      }
+    },
+    "missing": [
+      "C_checkpoint",
+      "physical_input_checkpoint",
+      "physical_synthesis_checkpoint",
+      "template_file",
+      "C_ema"
+    ],
+    "hash_mismatch": [],
+    "reason": "Teacher P files are missing or SHA-256 mismatched"
+  },
+  "odd_control": {
+    "attempted": false,
+    "verified": false,
+    "reason": "Teacher P files are missing or SHA-256 mismatched",
+    "sigmas": [
+      0.05,
+      0.0315,
+      0.0198,
+      0.0125
+    ],
+    "batch_size": 16
   },
   "internal_accel_scale_division": false,
   "probe_runnable": false,
-  "blocked_reason": "Raw single-channel waveforms and quiet-segment S_nn arrays are absent from the sealed sc_joint_ema checkout",
-  "training": 0
+  "blocked_reason": "No self-hosted input channel was selected",
+  "training": 0,
+  "teacher_updates": 0,
+  "data_channel": "none"
 }

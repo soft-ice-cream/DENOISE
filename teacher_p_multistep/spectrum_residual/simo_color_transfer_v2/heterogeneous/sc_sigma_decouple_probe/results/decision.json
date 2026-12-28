@@ -1,30 +1,31 @@
 {
   "branch": "unresolved",
-  "decision_status": "blocked_missing_waveforms",
-  "evidence_scope": "phase0_interface_and_parseval_only",
+  "decision_status": "blocked_missing_inputs",
+  "evidence_scope": "gate=3 primary spectra W/Mx/X",
   "primary_spectra": [
     "W",
     "Mx",
     "X"
   ],
   "appendix_R": {
-    "status": "not_in_primary_decision",
+    "status": "diagnostic_only",
     "spectrum": "R"
   },
   "gate_policy": {
     "primary": 3,
     "diagnostic": 4
   },
-  "probe_status": "blocked_missing_waveforms",
+  "probe_status": "blocked_missing_inputs",
   "best_variant": null,
   "b1_criteria": {
     "evaluated": false,
-    "reason": "No registered variant score exists while raw waveforms and quiet S_nn are absent"
+    "reason": "The probe is blocked before real panel scores were produced"
   },
   "b2_candidate": false,
-  "next_action": "Recover the sealed single-channel y, quiet S_nn, H1 and Teacher P inputs, then rerun the registered variants.",
+  "next_action": "The probe is blocked before real panel scores were produced",
   "training": 0,
+  "teacher_updates": 0,
   "strict_single_channel": true,
-  "baseline_source": "sc_5db_mainline/results/method_ledger.csv",
+  "baseline_source": "/home/runner/work/DENOISE/DENOISE/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_5db_mainline/results/method_ledger.csv",
   "rows": 216
 }

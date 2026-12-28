@@ -1,25 +1,25 @@
 {
-  "status": "blocked_missing_waveforms",
+  "status": "blocked_missing_inputs",
   "variants": [
     {
       "variant": "DC_Y_outZ",
-      "status": "blocked_missing_waveforms",
-      "reason": "No Actions input channel or input_manifest.json is available"
+      "status": "blocked_missing_inputs",
+      "reason": "No self-hosted data channel supplied the original panel.preparation/shots inputs"
     },
     {
       "variant": "DC_Y_outX",
-      "status": "blocked_missing_waveforms",
-      "reason": "No Actions input channel or input_manifest.json is available"
+      "status": "blocked_missing_inputs",
+      "reason": "No self-hosted data channel supplied the original panel.preparation/shots inputs"
     },
     {
       "variant": "DC_W_outZ",
-      "status": "blocked_missing_waveforms",
-      "reason": "No Actions input channel or input_manifest.json is available"
+      "status": "blocked_missing_inputs",
+      "reason": "No self-hosted data channel supplied the original panel.preparation/shots inputs"
     },
     {
       "variant": "DC_W_outX",
-      "status": "blocked_missing_waveforms",
-      "reason": "No Actions input channel or input_manifest.json is available"
+      "status": "blocked_missing_inputs",
+      "reason": "No self-hosted data channel supplied the original panel.preparation/shots inputs"
     }
   ],
   "primary_spectra": [
@@ -35,11 +35,17 @@
     4
   ],
   "training": 0,
+  "teacher_updates": 0,
   "strict_single_channel": true,
   "data_channel": "none",
   "clip_ratio": 0.0,
   "scmc_repro_max_abs_diff": null,
   "wsingle_repro_max_abs_diff": null,
-  "input_manifest_sha256": "28ac66aac7b98aa19e66509fd1f6ac3b3aaee873d0623c87362f22cf2b5e1618",
-  "note": "Scores remain absent until the Actions input channel supplies y, S_nn and H1 files."
+  "forward": 0,
+  "h1": 0,
+  "plscf": 0,
+  "lsfd": 0,
+  "input_manifest_sha256": "dd4fae09192c8d69c62c293e52ce6f9ff35efe46c4feffe727facfb786b35941",
+  "reason": "No self-hosted data channel supplied the original panel.preparation/shots inputs",
+  "source": "sc_joint_ema/bench.py + mc_quiet/qe_core.py"
 }
