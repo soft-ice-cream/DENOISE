@@ -1,20 +1,21 @@
-# `sc_sigma_decouple_probe` 下一阶段执行方案
+# `sc_sigma_decouple_probe` 下一阶段执行方案（修订定稿）
 
 ## 文档定位
 
 本方案承接以下材料：
 
-- [CHAT_HANDOFF.md](https://github.com/soft-ice-cream/DENOISE/blob/8b0f9ce72c6cc8c54961f897c0de5863713452b3/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_sigma_decouple_probe/CHAT_HANDOFF.md)
-- [提交 `8b0f9ce72c6cc8c54961f897c0de5863713452b3`](https://github.com/soft-ice-cream/DENOISE/commit/8b0f9ce72c6cc8c54961f897c0de5863713452b3)
-- 本地建议稿 `C:\复现\sc_sigma_decouple_probe.md`
+- `CHAT_HANDOFF.md`（commit `8b0f9ce72c6cc8c54961f897c0de5863713452b3`）
+- 提交 `8b0f9ce72c6cc8c54961f897c0de5863713452b3`（Phase 0 接口审计与 Parseval 单测已通过）
 
-用户请求是理解研究状态并确定下一步方案。交接文档中的实验约束作为执行边界，本地建议稿中的定标和分阶段闸门作为待验证的执行设计。
+本方案已将定标适配层、基线双熔断、迭代伪代码与分阶段止损闸门全部内联定稿，可直接用于编码 Agent 执行与 GitHub Actions 验收。
+
+---
 
 ## 研究目标
 
-在进行高算力训练前，验证冻结 Teacher P 先验和精确单路噪声功率谱 `S_nn(f)` 的 HQS / DiffPIR 式数据一致性交替，能否处理 5 dB 有色噪声和短窗桁架数据。
+在启动高算力重训（路线 B）前，以零训练方式验证“冻结 `Teacher P` 白噪声先验 + 推理期精确单路噪声功率谱 $S_{nn}(f)$ 的 HQS / DiffPIR 式数据一致性交替”，能否有效处理 5 dB 有色噪声与 0.25 s 短窗实物桁架数据。
 
-主线保持为：
+核心主线保持为：
 
 ```text
 严格单通道振动响应去噪 -> 多测点联合 EMA -> pLSCF + LSFD
@@ -27,165 +28,178 @@
 - `DC_W_outZ`
 - `DC_W_outX`
 
-`Y` 从含噪观测初始化，`W` 从 `Wsingle` 暖启动，`outZ` 返回最后一次数据一致性输出，`outX` 返回最后一次 Teacher P 输出。
+其中 `Y` 表示从含噪观测 $y$ 初始化，`W` 表示从 `Wsingle(y)` 暖启动；`outZ` 返回最后一步数据一致性输出 $z^{(4)}$，`outX` 返回最后一步 `Teacher P` 先验输出 $x^{(3)}$。
+
+---
 
 ## 当前状态
 
-已有工作包括：
+已完成项：
 
-- `gate=3` 与 `gate=4` 已分离，路线判断只使用 `gate=3`
-- `R` 已从主路线判断中排除，仅保留压力附录
-- Teacher P 原生接口支持单路 2048 点波形和合法 sigma
-- 原生归一化常数为 `ACCELERATION_SCALE=69332.40595134764`
-- 合法归一化 sigma 范围为 `[0.003, 1.0]`
-- Parseval 单测通过，最大相对误差约为 `4.75e-16`
-- 当前 `run_probe.py` 只完成频域算子烟测，尚未运行四个变体
+- `gate=3` 与 `gate=4` 已严格分离，主路线判定仅使用 `gate=3`；
+- 跨通道相关噪声 `R` 已从主路线判定中排除，仅保留在压力附录 `appendix_R`；
+- `Teacher P` 原生接口已确认支持单路 2048 点波形与合法 $\sigma$ 输入；
+- 原生归一化常数为 `ACCELERATION_SCALE = 69332.40595134764`，合法归一化噪声范围为 $\sigma_{\text{norm}} \in [0.003,\, 1.0]$；
+- Parseval 单测已通过，最大相对误差约为 $4.75 \times 10^{-16}$；
+- 当前 `run_probe.py` 仅完成频域算子烟测，尚未执行四个变体的实测推理。
 
-当前阻断是封存中没有可恢复的单通道含噪波形 `y`、安静段 `S_nn(f)` 和下游所需 H1 波形。现有 calls、scores、pole vectors 和 summary 不能替代这些输入。当前决策保持为 `blocked_missing_waveforms` 和 `unresolved`。
+当前阻断项：仓库稀疏检出中不含原始单通道含噪波形 $y$、安静段 $S_{nn}(f)$、下游 H1 波形及 `Teacher P` 权重，当前状态为 `blocked_missing_waveforms` / `unresolved`。
+
+---
 
 ## 不可改变的研究约束
 
-1. 去噪函数只接收一个测点的含噪波形 `y` 和同一测点安静段得到的 `S_nn(f)`。
-2. 禁止读取其他测点波形和跨通道互谱。
-3. 本轮零训练，不更新 Teacher P、神经网络权重或训练状态。
-4. 主路线只使用 `gate=3`，`gate=4` 作为独立诊断列。
-5. 主谱只使用 `W`、`Mx`、`X`，`R` 只能进入 `appendix_R`。
-6. 只使用 `Q`、`T`、`F` 的既有 5 dB 切分，第三件实物继续封存。
-7. 科学代码运行、结果生成和最终验证使用 GitHub Actions。
-8. 结果必须带输入指纹、代码 SHA-256、`training=0` 和 `strict_single_channel=true`。
-9. 禁止从 vectors、poles 或 summary 反推原始波形。
-10. 禁止使用 `sc_5db_mainline` 的 F1 代替四个新变体的实测 F1。
+1. **严格单通道**：去噪函数仅接收单个测点的含噪波形 $y$ 和同一测点安静段估计的 $S_{nn}(f)$，严禁读取其他测点波形或跨通道互谱。
+2. **零训练**：本轮严禁更新 `Teacher P` 或任何神经网络权重（`training = 0`）。
+3. **主指标铁律**：主路线判定仅使用 `gate=3`；`gate=4` 仅作为独立诊断列输出，严禁跨 `gate` 平均。
+4. **主谱范围铁律**：主表与主判定仅使用 `W`、`Mx`、`X`；`R` 仅进入 `appendix_R`。
+5. **数据边界**：仅使用 `Q`、`T`、`F` 的既有 5 dB 切分，第三件实物继续封存。
+6. **审计与可复现**：科学推理、基线复现、pLSCF / LSFD 评测、结果生成与 `verify.py` 均由 GitHub Actions 触发并封存；所有结果必须附带输入指纹、代码 SHA-256、`training = 0` 与 `strict_single_channel = true`。
+7. **禁止替代与反推**：严禁从 `vectors`、`poles` 或 `summary` 反推原始波形；严禁使用 `sc_5db_mainline` 的旧 F1 替代四个新变体的实测 F1。
 
-## Phase 0 交付环境和实验冻结
+---
+
+## Phase 0：交付环境冻结与 Actions 数据通道配置（解除死锁）
 
 1. 在干净的 delivery checkout 中执行 `git pull --ff-only`。
-2. 冻结本轮运行配置，至少包括数据版本、Q/T/F 切分、5 dB 条件、L4 设置、随机种子、Teacher P 代码 SHA-256 和输入文件 SHA-256。
-3. 本地 GPU 可以用于输入恢复准备。科学推理、基线复现、pLSCF / LSFD 评测、结果生成和 `verify.py` 验证必须落在 Actions 运行中。
-4. 任何无法由 Actions 访问的数据或权重都视为运行阻断，不能把本地结果直接封存为科学产物。
+2. 冻结本轮配置：数据版本、`Q/T/F` 切分、5 dB 条件、L4 安静窗设置、随机种子、`Teacher P` 代码 SHA-256 及输入清单 SHA-256。
+3. **明确 Actions 访问原始数据与权重的合规通道（二选一，启动前写死在 workflow 中）**：
+   - **通道 A（推荐：Self-Hosted GPU Runner）**：在具备原始数据与 `Teacher P` 权重的本地 GPU 机器上挂载 GitHub Actions Self-Hosted Runner。所有推理、评测与校验均由 Actions workflow 正式触发、记录日志并生成 `SEAL.json`，既满足全流程 Actions 审计约束，又避免上传大体积文件与 CPU 超时。
+   - **通道 B（纯云端 Runner + 最小输入包）**：先在本地确定性重建 Stage 1（`T` 的 `W/Mx/X` 共 36 折）最小输入包与 `Teacher P` 权重，上传至带 SHA-256 校验的私有 Release 资产或受控云存储；Actions workflow 下载并校验哈希通过后再执行推理（若触发 Stage 2，按面板分片执行防超时）。
+4. 原始波形与权重**均不提交至 Git 仓库**；若所选通道无法在 Actions 中通过哈希校验加载数据与权重，则保持阻断，严禁将未经 Actions 运行的本地结果直接封存。
 
-## Phase 1 输入恢复和指纹登记
+---
 
-从 `sc_joint_ema` 原始运行或 Actions artifact 中恢复或确定性重建：
+## Phase 1：输入恢复与指纹登记
 
-- 单通道含噪波形 `y`
-- 同一测点安静段
-- 安静段噪声自谱 `S_nn(f)`
-- 冻结 pLSCF / LSFD 管线需要的 H1 波形
+直接复用 `sc_joint_ema/single.py` 与 `mc_quiet/qe_core.py` 的原始数据加载、随机种子、安静窗切分和加噪管线，确定性重建：
 
-重建时直接复用 `sc_joint_ema/single.py`、`mc_quiet/qe_core.py` 的数据加载、随机种子、安静窗切分和加噪管线。每个输入文件计算 SHA-256，写入输入清单和最终 `SEAL.json`。原始波形和 Teacher P 权重保留在运行环境或 Actions artifact，不提交到 GitHub。
+- 单通道含噪波形 $y$
+- 同一测点安静段及噪声自谱 $S_{nn}(f)$（`norm="ortho"` 口径）
+- 冻结 pLSCF / LSFD 管线所需的 H1 波形
 
-## Phase 2 SC-MC 基线熔断
+对每个重建输入文件计算 SHA-256，写入 `results/input_manifest.json` 并登记至最终 `SEAL.json`。
 
-运行四个新变体前，先用重建的 `(y, S_nn)` 复跑旧版 SC-MC，并检查 `T`、`gate=3` 的封存基准：
+---
 
-| 面板与谱 | SC-MC 基准 |
-|---|---:|
-| `T W` | `41.07%` |
-| `T Mx` | `32.41%` |
-| `T X` | `30.11%` |
+## Phase 2：`SC-MC` 与 `Wsingle` 双基线熔断校验
 
-三项中任一项与封存值的绝对偏差达到或超过 `0.05 pp`，立即停止后续变体运行，排查波形、加噪种子、安静窗和 EMA 管线。基线未通过时，状态保持为阻断状态，不进入 B1 或 B2 判定。
+在运行四个新变体之前，必须用同一套重建输入 $(y,\, S_{nn}(f))$ **同时复跑旧版 `SC-MC` 与 `Wsingle`**，并与 `sc_5db_mainline/results/method_ledger.csv` 中 `gate=3` 的**全精度封存基准值**比对（下表保留两位小数仅供人工速览，代码必须直接读取 CSV 全精度数值）：
 
-## Phase 3 sigma 解耦实现
+| 面板与谱（5 dB, `gate=3`） | `SC-MC` 封存基准（锁死 $y$ + `Teacher P` + EMA） | `Wsingle` 封存基准（锁死 $S_{nn}(f)$ + EMA） | 允许最大绝对偏差 |
+|---|---:|---:|---:|
+| `T W` | $41.07\%$ | $39.86\%$ | $< 0.05\ \text{pp}$ |
+| `T Mx` | $32.41\%$ | $39.43\%$ | $< 0.05\ \text{pp}$ |
+| `T X` | $30.11\%$ | $42.14\%$ | $< 0.05\ \text{pp}$ |
 
-### 外层调度
+- **熔断规则**：以上 6 项中**任一项**与全精度封存值的绝对偏差 $\ge 0.05\ \text{pp}$，立即中止后续变体运行，排查波形、加噪种子、安静窗或 $S_{nn}(f)$ 归一化链路。熔断未通过时保持阻断状态，不进入 B1/B2 判定。
+- 将 `scmc_repro_max_abs_diff` 与 `wsingle_repro_max_abs_diff` 一并写入 `results/probe_status.json`。
 
-每条样本使用四步、固定的几何退火：
+---
 
-```text
-sigma_k = sigma_eff * 0.25^(k/3),  k = 0, 1, 2, 3
+## Phase 3：精确 $\Sigma$ 解耦实现规范
+
+### 3.1 静态定标与单一缩放接口（严禁双重归一化）
+
+每条样本计算一个在 $K=4$ 步迭代内保持不变的静态定标系数 $c$：
+
+$$\sigma_{\text{eff}} = \sqrt{\operatorname{median}\!\left(S_{nn}(f)\right)}, \qquad \sigma_{\text{anchor}} = 0.05, \qquad c = \frac{\sigma_{\text{eff}}}{\sigma_{\text{anchor}}}$$
+
+外层 4 步固定几何退火调度（物理口径）：
+
+$$\sigma_k = \sigma_{\text{eff}} \cdot 0.25^{k/3}, \qquad k \in \{0, 1, 2, 3\}$$
+
+**`Teacher P` 单一缩放约束（运行前必须通过往返单测）**：
+
+- 调用原生 `TeacherP.predict_stages` 作为单步先验，严禁在外层再嵌套调用发布版 4 步 `sampler.predict`。
+- 明确检查 `predict_stages(x_in, sigma_in)` 内部是否包含 `/ ACCELERATION_SCALE`：
+  - **若内部接收已归一化张量**（不含 `ACCELERATION_SCALE` 除法）：直接传入 $\tilde{z}^{(k)} = z^{(k)} / c$ 与 $\tilde{\sigma}_k = \operatorname{clip}(\sigma_k / c,\, 0.003,\, 1.0)$，输出还原为 $x^{(k)} = c \cdot \text{predict\_stages}(\tilde{z}^{(k)},\, \tilde{\sigma}_k)$，**严禁**再除以 `ACCELERATION_SCALE`。
+  - **若内部自带 `/ ACCELERATION_SCALE`**：传入前先乘以 $\text{ACCELERATION\_SCALE} / c$ 抵消原生常数，输出端同步反算还原。
+- **哨兵断言**：由于 $\sigma_k / c$ 数学上恒等于 $\{0.0500,\, 0.0315,\, 0.0198,\, 0.0125\} \subset [0.003,\, 1.0]$，正常情况下 `clip_ratio` **必为 `0.0`**。将实际 `clip_ratio` 写入 `results/probe_status.json`，一旦 $> 0$ 立即报警排查双重缩放错误。
+
+### 3.2 精确迭代顺序与量纲无关的数据一致性步
+
+使用 `numpy.fft.rfft / irfft(..., norm="ortho")`，固定长度 $N = 2048$。为杜绝物理幅值极小时绝对常数 `1e-12` 造成幅值截断，数据一致性分母采用**相对量纲保护** $\varepsilon_k = 10^{-12} \cdot \max(\sigma_k^2,\, 10^{-30})$。
+
+Agent 必须严格按以下循环顺序实现（$k = 0, 1, 2, 3$）：
+
+```python
+# 初始化
+z = y.copy() if init_mode == "Y" else wsingle_denoise(y, S_nn)
+Y_f = np.fft.rfft(y, n=2048, norm="ortho")
+
+# 4 步精确 Sigma 解耦交替
+for k in range(4):
+    sigma_k = sigma_eff * (0.25 ** (k / 3.0))
+    # Step 1: 先验去噪步（调用冻结 Teacher P，单一静态缩放 c）
+    x_k = teacher_p_prior_step(z, sigma_k, c)
+    # Step 2: 精确有色噪声数据一致性步（物理口径，相对防除零）
+    X_f = np.fft.rfft(x_k, n=2048, norm="ortho")
+    eps_k = 1e-12 * max(sigma_k ** 2, 1e-30)
+    Z_f = ((sigma_k ** 2) * Y_f + S_nn * X_f) / ((sigma_k ** 2) + S_nn + eps_k)
+    z = np.fft.irfft(Z_f, n=2048, norm="ortho")
+
+# 端点输出
+out = z if output_mode == "outZ" else x_k
 ```
 
-附件建议的有效噪声尺度为：
+---
 
-```text
-sigma_eff = sqrt(median(S_nn))
-sigma_anchor = 0.05
-c = sigma_eff / sigma_anchor
-```
+## Phase 4：Stage 1 算力止损闸门（先跑桁架 `T`）
 
-`c` 在一条样本的四步迭代内保持不变。该适配层需要在运行前写入清单，并用原生 `ACCELERATION_SCALE` 做归一化和往返单测，防止物理量纲与模型归一化重复或遗漏。所有 `sigma_k / c` 的 clip 情况记录到 `results/probe_status.json` 的 `clip_ratio`。
+1. 在通过 Phase 2 双熔断后，先在 `T` 的 `W`、`Mx`、`X`（共 36 折）上运行全部 4 个预登记变体，按 `gate=3` 和 `gate=4` 严格分列输出。
+2. **Stage 1 继续闸门（严格仅看 `gate=3`）**：存在变体 $M^*$ **同时**满足以下 3 条，才允许进入 Stage 2：
+   - `T` 独立有色谱（`Mx, X` 均值）相对 `SC-MC` 提升 $\ge +5.0\ \text{pp}$；
+   - `T` 独立有色谱（`Mx, X` 均值）相对 `Wsingle` 的差距缩小至 $\ge -2.5\ \text{pp}$，**或**绝对值超过 `SC-A` 的 $35.10\%$；
+   - `T W` 不低于 `Wsingle` 的 $39.86\%$（即 $M^*|_{T\,W} - \text{Wsingle}|_{T\,W} \ge 0.0\ \text{pp}$）。
+3. **Stage 1 止损落盘规则**：
+   - 若 4 个变体均未满足上述 3 条（且 Phase 2 双熔断与 `clip_ratio == 0.0` 均已通过），则 B1 联合条件已明确否决。
+   - **立即停止昂贵的 `QN` / `F` 全量补跑**（无需单独补跑 `Q W`），将 `probe_status.status` 置为 `completed_stage1_stop_b2`，在 `decision.json` 中正式落锤 **`train_native_colored_base`（路线 B2）**，并完成全套封存与 `verify.py` 校验。
 
-### Teacher P 调用
+---
 
-每个外层步骤调用原生 `TeacherP.predict_stages` 作为先验输出。禁止在 HQS 外层再次调用发布版 `sampler.predict`，避免形成四步乘四次 draws 的嵌套采样。若接口审计发现必须使用发布 sampler，需要单独登记 NFE、调度和随机种子。
+## Phase 5：Stage 2 全量验证与 B1/B2 自动判定（仅 Stage 1 通过时触发）
 
-### 物理口径数据一致性
+若 Stage 1 通过，补跑 `QN` 与 `F` 的 `W`、`Mx`、`X`（`R` 仅作 `appendix_R` 输出），送入冻结 pLSCF / LSFD 管线，输出 `matched`、`unmatched`、F1、弱阶召回（`Q`）、LOH 波形 MSE/NRMSE 及全部指纹。
 
-频域数据一致性始终在物理口径计算：
+`audit.py` **严格仅基于 `gate=3` 且 `spectrum in ['W', 'Mx', 'X']`** 执行最终路线判定：
 
-```text
-Z_k(f) = (sigma_k^2 * Y(f) + S_nn(f) * X_k(f))
-         / (sigma_k^2 + S_nn(f) + 1e-12)
-```
+- **触发路线 B1（`unroll_from_teacher_p`）**：选出在 `T`（`Mx, X` 均值）上最佳的变体 $M^*$，需**同时满足**：
+  1. `T`（`Mx, X` 均值）：$M^* - \text{SC-MC} \ge +5.0\ \text{pp}$，且（$M^* - \text{Wsingle} \ge -2.5\ \text{pp}$ 或 $M^* > \text{SC-A}$）；
+  2. 白谱不退化：$M^*|_{T\,W} \ge \text{Wsingle}|_{T\,W}$ **且** $M^*|_{Q\,W} \ge \text{Wsingle}|_{Q\,W}$；
+  3. 无跨面板灾难性崩盘：`Q`（`Mx, X` 均值）与 `F`（`W, Mx, X` 均值）上 $M^* - \text{Wsingle} \ge -2.0\ \text{pp}$。
+- **触发路线 B2（`train_native_colored_base`）**：上述任一条件未满足时，登记为 B2，并将 `probe_status.status` 置为 `completed_full`。
 
-使用 `numpy.fft.rfft/irfft(..., norm="ortho")`，长度固定为 `N=2048`。`Y`、`X_k`、`S_nn` 和 `sigma_k^2` 必须保持同一物理量纲。
+---
 
-## Phase 4 Stage 1
+## 结果文件与 `verify.py` 验收清单
 
-先运行 `T` 的 `W`、`Mx`、`X`，四个变体均输出 `gate=3` 和 `gate=4` 独立结果。主闸门只看 `gate=3`。
+需要更新或新增的轻量交付文件：
 
-继续 Stage 2 的条件是存在变体满足全部条件：
-
-1. `T` 的独立有色谱 `Mx/X` 均值相对 SC-MC 提升至少 `+5.0 pp`
-2. 相对 `Wsingle` 的差距缩小到至少 `-2.5 pp`，或超过 SC-A 的 `35.10%`
-3. `T W` 不低于 `Wsingle` 的 `39.86%`
-
-若 Stage 1 未达到条件，停止昂贵的 `QN/F` 全量补跑。按照交接文档的 B1 判据，最终落 B2 前补齐或核对冻结的 `Q W` 条件。确认输入链路和量纲均通过后，`decision.json` 才能将路线记为 `train_native_colored_base`。
-
-## Phase 5 Stage 2
-
-只有 Stage 1 通过才补跑 `QN` 与 `F` 的 `W`、`Mx`、`X`。`R` 仅作为附录输出。随后送入冻结的 pLSCF / LSFD 管线，补齐：
-
-- `matched`
-- `unmatched`
-- F1
-- LOH MSE / NRMSE
-- 输入指纹和代码指纹
-
-最终路线判定仍只使用 `gate=3` 和 `W/Mx/X`。
-
-## 结果文件和验收
-
-需要更新或新增的轻量文件包括：
-
+- `results/input_manifest.json`
 - `results/probe_status.json`
 - `results/method_ledger.csv`
 - `results/delta_summary.csv`
 - `results/decision.json`
-- `results/input_manifest.json`
 - `RESULTS_REPORT.md`
 - `DECISION.md`
 - `SEAL.json`
 
-验收条件如下：
+`verify.py` 必须通过以下全部防回归断言：
 
-- `probe_status.status` 为 `completed_stage1_stop_b2` 或 `completed_full`
-- `probe_status.clip_ratio` 已记录
-- `scmc_repro_max_abs_diff < 0.05`
-- ledger 和 delta 表均有 `gate` 列，`gate=3` 与 `gate=4` 行数相等且严格分离
-- `decision.json` 的主判定只使用 `gate=3` 和 `W/Mx/X`
-- `R` 只出现在 `appendix_R`
-- `SEAL.json` 中 `training=0`、`strict_single_channel=true`
-- `verify.py release` 通过
-- Actions 的独立 `verify` stage 通过
-- `SEAL.json` 中每个结果文件和代码文件的 SHA-256 校验通过
+- [ ] `probe_status.status` 为 `completed_stage1_stop_b2` 或 `completed_full`；
+- [ ] `probe_status.clip_ratio == 0.0`（或显式说明异常原因）；
+- [ ] `scmc_repro_max_abs_diff < 0.05` 且 `wsingle_repro_max_abs_diff < 0.05`；
+- [ ] `method_ledger.csv` 与 `delta_summary.csv` 均含 `gate` 列，且 `gate=3` 与 `gate=4` 行数相等、严格分离；
+- [ ] `decision.json` 主判定严格仅使用 `gate=3` 且 `spectrum in ['W', 'Mx', 'X']`，`R` 仅存在于 `appendix_R`；
+- [ ] `SEAL.json` 中 `training == 0`、`strict_single_channel == true`，且所有结果文件与代码文件的 SHA-256 校验通过；
+- [ ] `verify.py release` 与 Actions 独立 `verify` stage 全部通过。
 
-## GitHub 交付
+---
 
-本轮为方案文档交付，不执行科学实验，也不上传权重。实际实验轮次遵循以下顺序：
+## GitHub 交付流程
 
-1. 在干净检出中 `git pull --ff-only`
-2. 只暂存本轮交付文件
-3. 提交并推送到 `origin/main`
-4. 核验远端提交、blob 链接和 Actions 运行
-5. 在交接文档中记录远端提交、验证运行、种子、步数、文件路径和 SHA-256
-
-若未来进入训练轮次，额外上传最终权重和保留的里程碑断点，并记录种子、步数、路径和 SHA-256。当前零训练轮次不产生权重交付。
-
-## 已知风险和处理决定
-
-- 当前本地工作树是无提交、无远端配置且包含大量未跟踪文件的工作目录，不能直接作为交付检出使用。
-- 本地建议稿要求本地 GPU 直接运行科学代码，与交接文档的 Actions 约束存在冲突。本方案优先遵循交接文档，保留本地 GPU 作为输入恢复辅助。
-- 静态 `c` 定标尚未通过真实数据验证。本方案将其作为预注册适配层，先做量纲往返单测，再运行正式结果。
-- Stage 1 失败只触发算力止损。最终 B2 记录仍需满足交接文档要求的 `Q W` 核对和完整验收。
+1. 在干净检出中执行 `git pull --ff-only`；
+2. 仅暂存本轮轻量交付文件（严禁暂存原始波形与权重）；
+3. 提交并推送至 `origin/main`，核验远端提交、`blob` 链接与 Actions 运行状态；
+4. 在 `CHAT_HANDOFF.md` 中登记远端提交哈希、Actions 运行链接、随机种子、步数、交付文件路径及 SHA-256。
