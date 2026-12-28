@@ -1,5 +1,6 @@
 from pathlib import Path
 import json
+import os
 import re
 import numpy as np
 
@@ -75,9 +76,11 @@ def main():
     }
     mode_a = bool(native_predict and native_predict_stages)
     mode_b = bool(has_native_schedule)
+    input_root = Path(os.environ.get("SIGMA_INPUT_ROOT") or (ROOT / "input"))
+    input_manifest = input_root / "input_manifest.json"
     raw_waveform_candidates = list((ROOT.parent / "sc_joint_ema").glob("**/*wave*.npy")) + list((ROOT.parent / "sc_joint_ema").glob("**/*wave*.npz"))
     quiet_spectrum_candidates = list((ROOT.parent / "sc_joint_ema").glob("**/*quiet*.npy")) + list((ROOT.parent / "sc_joint_ema").glob("**/*snn*.npy"))
-    data_available = bool(raw_waveform_candidates and quiet_spectrum_candidates)
+    data_available = bool(raw_waveform_candidates and quiet_spectrum_candidates) or input_manifest.exists()
     runnable = bool((mode_a or mode_b) and data_available)
     reason = None if runnable else ("Raw single-channel waveforms and quiet-segment S_nn arrays are absent from the sealed sc_joint_ema checkout"
                                    if not data_available else "Teacher P interface does not expose the registered sigma schedule")
@@ -93,6 +96,7 @@ def main():
                             missing_waveforms=not bool(raw_waveform_candidates),
                             missing_quiet_segments=not bool(quiet_spectrum_candidates),
                             missing_h1=True, available=data_available,
+                            input_manifest=str(input_manifest), data_channel=os.environ.get("SIGMA_DATA_CHANNEL", "none"),
                             reason="summary/calls/vectors archive has no recoverable y, quiet S_nn arrays or H1 waveforms"),
         single_channel=dict(signature=has_single_signature, shape_check=has_single_channel_shapes, cross_channel_input=False),
         normalization=normalization,

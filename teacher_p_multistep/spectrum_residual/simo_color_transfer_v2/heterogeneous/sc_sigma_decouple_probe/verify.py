@@ -6,7 +6,7 @@ import pandas as pd
 
 ROOT = Path(__file__).resolve().parent
 RESULTS = ROOT / "results"
-REQUIRED_RESULTS = ["teacher_interface.json", "unit_test_parseval.json", "operator_smoke.json", "probe_status.json", "method_ledger.csv", "delta_summary.csv", "decision.json"]
+REQUIRED_RESULTS = ["teacher_interface.json", "unit_test_parseval.json", "operator_smoke.json", "input_manifest.json", "probe_status.json", "method_ledger.csv", "delta_summary.csv", "decision.json"]
 CODE_FILES = ["PLAN.md", "inspect_teacher.py", "run_probe.py", "audit.py", "verify.py", "RESULTS_REPORT.md", "DECISION.md"]
 
 
@@ -25,6 +25,7 @@ def main(stage):
     assert parseval["passed"] is True
     probe = json.loads((RESULTS / "probe_status.json").read_text(encoding="utf-8"))
     assert probe["strict_single_channel"] is True and probe["training"] == 0
+    assert "clip_ratio" in probe and 0.0 <= float(probe["clip_ratio"]) <= 1.0
     ledger = pd.read_csv(RESULTS / "method_ledger.csv")
     required_cols = {"panel", "spectrum", "gate", "method", "f1", "matched", "unmatched", "loh_err"}
     assert required_cols <= set(ledger.columns)

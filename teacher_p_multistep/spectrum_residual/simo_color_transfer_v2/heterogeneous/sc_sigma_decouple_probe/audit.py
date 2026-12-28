@@ -78,13 +78,15 @@ def main():
         rows=len(ledger),
     )
     (RESULTS / "decision.json").write_text(json.dumps(decision, indent=2) + "\n", encoding="utf-8")
-    report = """# Sigma decouple probe report
+    report = f"""# Sigma decouple probe report
 
 ## Result
 
-Phase 0 passed the orthonormal-FFT Parseval unit test and the single-channel operator smoke test. The native Teacher P interface exposes arbitrary legal sigma values and the published four-step sampler. The probe is still blocked because the sealed `sc_joint_ema` checkout contains calls, scores and pole vectors but no recoverable single-channel waveforms or quiet-segment `S_nn(f)` arrays.
+Phase 0 passed the orthonormal-FFT Parseval unit test and the single-channel operator smoke test. The probe uses the relative epsilon rule, a static sigma anchor of 0.05, and records the clip sentinel. The probe remains blocked because no Actions input channel supplied recoverable single-channel waveforms, quiet-segment `S_nn(f)` arrays, or H1 waveforms.
 
 All four variants are therefore sealed as `blocked_missing_waveforms`. No F1, root count, or LOH score is invented. The exact `S_nn(f)` update is implemented and smoke-tested in `run_probe.py`.
+
+The SC-MC and Wsingle repro fields remain unset until the same reconstructed input package is available. The current data channel is `{probe.get("data_channel", "none")}`.
 
 ## Decision
 
@@ -93,7 +95,7 @@ The automatic decision is `unresolved` with a blocking data-recovery action. B1 
 The main comparison remains restricted to gate 3 and `W/Mx/X`. `R` is stored only as an appendix. Gate 4 remains a diagnostic column.
 """
     (ROOT / "RESULTS_REPORT.md").write_text(report, encoding="utf-8")
-    (ROOT / "DECISION.md").write_text("# Decision\n\nThe native Teacher P interface is compatible with sigma-controlled inference, but the sealed sc_joint_ema checkout lacks recoverable single-channel waveforms and quiet S_nn arrays. The four registered variants remain blocked_missing_waveforms. Keep the route unresolved and recover those arrays before choosing B1 or B2. No training was performed.\n", encoding="utf-8")
+    (ROOT / "DECISION.md").write_text("# Decision\n\nThe native Teacher P interface is compatible with sigma-controlled inference. The Actions input channel did not provide recoverable single-channel y, quiet S_nn arrays, or H1 waveforms, so the four registered variants remain blocked_missing_waveforms. The SC-MC and Wsingle dual baseline checks are pending input recovery. Keep the route unresolved and recover those arrays before choosing B1 or B2. No training was performed.\n", encoding="utf-8")
     print(f"::notice::ledger_rows={len(ledger)}", flush=True)
     print("::notice::decision=" + decision["branch"], flush=True)
 
