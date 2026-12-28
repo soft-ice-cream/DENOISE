@@ -58,6 +58,9 @@ def main(stage):
         assert (RESULTS / "probe_scores.csv").exists()
     else:
         raise AssertionError(f"unsupported probe status {probe['status']}")
+    if stage == "preflight":
+        print("::notice::verify=preflight-passed", flush=True)
+        return
     if stage == "release":
         seal = ROOT / "SEAL.json"
         if seal.exists():
