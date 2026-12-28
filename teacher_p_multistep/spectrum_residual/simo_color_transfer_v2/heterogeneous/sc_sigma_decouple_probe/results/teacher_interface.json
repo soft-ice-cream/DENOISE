@@ -27,7 +27,10 @@
     "missing_quiet_segments": true,
     "missing_h1": true,
     "available": false,
-    "input_manifest": "/home/runner/work/DENOISE/DENOISE/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_sigma_decouple_probe/input/input_manifest.json",
+    "input_manifest": "D:/DENOISE_DATA/sc_sigma_decouple_input/input_manifest.json",
+    "manifest_error": null,
+    "manifest_inputs_ok": false,
+    "teacher_ckpt_ok": false,
     "data_channel": "none",
     "reason": "summary/calls/vectors archive has no recoverable y, quiet S_nn arrays or H1 waveforms"
   },
@@ -51,6 +54,7 @@
     ],
     "waveform_length": 2048
   },
+  "internal_accel_scale_division": false,
   "probe_runnable": false,
   "blocked_reason": "Raw single-channel waveforms and quiet-segment S_nn arrays are absent from the sealed sc_joint_ema checkout",
   "training": 0

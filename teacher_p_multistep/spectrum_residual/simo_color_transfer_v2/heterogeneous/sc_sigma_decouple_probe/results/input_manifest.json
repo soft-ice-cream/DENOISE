@@ -1,6 +1,6 @@
 {
   "available": false,
-  "root": "/home/runner/work/DENOISE/DENOISE/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_sigma_decouple_probe/input",
+  "root": "D:/DENOISE_DATA/sc_sigma_decouple_input",
   "manifest": null,
   "entries": [],
   "reason": "No Actions input channel or input_manifest.json is available"

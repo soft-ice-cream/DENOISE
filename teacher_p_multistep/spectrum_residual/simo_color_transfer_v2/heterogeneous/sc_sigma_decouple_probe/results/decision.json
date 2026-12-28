@@ -22,7 +22,7 @@
     "reason": "No registered variant score exists while raw waveforms and quiet S_nn are absent"
   },
   "b2_candidate": false,
-  "next_action": "Recover the sealed single-channel y and quiet-segment S_nn arrays, then rerun the four registered variants before choosing B1 or B2.",
+  "next_action": "Recover the sealed single-channel y, quiet S_nn, H1 and Teacher P inputs, then rerun the registered variants.",
   "training": 0,
   "strict_single_channel": true,
   "baseline_source": "sc_5db_mainline/results/method_ledger.csv",

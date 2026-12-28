@@ -40,6 +40,6 @@
   "clip_ratio": 0.0,
   "scmc_repro_max_abs_diff": null,
   "wsingle_repro_max_abs_diff": null,
-  "input_manifest_sha256": "06f42bdc55fe1b507667a9c9546e9f593b40362a1d5b8485ad7d8ab72423205e",
+  "input_manifest_sha256": "28ac66aac7b98aa19e66509fd1f6ac3b3aaee873d0623c87362f22cf2b5e1618",
   "note": "Scores remain absent until the Actions input channel supplies y, S_nn and H1 files."
 }
