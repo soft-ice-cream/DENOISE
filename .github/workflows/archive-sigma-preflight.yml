@@ -1,0 +1,67 @@
+name: Archive sigma CPU preflight
+on:
+  workflow_dispatch:
+    inputs:
+      source_run:
+        description: Successful sigma preflight run ID on main
+        type: string
+        required: true
+      stage:
+        type: choice
+        options: [verify, publish]
+        required: true
+permissions:
+  contents: write
+  actions: read
+env:
+  PROBE_DIR: teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_sigma_decouple_probe
+  SOURCE_RUN: ${{ inputs.source_run }}
+  STAGE: ${{ inputs.stage }}
+  PYTHONDONTWRITEBYTECODE: '1'
+jobs:
+  archive:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_sigma_decouple_probe/
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_5db_mainline/results/method_ledger.csv
+            /teacher_p/model.py
+            /teacher_p/manifest.json
+            /.github/workflows/audit-spectrum-simoc2-sigma.yml
+      - name: Check source and download original lightweight artifact
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git pull --ff-only origin main
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          test -z "$(git status --porcelain)"
+          [[ "$SOURCE_RUN" =~ ^[0-9]+$ ]]
+          api="repos/$GITHUB_REPOSITORY/actions"
+          gh api "$api/runs/$SOURCE_RUN" > "$RUNNER_TEMP/source.json"
+          jq -e '.event == "workflow_dispatch" and .head_branch == "main" and .conclusion == "success" and .path == ".github/workflows/audit-spectrum-simoc2-sigma.yml"' "$RUNNER_TEMP/source.json"
+          sha=$(jq -r .head_sha "$RUNNER_TEMP/source.json")
+          git fetch --depth=1 --filter=blob:none origin "$sha"
+          gh api "$api/runs/$SOURCE_RUN/artifacts" | jq -e '.artifacts[] | select(.name == "sigma-decouple-probe" and .expired == false)' > "$RUNNER_TEMP/probe.json"
+          test "$sha" = "$(jq -r .workflow_run.head_sha "$RUNNER_TEMP/probe.json")"
+          id=$(jq -r .id "$RUNNER_TEMP/probe.json")
+          gh api "$api/artifacts/$id/zip" > "$RUNNER_TEMP/probe.zip"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Compare with source, recheck all folds and record CPU provenance
+        run: |
+          python -m pip install -q numpy==2.2.6 pandas==2.2.3
+          python "$PROBE_DIR/archive_preflight.py" "$STAGE"
+      - name: Publish only this diagnostic directory
+        if: inputs.stage == 'publish'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f --sparse -- "$PROBE_DIR/preflights/cpu-$SOURCE_RUN"
+          git commit -m "Archive verified sigma CPU preflight $SOURCE_RUN separately from GPU release"
+          git push origin HEAD:main
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$(git rev-parse HEAD)"
