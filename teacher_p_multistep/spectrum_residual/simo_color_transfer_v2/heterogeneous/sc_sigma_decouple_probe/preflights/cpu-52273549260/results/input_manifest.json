@@ -1,0 +1,46 @@
+{
+  "T0": [
+    {
+      "force": "0ad7bd067a22a35e2a81e40f497be5585920aff7d0852a05867e1d2ad3062b7c",
+      "raw": "7b953f87c1b5514e251da0bf5be8eaa2079f6462117b26c0d44429fc7de9ab8a",
+      "uid": 0
+    },
+    {
+      "force": "b1ebae3867bc032638539b3b963eaadd3b208e963e9c83686026c07171d3b381",
+      "raw": "5c7923df4480cfc95d8be8e6a60aeba3c735a5458d98a29952905afd05566272",
+      "uid": 1
+    },
+    {
+      "force": "19f366667281c67255459688ab0604285ab932ce593fe7ba0f1e39acc11f1358",
+      "raw": "093dccb419887d91bd6f1d860a79dcf79be05b473080a6b224ca689d77f47f55",
+      "uid": 2
+    }
+  ],
+  "channel": "cpu_preflight",
+  "commit": "bcdbc846e7af953fe21661ca915996daea1405fd",
+  "method_ledger": "962a09437fa73fbb5ffefebd401ecdb7ba169bce1723e37e27a68dd3f661d65d",
+  "run": "52273549260",
+  "teacher_manifest": "6800fba50ab678d4459e310194051d0fb005629887ef2e9e47ccaa5b0d52dbdb",
+  "weights": {
+    "C_ema": {
+      "file": "C-ema.pt",
+      "ok": true,
+      "sha256": "bb1149b1357bae0cc61cbf143e1798d2af7a1c1bcbe6e9e29e42b11aae58f559"
+    },
+    "physical_input_checkpoint": {
+      "file": "physical-input.pt",
+      "ok": true,
+      "sha256": "1bd32d32a92c205df376ddd222dc25c7e1db1d9fb3b37fa00460322b3dc5d125"
+    },
+    "physical_synthesis_checkpoint": {
+      "file": "physical-synthesis.pt",
+      "ok": true,
+      "sha256": "136b4bb2c84e9a854596cb5a704012cd8d2165ef04bc11c577bd42a51459cf5f"
+    },
+    "template_file": {
+      "file": "TEMPLATES.npz",
+      "ok": true,
+      "sha256": "d282a73f7dfc4f993db243246d86864fd357f563dbb1d9058e8a06a632a1ebf9"
+    }
+  }
+}

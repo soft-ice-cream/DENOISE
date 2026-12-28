@@ -1,0 +1,8 @@
+{
+  "max_parseval_relative_error": 6.336517250911156e-16,
+  "mean_snn_over_sigma2": 0.9968415309378027,
+  "n": 2048,
+  "passed": true,
+  "seed": 299031,
+  "windows": 256
+}

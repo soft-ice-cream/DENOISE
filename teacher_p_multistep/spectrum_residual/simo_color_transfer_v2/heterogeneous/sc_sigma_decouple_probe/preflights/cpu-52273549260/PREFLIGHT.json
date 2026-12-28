@@ -1,0 +1,49 @@
+{
+  "artifact_id": 18039669323,
+  "channel": "cpu_preflight",
+  "code": {
+    ".github/workflows/audit-spectrum-simoc2-sigma.yml": "ab90eea3d822eed732f254aa2e3272342476f0aa6bb239861245474988424875",
+    "teacher_p/manifest.json": "6800fba50ab678d4459e310194051d0fb005629887ef2e9e47ccaa5b0d52dbdb",
+    "teacher_p/model.py": "f40a60aa15c879beab6c2a791b66beefa817a0b78e72134e74f320ab0264d05d",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_5db_mainline/results/method_ledger.csv": "962a09437fa73fbb5ffefebd401ecdb7ba169bce1723e37e27a68dd3f661d65d",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_sigma_decouple_probe/PLAN.md": "bb9c7d93101209a3279641cabd536008e658e7ce102d1f94381cd8376f4b97d6",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_sigma_decouple_probe/audit.py": "2ed9b022c4430e63686814cc8b2580902a34a3975acaffbf3679e28f290e9920",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_sigma_decouple_probe/inspect_teacher.py": "5b7ef059a30bf729ecb09cef6e6bdb4e7586aecb3af9ea70e9208fb9ca2e23f1",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_sigma_decouple_probe/run_probe.py": "acef31ea3b07279e9818e6eacca377ab7814fb989b6dceca12455f85005d6db6",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_sigma_decouple_probe/runtime.py": "32ae59d37cd950efb5d55f39e9ac5ef662480dde36fc34fce48fe50d2db3056a",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_sigma_decouple_probe/verify.py": "6f1fa9c8c89de7d45b3530e5dd75b13db5396fb39784b8877a25ad88d1e527ec"
+  },
+  "commit": "bcdbc846e7af953fe21661ca915996daea1405fd",
+  "digest": "sha256:e43c34551488b7aeadbf28f3ca41d861e0220f99c4c7f01d0239d180f46234e6",
+  "files": {
+    "DECISION.md": "fe9f51f8b7b16384ad74debb6360d2eb55349d000b1485e83a88f2ef306456c3",
+    "RESULTS_REPORT.md": "2d541b5e2787496ed1515f7fd7686d4e6af79f01ee406e767c5a99bd2ecc2be1",
+    "results/appendix_R.csv": "2329bbf7a931f23b32ec304c8e362f28732b01a9572dd4e7a3d96e23eaf6257e",
+    "results/decision.json": "fdae2d4cc026c8adda8a5d7c10a787e10e558f677ba6d44100ae2e6a91c3c747",
+    "results/delta_summary.csv": "22faaab7a341b7be978919402418b42496626c2d1fa0a0e81304df59a2c7aadb",
+    "results/fold_scores.csv": "c36bac8a2e59f84a6a269dee3731ec8292658c2be447e04c96bb6008d2e29ecc",
+    "results/input_manifest.json": "1428412304f2c0278ad436e40938a6ee7cb2c900561c7936e4dfd6aa265f5c84",
+    "results/method_ledger.csv": "b120bb2ffc7b856fd1cfb7ad2be7f4f1b66a2958e8dccfb7dc2d9812edc7b8c0",
+    "results/probe_scores.csv": "28916ad15fcc61eb172118c836b088e57da8c3ef5dc3fa0dd0a50c3d029296d2",
+    "results/probe_status.json": "e08b43fcc929788747705800162ac79614f49fd29fce6df9c5645a87d751d32a",
+    "results/teacher_interface.json": "287b4f5ed670133f83487ef540ae5eba08ee77083801e32137564e34a68c74b3",
+    "results/unit_test_parseval.json": "8bdbdbc5198a65f39c35064a62e50e17843e104b072f1e5de376ef70fa15afb0"
+  },
+  "formal_release": false,
+  "source_run": "52273549260",
+  "status": {
+    "clip_ratio": 0.0,
+    "clipped": 0,
+    "forward": 23360,
+    "h1": 648,
+    "lsfd": 1296,
+    "plscf": 648,
+    "scmc_repro_max_abs_diff": 1.439914854017843e-11,
+    "sigma_steps": 10368,
+    "status": "completed_stage1_stop_b2",
+    "strict_single_channel": true,
+    "teacher_updates": 0,
+    "training": 0,
+    "wsingle_repro_max_abs_diff": 3.212363708371413e-11
+  }
+}

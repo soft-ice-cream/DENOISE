@@ -1,0 +1,12 @@
+{
+  "best_T": "DC_W_outX",
+  "branch": "train_native_colored_base",
+  "gate": 3,
+  "spectra": [
+    "W",
+    "Mx",
+    "X"
+  ],
+  "stage_one_passed": [],
+  "status": "completed_stage1_stop_b2"
+}

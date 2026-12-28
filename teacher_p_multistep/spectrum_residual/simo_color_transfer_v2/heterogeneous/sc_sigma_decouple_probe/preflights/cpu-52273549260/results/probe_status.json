@@ -1,0 +1,15 @@
+{
+  "clip_ratio": 0.0,
+  "clipped": 0,
+  "forward": 23360,
+  "h1": 648,
+  "lsfd": 1296,
+  "plscf": 648,
+  "scmc_repro_max_abs_diff": 1.439914854017843e-11,
+  "sigma_steps": 10368,
+  "status": "completed_stage1_stop_b2",
+  "strict_single_channel": true,
+  "teacher_updates": 0,
+  "training": 0,
+  "wsingle_repro_max_abs_diff": 3.212363708371413e-11
+}

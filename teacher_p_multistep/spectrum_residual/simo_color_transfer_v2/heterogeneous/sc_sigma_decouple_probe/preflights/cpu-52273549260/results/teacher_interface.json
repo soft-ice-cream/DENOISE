@@ -1,0 +1,29 @@
+{
+  "device": "cpu",
+  "entry": "TeacherP._control",
+  "forward": 32,
+  "internal_accel_scale_division": false,
+  "odd_symmetry_verified": true,
+  "tests": [
+    {
+      "finite": true,
+      "max_odd_error": 0.0,
+      "sigma": 0.05
+    },
+    {
+      "finite": true,
+      "max_odd_error": 0.0,
+      "sigma": 0.0315
+    },
+    {
+      "finite": true,
+      "max_odd_error": 0.0,
+      "sigma": 0.0198
+    },
+    {
+      "finite": true,
+      "max_odd_error": 0.0,
+      "sigma": 0.0125
+    }
+  ]
+}
