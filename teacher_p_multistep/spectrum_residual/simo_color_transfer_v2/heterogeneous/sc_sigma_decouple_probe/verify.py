@@ -9,7 +9,7 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parent
 RESULTS = ROOT / "results"
 REQUIRED_RESULTS = ["teacher_interface.json", "unit_test_parseval.json", "operator_smoke.json", "input_manifest.json", "probe_status.json", "method_ledger.csv", "delta_summary.csv", "decision.json"]
-CODE_FILES = ["PLAN.md", "inspect_teacher.py", "run_probe.py", "audit.py", "verify.py", "RESULTS_REPORT.md", "DECISION.md"]
+CODE_FILES = {"PLAN.md": ROOT / "PLAN.md", "inspect_teacher.py": ROOT / "inspect_teacher.py", "run_probe.py": ROOT / "run_probe.py", "audit.py": ROOT / "audit.py", "verify.py": ROOT / "verify.py", "RESULTS_REPORT.md": ROOT / "RESULTS_REPORT.md", "DECISION.md": ROOT / "DECISION.md", "teacher_p/model.py": ROOT.parents[4] / "teacher_p" / "model.py"}
 
 
 def sha(path):
@@ -83,7 +83,7 @@ def main(stage):
         if seal.exists():
             seal.unlink()
         files = {p.name: sha(p) for p in sorted(RESULTS.iterdir()) if p.is_file()}
-        code = {name: sha(ROOT / name) for name in CODE_FILES}
+        code = {name: sha(path) for name, path in CODE_FILES.items()}
         seal.write_text(json.dumps(dict(commit=os.environ.get("GITHUB_SHA", "local"), run=os.environ.get("GITHUB_RUN_ID", "local"),
             training=int(probe.get("training", 0)), strict_single_channel=True, teacher_updates=int(probe.get("teacher_updates", 0)),
             forward=int(probe.get("forward", 0)), h1=int(probe.get("h1", 0)), plscf=int(probe.get("plscf", 0)),
