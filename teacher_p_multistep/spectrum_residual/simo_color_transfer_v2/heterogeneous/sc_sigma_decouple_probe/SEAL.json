@@ -12,9 +12,10 @@
     "audit.py": "639e0c63c7f29a3d88d42a71cc4dc69a6e9816f8fc7111cb6e075049110b2b11",
     "inspect_teacher.py": "537c91489bbd17c57d011dfc589a165a1c8bfd9f48c519645782d4983a0c3568",
     "run_probe.py": "22fa10afdbec8d2ddcdf46059607f452105c2530a73637cb590f6ccb3c7b8eda",
-    "verify.py": "a9e2973f1445a0e1f563abaeabacfce1bbe17f06d29f49d20830c736cf7f0de3"
+    "teacher_p/model.py": "f40a60aa15c879beab6c2a791b66beefa817a0b78e72134e74f320ab0264d05d",
+    "verify.py": "3f3bb00e2b76738e3d59f77f2687bb8d0334e6ee3e828e2507943cc425922518"
   },
-  "commit": "23501e5870ed80a86b50800d3d88118fe211bc7b",
+  "commit": "46177d5c2797e324397e1dd7bf2c66745ac803db",
   "files": {
     "decision.json": "c268648f63f4b4babfc28ff8ff40232f18bb205e14143e80fa1f171354b71061",
     "delta_summary.csv": "61c4c7f05aa22b24acb53af8f7320715e136fcd8cc6b8d242bbcbe1ba7c60184",
@@ -29,7 +30,7 @@
   "h1": 0,
   "lsfd": 0,
   "plscf": 0,
-  "run": "52263208301",
+  "run": "52265765066",
   "strict_single_channel": true,
   "teacher_updates": 0,
   "training": 0
