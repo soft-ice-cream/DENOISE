@@ -9,7 +9,7 @@ import pandas as pd
 ROOT = Path(__file__).resolve().parent
 RESULTS = ROOT / "results"
 REQUIRED_RESULTS = ["teacher_interface.json", "unit_test_parseval.json", "operator_smoke.json", "input_manifest.json", "probe_status.json", "method_ledger.csv", "delta_summary.csv", "decision.json"]
-CODE_FILES = {"PLAN.md": ROOT / "PLAN.md", "inspect_teacher.py": ROOT / "inspect_teacher.py", "run_probe.py": ROOT / "run_probe.py", "audit.py": ROOT / "audit.py", "verify.py": ROOT / "verify.py", "RESULTS_REPORT.md": ROOT / "RESULTS_REPORT.md", "DECISION.md": ROOT / "DECISION.md", "teacher_p/model.py": ROOT.parents[4] / "teacher_p" / "model.py"}
+CODE_FILES = {"PLAN.md": ROOT / "PLAN.md", "inspect_teacher.py": ROOT / "inspect_teacher.py", "run_probe.py": ROOT / "run_probe.py", "audit.py": ROOT / "audit.py", "verify.py": ROOT / "verify.py", "RESULTS_REPORT.md": ROOT / "RESULTS_REPORT.md", "DECISION.md": ROOT / "DECISION.md", "teacher_p/model.py": ROOT.parents[5] / "teacher_p" / "model.py"}
 
 
 def sha(path):
