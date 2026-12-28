@@ -71,7 +71,7 @@ jobs:
           "$PY" "$PROBE_DIR/inspect_teacher.py"
           "$PY" "$PROBE_DIR/run_probe.py"
           "$PY" "$PROBE_DIR/audit.py"
-          "$PY" "$PROBE_DIR/verify.py" check
+          "$PY" "$PROBE_DIR/verify.py" preflight
 
       - name: Upload lightweight probe results
         uses: actions/upload-artifact@v4
