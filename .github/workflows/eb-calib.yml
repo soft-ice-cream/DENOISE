@@ -299,6 +299,8 @@ jobs:
           path: ${{ runner.temp }}/folds
       - name: Run invariant preflight
         if: inputs.stage == 'release'
+        env:
+          PYTHONPATH: "${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_quiet"
         run: python "$A/eb_invariants.py"
       - name: Reduce and seal
         run: python "$A/eb_verify.py" "$STAGE" "$RUNNER_TEMP/folds"
