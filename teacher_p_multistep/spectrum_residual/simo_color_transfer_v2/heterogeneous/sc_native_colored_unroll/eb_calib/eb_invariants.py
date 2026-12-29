@@ -10,7 +10,7 @@ HERE = Path(__file__).resolve().parent
 PARENT = HERE.parent
 sys.path.insert(0, str(PARENT)); sys.path.insert(0, str(PARENT.parent)); sys.path.insert(0, str(HERE))
 
-import diag25k_ckpt as ck
+import diag25k_ckpt as ck; sys.path.insert(0, str(PARENT))
 from ablation3k.model import AblationNet
 from eb_core import apply, gamma_calib
 
@@ -92,4 +92,5 @@ def main(dest):
 
 if __name__ == "__main__":
     main(HERE / "results" / "invariants.json")
+
 
