@@ -106,7 +106,8 @@ def collect(dest,run,source):
     tally=r.assign(hit=r.status.eq("hit")).groupby(idx).hit.sum().sort_index()
     pd.testing.assert_series_equal(m.set_index(idx).matched.sort_index(),tally,check_dtype=False,check_names=False)
     b=q[q.method.isin(bias.LIVE)]
-    j=b.merge(x[x.gate==3],on=["uid","case","method"],validate="1:1")
+    j=b.merge(x[x.gate==3],on=["panel","uid","case","holdout","method","spectrum","batch","db","cal","kind"],
+              validate="1:1")
     assert len(j)==len(b)
     np.testing.assert_array_equal(j.forecast,j.loh_err)
     return x,r,q,t,hashes,checks,dict(counts)
