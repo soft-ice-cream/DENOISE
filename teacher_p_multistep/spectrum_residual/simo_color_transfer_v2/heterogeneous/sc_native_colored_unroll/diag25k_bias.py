@@ -72,7 +72,7 @@ def extract(b,tag,x,force,ref,signals,results,h1=None):
     part=("Q" if tag["db"]==5 or probe else "S")+f"{int(tag['cluster'])-80700:02d}"
     d,scores=_archive(part,tag["uid"])
     case=tag["case"]
-    key={k:tag[k] for k in [*GROUP,"uid","batch","case","cluster"]}
+    key={"panel":tag["panel"], **{k:tag[k] for k in [*GROUP,"uid","batch","case","cluster"]}}
     rows=[]
     def add(m,a,metrics):
         direct,modal,forecast=metrics
