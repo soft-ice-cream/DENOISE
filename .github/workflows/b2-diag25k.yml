@@ -1,0 +1,203 @@
+name: B2 zero-training attribution
+on:
+  workflow_dispatch:
+    inputs:
+      stage:
+        description: Frozen zero-training diagnostics or independent verification
+        type: choice
+        required: true
+        options: [verify, release]
+permissions:
+  contents: read
+  actions: read
+defaults:
+  run:
+    shell: bash
+env:
+  A: teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll
+  OPENBLAS_CORETYPE: Haswell
+  OMP_NUM_THREADS: 1
+  OPENBLAS_NUM_THREADS: 1
+  MKL_NUM_THREADS: 1
+  MPLBACKEND: Agg
+  NPY_DISABLE_CPU_FEATURES: AVX512F,AVX512_SKX,AVX512_CLX,AVX512_CNL,AVX512_ICL
+  PYTHONDONTWRITEBYTECODE: '1'
+  STAGE: ${{ inputs.stage }}
+jobs:
+  live:
+    if: inputs.stage == 'release' && github.ref == 'refs/heads/main'
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - {shard: F, pair: F}
+          - {shard: T, pair: T}
+          - {shard: Q00, pair: S00}
+          - {shard: Q01, pair: S01}
+          - {shard: Q02, pair: S02}
+          - {shard: Q03, pair: S03}
+          - {shard: Q04, pair: S04}
+          - {shard: Q05, pair: S05}
+          - {shard: Q06, pair: S06}
+          - {shard: Q07, pair: S07}
+          - {shard: Q08, pair: S08}
+          - {shard: Q09, pair: S09}
+          - {shard: Q10, pair: S10}
+          - {shard: Q11, pair: S11}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 110
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/
+            /.github/workflows/b2-full25k.yml
+            /.github/workflows/b2-diag25k.yml
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/MANIFEST.json
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/artifacts/${{ matrix.shard }}/OK.json
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/artifacts/${{ matrix.shard }}/*/vectors.npz
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/artifacts/${{ matrix.pair }}/OK.json
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/artifacts/${{ matrix.pair }}/*/vectors.npz
+            /teacher_p/*.py
+            /teacher_p/manifest.json
+            /teacher_p_multistep/**/*.py
+            /teacher_p_multistep/*.py
+            /scripts/*.py
+            /teacher_p_multistep/spectrum_residual/templates.json
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/INPUTS.json
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/summary/guard.csv
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_5db_mainline/results/method_ledger.csv
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support/MANIFEST.json
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support/sources.json
+            /outputs/mandi/pilot/source.json
+            /outputs/mandi/pilot/measurements.npz
+            /outputs/mandi/inventory.csv
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/artifacts/Q*/*/calls.csv.gz
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/artifacts/Q*/*/scores.csv.gz
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/artifacts/T*/*/calls.csv.gz
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/artifacts/T*/*/scores.csv.gz
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/artifacts/F*/*/calls.csv.gz
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/artifacts/F*/*/scores.csv.gz
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/artifacts/S*/*/calls.csv.gz
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/artifacts/S*/*/scores.csv.gz
+            /teacher_p_multistep/spectrum_residual/frozen_audit_v1/LF.b64
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/artifacts/modified/
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/timing/artifacts/T*/
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/windowhead/artifacts/A*/inputs.csv.gz
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/windowhead/artifacts/B*/inputs.csv.gz
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support/artifacts/Q*/OK.json
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support/artifacts/Q*/*/ledger.json
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support/artifacts/Q*/*/calls.csv.gz
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support/artifacts/T*/OK.json
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support/artifacts/T*/*/ledger.json
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support/artifacts/T*/*/calls.csv.gz
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support/artifacts/T*/*/complex.npz
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support/artifacts/F*/OK.json
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support/artifacts/F*/*/ledger.json
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support/artifacts/F*/*/calls.csv.gz
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support/artifacts/F*/*/complex.npz
+      - name: Confirm clean fast-forward checkout
+        run: |
+          git pull --ff-only origin main
+          test -z "$(git status --porcelain)"
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Pinned dependencies
+        run: |
+          python -m pip install -q --retries 6 torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -q numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 threadpoolctl==3.6.0 matplotlib==3.10.3 openpyxl==3.1.5
+      - name: Check frozen sources, test Protect and run offline diagnostics
+        env:
+          PART: ${{ matrix.shard }}
+        run: |
+          python "$A/verify_diag25k.py" preflight
+          python -u "$A/eval_diag25k.py" "$PART" "$RUNNER_TEMP/diagnosis"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: attribution-${{ matrix.shard }}
+          if-no-files-found: error
+          overwrite: true
+          path: ${{ runner.temp }}/diagnosis/
+  proof:
+    needs: live
+    if: always() && github.ref == 'refs/heads/main' && (inputs.stage == 'verify' || needs.live.result == 'success')
+    permissions:
+      contents: write
+      actions: read
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/
+            /.github/workflows/b2-full25k.yml
+            /.github/workflows/b2-diag25k.yml
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/MANIFEST.json
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/artifacts/Q*/OK.json
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/artifacts/Q*/*/reference.csv.gz
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/artifacts/F*/OK.json
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/artifacts/F*/*/reference.csv.gz
+            /teacher_p/*.py
+            /teacher_p/manifest.json
+            /teacher_p_multistep/**/*.py
+            /teacher_p_multistep/*.py
+            /scripts/*.py
+            /teacher_p_multistep/spectrum_residual/templates.json
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/INPUTS.json
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/summary/guard.csv
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_5db_mainline/results/method_ledger.csv
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support/MANIFEST.json
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support/sources.json
+            /outputs/mandi/pilot/source.json
+            /outputs/mandi/pilot/measurements.npz
+            /outputs/mandi/inventory.csv
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/artifacts/Q*/*/calls.csv.gz
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/artifacts/Q*/*/scores.csv.gz
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/artifacts/T*/*/calls.csv.gz
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/artifacts/T*/*/scores.csv.gz
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/artifacts/F*/*/calls.csv.gz
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/artifacts/F*/*/scores.csv.gz
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/artifacts/S*/*/calls.csv.gz
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/artifacts/S*/*/scores.csv.gz
+      - name: Confirm clean fast-forward checkout
+        run: |
+          git pull --ff-only origin main
+          test -z "$(git status --porcelain)"
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Pinned dependencies
+        run: |
+          python -m pip install -q numpy==2.2.6 pandas==2.2.3
+      - name: Resolve source run
+        id: origin
+        run: |
+          RUN="$GITHUB_RUN_ID"
+          if [ "$STAGE" = verify ]; then
+            RUN=$(python -c 'import json,sys; print(json.load(open(sys.argv[1]))["run"])' "$A/DIAG25K_SEAL.json")
+          fi
+          echo "run=$RUN" >> "$GITHUB_OUTPUT"
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: ${{ steps.origin.outputs.run }}
+          pattern: attribution-*
+          merge-multiple: true
+          path: ${{ runner.temp }}/folds
+      - name: Recompute all tables, risk decisions and hashes
+        run: python "$A/verify_diag25k.py" "$STAGE" "$RUNNER_TEMP/folds"
+      - name: Publish the verified lightweight results
+        if: inputs.stage == 'release'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f --sparse -- "$A/DIAG25K_REPORT.md" "$A/DIAG25K_SEAL.json" "$A/results/diag25k/protect_guard.csv" "$A/results/diag25k/protect_5db.csv" "$A/results/diag25k/ckpt_3k_vs_25k.json" "$A/results/diag25k/frame_f_misses.json" "$A/results/diag25k/q_peak_bias.json"
+          git commit -m "Publish B2 zero-training attribution diagnostics $GITHUB_RUN_ID"
+          git push origin HEAD:main
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$(git rev-parse HEAD)"
