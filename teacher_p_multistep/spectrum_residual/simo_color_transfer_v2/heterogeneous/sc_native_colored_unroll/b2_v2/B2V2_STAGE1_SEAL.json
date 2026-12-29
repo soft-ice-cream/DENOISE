@@ -1,0 +1,60 @@
+{
+  "baseline_errors_pp": {
+    "F/Mx/SC-MC": 2.5501378786429996e-11,
+    "F/Mx/Wsingle": 2.1188384380366188e-11,
+    "F/W/SC-MC": 4.8331116886402015e-11,
+    "F/W/Wsingle": 2.560085476943641e-11,
+    "F/X/SC-MC": 4.980904577678302e-12,
+    "F/X/Wsingle": 9.71311919784057e-12,
+    "Q/Mx/SC-MC": 8.355982572538778e-12,
+    "Q/Mx/Wsingle": 1.332978172285948e-11,
+    "Q/W/SC-MC": 3.90087961932295e-11,
+    "Q/W/Wsingle": 2.7910118660656735e-11,
+    "Q/X/SC-MC": 2.665956344571896e-11,
+    "Q/X/Wsingle": 4.227729277772596e-11,
+    "T/Mx/SC-MC": 4.668265773943858e-12,
+    "T/Mx/Wsingle": 3.204547738278052e-11,
+    "T/W/SC-MC": 1.2434497875801753e-12,
+    "T/W/Wsingle": 3.212363708371413e-11,
+    "T/X/SC-MC": 1.439914854017843e-11,
+    "T/X/Wsingle": 5.158540261618327e-12
+  },
+  "counts": {
+    "b2_batches": 11824,
+    "b2_waveforms": 93888,
+    "h1": 11232,
+    "lsfd": 22464,
+    "plscf": 11232,
+    "protected_waveforms": 93888,
+    "raw_waveforms": 69120
+  },
+  "endpoint": "outZ",
+  "rows": {
+    "appendix_R": 36,
+    "guard": 80,
+    "summary": 126
+  },
+  "run": "52524958469",
+  "sha256": {
+    "B2V2_STAGE1_REPORT.md": "91f8d4ca8c32aa6d763e6a543323ca4d7634df42f19d4b2a83806b03eaf1501c",
+    "M0_SEAL.json": "06c783c9bf152a4a3f43e995a57ca6ee08f3cfce9cb077bc88f5534645691795",
+    "eval_stage1.py": "62108fbb184dcdea53df103fcdd8bb684500855d7092b3697eab174487a09c7e",
+    "losses.py": "0a83838a0e54a921eecd73fc58ad5806168e1d0e3b36b7e33b7e3719ee8294d4",
+    "make_m0_seal.py": "c3bd6b4193a8549dc477b5988ebff8a353699650e78dbe8607d901da682804f9",
+    "model.py": "e1d0cd7ed8fdd9e15692e9c068c3b734b72660dc43b43163c42d0c437205d317",
+    "report_stage1.py": "26beb535d02fa641a5f3174e1037c44ebd18436880e2529dbe776b9622646896",
+    "results/B2-v2-s0-step15000-ema.pt": "e3c29969f7680b9e3881b75dd90b77785afaa953898aeab9929f5305efab0eda",
+    "results/m0_check.json": "baf85be0667d19a3732c299dbcd6c0836faed7e586942185ce314cc7e09dd66e",
+    "results/stage1_appendix_R.csv": "d99aa25277d65900f2238cd0ea5a93fc37b7bae8903d8e68ef610b3e89a9f514",
+    "results/stage1_guard.csv": "a06d870bf43342b3c3a04d33e3036ae458dcd4d7e37fafb0041543ab7ef78d11",
+    "results/stage1_summary.csv": "3fcc69be5c234e8decc5c7b832d1c35e607305538d459af5386a5dddc8c74aeb",
+    "results/train_s0.json": "e4f542ff6dbba56b8c49855de2da80c63013aeaa4039168298a411aa9812ae49",
+    "synth_data.py": "337939fe39b42ce4d8fd8b8e2c615c0b0279de72db1bafbd2821a381f454fcae",
+    "train.py": "a02b314807cdff32f2a10a013982663e1ffed8d34148a9e60f41dd4296bad8f5",
+    "verify_stage1.py": "cd6ff52453d810c83e90c8d852a56526c37bc7d9b77e981f6ab345104910292a"
+  },
+  "source": "a50f6d6c8949232765e07c3acbcfef40823234ab",
+  "strict_single_channel": true,
+  "third_specimen_sealed": true,
+  "training": 0
+}
