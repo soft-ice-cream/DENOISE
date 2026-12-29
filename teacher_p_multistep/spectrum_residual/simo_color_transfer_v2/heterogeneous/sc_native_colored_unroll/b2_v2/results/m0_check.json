@@ -1,0 +1,217 @@
+{
+  "dc_floor": 0.2,
+  "dilations": [
+    1,
+    4,
+    16,
+    64,
+    256
+  ],
+  "environment": {
+    "cuda": "12.4",
+    "device": "NVIDIA GeForce RTX 3070",
+    "precision": "fp32",
+    "torch": "2.6.0+cu124",
+    "training": 0
+  },
+  "generator": {
+    "calls": [
+      "((bumps * (2 * rand(3) - 1) * 4)[..., None] * (-0.5 * offset.square()).exp()).sum",
+      "((t - onset) / width).clamp",
+      "(-0.5 * offset.square()).exp",
+      "(-damp[..., None] * phase).exp",
+      "(1 + 7 * rand(1)).floor",
+      "(1 + 7 * rand(1)).floor().int",
+      "(1 - damp.square())[..., None].sqrt",
+      "(3 * rand(1)).floor",
+      "(amp[..., None] * (-damp[..., None] * phase).exp() * (phase * (1 - damp.square())[..., None].sqrt() + phi[..., None]).cos()).sum",
+      "(freq[:, 0] + d1[:, 0]).clamp_max",
+      "(freq[:, 2] + d2[:, 0]).clamp_max",
+      "(math.pi * ((t - onset) / width).clamp(0, 1)).sin",
+      "(math.pi * ((t - onset) / width).clamp(0, 1)).sin().relu",
+      "(math.pi * torch.arange(1, 7, device=device)[:, None] * grid).cos",
+      "(nm * rand(1)).floor",
+      "(phase * (1 - damp.square())[..., None].sqrt() + phi[..., None]).cos",
+      "(smooth.amax(1, True) - smooth.amin(1, True)).clamp_min",
+      "(t == onset.round()).float",
+      "ValueError",
+      "_normal",
+      "_rand",
+      "clean.clone",
+      "clean.square",
+      "clean.square().mean",
+      "clean.square().mean(1, keepdim=True).sqrt",
+      "clean.square().mean(1, keepdim=True).sqrt().clamp_min",
+      "damp.square",
+      "draws[:, 1:].transpose",
+      "draws[:, 1:].transpose(0, 1).double",
+      "draws[:, 1:].transpose(0, 1).double().cpu",
+      "draws[:, 1:].transpose(0, 1).double().cpu().numpy",
+      "generator.batch",
+      "grid.clamp_min",
+      "grid.clamp_min(1 / 1024).log",
+      "log_power.clamp",
+      "log_power.median",
+      "math.log",
+      "math.sqrt",
+      "normal",
+      "offset.square",
+      "onset.round",
+      "probe_draws[:, 1:].transpose",
+      "probe_draws[:, 1:].transpose(0, 1).double",
+      "probe_draws[:, 1:].transpose(0, 1).double().cpu",
+      "probe_draws[:, 1:].transpose(0, 1).double().cpu().numpy",
+      "probe_truth[28:, None].sqrt",
+      "rand",
+      "scalar",
+      "shape.sum",
+      "smooth.amax",
+      "smooth.amin",
+      "smooth.mean",
+      "torch.arange",
+      "torch.as_tensor",
+      "torch.exp",
+      "torch.fft.irfft",
+      "torch.fft.rfft",
+      "torch.linspace",
+      "torch.no_grad",
+      "torch.ones_like",
+      "torch.rand",
+      "torch.randn",
+      "torch.where",
+      "torch.where(white, torch.zeros_like(log_power), log_power.clamp(-4.5, 4.5)).exp",
+      "torch.zeros_like",
+      "truth[:, None].sqrt"
+    ],
+    "imports": [
+      "import math",
+      "import torch",
+      "from single import scalar"
+    ],
+    "scalar_max_error": 0.0,
+    "source_sha256": "337939fe39b42ce4d8fd8b8e2c615c0b0279de72db1bafbd2821a381f454fcae"
+  },
+  "initial": {
+    "endpoint": "outZ",
+    "mixed_active_error": 0.0,
+    "mixed_zero_max": 0.0,
+    "neighbor_change": 0.0,
+    "off_row_gradient": 0.0,
+    "relative_odd": 0.0,
+    "relative_scale": {
+      "-3.7": 4.836509788219701e-07,
+      "0.001": 5.016534032620257e-07,
+      "1000.0": 5.150092192707234e-07
+    },
+    "single_vs_batch": 0.0,
+    "zero_noise_max": 0.0
+  },
+  "parameters": 201988,
+  "protect": {
+    "mixed_zero_max": 0.0,
+    "neighbor_change": 0.0,
+    "odd_max": 0.0,
+    "off_row_gradient": 0.0,
+    "relative_scale": {
+      "-3.7": 3.596498174829321e-07,
+      "0.001": 3.5413444265941507e-07,
+      "1000.0": 3.5902175454793905e-07
+    },
+    "single_vs_batch": 0.0,
+    "zero_noise_max": 0.0
+  },
+  "receptive_field": 2057,
+  "smoke": {
+    "peak_MiB": 3490.51904296875,
+    "step_seconds": 0.3199379300000146,
+    "steps": 10,
+    "values": [
+      [
+        190.076171875,
+        134.68431091308594,
+        110.64086151123047,
+        1.4285513162612915,
+        6614.984375
+      ],
+      [
+        64.43329620361328,
+        44.583248138427734,
+        39.56390380859375,
+        1.3618462085723877,
+        3229.43994140625
+      ],
+      [
+        37.04465103149414,
+        25.75344467163086,
+        22.44974136352539,
+        1.3266972303390503,
+        2392.545654296875
+      ],
+      [
+        36.83146667480469,
+        25.157535552978516,
+        23.218557357788086,
+        1.29304838180542,
+        2614.647216796875
+      ],
+      [
+        51.736785888671875,
+        36.44877243041992,
+        30.42311668395996,
+        1.52908456325531,
+        3607.787109375
+      ],
+      [
+        7.498331546783447,
+        5.340409278869629,
+        4.1603803634643555,
+        1.5546388626098633,
+        451.2279052734375
+      ],
+      [
+        15.576035499572754,
+        11.01357650756836,
+        8.975544929504395,
+        1.4937371015548706,
+        1603.6253662109375
+      ],
+      [
+        29.78216552734375,
+        21.53343963623047,
+        16.38921356201172,
+        1.0823819637298584,
+        1635.583984375
+      ],
+      [
+        17.260948181152344,
+        12.005859375,
+        10.382740020751953,
+        1.2743948698043823,
+        1060.8101806640625
+      ],
+      [
+        12.300886154174805,
+        8.58732795715332,
+        7.28174352645874,
+        1.4537187814712524,
+        638.3573608398438
+      ]
+    ]
+  },
+  "smoke_final": {
+    "endpoint": "outZ",
+    "mixed_active_error": 0.0,
+    "mixed_zero_max": 0.0,
+    "neighbor_change": 0.0,
+    "off_row_gradient": 0.0,
+    "relative_odd": 0.0,
+    "relative_scale": {
+      "-3.7": 4.945930527355813e-07,
+      "0.001": 5.012432211515261e-07,
+      "1000.0": 4.987755346519407e-07
+    },
+    "single_vs_batch": 0.0,
+    "zero_noise_max": 0.0
+  },
+  "training": 0
+}

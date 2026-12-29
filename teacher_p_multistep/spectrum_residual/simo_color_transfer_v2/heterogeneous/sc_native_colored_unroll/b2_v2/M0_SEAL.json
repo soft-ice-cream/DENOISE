@@ -1,0 +1,21 @@
+{
+  "baseline_errors_pp": {},
+  "endpoint": "outZ",
+  "parameters": 201988,
+  "sha256": {
+    "eval_stage1.py": "62108fbb184dcdea53df103fcdd8bb684500855d7092b3697eab174487a09c7e",
+    "losses.py": "0a83838a0e54a921eecd73fc58ad5806168e1d0e3b36b7e33b7e3719ee8294d4",
+    "model.py": "e1d0cd7ed8fdd9e15692e9c068c3b734b72660dc43b43163c42d0c437205d317",
+    "report_stage1.py": "26beb535d02fa641a5f3174e1037c44ebd18436880e2529dbe776b9622646896",
+    "results/B2-v2-s0-step15000-ema.pt": "e3c29969f7680b9e3881b75dd90b77785afaa953898aeab9929f5305efab0eda",
+    "results/m0_check.json": "baf85be0667d19a3732c299dbcd6c0836faed7e586942185ce314cc7e09dd66e",
+    "results/train_s0.json": "e4f542ff6dbba56b8c49855de2da80c63013aeaa4039168298a411aa9812ae49",
+    "synth_data.py": "337939fe39b42ce4d8fd8b8e2c615c0b0279de72db1bafbd2821a381f454fcae",
+    "train.py": "a02b314807cdff32f2a10a013982663e1ffed8d34148a9e60f41dd4296bad8f5",
+    "verify_stage1.py": "a3482c3d628bc8ef139d303f96f75cd49eed62a645fca9d97bda37ae9b7e61c7"
+  },
+  "strict_single_channel": true,
+  "third_specimen_sealed": true,
+  "training": 0,
+  "weight": "B2-v2-s0-step15000-ema.pt"
+}
