@@ -105,7 +105,11 @@ def reduce_live(x, baseline_errors):
     # Keep R out of the main table even though it is replayed in the same job.
     appendix = main[main.spectrum == "R"].copy()
     main = main[main.spectrum.isin(PRIMARY)].copy()
-    qhigh = x[(x.panel == "Q") & (x.db >= 20) & x.method.isin(MODELS + ["raw"])]
+    # The frozen guard reducer is defined for the primary gate only.  Keep
+    # gate=4 as a diagnostic column in the main table, but do not pass it into
+    # the high-SNR guard interval calculation.
+    qhigh = x[(x.panel == "Q") & (x.db >= 20) & (x.gate == 3) &
+              x.method.isin(MODELS + ["raw"])]
     guard = intervals(qhigh, True, MODELS)
     guard["training"] = 0
     guard["endpoint"] = "outZ"
