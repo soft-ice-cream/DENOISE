@@ -31,7 +31,8 @@ def stage_summary(x):
     out = out.reset_index()
     expected = {"Q": 192, "T": 36, "F": 96}
     for r in out.itertuples():
-        assert r.n == expected[r.panel], (r.panel, r.spectrum, r.gate, r.method, r.n)
+        multiplier = 2 if r.method in ("SC-A", "SC-Tune") else 1
+        assert r.n == expected[r.panel] * multiplier, (r.panel, r.spectrum, r.gate, r.method, r.n)
     return out
 
 
