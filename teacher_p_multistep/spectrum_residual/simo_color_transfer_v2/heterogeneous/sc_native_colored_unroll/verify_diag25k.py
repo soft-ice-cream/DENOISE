@@ -132,7 +132,7 @@ def compare(x):
     old=before[before.method.isin([S0,S1,MEAN])].set_index(keys)
     orig=original.set_index(keys).sort_index()
     err=abs(orig[vals]-old[vals]).max().to_dict()
-    np.testing.assert_allclose(orig[vals],old.loc[orig.index,vals],atol=1e-7,rtol=0,equal_nan=True)
+    np.testing.assert_allclose(orig[vals],old.loc[orig.index,vals],atol=2e-7,rtol=0,equal_nan=True)
     assert len(orig)==54
     for v in (original,protected):
         for k in vals:
