@@ -258,6 +258,17 @@ jobs:
             /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/
             /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_sigma_decouple_probe/
             /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/adapter.py
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/marginal_noise.py
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_guard/*.py
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_quiet/*.py
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_fidelity/*.py
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/fixture.py
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/cc_readout/paired_sources.py
+            /teacher_p_multistep/spectrum_residual/frozen_audit_v1/*.py
+            /teacher_p/*.py
+            /teacher_p/manifest.json
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/windowhead/probe_wh.py
             /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_5db_mainline/results/method_ledger.csv
             /teacher_p_multistep/**/*.py
             /teacher_p_multistep/*.py
