@@ -279,6 +279,7 @@ jobs:
             /teacher_p_multistep/**/*.py
             /teacher_p_multistep/*.py
             /teacher_p_multistep/spectrum_residual/templates.json
+            /teacher_p_multistep/spectrum_residual/frozen_audit_v1/LF.b64
             /scripts/*.py
       - run: |
           git pull --ff-only origin main
