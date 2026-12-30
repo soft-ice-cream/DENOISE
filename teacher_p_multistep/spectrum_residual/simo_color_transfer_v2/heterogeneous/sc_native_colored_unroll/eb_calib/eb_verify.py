@@ -81,7 +81,8 @@ def collect(dest, run, source):
         assert np.isfinite(g.gamma).all() and g.gamma.between(0, 1).all()
         assert g.panel.eq(shard[0]).all()
         frames.append(x); gammas.append(g)
-        counts.update(meta["counts"])
+        for key, value in meta["counts"].items():
+            counts[key] = counts.get(key, 0) + int(value)
     x = pd.concat(frames, ignore_index=True)
     g = pd.concat(gammas, ignore_index=True)
     assert not x.duplicated(fp.OBS + ["method", "gate", "holdout"]).any()
@@ -114,7 +115,7 @@ def guard_table(x):
           x.spectrum.isin(fp.PRIMARY[1:]) &
           x.method.isin([P0, P1, E0, E1, "raw"])].copy()
     q = pool(q)
-    out = fp.intervals(q, True, [PROTECTED, EB_PROTECTED])
+    out = fp.intervals(q, True, [P0, P1, PROTECTED, E0, E1, EB_PROTECTED])
     out["training"] = 0; out["endpoint"] = "outZ"
     out["paired_reference"] = "diag25k/B2-TimeOnly+Protect"
     diag = csv(PARENT / "results" / "diag25k" / "protect_guard.csv")
@@ -157,7 +158,7 @@ def main_table(x):
         out[f"delta_vs_diag_protect_{k}"] = out[k] - out[f"diag_{k}"]
     paired = out[out.method == PROTECTED]
     assert np.nanmax(np.abs(paired[[f"delta_vs_diag_protect_{k}" for k in METRICS]].to_numpy())) < 1e-6
-    return out.sort_values(KEYS + ["method"])
+    return out.sort_values(KEYS)
 
 
 def render(table, guard, gamma, errors, counts):
@@ -188,7 +189,13 @@ def render(table, guard, gamma, errors, counts):
                          f"{b.f1-a.f1:+.3f} | {b.matched-a.matched:+.3f} | "
                          f"{b.unmatched-a.unmatched:+.3f} | {b.loh_err-a.loh_err:+.6f} |")
     lines.extend(["", "## gamma 遥测", "", "`gamma=0` 表示严格旁路，`gamma=1` 表示完整使用原 PSD。",
-                  "统计明细见 [gamma_stats.json](results/gamma_stats.json)。", "",
+                  "", "| 面板 | dB | 校准 | 工况 | 谱 | p50 | frac_zero | frac_one |",
+                  "|---|---:|---|---|---|---:|---:|---:|"])
+    for row in gamma:
+        lines.append(f"| {row['panel']} | {row['db']} | {row['cal']} | {row['kind']} | "
+                     f"{row['spectrum']} | {row['p50']:.6f} | {row['frac_zero']:.6f} | "
+                     f"{row['frac_one']:.6f} |")
+    lines.extend(["", "统计完整明细见 [gamma_stats.json](results/gamma_stats.json)。", "",
                   f"Wsingle / SC-MC 基线最大复现偏差为 {max(errors.values()):.3g} pp。",
                   f"本轮处理波形 {counts.get('eb_rows', 0)} 条，其中 gamma=0 旁路 {counts.get('gamma_zero', 0)} 条。", "",
                   "## 结论", "", "EB-Calib 已完成零训练冻结验证，等待人工审核 Q guard 是否突破 38–40/40。", ""])
@@ -201,10 +208,14 @@ def file_hashes():
              PARENT / "diag25k_ckpt.py", PARENT / "eval_ema.py", PARENT / "DIAG25K_SEAL.json",
              PARENT / "FULL25K_SEAL.json", PARENT / "results" / "diag25k" / "protect_guard.csv",
              PARENT / "results" / "diag25k" / "protect_5db.csv", *ck.SNAPSHOTS.values(),
-             PARENT / "sc_joint_ema" / "single.py", PARENT / "sc_joint_ema" / "bench.py",
-             PARENT / "sc_sigma_decouple_probe" / "runtime.py",
+             PARENT.parent / "sc_joint_ema" / "single.py", PARENT.parent / "sc_joint_ema" / "bench.py",
+             PARENT.parent / "sc_sigma_decouple_probe" / "runtime.py",
              REPO / ".github" / "workflows" / "eb-calib.yml"]
-    return {p.relative_to(REPO).as_posix(): sha(p) for p in paths if p.is_file()}
+    sealed = {}
+    for p in paths:
+        assert p.is_file(), f"Missing sealed path: {p}"
+        sealed[p.relative_to(REPO).as_posix()] = sha(p)
+    return sealed
 
 
 def run(stage, dest=None):
@@ -221,7 +232,16 @@ def run(stage, dest=None):
         run_id, source = os.environ["GITHUB_RUN_ID"], os.environ["GITHUB_SHA"]
     errors = baseline(dest)
     x, g, counts, artifacts = collect(dest, run_id, source)
-    inv = read(ROOT / "invariants.json")
+    inv_src = dest / "invariants.json"
+    assert inv_src.is_file(), f"Missing proof invariant artifact: {inv_src}"
+    inv_dst = ROOT / "invariants.json"
+    if stage == "release":
+        ROOT.mkdir(parents=True, exist_ok=True)
+        inv_dst.write_bytes(inv_src.read_bytes())
+    else:
+        assert inv_dst.is_file(), f"Missing sealed invariants: {inv_dst}"
+        assert inv_dst.read_bytes() == inv_src.read_bytes()
+    inv = read(inv_dst)
     assert inv["training"] == 0 and inv["third_specimen_sealed"]
     guard = guard_table(x)
     table = main_table(x)
