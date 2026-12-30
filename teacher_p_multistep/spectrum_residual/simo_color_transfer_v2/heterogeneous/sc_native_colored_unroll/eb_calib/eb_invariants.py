@@ -33,7 +33,10 @@ def rel(a, b):
 
 
 def trial(net, y, s):
-    return apply(net, y, s)[0]
+    # Run each row independently so the strict single-channel check is not
+    # affected by batch-level floating-point reduction order in CPU kernels.
+    return np.concatenate([apply(net, y[i:i + 1], s[i:i + 1])[0]
+                           for i in range(len(y))], axis=0)
 
 
 def check(seed):
@@ -92,5 +95,6 @@ def main(dest):
 
 if __name__ == "__main__":
     main(HERE / "results" / "invariants.json")
+
 
 
