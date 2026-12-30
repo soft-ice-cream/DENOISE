@@ -14,10 +14,16 @@ import diag25k_ckpt as ck; sys.path.insert(0, str(PARENT))
 from ablation3k.model import AblationNet
 from eb_core import apply, gamma_calib
 
+EXPECTED_SHA = {
+    0: "85693d9c1bc210dc5e7da8ec5fb3b87266f4204aefb68b2afd26beac9712abc8",
+    1: "381dafd0566574e16836b6e1b4d84f1ddd63f94872d60dbf6f8928d078f5f066",
+}
+
 
 def load(seed):
     name = ck.S0 if seed == 0 else ck.S1
-    ck.identity(name)
+    identity = ck.identity(name)
+    assert identity["sha256"] == EXPECTED_SHA[seed]
     net = AblationNet("B2-TimeOnly")
     net.load_state_dict(torch.load(ck.SNAPSHOTS[name], map_location="cpu", weights_only=True), strict=True)
     return net.eval().requires_grad_(False)
@@ -33,10 +39,9 @@ def rel(a, b):
 
 
 def trial(net, y, s):
-    # Run each row independently so the strict single-channel check is not
-    # affected by batch-level floating-point reduction order in CPU kernels.
-    return np.concatenate([apply(net, y[i:i + 1], s[i:i + 1])[0]
-                           for i in range(len(y))], axis=0)
+    # Exercise the same public batch entry used by every live shard.  Mode A
+    # makes the network part row-wise inside eb_core.forward.
+    return apply(net, y, s)[0]
 
 
 def check(seed):
@@ -77,6 +82,12 @@ def check(seed):
     probe_out = trial(net, probe_y, probe_s)
     checks["probe_gamma"] = probe_gamma.tolist()
     checks["probe_output_max_error"] = mx(probe_out - probe_y)
+    checks["probe_smoke_test"] = {
+        "gamma": probe_gamma.tolist(),
+        "output_max_error": checks["probe_output_max_error"],
+        "pass": bool(np.all(probe_gamma == 0.0) and
+                      checks["probe_output_max_error"] == 0.0),
+    }
     assert max(checks[k] for k in ("neighbor_change", "isolated_same_width", "odd_max",
         "zero_noise_max", "mixed_zero_max")) == 0.0
     assert checks["unpadded_single_vs_batch"] < 1e-6
@@ -86,8 +97,15 @@ def check(seed):
 
 
 def main(dest):
+    identities = {str(s): ck.identity(ck.S0 if s == 0 else ck.S1)
+                  for s in (0, 1)}
+    for s, identity in identities.items():
+        assert identity["sha256"] == EXPECTED_SHA[int(s)]
     out = {"training": 0, "endpoint": "outZ", "strict_single_channel": True,
-           "third_specimen_sealed": True, "seeds": {str(s): check(s) for s in (0, 1)}}
+           "inference_mode": "A",
+           "third_specimen_sealed": True,
+           "weights": identities,
+           "seeds": {str(s): check(s) for s in (0, 1)}}
     dest.parent.mkdir(parents=True, exist_ok=True)
     dest.write_text(json.dumps(out, ensure_ascii=False, indent=2, sort_keys=True) + "\n", encoding="utf8")
     print(json.dumps(out, ensure_ascii=False, sort_keys=True), flush=True)

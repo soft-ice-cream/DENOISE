@@ -27,6 +27,7 @@ env:
   NPY_DISABLE_CPU_FEATURES: AVX512F,AVX512_SKX,AVX512_CLX,AVX512_CNL,AVX512_ICL
   PYTHONDONTWRITEBYTECODE: "1"
   STAGE: ${{ inputs.stage }}
+  PYTHONPATH: "${{ github.workspace }}/scripts:${{ github.workspace }}/teacher_p_multistep/spectrum_residual:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_quiet:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_fidelity:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/cc_readout:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/headchoice:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/windowhead:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/crosshammer:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/residue:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/spatial:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/timing:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/frozen_audit_v1:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_guard:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v1:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/p1_simo_validation_v1"
 
 jobs:
   base:
@@ -247,57 +248,35 @@ jobs:
 
   proof:
     needs: [base, align, live]
-    if: always() && github.ref == 'refs/heads/main' && (inputs.stage == 'verify' || needs.live.result == 'success')
+    if: always() && github.ref == 'refs/heads/main' && (inputs.stage == 'release' || inputs.stage == 'verify')
     permissions:
-      contents: write
+      contents: read
       actions: read
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
         with:
-          sparse-checkout-cone-mode: false
-          sparse-checkout: |
-            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/
-            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_sigma_decouple_probe/
-            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/
-            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/adapter.py
-            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/marginal_noise.py
-            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_guard/*.py
-            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_quiet/*.py
-            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_fidelity/*.py
-            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/fixture.py
-            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/cc_readout/paired_sources.py
-            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/headchoice/sealed.py
-            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/windowhead/bench_wh.py
-            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/crosshammer/features_xh.py
-            /teacher_p_multistep/spectrum_residual/frozen_audit_v1/*.py
-            /teacher_p/*.py
-            /teacher_p/manifest.json
-            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/windowhead/probe_wh.py
-            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_5db_mainline/results/method_ledger.csv
-            /teacher_p_multistep/**/*.py
-            /teacher_p_multistep/*.py
-            /teacher_p_multistep/spectrum_residual/templates.json
-            /teacher_p_multistep/spectrum_residual/frozen_audit_v1/LF.b64
-            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/spatial/*.py
-            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/residue/*.py
-            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/timing/paired.py
-            /scripts/*.py
+          fetch-depth: 1
       - run: |
+          set -euo pipefail
           git pull --ff-only origin main
           test -z "$(git status --porcelain)"
           test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - run: python -m pip install -q numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 openpyxl==3.1.5 matplotlib==3.10.3
-      - run: python -m pip install -q torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+      - run: |
+          set -euo pipefail
+          python -m pip install -q numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 openpyxl==3.1.5 matplotlib==3.10.3
+          python -m pip install -q torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
       - name: Resolve source run
         id: origin
         run: |
+          set -euo pipefail
           RUN="$GITHUB_RUN_ID"
           if [ "$STAGE" = verify ]; then
+            test -f "$A/EB_CALIB_SEAL.json"
             RUN=$(python -c 'import json,sys; print(json.load(open(sys.argv[1]))["run"])' "$A/EB_CALIB_SEAL.json")
           fi
           echo "run=$RUN" >> "$GITHUB_OUTPUT"
@@ -312,23 +291,152 @@ jobs:
         if: inputs.stage == 'release'
         env:
           EB_INVARIANTS: "${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/eb_calib/eb_invariants.py"
-          PYTHONPATH: "${{ github.workspace }}/scripts:${{ github.workspace }}/teacher_p_multistep/spectrum_residual:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_quiet:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_fidelity:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/cc_readout:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/headchoice:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/windowhead:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/crosshammer:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/residue:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/spatial:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/timing:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/frozen_audit_v1:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_guard:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v1:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/p1_simo_validation_v1"
-        run: python -c 'import os,runpy,train; runpy.run_path(os.environ["EB_INVARIANTS"],run_name="__main__")'
-      - name: Reduce and seal
-        run: python "$A/eb_verify.py" "$STAGE" "$RUNNER_TEMP/folds"
-      - name: Publish verified lightweight results
+        run: |
+          set -euo pipefail
+          test -f "$EB_INVARIANTS"
+          python -c 'import os,runpy,train; runpy.run_path(os.environ["EB_INVARIANTS"],run_name="__main__")'
+      - name: Save proof marker
         if: inputs.stage == 'release'
         run: |
+          set -euo pipefail
+          test -f "$A/results/invariants.json"
+      - uses: actions/upload-artifact@v4
+        if: inputs.stage == 'release'
+        with:
+          name: ebcalib-proof
+          if-no-files-found: error
+          path: ${{ env.A }}/results/invariants.json
+
+  reduce:
+    needs: proof
+    if: needs.proof.result == 'success'
+    permissions:
+      contents: read
+      actions: read
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - run: |
+          set -euo pipefail
+          git pull --ff-only origin main
+          test -z "$(git status --porcelain)"
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: |
+          set -euo pipefail
+          python -m pip install -q numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 openpyxl==3.1.5 matplotlib==3.10.3
+      - name: Resolve source run
+        id: origin
+        run: |
+          set -euo pipefail
+          RUN="$GITHUB_RUN_ID"
+          if [ "$STAGE" = verify ]; then
+            test -f "$A/EB_CALIB_SEAL.json"
+            RUN=$(python -c 'import json,sys; print(json.load(open(sys.argv[1]))["run"])' "$A/EB_CALIB_SEAL.json")
+          fi
+          echo "run=$RUN" >> "$GITHUB_OUTPUT"
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: ${{ steps.origin.outputs.run }}
+          pattern: ebcalib-*
+          merge-multiple: true
+          path: ${{ runner.temp }}/folds
+      - name: Reduce and seal
+        run: |
+          set -euo pipefail
+          test -f "$A/eb_verify.py"
+          python "$A/eb_verify.py" "$STAGE" "$RUNNER_TEMP/folds"
+      - name: Archive lightweight release files
+        if: inputs.stage == 'release'
+        run: |
+          set -euo pipefail
+          tar -czf "$RUNNER_TEMP/ebcalib-results.tar.gz" -C "$A" \
+            results/invariants.json results/eb_guard.csv results/eb_5db.csv \
+            results/gamma_stats.json EB_CALIB_REPORT.md EB_CALIB_SEAL.json
+      - uses: actions/upload-artifact@v4
+        if: inputs.stage == 'release'
+        with:
+          name: ebcalib-results
+          if-no-files-found: error
+          path: ${{ runner.temp }}/ebcalib-results.tar.gz
+
+  verify:
+    needs: reduce
+    if: needs.reduce.result == 'success'
+    permissions:
+      contents: read
+      actions: read
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - run: |
+          set -euo pipefail
+          git pull --ff-only origin main
+          test -z "$(git status --porcelain)"
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: |
+          set -euo pipefail
+          python -m pip install -q numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 openpyxl==3.1.5 matplotlib==3.10.3
+      - uses: actions/download-artifact@v4
+        if: inputs.stage == 'release'
+        with:
+          name: ebcalib-results
+          path: ${{ runner.temp }}/results
+      - name: Restore release files
+        if: inputs.stage == 'release'
+        run: |
+          set -euo pipefail
+          tar -xzf "$RUNNER_TEMP/results/ebcalib-results.tar.gz" -C "$A"
+      - name: Verify seal hashes
+        run: |
+          set -euo pipefail
+          test -f "$A/eb_verify.py"
+          python "$A/eb_verify.py" hash
+
+  publish:
+    needs: verify
+    if: needs.verify.result == 'success' && inputs.stage == 'release'
+    permissions:
+      contents: write
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - run: |
+          set -euo pipefail
+          git pull --ff-only origin main
+          test -z "$(git status --porcelain)"
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+      - uses: actions/download-artifact@v4
+        with:
+          name: ebcalib-results
+          path: ${{ runner.temp }}/results
+      - name: Restore verified files
+        run: |
+          set -euo pipefail
+          tar -xzf "$RUNNER_TEMP/results/ebcalib-results.tar.gz" -C "$A"
+      - name: Publish verified lightweight results
+        run: |
+          set -euo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -f --sparse -- "$A/results/invariants.json" "$A/results/eb_guard.csv" \
+          git add -f -- "$A/results/invariants.json" "$A/results/eb_guard.csv" \
             "$A/results/eb_5db.csv" "$A/results/gamma_stats.json" \
             "$A/EB_CALIB_REPORT.md" "$A/EB_CALIB_SEAL.json"
           git commit -m "Publish EB-Calib zero-training validation $GITHUB_RUN_ID"
           git push origin HEAD:main
           test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$(git rev-parse HEAD)"
-
-
-
-
-

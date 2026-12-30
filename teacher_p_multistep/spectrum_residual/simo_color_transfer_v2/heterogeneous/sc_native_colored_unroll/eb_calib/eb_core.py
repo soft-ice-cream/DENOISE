@@ -55,16 +55,21 @@ def gamma_calib(y, psd):
 
 
 def forward(net, y, psd):
-    """Run a frozen outZ network in deterministic FP32 batches."""
+    """Run the frozen outZ network row-wise in deterministic FP32 mode.
+
+    Mode A is deliberate.  Every caller, including the shard evaluator and
+    invariant preflight, uses this same public path.  Row-wise execution keeps
+    strict single-channel isolation independent of CPU batch reduction order.
+    """
     import torch
     y = np.asarray(y, dtype=np.float64)
     psd = np.asarray(psd, dtype=np.float64)
     vals = []
     with torch.inference_mode():
-        for start in range(0, len(y), 8):
-            a, b = y[start:start + 8], psd[start:start + 8]
-            out = net(torch.as_tensor(a, dtype=torch.float32),
-                       torch.as_tensor(b, dtype=torch.float32), endpoint="outZ")
+        for row_y, row_psd in zip(y, psd, strict=True):
+            out = net(torch.as_tensor(row_y[None, :], dtype=torch.float32),
+                       torch.as_tensor(row_psd[None, :], dtype=torch.float32),
+                       endpoint="outZ")
             vals.append(out.detach().double().cpu().numpy())
     return np.concatenate(vals, axis=0)
 
