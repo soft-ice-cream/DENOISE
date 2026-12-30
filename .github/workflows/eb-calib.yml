@@ -1,0 +1,329 @@
+name: EB-Calib zero-training Bayesian noise-floor calibration
+
+on:
+  workflow_dispatch:
+    inputs:
+      stage:
+        description: Release current artifacts or independently verify a prior release
+        type: choice
+        required: true
+        options: [release, verify]
+
+permissions:
+  contents: read
+  actions: read
+
+defaults:
+  run:
+    shell: bash
+
+env:
+  A: teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/eb_calib
+  OPENBLAS_CORETYPE: Haswell
+  OMP_NUM_THREADS: 1
+  OPENBLAS_NUM_THREADS: 1
+  MKL_NUM_THREADS: 1
+  MPLBACKEND: Agg
+  NPY_DISABLE_CPU_FEATURES: AVX512F,AVX512_SKX,AVX512_CLX,AVX512_CNL,AVX512_ICL
+  PYTHONDONTWRITEBYTECODE: "1"
+  STAGE: ${{ inputs.stage }}
+
+jobs:
+  base:
+    if: inputs.stage == 'release' && github.ref == 'refs/heads/main'
+    strategy:
+      fail-fast: true
+      matrix:
+        shard: [F, T, Q00, Q01, Q02, Q03, Q04, Q05, Q06, Q07, Q08, Q09, Q10, Q11]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 110
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_sigma_decouple_probe/
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/INPUTS.json
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/artifacts/Q*/*/calls.csv.gz
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/artifacts/Q*/*/scores.csv.gz
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/artifacts/T*/*/calls.csv.gz
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/artifacts/T*/*/scores.csv.gz
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/artifacts/F*/*/calls.csv.gz
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/artifacts/F*/*/scores.csv.gz
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/artifacts/S*/*/calls.csv.gz
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/artifacts/S*/*/scores.csv.gz
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support/MANIFEST.json
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support/sources.json
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support/artifacts/Q*/OK.json
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support/artifacts/Q*/*/ledger.json
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support/artifacts/Q*/*/calls.csv.gz
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support/artifacts/T*/OK.json
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support/artifacts/T*/*/ledger.json
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support/artifacts/T*/*/calls.csv.gz
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support/artifacts/T*/*/complex.npz
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support/artifacts/F*/OK.json
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support/artifacts/F*/*/ledger.json
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support/artifacts/F*/*/calls.csv.gz
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support/artifacts/F*/*/complex.npz
+            /teacher_p/*.py
+            /teacher_p/manifest.json
+            /teacher_p_multistep/**/*.py
+            /teacher_p_multistep/*.py
+            /scripts/*.py
+            /teacher_p/weights/C-ema.pt
+            /teacher_p/weights/physical-input.pt
+            /teacher_p/weights/physical-synthesis.pt
+            /teacher_p/weights/TEMPLATES.npz
+            /teacher_p_multistep/spectrum_residual/templates.json
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_5db_mainline/results/method_ledger.csv
+            /outputs/mandi/pilot/source.json
+            /outputs/mandi/pilot/measurements.npz
+            /outputs/mandi/inventory.csv
+            /teacher_p_multistep/spectrum_residual/frozen_audit_v1/LF.b64
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/artifacts/modified/
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/timing/artifacts/T*/
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/windowhead/artifacts/A*/inputs.csv.gz
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/windowhead/artifacts/B*/inputs.csv.gz
+      - run: |
+          git pull --ff-only origin main
+          test -z "$(git status --porcelain)"
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: |
+          python -m pip install -q torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -q numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 threadpoolctl==3.6.0 matplotlib==3.10.3 openpyxl==3.1.5
+      - name: Replay frozen baseline shard
+        env:
+          PART: ${{ matrix.shard }}
+          TEACHER_WEIGHTS_DIR: ${{ github.workspace }}/teacher_p/weights
+        run: python -u "$A/eb_eval.py" base "$PART" "$RUNNER_TEMP/folds"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ebcalib-base-${{ matrix.shard }}
+          if-no-files-found: error
+          path: ${{ runner.temp }}/folds/base-*
+
+  align:
+    needs: base
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/eb_calib/
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_sigma_decouple_probe/
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/adapter.py
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/marginal_noise.py
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_guard/*.py
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_quiet/*.py
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_fidelity/*.py
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/fixture.py
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/cc_readout/paired_sources.py
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/headchoice/sealed.py
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/windowhead/bench_wh.py
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/crosshammer/features_xh.py
+            /teacher_p_multistep/spectrum_residual/frozen_audit_v1/*.py
+            /teacher_p/*.py
+            /teacher_p/manifest.json
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/windowhead/probe_wh.py
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_5db_mainline/results/method_ledger.csv
+      - name: Confirm clean fast-forward checkout
+        run: |
+          git pull --ff-only origin main
+          test -z "$(git status --porcelain)"
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: ebcalib-base-*
+          merge-multiple: true
+          path: ${{ runner.temp }}/folds
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install -q numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 openpyxl==3.1.5
+      - run: python -m pip install -q torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+      - name: Check baseline alignment
+        run: |
+          python - "$RUNNER_TEMP/folds" <<'PY'
+          import json, os, sys
+          from pathlib import Path
+          sys.path.insert(0, str(Path(os.environ["GITHUB_WORKSPACE"]) / os.environ["A"]))
+          from eb_verify import baseline
+          dest=Path(sys.argv[1])
+          errors=baseline(dest)
+          assert max(errors.values()) < .05, errors
+          (dest/"alignment.json").write_text(json.dumps({
+              "training":0, "run":os.environ["GITHUB_RUN_ID"],
+              "source":os.environ["GITHUB_SHA"], "errors_pp":errors
+          }, sort_keys=True, indent=2)+"\n", encoding="utf8")
+          PY
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ebcalib-alignment
+          if-no-files-found: error
+          path: ${{ runner.temp }}/folds/alignment.json
+
+  live:
+    needs: align
+    if: inputs.stage == 'release' && github.ref == 'refs/heads/main'
+    strategy:
+      fail-fast: true
+      matrix:
+        shard: [F, T, Q00, Q01, Q02, Q03, Q04, Q05, Q06, Q07, Q08, Q09, Q10, Q11]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 110
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_sigma_decouple_probe/
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support/MANIFEST.json
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support/sources.json
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support/artifacts/Q*/OK.json
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support/artifacts/Q*/*/ledger.json
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support/artifacts/Q*/*/calls.csv.gz
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support/artifacts/T*/OK.json
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support/artifacts/T*/*/ledger.json
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support/artifacts/T*/*/calls.csv.gz
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support/artifacts/T*/*/complex.npz
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support/artifacts/F*/OK.json
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support/artifacts/F*/*/ledger.json
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support/artifacts/F*/*/calls.csv.gz
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support/artifacts/F*/*/complex.npz
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_5db_mainline/results/method_ledger.csv
+            /teacher_p_multistep/spectrum_residual/frozen_audit_v1/LF.b64
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/artifacts/modified/
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/timing/artifacts/T*/
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/windowhead/artifacts/A*/inputs.csv.gz
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/windowhead/artifacts/B*/inputs.csv.gz
+            /teacher_p/*.py
+            /teacher_p/manifest.json
+            /teacher_p_multistep/**/*.py
+            /teacher_p_multistep/*.py
+            /scripts/*.py
+            /teacher_p/weights/C-ema.pt
+            /teacher_p/weights/physical-input.pt
+            /teacher_p/weights/physical-synthesis.pt
+            /teacher_p/weights/TEMPLATES.npz
+            /teacher_p_multistep/spectrum_residual/templates.json
+            /outputs/mandi/pilot/source.json
+            /outputs/mandi/pilot/measurements.npz
+            /outputs/mandi/inventory.csv
+      - run: |
+          git pull --ff-only origin main
+          test -z "$(git status --porcelain)"
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: |
+          python -m pip install -q torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -q numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 threadpoolctl==3.6.0 matplotlib==3.10.3 openpyxl==3.1.5
+      - uses: actions/download-artifact@v4
+        with:
+          name: ebcalib-alignment
+          path: ${{ runner.temp }}/folds
+      - name: Replay B2-v2 shard
+        env:
+          PART: ${{ matrix.shard }}
+        run: |
+          export TEACHER_WEIGHTS_DIR="$PWD/teacher_p/weights"
+          python -u "$A/eb_eval.py" live "$PART" "$RUNNER_TEMP/folds"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ebcalib-live-${{ matrix.shard }}
+          if-no-files-found: error
+          path: ${{ runner.temp }}/folds/live-*
+
+  proof:
+    needs: [base, align, live]
+    if: always() && github.ref == 'refs/heads/main' && (inputs.stage == 'verify' || needs.live.result == 'success')
+    permissions:
+      contents: write
+      actions: read
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_sigma_decouple_probe/
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/adapter.py
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/marginal_noise.py
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_guard/*.py
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_quiet/*.py
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_fidelity/*.py
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/fixture.py
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/cc_readout/paired_sources.py
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/headchoice/sealed.py
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/windowhead/bench_wh.py
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/crosshammer/features_xh.py
+            /teacher_p_multistep/spectrum_residual/frozen_audit_v1/*.py
+            /teacher_p/*.py
+            /teacher_p/manifest.json
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/windowhead/probe_wh.py
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_5db_mainline/results/method_ledger.csv
+            /teacher_p_multistep/**/*.py
+            /teacher_p_multistep/*.py
+            /scripts/*.py
+      - run: |
+          git pull --ff-only origin main
+          test -z "$(git status --porcelain)"
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - run: python -m pip install -q numpy==2.2.6 pandas==2.2.3 scipy==1.15.3
+      - run: python -m pip install -q torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+      - name: Resolve source run
+        id: origin
+        run: |
+          RUN="$GITHUB_RUN_ID"
+          if [ "$STAGE" = verify ]; then
+            RUN=$(python -c 'import json,sys; print(json.load(open(sys.argv[1]))["run"])' "$A/EB_CALIB_SEAL.json")
+          fi
+          echo "run=$RUN" >> "$GITHUB_OUTPUT"
+      - uses: actions/download-artifact@v4
+        with:
+          github-token: ${{ github.token }}
+          run-id: ${{ steps.origin.outputs.run }}
+          pattern: ebcalib-*
+          merge-multiple: true
+          path: ${{ runner.temp }}/folds
+      - name: Run invariant preflight
+        if: inputs.stage == 'release'
+        env:
+          EB_INVARIANTS: "${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/eb_calib/eb_invariants.py"
+          PYTHONPATH: "${{ github.workspace }}/teacher_p_multistep/spectrum_residual:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_quiet:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_fidelity:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/cc_readout:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/headchoice:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/windowhead:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/crosshammer:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/frozen_audit_v1:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_guard:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v1:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/p1_simo_validation_v1"
+        run: python -c 'import os,runpy,train; runpy.run_path(os.environ["EB_INVARIANTS"],run_name="__main__")'
+      - name: Reduce and seal
+        run: python "$A/eb_verify.py" "$STAGE" "$RUNNER_TEMP/folds"
+      - name: Publish verified lightweight results
+        if: inputs.stage == 'release'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f --sparse -- "$A/results/invariants.json" "$A/results/eb_guard.csv" \
+            "$A/results/eb_5db.csv" "$A/results/gamma_stats.json" \
+            "$A/EB_CALIB_REPORT.md" "$A/EB_CALIB_SEAL.json"
+          git commit -m "Publish EB-Calib zero-training validation $GITHUB_RUN_ID"
+          git push origin HEAD:main
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$(git rev-parse HEAD)"
+
+
+
+
+
