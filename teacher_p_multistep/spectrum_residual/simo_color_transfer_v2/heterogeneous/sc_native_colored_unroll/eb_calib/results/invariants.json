@@ -1,0 +1,75 @@
+{
+  "endpoint": "outZ",
+  "inference_mode": "A",
+  "seeds": {
+    "0": {
+      "isolated_same_width": 0.0,
+      "mixed_zero_max": 0.0,
+      "neighbor_change": 0.0,
+      "odd_max": 0.0,
+      "probe_gamma": [
+        0.0,
+        0.0
+      ],
+      "probe_output_max_error": 0.0,
+      "probe_smoke_test": {
+        "gamma": [
+          0.0,
+          0.0
+        ],
+        "output_max_error": 0.0,
+        "pass": true
+      },
+      "relative_scale": {
+        "-3.7": 5.019139377529773e-07,
+        "0.001": 4.997835670057941e-07,
+        "1000.0": 5.042802144242128e-07
+      },
+      "unpadded_single_vs_batch": 0.0,
+      "zero_noise_max": 0.0
+    },
+    "1": {
+      "isolated_same_width": 0.0,
+      "mixed_zero_max": 0.0,
+      "neighbor_change": 0.0,
+      "odd_max": 0.0,
+      "probe_gamma": [
+        0.0,
+        0.0
+      ],
+      "probe_output_max_error": 0.0,
+      "probe_smoke_test": {
+        "gamma": [
+          0.0,
+          0.0
+        ],
+        "output_max_error": 0.0,
+        "pass": true
+      },
+      "relative_scale": {
+        "-3.7": 4.817658949713237e-07,
+        "0.001": 4.840132112487023e-07,
+        "1000.0": 4.834452721651324e-07
+      },
+      "unpadded_single_vs_batch": 0.0,
+      "zero_noise_max": 0.0
+    }
+  },
+  "strict_single_channel": true,
+  "third_specimen_sealed": true,
+  "training": 0,
+  "weights": {
+    "0": {
+      "file": "results/full25k/B2-TimeOnly-s0-step25000-ema.pt",
+      "seed": 0,
+      "sha256": "85693d9c1bc210dc5e7da8ec5fb3b87266f4204aefb68b2afd26beac9712abc8",
+      "step": 25000
+    },
+    "1": {
+      "file": "results/full25k/B2-TimeOnly-s1-step25000-ema.pt",
+      "seed": 1,
+      "sha256": "381dafd0566574e16836b6e1b4d84f1ddd63f94872d60dbf6f8928d078f5f066",
+      "step": 25000
+    }
+  }
+}
