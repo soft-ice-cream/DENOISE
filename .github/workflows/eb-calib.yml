@@ -127,6 +127,7 @@ jobs:
             /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/fixture.py
             /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/cc_readout/paired_sources.py
             /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/headchoice/sealed.py
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/windowhead/bench_wh.py
             /teacher_p_multistep/spectrum_residual/frozen_audit_v1/*.py
             /teacher_p/*.py
             /teacher_p/manifest.json
