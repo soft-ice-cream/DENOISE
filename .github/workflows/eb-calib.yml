@@ -147,7 +147,7 @@ jobs:
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - run: python -m pip install -q numpy==2.2.6 pandas==2.2.3 scipy==1.15.3
+      - run: python -m pip install -q numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 openpyxl==3.1.5
       - run: python -m pip install -q torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
       - name: Check baseline alignment
         run: |
@@ -306,8 +306,9 @@ jobs:
       - name: Run invariant preflight
         if: inputs.stage == 'release'
         env:
-          PYTHONPATH: "${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_quiet:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_fidelity:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/cc_readout:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/headchoice:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/windowhead:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/crosshammer:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_guard:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v1:${{ github.workspace }}/teacher_p_multistep/spectrum_residual:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/p1_simo_validation_v1"
-        run: python "$A/eb_invariants.py"
+          EB_INVARIANTS: "$A/eb_invariants.py"
+          PYTHONPATH: "${{ github.workspace }}/teacher_p_multistep/spectrum_residual:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_quiet:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_fidelity:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/cc_readout:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/headchoice:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/windowhead:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/crosshammer:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/frozen_audit_v1:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_guard:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v1:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/p1_simo_validation_v1"
+        run: python -c 'import os,runpy,train; runpy.run_path(os.environ["EB_INVARIANTS"],run_name="__main__")'
       - name: Reduce and seal
         run: python "$A/eb_verify.py" "$STAGE" "$RUNNER_TEMP/folds"
       - name: Publish verified lightweight results
