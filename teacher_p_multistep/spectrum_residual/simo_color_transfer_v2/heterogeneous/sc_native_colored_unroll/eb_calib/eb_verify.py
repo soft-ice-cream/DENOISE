@@ -136,7 +136,10 @@ def gamma_table(g):
     rows = []
     for key, part in g.groupby(keys, dropna=False):
         a = part.gamma.to_numpy(float)
-        rows.append(dict(zip(keys, key), n=int(len(a)), min=float(a.min()),
+        values = {name: (None if pd.isna(value) else
+                         (value.item() if isinstance(value, np.generic) else value))
+                  for name, value in zip(keys, key)}
+        rows.append(dict(values, n=int(len(a)), min=float(a.min()),
             p05=float(np.quantile(a, .05)), p50=float(np.quantile(a, .50)),
             p95=float(np.quantile(a, .95)), max=float(a.max()),
             frac_zero=float(np.mean(a == 0.0)), frac_one=float(np.mean(a == 1.0))))
@@ -151,9 +154,11 @@ def main_table(x):
     live = live[live.spectrum.isin(fp.PRIMARY)]
     out = add_common(summarize(pd.concat([ref, live], ignore_index=True)))
     diag = csv(PARENT / "results" / "diag25k" / "protect_5db.csv")
-    diag = diag[(diag.method == PROTECTED) & diag.spectrum.isin(fp.PRIMARY)][KEYS + METRICS + ["weak_pct"]]
+    diag_cols = ["panel", "spectrum", "gate"]
+    diag = diag[(diag.method == PROTECTED) & diag.spectrum.isin(fp.PRIMARY)]
+    diag = diag[diag_cols + METRICS + ["weak_pct"]]
     diag = diag.rename(columns={k: f"diag_{k}" for k in METRICS + ["weak_pct"]})
-    out = out.merge(diag, on=KEYS, how="left", validate="many_to_one")
+    out = out.merge(diag, on=diag_cols, how="left", validate="many_to_one")
     for k in METRICS + ["weak_pct"]:
         out[f"delta_vs_diag_protect_{k}"] = out[k] - out[f"diag_{k}"]
     paired = out[out.method == PROTECTED]
@@ -259,7 +264,8 @@ def run(stage, dest=None):
         paired_reference="diag25k/B2-TimeOnly+Protect",
         bootstrap=[298021, 4000], run=run_id, source=source,
         rows={"guard": len(guard), "eb_5db": len(table), "gamma": len(g)},
-        baseline_errors_pp=errors, passed=guard.groupby("method")["pass"].sum().to_dict(),
+        baseline_errors_pp=errors,
+        passed={str(k): int(v) for k, v in guard.groupby("method")["pass"].sum().items()},
         counts=counts, artifacts=artifacts, sha256=file_hashes())
     if stage == "release": save(SEAL, seal)
     assert read(SEAL) == seal
