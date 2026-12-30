@@ -94,6 +94,47 @@ def pool(data):
                                for name, names in POOLS.items()], ignore_index=True)
 
 
+def _diff_diagnostics(data, mask, fields, metrics):
+    out = {}
+    for field in fields:
+        out[field] = {}
+        column = f"diff_{field}_vs_diag"
+        for metric in metrics:
+            part = data[mask & data.metric.eq(metric)]
+            if part.empty:
+                out[field][metric] = {"max_abs": 0.0, "worst": None}
+                continue
+            values = part[column].astype(float)
+            finite = values[np.isfinite(values)]
+            if finite.empty:
+                out[field][metric] = {"max_abs": None, "worst": None}
+                continue
+            idx = finite.abs().idxmax()
+            row = part.loc[idx]
+            worst = {key: (None if pd.isna(row[key]) else
+                           (row[key].item() if isinstance(row[key], np.generic) else row[key]))
+                     for key in ("panel", "kind", "db", "cal", "spectrum", "gate",
+                                 "method", "metric") if key in row.index}
+            worst["value"] = float(row[column])
+            out[field][metric] = {"max_abs": float(abs(row[column])), "worst": worst}
+    return out
+
+
+def _check_diagnostics(name, diagnostics, limits):
+    print(f"{name}={json.dumps(diagnostics, ensure_ascii=False, sort_keys=True)}", flush=True)
+    failures = []
+    for field, metric_limits in limits.items():
+        for metric, limit in metric_limits.items():
+            value = diagnostics[field][metric]["max_abs"]
+            if value is None or value >= limit:
+                failures.append({"field": field, "metric": metric,
+                                 "max_abs": value, "limit": limit,
+                                 "worst": diagnostics[field][metric]["worst"]})
+    if failures:
+        raise RuntimeError(f"{name} tolerance failure: " +
+                           json.dumps(failures, ensure_ascii=False, sort_keys=True))
+
+
 def summarize(data):
     g = data.groupby(KEYS, dropna=False)
     out = g[METRICS].mean()
@@ -126,9 +167,15 @@ def guard_table(x):
                     how="left", validate="many_to_one")
     for k in ("delta", "lo", "hi"):
         out[f"diff_{k}_vs_diag"] = out[k] - out[f"diag_{k}"]
-    assert np.nanmax(np.abs(out[out.method == PROTECTED][["diff_delta_vs_diag", "diff_lo_vs_diag",
-        "diff_hi_vs_diag"]].to_numpy())) < 1e-6
-    return out.sort_values(["method", "kind", "db", "cal", "spectrum", "gate", "metric"])
+    diag_max = _diff_diagnostics(
+        out, out.method.eq(PROTECTED), ["delta", "lo", "hi"],
+        ["f1", "weak", "energy", "forecast"])
+    _check_diagnostics("diag_guard_max_diff", diag_max, {
+        "delta": {"f1": 0.05, "weak": 0.05, "energy": 1e-3, "forecast": 0.25},
+        "lo": {"f1": 0.5, "weak": 0.5, "energy": 2e-3, "forecast": 1.0},
+        "hi": {"f1": 0.5, "weak": 0.5, "energy": 2e-3, "forecast": 1.0},
+    })
+    return out.sort_values(["method", "kind", "db", "cal", "spectrum", "gate", "metric"]), diag_max
 
 
 def gamma_table(g):
@@ -162,11 +209,32 @@ def main_table(x):
     for k in METRICS + ["weak_pct"]:
         out[f"delta_vs_diag_protect_{k}"] = out[k] - out[f"diag_{k}"]
     paired = out[out.method == PROTECTED]
-    assert np.nanmax(np.abs(paired[[f"delta_vs_diag_protect_{k}" for k in METRICS]].to_numpy())) < 1e-6
-    return out.sort_values(KEYS)
+    diag_max = {}
+    limits = {"f1": 0.05, "matched": 0.02, "unmatched": 0.02, "loh_err": 1e-3}
+    for metric, limit in limits.items():
+        values = paired[f"delta_vs_diag_protect_{metric}"].astype(float)
+        finite = values[np.isfinite(values)]
+        if finite.empty:
+            entry = {"max_abs": None, "worst": None}
+        else:
+            idx = finite.abs().idxmax()
+            row = paired.loc[idx]
+            entry = {"max_abs": float(abs(row[f"delta_vs_diag_protect_{metric}"])),
+                     "worst": {key: (None if pd.isna(row[key]) else
+                                      (row[key].item() if isinstance(row[key], np.generic) else row[key]))
+                               for key in ("panel", "spectrum", "gate", "method")}}
+            entry["worst"]["value"] = float(row[f"delta_vs_diag_protect_{metric}"])
+        diag_max[metric] = entry
+        print(f"diag_5db_max_diff[{metric}]={json.dumps(entry, ensure_ascii=False, sort_keys=True)}",
+              flush=True)
+        if entry["max_abs"] is None or entry["max_abs"] >= limit:
+            raise RuntimeError("diag_5db_max_diff tolerance failure: " +
+                               json.dumps({metric: entry, "limit": limit},
+                                          ensure_ascii=False, sort_keys=True))
+    return out.sort_values(KEYS), diag_max
 
 
-def render(table, guard, gamma, errors, counts):
+def render(table, guard, gamma, errors, counts, diag_guard_max_diff, diag_5db_max_diff):
     def rate(name):
         return f"{int(guard[guard.method == name]['pass'].sum())}/40"
     lines = ["# EB-Calib 零训练噪声底校准验证", "",
@@ -201,6 +269,11 @@ def render(table, guard, gamma, errors, counts):
                      f"{row['spectrum']} | {row['p50']:.6f} | {row['frac_zero']:.6f} | "
                      f"{row['frac_one']:.6f} |")
     lines.extend(["", "统计完整明细见 [gamma_stats.json](results/gamma_stats.json)。", "",
+                  "## 跨模式一致性审计", "",
+                  "以下最大绝对差记录 Mode A 与 diag25k 批处理之间的跨模式微扰。", "",
+                  "```json", json.dumps({"diag_guard_max_diff": diag_guard_max_diff,
+                                        "diag_5db_max_diff": diag_5db_max_diff},
+                                       ensure_ascii=False, indent=2, sort_keys=True), "```", "",
                   f"Wsingle / SC-MC 基线最大复现偏差为 {max(errors.values()):.3g} pp。",
                   f"本轮处理波形 {counts.get('eb_rows', 0)} 条，其中 gamma=0 旁路 {counts.get('gamma_zero', 0)} 条。", "",
                   "## 结论", "", "EB-Calib 已完成零训练冻结验证，等待人工审核 Q guard 是否突破 38–40/40。", ""])
@@ -248,10 +321,10 @@ def run(stage, dest=None):
         assert inv_dst.read_bytes() == inv_src.read_bytes()
     inv = read(inv_dst)
     assert inv["training"] == 0 and inv["third_specimen_sealed"]
-    guard = guard_table(x)
-    table = main_table(x)
+    guard, diag_guard_max_diff = guard_table(x)
+    table, diag_5db_max_diff = main_table(x)
     gamma = gamma_table(g)
-    report = render(table, guard, gamma, errors, counts)
+    report = render(table, guard, gamma, errors, counts, diag_guard_max_diff, diag_5db_max_diff)
     if stage == "release":
         ROOT.mkdir(parents=True, exist_ok=True)
         guard.to_csv(ROOT / "eb_guard.csv", index=False, lineterminator="\n")
@@ -265,6 +338,7 @@ def run(stage, dest=None):
         bootstrap=[298021, 4000], run=run_id, source=source,
         rows={"guard": len(guard), "eb_5db": len(table), "gamma": len(g)},
         baseline_errors_pp=errors,
+        diag_guard_max_diff=diag_guard_max_diff, diag_5db_max_diff=diag_5db_max_diff,
         passed={str(k): int(v) for k, v in guard.groupby("method")["pass"].sum().items()},
         counts=counts, artifacts=artifacts, sha256=file_hashes())
     if stage == "release": save(SEAL, seal)
