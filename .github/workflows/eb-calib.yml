@@ -278,6 +278,7 @@ jobs:
             /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_5db_mainline/results/method_ledger.csv
             /teacher_p_multistep/**/*.py
             /teacher_p_multistep/*.py
+            /teacher_p_multistep/spectrum_residual/templates.json
             /scripts/*.py
       - run: |
           git pull --ff-only origin main
