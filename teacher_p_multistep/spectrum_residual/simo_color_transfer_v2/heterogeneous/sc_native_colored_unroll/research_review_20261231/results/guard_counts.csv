@@ -1,0 +1,16 @@
+method,energy,f1,forecast,weak,total,Probe,Added
+B2-MMSE-TopK-s0,9,8,1,10,28,4,24
+B2-TimeOnly,9,8,0,10,27,4,23
+B2-TimeOnly+EB+Protect,10,10,9,10,39,8,31
+B2-TimeOnly+EB+Protect-s0,10,10,8,10,38,8,30
+B2-TimeOnly+EB+Protect-s1,10,10,9,10,39,8,31
+B2-TimeOnly+Protect,10,8,6,9,33,3,30
+B2-TimeOnly+Protect-s0,10,8,6,9,33,3,30
+B2-TimeOnly+Protect-s1,10,8,7,10,35,4,31
+B2-TimeOnly-s0,9,8,0,10,27,4,23
+B2-TimeOnly-s1,9,8,0,10,27,4,23
+B2-v2,9,8,0,10,27,4,23
+B2-v2+Protect,10,8,7,8,33,4,29
+SC-A,10,8,6,10,34,4,30
+SC-MC,10,3,2,10,25,4,21
+SC-Tune,10,8,8,10,36,4,32
