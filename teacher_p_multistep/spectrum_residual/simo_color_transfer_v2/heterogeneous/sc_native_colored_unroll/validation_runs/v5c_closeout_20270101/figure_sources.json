@@ -1,0 +1,1617 @@
+{
+  "fig1_layouts.csv": {
+    "inputs": [
+      {
+        "fields": [
+          "condition",
+          "gate",
+          "reference",
+          "candidate",
+          "baseline",
+          "layout",
+          "f1_x",
+          "f1_y",
+          "loh_x",
+          "loh_y",
+          "J_x",
+          "J_y",
+          "U_x",
+          "U_y",
+          "rejected_x",
+          "rejected_y",
+          "bad_x",
+          "bad_y",
+          "n_pred_x",
+          "n_pred_y",
+          "n_ref_x",
+          "n_ref_y",
+          "mac_Cpair_x",
+          "mac_Cpair_y",
+          "mac_Chit_x",
+          "mac_Chit_y",
+          "phase_common_x",
+          "phase_common_y",
+          "amp_common_x",
+          "amp_common_y",
+          "dz_pp_Chit_x",
+          "dz_pp_Chit_y",
+          "df_bins_Chit_x",
+          "df_bins_Chit_y",
+          "df_pct_Chit_x",
+          "df_pct_Chit_y",
+          "df_hz_Chit_x",
+          "df_hz_Chit_y",
+          "dz_pct_Chit_x",
+          "dz_pct_Chit_y",
+          "phase_Chit_x",
+          "phase_Chit_y",
+          "amp_Chit_x",
+          "amp_Chit_y"
+        ],
+        "file": "layout_pairs.csv",
+        "filters": {
+          "baseline": [
+            "Raw2"
+          ],
+          "candidate": [
+            "B11.s0"
+          ],
+          "gate": [
+            "3"
+          ],
+          "reference": [
+            "R4_short"
+          ]
+        },
+        "run": "v2b_7efd3f78_20270101",
+        "source_sha256": "a7682c18c0a802d0e6b01c0c7adf4c1fb65ca16fe9887464eae9322521d9debe"
+      }
+    ],
+    "rows": 48,
+    "sha256": "789973694166821c73c1b3fea90b6c72f83a8674fc0e0b9a4f27225866707c9f"
+  },
+  "fig1_primary.csv": {
+    "inputs": [
+      {
+        "fields": [
+          "condition",
+          "gate",
+          "reference",
+          "candidate",
+          "baseline",
+          "tier",
+          "draws",
+          "n_layouts",
+          "rotations",
+          "edges_per_test",
+          "test_exposures",
+          "Cpair",
+          "Chit",
+          "common_ratios",
+          "f1_candidate",
+          "f1_baseline",
+          "f1_delta",
+          "f1_lo",
+          "f1_hi",
+          "loh_candidate",
+          "loh_baseline",
+          "loh_delta",
+          "loh_lo",
+          "loh_hi",
+          "loh_relative",
+          "loh_rel_lo",
+          "loh_rel_hi",
+          "J_candidate",
+          "J_baseline",
+          "J_delta",
+          "J_lo",
+          "J_hi",
+          "U_candidate",
+          "U_baseline",
+          "U_delta",
+          "U_lo",
+          "U_hi",
+          "rejected_candidate",
+          "rejected_baseline",
+          "rejected_delta",
+          "rejected_lo",
+          "rejected_hi",
+          "bad_candidate",
+          "bad_baseline",
+          "bad_delta",
+          "bad_lo",
+          "bad_hi",
+          "n_pred_candidate",
+          "n_pred_baseline",
+          "n_pred_delta",
+          "n_pred_lo",
+          "n_pred_hi",
+          "n_ref_candidate",
+          "n_ref_baseline",
+          "n_ref_delta",
+          "n_ref_lo",
+          "n_ref_hi",
+          "mac_Cpair_candidate",
+          "mac_Cpair_baseline",
+          "mac_Cpair_delta",
+          "mac_Cpair_lo",
+          "mac_Cpair_hi",
+          "mac_Chit_candidate",
+          "mac_Chit_baseline",
+          "mac_Chit_delta",
+          "mac_Chit_lo",
+          "mac_Chit_hi",
+          "phase_common_candidate",
+          "phase_common_baseline",
+          "phase_common_delta",
+          "phase_common_lo",
+          "phase_common_hi",
+          "amp_common_candidate",
+          "amp_common_baseline",
+          "amp_common_delta",
+          "amp_common_lo",
+          "amp_common_hi",
+          "dz_pp_Chit_candidate",
+          "dz_pp_Chit_baseline",
+          "dz_pp_Chit_delta",
+          "dz_pp_Chit_lo",
+          "dz_pp_Chit_hi",
+          "df_bins_Chit_candidate",
+          "df_bins_Chit_baseline",
+          "df_bins_Chit_delta",
+          "df_bins_Chit_lo",
+          "df_bins_Chit_hi",
+          "df_pct_Chit_candidate",
+          "df_pct_Chit_baseline",
+          "df_pct_Chit_delta",
+          "df_pct_Chit_lo",
+          "df_pct_Chit_hi",
+          "df_hz_Chit_candidate",
+          "df_hz_Chit_baseline",
+          "df_hz_Chit_delta",
+          "df_hz_Chit_lo",
+          "df_hz_Chit_hi",
+          "dz_pct_Chit_candidate",
+          "dz_pct_Chit_baseline",
+          "dz_pct_Chit_delta",
+          "dz_pct_Chit_lo",
+          "dz_pct_Chit_hi",
+          "phase_Chit_candidate",
+          "phase_Chit_baseline",
+          "phase_Chit_delta",
+          "phase_Chit_lo",
+          "phase_Chit_hi",
+          "amp_Chit_candidate",
+          "amp_Chit_baseline",
+          "amp_Chit_delta",
+          "amp_Chit_lo",
+          "amp_Chit_hi",
+          "pointwise_dual"
+        ],
+        "file": "v2b_primary.csv",
+        "filters": {
+          "candidate": [
+            "B11.s0"
+          ],
+          "gate": [
+            "3"
+          ],
+          "reference": [
+            "R4_short"
+          ]
+        },
+        "run": "v2b_7efd3f78_20270101",
+        "source_sha256": "aa52a617fb90cc50e6f09b082daf45bb34b7f092b17ff47c89161f42bd418921"
+      }
+    ],
+    "rows": 12,
+    "sha256": "fdae5a1d15d93727da45403960d1f9add052d4f8af3bafde7d87141605fb5449"
+  },
+  "fig1_reference.csv": {
+    "inputs": [
+      {
+        "fields": [
+          "condition",
+          "gate",
+          "reference",
+          "candidate",
+          "baseline",
+          "tier",
+          "draws",
+          "n_layouts",
+          "rotations",
+          "edges_per_test",
+          "test_exposures",
+          "Cpair",
+          "Chit",
+          "common_ratios",
+          "f1_candidate",
+          "f1_baseline",
+          "f1_delta",
+          "f1_lo",
+          "f1_hi",
+          "loh_candidate",
+          "loh_baseline",
+          "loh_delta",
+          "loh_lo",
+          "loh_hi",
+          "loh_relative",
+          "loh_rel_lo",
+          "loh_rel_hi",
+          "J_candidate",
+          "J_baseline",
+          "J_delta",
+          "J_lo",
+          "J_hi",
+          "U_candidate",
+          "U_baseline",
+          "U_delta",
+          "U_lo",
+          "U_hi",
+          "rejected_candidate",
+          "rejected_baseline",
+          "rejected_delta",
+          "rejected_lo",
+          "rejected_hi",
+          "bad_candidate",
+          "bad_baseline",
+          "bad_delta",
+          "bad_lo",
+          "bad_hi",
+          "n_pred_candidate",
+          "n_pred_baseline",
+          "n_pred_delta",
+          "n_pred_lo",
+          "n_pred_hi",
+          "n_ref_candidate",
+          "n_ref_baseline",
+          "n_ref_delta",
+          "n_ref_lo",
+          "n_ref_hi",
+          "mac_Cpair_candidate",
+          "mac_Cpair_baseline",
+          "mac_Cpair_delta",
+          "mac_Cpair_lo",
+          "mac_Cpair_hi",
+          "mac_Chit_candidate",
+          "mac_Chit_baseline",
+          "mac_Chit_delta",
+          "mac_Chit_lo",
+          "mac_Chit_hi",
+          "phase_common_candidate",
+          "phase_common_baseline",
+          "phase_common_delta",
+          "phase_common_lo",
+          "phase_common_hi",
+          "amp_common_candidate",
+          "amp_common_baseline",
+          "amp_common_delta",
+          "amp_common_lo",
+          "amp_common_hi",
+          "dz_pp_Chit_candidate",
+          "dz_pp_Chit_baseline",
+          "dz_pp_Chit_delta",
+          "dz_pp_Chit_lo",
+          "dz_pp_Chit_hi",
+          "df_bins_Chit_candidate",
+          "df_bins_Chit_baseline",
+          "df_bins_Chit_delta",
+          "df_bins_Chit_lo",
+          "df_bins_Chit_hi",
+          "df_pct_Chit_candidate",
+          "df_pct_Chit_baseline",
+          "df_pct_Chit_delta",
+          "df_pct_Chit_lo",
+          "df_pct_Chit_hi",
+          "df_hz_Chit_candidate",
+          "df_hz_Chit_baseline",
+          "df_hz_Chit_delta",
+          "df_hz_Chit_lo",
+          "df_hz_Chit_hi",
+          "dz_pct_Chit_candidate",
+          "dz_pct_Chit_baseline",
+          "dz_pct_Chit_delta",
+          "dz_pct_Chit_lo",
+          "dz_pct_Chit_hi",
+          "phase_Chit_candidate",
+          "phase_Chit_baseline",
+          "phase_Chit_delta",
+          "phase_Chit_lo",
+          "phase_Chit_hi",
+          "amp_Chit_candidate",
+          "amp_Chit_baseline",
+          "amp_Chit_delta",
+          "amp_Chit_lo",
+          "amp_Chit_hi",
+          "pointwise_dual"
+        ],
+        "file": "v2b_primary.csv",
+        "filters": {
+          "baseline": [
+            "Raw2"
+          ],
+          "candidate": [
+            "B11.s0"
+          ]
+        },
+        "run": "v2b_7efd3f78_20270101",
+        "source_sha256": "aa52a617fb90cc50e6f09b082daf45bb34b7f092b17ff47c89161f42bd418921"
+      }
+    ],
+    "rows": 12,
+    "sha256": "4caeb30d3fb8880cbfa4fee1b2554024388a61f72928f71b44c2d3c2a8c8c706"
+  },
+  "fig1_s1.csv": {
+    "inputs": [
+      {
+        "fields": [
+          "condition",
+          "gate",
+          "reference",
+          "candidate",
+          "baseline",
+          "tier",
+          "draws",
+          "n_layouts",
+          "rotations",
+          "edges_per_test",
+          "test_exposures",
+          "Cpair",
+          "Chit",
+          "common_ratios",
+          "f1_candidate",
+          "f1_baseline",
+          "f1_delta",
+          "f1_lo",
+          "f1_hi",
+          "loh_candidate",
+          "loh_baseline",
+          "loh_delta",
+          "loh_lo",
+          "loh_hi",
+          "loh_relative",
+          "loh_rel_lo",
+          "loh_rel_hi",
+          "J_candidate",
+          "J_baseline",
+          "J_delta",
+          "J_lo",
+          "J_hi",
+          "U_candidate",
+          "U_baseline",
+          "U_delta",
+          "U_lo",
+          "U_hi",
+          "rejected_candidate",
+          "rejected_baseline",
+          "rejected_delta",
+          "rejected_lo",
+          "rejected_hi",
+          "bad_candidate",
+          "bad_baseline",
+          "bad_delta",
+          "bad_lo",
+          "bad_hi",
+          "n_pred_candidate",
+          "n_pred_baseline",
+          "n_pred_delta",
+          "n_pred_lo",
+          "n_pred_hi",
+          "n_ref_candidate",
+          "n_ref_baseline",
+          "n_ref_delta",
+          "n_ref_lo",
+          "n_ref_hi",
+          "mac_Cpair_candidate",
+          "mac_Cpair_baseline",
+          "mac_Cpair_delta",
+          "mac_Cpair_lo",
+          "mac_Cpair_hi",
+          "mac_Chit_candidate",
+          "mac_Chit_baseline",
+          "mac_Chit_delta",
+          "mac_Chit_lo",
+          "mac_Chit_hi",
+          "phase_common_candidate",
+          "phase_common_baseline",
+          "phase_common_delta",
+          "phase_common_lo",
+          "phase_common_hi",
+          "amp_common_candidate",
+          "amp_common_baseline",
+          "amp_common_delta",
+          "amp_common_lo",
+          "amp_common_hi",
+          "dz_pp_Chit_candidate",
+          "dz_pp_Chit_baseline",
+          "dz_pp_Chit_delta",
+          "dz_pp_Chit_lo",
+          "dz_pp_Chit_hi",
+          "df_bins_Chit_candidate",
+          "df_bins_Chit_baseline",
+          "df_bins_Chit_delta",
+          "df_bins_Chit_lo",
+          "df_bins_Chit_hi",
+          "df_pct_Chit_candidate",
+          "df_pct_Chit_baseline",
+          "df_pct_Chit_delta",
+          "df_pct_Chit_lo",
+          "df_pct_Chit_hi",
+          "df_hz_Chit_candidate",
+          "df_hz_Chit_baseline",
+          "df_hz_Chit_delta",
+          "df_hz_Chit_lo",
+          "df_hz_Chit_hi",
+          "dz_pct_Chit_candidate",
+          "dz_pct_Chit_baseline",
+          "dz_pct_Chit_delta",
+          "dz_pct_Chit_lo",
+          "dz_pct_Chit_hi",
+          "phase_Chit_candidate",
+          "phase_Chit_baseline",
+          "phase_Chit_delta",
+          "phase_Chit_lo",
+          "phase_Chit_hi",
+          "amp_Chit_candidate",
+          "amp_Chit_baseline",
+          "amp_Chit_delta",
+          "amp_Chit_lo",
+          "amp_Chit_hi",
+          "pointwise_dual"
+        ],
+        "file": "v2b_primary.csv",
+        "filters": {
+          "candidate": [
+            "B11.s1"
+          ],
+          "gate": [
+            "3"
+          ],
+          "reference": [
+            "R4_short"
+          ]
+        },
+        "run": "v2b_7efd3f78_20270101",
+        "source_sha256": "aa52a617fb90cc50e6f09b082daf45bb34b7f092b17ff47c89161f42bd418921"
+      }
+    ],
+    "rows": 12,
+    "sha256": "ed55e6624340e919b82a0417dcba3b3538aa4cc52e625942207025967bca20a3"
+  },
+  "fig1_sensitivity.csv": {
+    "inputs": [
+      {
+        "fields": [
+          "condition",
+          "candidate",
+          "baseline",
+          "metric",
+          "selection",
+          "label",
+          "unit",
+          "edges_per_test",
+          "rotations_per_test",
+          "positive_direction",
+          "mean_candidate",
+          "mean_baseline",
+          "delta",
+          "lo",
+          "hi",
+          "n_tests",
+          "n_units",
+          "draws"
+        ],
+        "file": "v2c_sensitivity.csv",
+        "filters": {
+          "baseline": [
+            "Raw2"
+          ],
+          "candidate": [
+            "B11.s0",
+            "B11.s1"
+          ]
+        },
+        "run": "v2b_7efd3f78_20270101",
+        "source_sha256": "46d7bcf642cbbcf5351e7bace0db8117aeb0281641c8ea1f640f01cf5d19c1f0"
+      }
+    ],
+    "rows": 432,
+    "sha256": "be3567c3183623c4c8c8a822ddad7afc99a2934616e2f0eb0402412599cf67c4"
+  },
+  "fig1_simultaneous.csv": {
+    "inputs": [
+      {
+        "fields": [
+          "condition",
+          "metric",
+          "candidate",
+          "baseline",
+          "gate",
+          "reference",
+          "n",
+          "draws",
+          "seed",
+          "delta",
+          "lo",
+          "hi",
+          "bootstrap_sd",
+          "critical",
+          "sim_lo",
+          "sim_hi",
+          "passed"
+        ],
+        "file": "v2b_simultaneous.csv",
+        "filters": {},
+        "run": "v2b_7efd3f78_20270101",
+        "source_sha256": "a14c68ce15f08be3cc250efed1f0503314e75655e59de0669382e337b5c5f19f"
+      }
+    ],
+    "rows": 4,
+    "sha256": "a14c68ce15f08be3cc250efed1f0503314e75655e59de0669382e337b5c5f19f"
+  },
+  "fig2_EB_Protect.csv": {
+    "inputs": [
+      {
+        "fields": [
+          "gate",
+          "reference",
+          "input",
+          "seed",
+          "effect",
+          "metric",
+          "candidate_value",
+          "baseline_value",
+          "delta",
+          "lo",
+          "hi",
+          "n_tests",
+          "n_units",
+          "draws"
+        ],
+        "file": "results/EBxP.csv",
+        "filters": {
+          "gate": [
+            "3"
+          ],
+          "input": [
+            "fresh4_mean",
+            "native"
+          ],
+          "reference": [
+            "R4_short"
+          ]
+        },
+        "run": "v01_d38d028d_20261231",
+        "source_sha256": "c921f26e8074923e60e643c9efa40d74840283eb65f882895870f59fa379ec38"
+      }
+    ],
+    "rows": 180,
+    "sha256": "09b6e0959b4537c9f00efff8f644cf39fc6fb2a9e40b05d86ad5a034076e68e6"
+  },
+  "fig2_PSD.csv": {
+    "inputs": [
+      {
+        "fields": [
+          "variant",
+          "population",
+          "stratum",
+          "n_events",
+          "f1",
+          "loh",
+          "J",
+          "U",
+          "rejected",
+          "mac",
+          "phase",
+          "amp",
+          "gamma",
+          "s_f1",
+          "s_loh",
+          "s_gamma",
+          "raw_f1",
+          "raw_loh"
+        ],
+        "file": "psd_tail.csv",
+        "filters": {
+          "axis": [
+            "all"
+          ],
+          "gate": [
+            "3"
+          ],
+          "method": [
+            "B11.s0"
+          ]
+        },
+        "run": "v3b_7efd3f78_20270101",
+        "source_sha256": "f56a7924ef804695d3cec32d6c87d558464fa51808ea894636504b69b66dd075"
+      },
+      {
+        "fields": [
+          "variant",
+          "population",
+          "stratum",
+          "n_events",
+          "f1",
+          "loh",
+          "J",
+          "U",
+          "rejected",
+          "mac",
+          "phase",
+          "amp",
+          "gamma",
+          "s_f1",
+          "s_loh",
+          "s_gamma",
+          "raw_f1",
+          "raw_loh"
+        ],
+        "file": "psd_flat.csv",
+        "filters": {
+          "axis": [
+            "all"
+          ],
+          "gate": [
+            "3"
+          ],
+          "method": [
+            "B11.s0"
+          ]
+        },
+        "run": "v3b_7efd3f78_20270101",
+        "source_sha256": "15efd8e4dfcd33b6a25bb1eab4af959a3562dc94ec010fbe2e9a5db48ab2d52c"
+      },
+      {
+        "fields": [
+          "variant",
+          "population",
+          "stratum",
+          "n_events",
+          "f1",
+          "loh",
+          "J",
+          "U",
+          "rejected",
+          "mac",
+          "phase",
+          "amp",
+          "gamma",
+          "s_f1",
+          "s_loh",
+          "s_gamma",
+          "raw_f1",
+          "raw_loh"
+        ],
+        "file": "psd_stress.csv",
+        "filters": {
+          "axis": [
+            "all"
+          ],
+          "gate": [
+            "3"
+          ],
+          "method": [
+            "B11.s0"
+          ]
+        },
+        "run": "v3b_7efd3f78_20270101",
+        "source_sha256": "7a788083fba2728edaaeeb789d9f29c780107ab37fc416c5262ea11b517eb985"
+      }
+    ],
+    "rows": 13,
+    "sha256": "1bab49558884de95fb87585ff0a1518c3715c5c89d0627422c30b3f8df55d3ef"
+  },
+  "fig2_effective.csv": {
+    "inputs": [
+      {
+        "fields": [
+          "variant",
+          "method",
+          "population",
+          "stratum",
+          "axis",
+          "n_events",
+          "n_tests",
+          "n_layouts",
+          "n_both",
+          "n_roles",
+          "band",
+          "n_channel_rows",
+          "gamma",
+          "frac_zero",
+          "frac_one",
+          "input_power",
+          "effective_power",
+          "input_over_S",
+          "effective_over_S",
+          "gain0",
+          "beta",
+          "change_energy",
+          "band_change_energy",
+          "H1_abs_phase_deg",
+          "H1_amp_db",
+          "H1_abs_amp_db",
+          "H1_rel",
+          "gain0_n",
+          "beta_n",
+          "phase_n",
+          "bypass_rows",
+          "unit_rows",
+          "all_six_bypassed_events",
+          "d_s_effective_over_S",
+          "d_s_gain0",
+          "d_s_beta",
+          "d_s_change_energy",
+          "d_s_band_change_energy",
+          "d_s_H1_abs_phase_deg",
+          "d_s_H1_abs_amp_db"
+        ],
+        "file": "telemetry.csv",
+        "filters": {
+          "axis": [
+            "all"
+          ],
+          "band": [
+            "1.70",
+            "2.58"
+          ],
+          "method": [
+            "B11.s0"
+          ]
+        },
+        "run": "v3b_7efd3f78_20270101",
+        "source_sha256": "0a089ac97b2f2c244e596d7d0f2c36e5358c8b860c2c86532b5882cec68e8b20"
+      }
+    ],
+    "rows": 32,
+    "sha256": "6bb639bd84b6e7d2e36a59d432498aabbf63bffc779887cf867b8c3af6357e80"
+  },
+  "fig2_simultaneous.csv": {
+    "inputs": [
+      {
+        "fields": [
+          "variant",
+          "gate",
+          "method",
+          "population",
+          "stratum",
+          "axis",
+          "n_events",
+          "n_tests",
+          "n_layouts",
+          "n_both",
+          "n_roles",
+          "base",
+          "metric",
+          "candidate",
+          "baseline",
+          "delta",
+          "lo",
+          "hi",
+          "draws",
+          "bootstrap_sd",
+          "n_valid_events",
+          "n_valid_tests",
+          "n_valid_layouts",
+          "status",
+          "worst_layout",
+          "worst_delta",
+          "loo_min",
+          "loo_max",
+          "sim_status",
+          "sim_lo",
+          "sim_hi",
+          "sim_cutoff"
+        ],
+        "file": "intervals.csv",
+        "filters": {
+          "axis": [
+            "all"
+          ],
+          "base": [
+            "S"
+          ],
+          "gate": [
+            "3"
+          ],
+          "method": [
+            "B11.s0"
+          ],
+          "metric": [
+            "f1",
+            "loh"
+          ],
+          "population": [
+            "H2-8"
+          ],
+          "stratum": [
+            "all"
+          ],
+          "variant": [
+            "A",
+            "B"
+          ]
+        },
+        "run": "v3b_7efd3f78_20270101",
+        "source_sha256": "4fa6c3d6ce21c6b729fd3fe6d23d73fc3c0ef8ebc5c25b6f5fe5e65e95c3b001"
+      }
+    ],
+    "rows": 4,
+    "sha256": "0d7ef5f902e86c8b1349439b2dde13226a02390677624d34268bf0821b69eca4"
+  },
+  "fig2_tracks.csv": {
+    "inputs": [
+      {
+        "fields": [
+          "variant",
+          "method",
+          "population",
+          "stratum",
+          "axis",
+          "n_events",
+          "n_tests",
+          "n_layouts",
+          "n_both",
+          "n_roles",
+          "band",
+          "orders",
+          "orders_empty",
+          "candidates",
+          "tracks",
+          "short_tracks",
+          "debiased_rejected",
+          "dedup_merged",
+          "retained_g3",
+          "in_band_g3",
+          "retained_g4",
+          "in_band_g4"
+        ],
+        "file": "pole_tracks.csv",
+        "filters": {
+          "axis": [
+            "all"
+          ],
+          "band": [
+            "1.70",
+            "2.58"
+          ],
+          "method": [
+            "B11.s0"
+          ]
+        },
+        "run": "v3b_7efd3f78_20270101",
+        "source_sha256": "9319dfcf67728e0bb04ca50f100523ec0e2ce0064d9cdb20ceb92a4c9cc2b5de"
+      }
+    ],
+    "rows": 22,
+    "sha256": "571adb9b9737cd80ba5fb415a65a750695bc53ddbdac9aff27d81839a67c71aa"
+  },
+  "fig2_transitions.csv": {
+    "inputs": [
+      {
+        "fields": [
+          "variant",
+          "gate",
+          "method",
+          "population",
+          "stratum",
+          "axis",
+          "n_events",
+          "n_tests",
+          "n_layouts",
+          "n_both",
+          "n_roles",
+          "base",
+          "center",
+          "ref_instances",
+          "t00",
+          "t01",
+          "t02",
+          "t10",
+          "t11",
+          "t12",
+          "t20",
+          "t21",
+          "t22",
+          "raw_to_s_misses",
+          "rescued",
+          "lost_from_s",
+          "unmatched_outside",
+          "unmatched_competition",
+          "mac_rejected",
+          "pooled_hit_pct",
+          "pooled_base_hit_pct",
+          "pooled_delta_pp",
+          "valid_events",
+          "hit_pct",
+          "base_hit_pct",
+          "delta_pp"
+        ],
+        "file": "mode_transitions.csv",
+        "filters": {
+          "axis": [
+            "all"
+          ],
+          "gate": [
+            "3"
+          ],
+          "method": [
+            "B11.s0"
+          ]
+        },
+        "run": "v3b_7efd3f78_20270101",
+        "source_sha256": "3f9ddc4f5b8bd91408f9d596fe6d2ed63a56707094be2f379bd675e8d58a2fd4"
+      }
+    ],
+    "rows": 110,
+    "sha256": "c3d7b6ac020d35b39a41a6ac3839e9b3bf7a210f043815f60cd5a357ae75a4c1"
+  },
+  "fig3_intervals.csv": {
+    "inputs": [
+      {
+        "fields": [
+          "gate",
+          "kind",
+          "spectrum",
+          "method",
+          "baseline",
+          "metric",
+          "unit",
+          "delta",
+          "lo",
+          "hi",
+          "n_pairs",
+          "n_clusters",
+          "draws",
+          "seed"
+        ],
+        "file": "v5a_intervals.csv",
+        "filters": {
+          "gate": [
+            "3"
+          ]
+        },
+        "run": "v5a_7efd3f78_20270101",
+        "source_sha256": "c64bb6d11e187642b8df77becb348f440a1257f00dde98794c51f4cf7f9cff46"
+      }
+    ],
+    "rows": 1296,
+    "sha256": "6a2257e7ed75728a44b399a46b9031c8c28897c9fa296c705ce8b5bb33616eb6"
+  },
+  "fig3_noise.csv": {
+    "inputs": [
+      {
+        "fields": [
+          "gate",
+          "kind",
+          "spectrum",
+          "method",
+          "n_pairs",
+          "n_clusters",
+          "stable_roots_mean",
+          "at_least_one_pct",
+          "root_total",
+          "root_events"
+        ],
+        "file": "v5a_pure_noise.csv",
+        "filters": {
+          "gate": [
+            "3"
+          ]
+        },
+        "run": "v5a_7efd3f78_20270101",
+        "source_sha256": "7b63cb497abab11478ce7c075c43cf23c48ecf65898181df80e3d047cc721bdf"
+      }
+    ],
+    "rows": 108,
+    "sha256": "566dabf1121693628d0c5e4184891c982b1763dff46df00b5eb8e12b424e28a7"
+  },
+  "fig3_target.csv": {
+    "inputs": [
+      {
+        "fields": [
+          "gate",
+          "kind",
+          "spectrum",
+          "method",
+          "n_pairs",
+          "n_clusters",
+          "TPR_target_pct",
+          "FPR_removed_pct",
+          "FPR_MAC_pct",
+          "TPR_minus_FPR_pp",
+          "present_hits",
+          "removed_any",
+          "removed_like_target",
+          "assigned_to_rest",
+          "number_unassigned",
+          "present_mac_rejected"
+        ],
+        "file": "v5a_summary.csv",
+        "filters": {
+          "gate": [
+            "3"
+          ]
+        },
+        "run": "v5a_7efd3f78_20270101",
+        "source_sha256": "5388520f699b152739e72b80e2a67084e9abf23321ae0994d0bd52bdd651ae77"
+      }
+    ],
+    "rows": 108,
+    "sha256": "77a26ad661c2a4258ff19306615bd78e23d41efdaef95a7a4f7f25e9667dc4fe"
+  },
+  "fig4_F.csv": {
+    "inputs": [
+      {
+        "fields": [
+          "method",
+          "baseline",
+          "axis",
+          "bucket",
+          "n",
+          "baseline_hits",
+          "hits",
+          "lost",
+          "gained",
+          "net",
+          "lost_unpaired",
+          "lost_rejected",
+          "gained_unpaired",
+          "gained_rejected",
+          "lost_opportunity_pct",
+          "recovered_opportunity_pct",
+          "lost_composition_pct",
+          "mean_gain0_lost",
+          "mean_gain0_retained"
+        ],
+        "file": "f_mode_attribution.csv",
+        "filters": {},
+        "run": "v4_qtf_7efd3f78_20270101",
+        "source_sha256": "bbd2d6901c1dfdf71e5ef22ae08eb1a7c30bcc7b76c72fe71a465c7802fdff76"
+      }
+    ],
+    "rows": 228,
+    "sha256": "bbd2d6901c1dfdf71e5ef22ae08eb1a7c30bcc7b76c72fe71a465c7802fdff76"
+  },
+  "fig4_F_ledger.csv": {
+    "inputs": [
+      {
+        "fields": [
+          "spectrum",
+          "method",
+          "baseline",
+          "n",
+          "J_delta",
+          "P_delta",
+          "U_delta",
+          "rejected_delta",
+          "numerator_pp",
+          "denominator_pp",
+          "delta_f1"
+        ],
+        "file": "f_archive_f1_split.csv",
+        "filters": {},
+        "run": "v4_qtf_7efd3f78_20270101",
+        "source_sha256": "a1a67f3cea65e6850762112d24b3ad5a52d9e895c3d0a96a9248abd721763fdc"
+      }
+    ],
+    "rows": 32,
+    "sha256": "a1a67f3cea65e6850762112d24b3ad5a52d9e895c3d0a96a9248abd721763fdc"
+  },
+  "fig4_Q_errors.csv": {
+    "inputs": [
+      {
+        "fields": [
+          "kind",
+          "db",
+          "cal",
+          "spectrum",
+          "gate",
+          "method",
+          "f1",
+          "matched",
+          "unmatched",
+          "loh_err",
+          "energy",
+          "direct",
+          "modal_frf",
+          "P",
+          "rejected",
+          "near_both",
+          "gamma_mean",
+          "gamma_zero",
+          "psd_mean",
+          "direct_sq",
+          "peak_bins",
+          "peak_direct_sq",
+          "peak_amp_rel",
+          "peak_amp_bias",
+          "peak_phase_deg",
+          "peak_phase_valid_power",
+          "peak_amp_sq",
+          "peak_phase_sq",
+          "bg_direct_sq",
+          "bg_amp_rel",
+          "bg_amp_bias",
+          "bg_phase_deg",
+          "bg_phase_valid_power",
+          "bg_amp_sq",
+          "bg_phase_sq",
+          "weak_pct",
+          "n"
+        ],
+        "file": "q_4branch_frf.csv",
+        "filters": {
+          "gate": [
+            "3"
+          ]
+        },
+        "run": "v4_qtf_7efd3f78_20270101",
+        "source_sha256": "0857aa50712add36d8710bb4f4142e6050421e249240e19ba25609b827578a29"
+      }
+    ],
+    "rows": 117,
+    "sha256": "3cb2e73c2254d4dbe17039a327be989ef34ff02ea0fe97043399f27ac0cfc5e5"
+  },
+  "fig4_T.csv": {
+    "inputs": [
+      {
+        "fields": [
+          "gate",
+          "method",
+          "spectra",
+          "site",
+          "f1",
+          "matched",
+          "unmatched",
+          "loh_err",
+          "P",
+          "R",
+          "rejected",
+          "candidates",
+          "high48",
+          "chains",
+          "short",
+          "dedup_merged",
+          "accepted3",
+          "accepted_exact3",
+          "accepted4",
+          "leader_change",
+          "U_leader_change",
+          "U_exact3",
+          "U_high",
+          "U_rotate",
+          "U_replicate",
+          "U_neither",
+          "U_near_duplicate",
+          "new_U",
+          "lost_U",
+          "new_pred",
+          "lost_pred",
+          "U_competition",
+          "U_representative_boundary",
+          "U_short3",
+          "U_unsupported_long",
+          "U_supported_long",
+          "delta_f1",
+          "delta_matched",
+          "delta_unmatched",
+          "delta_loh_err",
+          "delta_P",
+          "delta_R",
+          "delta_rejected",
+          "delta_candidates",
+          "delta_high48",
+          "delta_chains",
+          "delta_short",
+          "delta_dedup_merged",
+          "delta_accepted3",
+          "delta_accepted_exact3",
+          "delta_accepted4",
+          "delta_leader_change",
+          "delta_U_leader_change",
+          "delta_U_exact3",
+          "delta_U_high",
+          "delta_U_rotate",
+          "delta_U_replicate",
+          "delta_U_neither",
+          "delta_U_near_duplicate",
+          "delta_new_U",
+          "delta_lost_U",
+          "delta_new_pred",
+          "delta_lost_pred",
+          "delta_U_competition",
+          "delta_U_representative_boundary",
+          "delta_U_short3",
+          "delta_U_unsupported_long",
+          "delta_U_supported_long",
+          "excess_over_Ws_plus_0_3"
+        ],
+        "file": "t_u_decomposition.csv",
+        "filters": {
+          "gate": [
+            "3"
+          ]
+        },
+        "run": "v4_qtf_7efd3f78_20270101",
+        "source_sha256": "b2365ec3fd3ae24848435e28087a9e93b51d082b855ccb13a598d56b9563e4aa"
+      }
+    ],
+    "rows": 140,
+    "sha256": "61549960b899136a52f9f62ecb99d1e8de5ddfe7c69eae7d6892c0de74b6969a"
+  },
+  "fig4_fixed.csv": {
+    "inputs": [
+      {
+        "fields": [
+          "input",
+          "reference",
+          "population",
+          "arm",
+          "base",
+          "phase_candidate",
+          "phase_baseline",
+          "phase_delta",
+          "phase_lo",
+          "phase_hi",
+          "amp_candidate",
+          "amp_baseline",
+          "amp_delta",
+          "amp_lo",
+          "amp_hi",
+          "mac_delta",
+          "loh_delta"
+        ],
+        "file": "results/fixed_poles.csv",
+        "filters": {
+          "arm": [
+            "B11.s0"
+          ],
+          "input": [
+            "fresh4_mean",
+            "native"
+          ],
+          "population": [
+            "all"
+          ]
+        },
+        "run": "v01_d38d028d_20261231",
+        "source_sha256": "700eb85ef3d7ea3cd42e20992e91b0364578799906e029d2da8dd39bc9355874"
+      }
+    ],
+    "rows": 20,
+    "sha256": "84764b307a39e365e0e77b68811526c3cccd9732bfecc5c2b5981be266f818a9"
+  },
+  "fig4_four_branch.csv": {
+    "inputs": [
+      {
+        "fields": [
+          "panel",
+          "kind",
+          "db",
+          "cal",
+          "spectrum",
+          "gate",
+          "method",
+          "baseline",
+          "metric",
+          "delta",
+          "lo",
+          "hi",
+          "valid",
+          "limit",
+          "bound",
+          "pass"
+        ],
+        "file": "q_native_branch_guard.csv",
+        "filters": {},
+        "run": "v4_qtf_7efd3f78_20270101",
+        "source_sha256": "fa33e57f5dedcf438edb886a23738a317a5bf34b6534857779dd71056db8bce7"
+      }
+    ],
+    "rows": 320,
+    "sha256": "fa33e57f5dedcf438edb886a23738a317a5bf34b6534857779dd71056db8bce7"
+  },
+  "fig4_guard.csv": {
+    "inputs": [
+      {
+        "fields": [
+          "panel",
+          "kind",
+          "db",
+          "cal",
+          "spectrum",
+          "gate",
+          "method",
+          "baseline",
+          "metric",
+          "delta",
+          "lo",
+          "hi",
+          "valid",
+          "limit",
+          "bound",
+          "pass"
+        ],
+        "file": "q_guard_40_by_seed.csv",
+        "filters": {},
+        "run": "v4_qtf_7efd3f78_20270101",
+        "source_sha256": "ed9354c074b3e1605534ac07a644c77f44736fba723354573d31bcb1e76193bf"
+      }
+    ],
+    "rows": 120,
+    "sha256": "ed9354c074b3e1605534ac07a644c77f44736fba723354573d31bcb1e76193bf"
+  },
+  "fig4_secondary.csv": {
+    "inputs": [
+      {
+        "fields": [
+          "condition",
+          "gate",
+          "reference",
+          "candidate",
+          "baseline",
+          "tier",
+          "draws",
+          "n_layouts",
+          "rotations",
+          "edges_per_test",
+          "test_exposures",
+          "Cpair",
+          "Chit",
+          "common_ratios",
+          "f1_candidate",
+          "f1_baseline",
+          "f1_delta",
+          "f1_lo",
+          "f1_hi",
+          "loh_candidate",
+          "loh_baseline",
+          "loh_delta",
+          "loh_lo",
+          "loh_hi",
+          "loh_relative",
+          "loh_rel_lo",
+          "loh_rel_hi",
+          "J_candidate",
+          "J_baseline",
+          "J_delta",
+          "J_lo",
+          "J_hi",
+          "U_candidate",
+          "U_baseline",
+          "U_delta",
+          "U_lo",
+          "U_hi",
+          "rejected_candidate",
+          "rejected_baseline",
+          "rejected_delta",
+          "rejected_lo",
+          "rejected_hi",
+          "bad_candidate",
+          "bad_baseline",
+          "bad_delta",
+          "bad_lo",
+          "bad_hi",
+          "n_pred_candidate",
+          "n_pred_baseline",
+          "n_pred_delta",
+          "n_pred_lo",
+          "n_pred_hi",
+          "n_ref_candidate",
+          "n_ref_baseline",
+          "n_ref_delta",
+          "n_ref_lo",
+          "n_ref_hi",
+          "mac_Cpair_candidate",
+          "mac_Cpair_baseline",
+          "mac_Cpair_delta",
+          "mac_Cpair_lo",
+          "mac_Cpair_hi",
+          "mac_Chit_candidate",
+          "mac_Chit_baseline",
+          "mac_Chit_delta",
+          "mac_Chit_lo",
+          "mac_Chit_hi",
+          "phase_common_candidate",
+          "phase_common_baseline",
+          "phase_common_delta",
+          "phase_common_lo",
+          "phase_common_hi",
+          "amp_common_candidate",
+          "amp_common_baseline",
+          "amp_common_delta",
+          "amp_common_lo",
+          "amp_common_hi",
+          "dz_pp_Chit_candidate",
+          "dz_pp_Chit_baseline",
+          "dz_pp_Chit_delta",
+          "dz_pp_Chit_lo",
+          "dz_pp_Chit_hi",
+          "df_bins_Chit_candidate",
+          "df_bins_Chit_baseline",
+          "df_bins_Chit_delta",
+          "df_bins_Chit_lo",
+          "df_bins_Chit_hi",
+          "df_pct_Chit_candidate",
+          "df_pct_Chit_baseline",
+          "df_pct_Chit_delta",
+          "df_pct_Chit_lo",
+          "df_pct_Chit_hi",
+          "df_hz_Chit_candidate",
+          "df_hz_Chit_baseline",
+          "df_hz_Chit_delta",
+          "df_hz_Chit_lo",
+          "df_hz_Chit_hi",
+          "dz_pct_Chit_candidate",
+          "dz_pct_Chit_baseline",
+          "dz_pct_Chit_delta",
+          "dz_pct_Chit_lo",
+          "dz_pct_Chit_hi",
+          "phase_Chit_candidate",
+          "phase_Chit_baseline",
+          "phase_Chit_delta",
+          "phase_Chit_lo",
+          "phase_Chit_hi",
+          "amp_Chit_candidate",
+          "amp_Chit_baseline",
+          "amp_Chit_delta",
+          "amp_Chit_lo",
+          "amp_Chit_hi",
+          "pointwise_dual",
+          "role"
+        ],
+        "file": "decoupled_readout_diag.csv",
+        "filters": {
+          "gate": [
+            "3"
+          ]
+        },
+        "run": "v2b_7efd3f78_20270101",
+        "source_sha256": "4d0ffe2b8371f96349080f493e9d7061eb07c949986fca2296ffb1cfd3faa29f"
+      }
+    ],
+    "rows": 36,
+    "sha256": "8cc82361254d8edff8f69936a392f6dba2887a16d7b96b8e4795d8012d1b1904"
+  },
+  "fig4_sites.csv": {
+    "inputs": [
+      {
+        "fields": [
+          "panel",
+          "gate",
+          "spectra",
+          "method",
+          "baseline",
+          "uid",
+          "site",
+          "delta_f1",
+          "delta_matched",
+          "delta_unmatched",
+          "delta_loh_err",
+          "without_f1",
+          "without_matched",
+          "without_unmatched",
+          "without_loh_err",
+          "all_f1",
+          "all_matched",
+          "all_unmatched",
+          "all_loh_err"
+        ],
+        "file": "field_leave_one.csv",
+        "filters": {
+          "gate": [
+            "3"
+          ],
+          "method": [
+            "B11.s0"
+          ],
+          "spectra": [
+            "W",
+            "W+Mx+X"
+          ]
+        },
+        "run": "v4_qtf_7efd3f78_20270101",
+        "source_sha256": "6f05e5e488dca8530d9ca621016fde1802efc4f64fc2095b9a84c8d86b7979e7"
+      }
+    ],
+    "rows": 108,
+    "sha256": "2bb5d7e821d47954492b2200d7788539fb84085119bc99589accb0869b33c1d1"
+  },
+  "fig4_six.csv": {
+    "inputs": [
+      {
+        "fields": [
+          "method",
+          "gate",
+          "panel",
+          "spectra",
+          "metric",
+          "candidate",
+          "Wsingle",
+          "rule",
+          "limit",
+          "signed_margin",
+          "passed"
+        ],
+        "file": "frozen_6_inequalities.csv",
+        "filters": {
+          "gate": [
+            "3"
+          ]
+        },
+        "run": "v4_qtf_7efd3f78_20270101",
+        "source_sha256": "c43c33cdffd362d1ecabe62985e0f5b729e09f9bebfbe8e624702c73627bc3f9"
+      }
+    ],
+    "rows": 18,
+    "sha256": "8fd33741fffbbd2f351b2074b164350803359c3546c50dba82350a8728b5e950"
+  },
+  "fig4_x30.csv": {
+    "inputs": [
+      {
+        "fields": [
+          "cal",
+          "method",
+          "delta_pp",
+          "hi",
+          "passed",
+          "native_delta_pp",
+          "native_hi",
+          "native_passed",
+          "top1",
+          "top2",
+          "without_1_hi",
+          "without_2_hi",
+          "positive_mass_top2",
+          "impact_peak_bias",
+          "amp_change",
+          "weak_lost_count",
+          "weak_gain_count",
+          "raw_peak_bias",
+          "candidate_peak_bias",
+          "delta_direct",
+          "delta_modal",
+          "delta_weak_hits",
+          "delta_matched",
+          "delta_unmatched",
+          "n_worse"
+        ],
+        "file": "q_x30_risk.csv",
+        "filters": {},
+        "run": "v4_qtf_7efd3f78_20270101",
+        "source_sha256": "15e2ff7b6642e48a6629c8617f0c2c96e98db00367be6608e5bd6448101ab373"
+      }
+    ],
+    "rows": 9,
+    "sha256": "15e2ff7b6642e48a6629c8617f0c2c96e98db00367be6608e5bd6448101ab373"
+  },
+  "fig4_x30_partition.csv": {
+    "inputs": [
+      {
+        "fields": [
+          "cal",
+          "method",
+          "block",
+          "n",
+          "worse",
+          "contribution_pp",
+          "positive_pp",
+          "d_peak_bias",
+          "d_peak_error",
+          "d_direct",
+          "d_modal",
+          "d_U",
+          "d_J"
+        ],
+        "file": "q_x30_partition.csv",
+        "filters": {},
+        "run": "v4_qtf_7efd3f78_20270101",
+        "source_sha256": "5d09c39f91997872fb1cee228039c80e8288fc5648961c54c5708f95b7a791a5"
+      }
+    ],
+    "rows": 18,
+    "sha256": "5d09c39f91997872fb1cee228039c80e8288fc5648961c54c5708f95b7a791a5"
+  }
+}

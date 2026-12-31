@@ -1,0 +1,64 @@
+name: Independent review of closed zero-training evidence
+on:
+  push:
+    branches: [main]
+    paths:
+      - teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/validation_runs/v5c_closeout_20270101/MASTER_SEAL.json
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: Rebuild core intervals and audit the seven evidence nodes
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    env:
+      A: teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/validation_runs/v5c_closeout_20270101
+      OPENBLAS_NUM_THREADS: "1"
+      MKL_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/validation_plan_20261231/
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/post_v1_roadmap_20261231/
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/eth_multi_sensor/results/hit_segmentation.csv
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/validation_runs/v01_d38d028d_20261231/
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/validation_runs/v3b_7efd3f78_20270101/
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/validation_runs/v5a_7efd3f78_20270101/
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/validation_runs/v4_qtf_7efd3f78_20270101/
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/validation_runs/v2b_7efd3f78_20270101/
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/validation_runs/v5c_closeout_20270101/
+            /.github/workflows/v01-d38d028d.yml
+            /.github/workflows/v01-summary-d38d028d.yml
+            /.github/workflows/v3b-summary-7efd3f78.yml
+            /.github/workflows/closed-evidence-20270101.yml
+      - name: Verify exact revision and clean checkout
+        run: |
+          git pull --ff-only origin main
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          test -z "$(git status --porcelain)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Check every seal and replay paired intervals from compact tables
+        run: |
+          python -m pip install -q numpy==2.2.6
+          python -B "$A/master_audit.py"
+          test -z "$(git status --porcelain)"
+      - name: Preserve failure record
+        if: failure()
+        run: |
+          mkdir -p "$A"
+          if [ ! -f "$A/HOLD.json" ]; then
+            printf '{"stage":"V5c.ubuntu","sha":"%s","run_id":"%s","training":0,"model_updates":0,"third_specimen_sealed":true,"third_specimen_accessed":false}\n' "$GITHUB_SHA" "$GITHUB_RUN_ID" > "$A/HOLD.json"
+          fi
+      - if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: closed-review-hold
+          path: teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/validation_runs/v5c_closeout_20270101/HOLD.json

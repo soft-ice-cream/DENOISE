@@ -1,0 +1,143 @@
+{
+  "cases": [
+    [
+      "Raw",
+      1
+    ],
+    [
+      "Wsingle",
+      1
+    ],
+    [
+      "W-EBP",
+      1
+    ],
+    [
+      "Init-EBP",
+      1
+    ],
+    [
+      "SC-Tune.s0",
+      1
+    ],
+    [
+      "B11.s0",
+      1
+    ],
+    [
+      "Raw",
+      6
+    ],
+    [
+      "Wsingle",
+      6
+    ],
+    [
+      "W-EBP",
+      6
+    ],
+    [
+      "Init-EBP",
+      6
+    ],
+    [
+      "SC-Tune.s0",
+      6
+    ],
+    [
+      "B11.s0",
+      6
+    ],
+    [
+      "downstream",
+      6
+    ],
+    [
+      "Welch",
+      6
+    ]
+  ],
+  "code": {
+    "figpack.py": "247fa5b0d18e10aba2c19c7d793bcdbf851ed5a6ced504eaad66820a49a3d271",
+    "master_audit.py": "a71c26daad6fb014faad98b6e9b99c26a75fba989629e653187b1d32f43fbbc3",
+    "paper.py": "c2fda9152d8a707f7592de49d7e8f0a75aec721da155eecfbcf92628c440944e",
+    "provenance.json": "df45e11bafe3c79477de679fdd3defff75efb0feae7af7c09194c0348638e101",
+    "v5clock.py": "ec22ac13b487862f681df220ec91101c1b740d18481904d61cf19a76dbc7fe2f",
+    "v5close.py": "a3d5f18dfa6d7e56ab708aba12d5fab0e26e6273442034d12d4ed6af49f4f3aa"
+  },
+  "count": {
+    "LSFD": 55,
+    "pLSCF": 55,
+    "timed_Welch": 50,
+    "timed_identifications": 50,
+    "timed_single": 300,
+    "timed_six": 300,
+    "warmup_identifications": 5
+  },
+  "dependencies": {
+    ".github/workflows/closed-evidence-20270101.yml": "7e5dd12f4d0e86be8e382896cbef684bae714f8d7e7709710001176649c1716c",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/single.py": "3c778beed9ae3f225863cd134fb803c326d3f506ab38f8c3dc3188ee678d279b",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/eb_calib/eb_core.py": "a8f4ce7b989521903c0882e1a6c344aeaceb7e5e19bbfbf98e4dd870b351341a",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/eth_multi_sensor/eth_ref_check.py": "8f7f33efc9a53f83697e939479f81954c992f4ac90cca6f625793684eb620903",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/validation_runs/v01_d38d028d_20261231/channel.py": "e880e9803f03e913804277b11fbacde27c124e290f03c8164750a3027d357522",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/validation_runs/v01_d38d028d_20261231/d431.py": "24da57421b6f1025c2a34c3e989614b59896c3b3d67f4c625c54297108a07821",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/validation_runs/v3b_7efd3f78_20270101/v3_channel.py": "b2d14ae6abdc4d3476a8a5c0465719fb5dab3654bf2ec6c49e89b02f076f63a3",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/validation_runs/v5a_7efd3f78_20270101/phasekit.py": "ff4060fbe5d9c4b60c2df47fd3892698bb10c732eecd031d462ba19108382ce6"
+  },
+  "input": "ETH Phase 1 Test 01 impact 1, A or ABCDEF, causal pre-first Welch",
+  "model_updates": 0,
+  "order": [
+    5,
+    2,
+    10,
+    9,
+    3,
+    6,
+    12,
+    8,
+    11,
+    1,
+    13,
+    4,
+    0,
+    7
+  ],
+  "plan": "d38d028d46479fe63d2c90649469a1200508a432",
+  "psd": "0a82ec3a49ab2992fc5f0586af94c5ea800539bbfe9ee6b4aea514a7f7bc5e86",
+  "quiet": "329f697846526b4934c6cb0cf1d9cc8026862b770ee6c80711b92edc990744e3",
+  "raw": "a8d85ae228543a5d9d52a95e3340fcc530f237a28d6e411ac35650c10ba9449a",
+  "route": "7efd3f7885cbd0e0fb459aa4b77d5fd414009846",
+  "setup": {
+    "cpu": "12th Gen Intel(R) Core(TM) i7-12700KF",
+    "device": "CPU",
+    "gpu": "NVIDIA GeForce RTX 3070",
+    "logical_processors": 20,
+    "numpy": "2.2.6",
+    "platform": "Windows-10-10.0.26100-SP0",
+    "precision": "frozen FP32 networks, input/PSD FP64",
+    "python": "3.10.6",
+    "row_width": 1,
+    "scipy": "1.15.3",
+    "threads": 1,
+    "torch": "2.6.0+cu124"
+  },
+  "stage": "V5c",
+  "strict_single_channel": true,
+  "third_specimen_accessed": false,
+  "third_specimen_sealed": true,
+  "timed": 50,
+  "timing": "per-process, serial jobs, monotonic_ns",
+  "training": 0,
+  "v1": "04ac6dc7948c0581e8ce6133e0b5e46803c95521",
+  "v1_native_index": "72b51e1cbfb8b50256d980384842a29c2d6df719ad7e33eef2ce31e1caf43b2c",
+  "v1_response": {
+    "B11.s0": "c12348bf8ae8b3e8db6e8fc2609e25e12518a18ee506846513f4cca4857b2483",
+    "Init-EBP": "5381a4bf9c1ad1f6dc34bb70190bcc8f59907c3ed70b72b2f5fb101e38336d37",
+    "Raw": "f8ea3d16d0c56e7da9e491b90a2250a6ea49034c31a71d4f1dad9c5358dca6c0",
+    "SC-Tune.s0": "f4be9f7175a79db0f090644e7e866a3cc2da616c3e44d7cce44eed3bd22dcc5b",
+    "W-EBP": "661c427aa63cd4c8fb497cf195a039ed57c5b4b6efeb1c03b01c963949b32a41",
+    "Wsingle": "5c1c609fb4c2dac5b00a6c94c7ec2b26f349bc666374794d01e58b74fb0b6646"
+  },
+  "v3b": "dcdb0e55a45c9be01144b061e350225d9b81d702",
+  "warmups": 5
+}

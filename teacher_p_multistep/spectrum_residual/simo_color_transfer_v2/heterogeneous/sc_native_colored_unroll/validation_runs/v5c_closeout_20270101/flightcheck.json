@@ -1,0 +1,52 @@
+{
+  "input_verified": true,
+  "model_updates": 0,
+  "network_proof": "6a26f64442a9dedc6013d08565a725a10dad6b2f39679d0176902ed7d45c6091",
+  "one_case_counted": true,
+  "passed": true,
+  "pilot": {
+    "LSFD": 0,
+    "baseline_MB": 502.747136,
+    "files": {
+      "timing/5.csv": "a5a11d7311e088a22b11d130d079b765a2fa4f26e63e67b70f50bcf3b76f3785"
+    },
+    "first_row": "41bfe2ee0ba89f93af9a2a4cb33cb2c0635803ef58f4faad2deb426610198278",
+    "first_warmup_ms": 44.24,
+    "id": 5,
+    "method": "B11.s0",
+    "output": "41bfe2ee0ba89f93af9a2a4cb33cb2c0635803ef58f4faad2deb426610198278",
+    "pLSCF": 0,
+    "part": "timing",
+    "peak_MB": 516.415488,
+    "seconds": 5.7211219,
+    "setup_ms": 3547.5504,
+    "stage_snapshot": "69c77d004e569510d8b15530b9636c3c759d51ef909f64b86a1ecb7e6a6f727e",
+    "threads": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "v1_response": null,
+    "width": 1
+  },
+  "plan": "d38d028d46479fe63d2c90649469a1200508a432",
+  "route": "7efd3f7885cbd0e0fb459aa4b77d5fd414009846",
+  "scope": {
+    "LSFD": 55,
+    "pLSCF": 55,
+    "timed_Welch": 50,
+    "timed_identifications": 50,
+    "timed_single": 300,
+    "timed_six": 300,
+    "warmup_identifications": 5
+  },
+  "serial_only": true,
+  "single_channel_recheck": "b0d47565dfa9449cbf5d2044b6bebe42e6c2500a57e1b556ffee6b743474baf7",
+  "strict_single_channel": true,
+  "third_specimen_accessed": false,
+  "third_specimen_sealed": true,
+  "training": 0,
+  "v1": "04ac6dc7948c0581e8ce6133e0b5e46803c95521",
+  "v3b": "dcdb0e55a45c9be01144b061e350225d9b81d702"
+}

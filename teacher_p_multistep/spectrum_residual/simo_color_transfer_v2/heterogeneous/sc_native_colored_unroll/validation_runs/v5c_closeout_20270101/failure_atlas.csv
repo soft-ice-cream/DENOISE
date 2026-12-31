@@ -1,0 +1,43 @@
+source,key,criterion,value,unit,evidence
+ETH H5,L15,worst layout f1,-0.44614776655355826,pp,fig1_layouts.csv
+ETH H5,L09,named layout f1,12.450472146367098,pp,fig1_layouts.csv
+ETH H5,L15,worst layout loh,-0.050711129220146034,LOH,fig1_layouts.csv
+ETH H5,L09,named layout loh,-0.10314071376723594,LOH,fig1_layouts.csv
+ETH W5,L16,worst layout f1,-5.154984105064969,pp,fig1_layouts.csv
+ETH W5,L15,named layout f1,-1.2566756200138869,pp,fig1_layouts.csv
+ETH W5,L09,named layout f1,3.8924664181031687,pp,fig1_layouts.csv
+ETH W5,L16,worst layout loh,-0.009237587128055835,LOH,fig1_layouts.csv
+ETH W5,L15,named layout loh,-0.02411263626018295,LOH,fig1_layouts.csv
+ETH W5,L09,named layout loh,-0.06086821914125318,LOH,fig1_layouts.csv
+ETH H10,L16,worst layout f1,-2.546776117385761,pp,fig1_layouts.csv
+ETH H10,L15,named layout f1,-2.2021196917813413,pp,fig1_layouts.csv
+ETH H10,L09,named layout f1,10.136009519885775,pp,fig1_layouts.csv
+ETH H10,L15,worst layout loh,0.020888414861193527,LOH,fig1_layouts.csv
+ETH H10,L09,named layout loh,-0.058775200929143234,LOH,fig1_layouts.csv
+ETH native A minus S,L09,worst layout f1,-8.327509531356698,pp,V3b decision.json / family
+ETH native A minus S,L09,worst layout loh,0.17598379564724345,relative_FRF,V3b decision.json / family
+ETH native B minus S,L09,worst layout f1,-0.7330007280037582,pp,V3b decision.json / family
+ETH native B minus S,L06,worst layout loh,0.00013318374755850914,relative_FRF,V3b decision.json / family
+T W B11.s0,M4,worst vs Wsingle f1,-11.455711471191343,pp,V4 field_leave_one.csv
+T W B11.avg,M4,worst vs Wsingle f1,-13.688322914329099,pp,V4 field_leave_one.csv
+T W B11.s0,M3-M5,worst vs Wsingle unmatched,2.3333333333333335,U,V4 field_leave_one.csv
+T W B11.avg,M3-M5,worst vs Wsingle unmatched,2.3333333333333335,U,V4 field_leave_one.csv
+F B11.s0,uid=7,lowest delta F1 vs SC-Tune.s0,-15.711549767105204,pp,V4 field_leave_one.csv
+Q X30 L4 B11.s0,80704 / 80708,full forecast upper 95,5.187808742890952,%,V4 q_x30_influence.csv
+Q X30 L16 B11.s0,80706 / 80704,full forecast upper 95,6.646463386289868,%,V4 q_x30_influence.csv
+Q X30 L16 B11.avg,80706 / 80703,full forecast upper 95,5.179702580053964,%,V4 q_x30_influence.csv
+Q X30 Hot B11.s1,80706 / 80708,full forecast upper 95,6.463527754026798,%,V4 q_x30_influence.csv
+V5a removed B11.s0,P071 W O 668.451 Hz,MAC of unassigned root in target window,0.42336173074536176,MAC,V5a target_pairs.csv
+V5a removed B11.s0,P125 Mx O 656.338 Hz,MAC of unassigned root in target window,0.30331684937693987,MAC,V5a target_pairs.csv
+V5a removed B11.s0,P118 Mx V 659.385 Hz,MAC of unassigned root in target window,0.2938088662762383,MAC,V5a target_pairs.csv
+V5a removed B11.s0,P004 X O 651.868 Hz,MAC of unassigned root in target window,0.22081945453999288,MAC,V5a target_pairs.csv
+V5a removed B11.s0,P094 Mx V 657.570 Hz,MAC of unassigned root in target window,0.1674305480937183,MAC,V5a target_pairs.csv
+V5a removed B11.s0,P036 W O 653.072 Hz,MAC of unassigned root in target window,0.15134116677236006,MAC,V5a target_pairs.csv
+V5a removed B11.s0,P063 X O 667.973 Hz,MAC of unassigned root in target window,0.1273450181958212,MAC,V5a target_pairs.csv
+V5a removed B11.s0,P078 X V 678.130 Hz,MAC of unassigned root in target window,0.11824581954184697,MAC,V5a target_pairs.csv
+V5a removed B11.s0,P079 W O 673.867 Hz,MAC of unassigned root in target window,0.11449551118866912,MAC,V5a target_pairs.csv
+V5a removed B11.s0,P052 W O 657.179 Hz,MAC of unassigned root in target window,0.08419386698325627,MAC,V5a target_pairs.csv
+V5a removed B11.s0,P044 Mx V 658.379 Hz,MAC of unassigned root in target window,0.07668025216698007,MAC,V5a target_pairs.csv
+V5a removed B11.s0,P094 W V 657.570 Hz,MAC of unassigned root in target window,0.049189677383575534,MAC,V5a target_pairs.csv
+V5a isolated,W,highest removed-window FPR,0.0,%,fig3_target.csv
+V5a near,Mx,highest removed-window FPR,4.6875,%,fig3_target.csv

@@ -1,0 +1,235 @@
+{
+  "figures_sha256": "d6b2f7a8379804d752d50f5ad248f4b01d2a49b2355c9852e6b88bf1d9f060b2",
+  "final_check": "master_audit.py; sparse Ubuntu checkout; no models or native inputs",
+  "ledger": {
+    "count_basis": "Per archived counters. One sweep across orders per pLSCF. Gate LSFD, fixed/decoupled solves, pilots and V5c warmups counted once; reuse excluded.",
+    "current_four_phases": {
+      "LSFD": 113295,
+      "pLSCF": 56023,
+      "regular_LSFD": 101007,
+      "secondary_LSFD": 12288,
+      "training_steps": 0
+    },
+    "nodes": {
+      "V0": {
+        "LSFD": 89192,
+        "pLSCF": 44700,
+        "regular_LSFD": 89192,
+        "secondary_LSFD": 0,
+        "training_steps": 0
+      },
+      "V1": {
+        "LSFD": 542080,
+        "pLSCF": 31360,
+        "regular_LSFD": 58240,
+        "secondary_LSFD": 483840,
+        "training_steps": 0
+      },
+      "V2b_V2c": {
+        "LSFD": 51200,
+        "pLSCF": 19456,
+        "regular_LSFD": 38912,
+        "secondary_LSFD": 12288,
+        "training_steps": 0
+      },
+      "V3b": {
+        "LSFD": 59488,
+        "pLSCF": 3424,
+        "regular_LSFD": 6848,
+        "secondary_LSFD": 52640,
+        "training_steps": 0
+      },
+      "V4": {
+        "LSFD": 20056,
+        "pLSCF": 15520,
+        "regular_LSFD": 20056,
+        "secondary_LSFD": 0,
+        "training_steps": 0
+      },
+      "V5a": {
+        "LSFD": 41984,
+        "pLSCF": 20992,
+        "regular_LSFD": 41984,
+        "secondary_LSFD": 0,
+        "training_steps": 0
+      },
+      "V5c": {
+        "LSFD": 55,
+        "pLSCF": 55,
+        "regular_LSFD": 55,
+        "secondary_LSFD": 0,
+        "training_steps": 0
+      }
+    },
+    "parts": {
+      "V0b_proof": {
+        "LSFD": 16,
+        "pLSCF": 16,
+        "regular_LSFD": 16,
+        "secondary_LSFD": 0,
+        "training_steps": 0
+      },
+      "V0c_ETH": {
+        "LSFD": 46744,
+        "pLSCF": 23468,
+        "regular_LSFD": 46744,
+        "secondary_LSFD": 0,
+        "training_steps": 0
+      },
+      "V0c_QTF_base": {
+        "LSFD": 3888,
+        "pLSCF": 1944,
+        "regular_LSFD": 3888,
+        "secondary_LSFD": 0,
+        "training_steps": 0
+      },
+      "V0c_QTF_live": {
+        "LSFD": 38544,
+        "pLSCF": 19272,
+        "regular_LSFD": 38544,
+        "secondary_LSFD": 0,
+        "training_steps": 0
+      },
+      "V1": {
+        "LSFD": 542080,
+        "pLSCF": 31360,
+        "regular_LSFD": 58240,
+        "secondary_LSFD": 483840,
+        "training_steps": 0
+      },
+      "V2b_V2c": {
+        "LSFD": 51200,
+        "pLSCF": 19456,
+        "regular_LSFD": 38912,
+        "secondary_LSFD": 12288,
+        "training_steps": 0
+      },
+      "V3b": {
+        "LSFD": 59488,
+        "pLSCF": 3424,
+        "regular_LSFD": 6848,
+        "secondary_LSFD": 52640,
+        "training_steps": 0
+      },
+      "V4": {
+        "LSFD": 20056,
+        "pLSCF": 15520,
+        "regular_LSFD": 20056,
+        "secondary_LSFD": 0,
+        "training_steps": 0
+      },
+      "V5a_noiseless": {
+        "LSFD": 512,
+        "pLSCF": 256,
+        "regular_LSFD": 512,
+        "secondary_LSFD": 0,
+        "training_steps": 0
+      },
+      "V5a_scored": {
+        "LSFD": 41472,
+        "pLSCF": 20736,
+        "regular_LSFD": 41472,
+        "secondary_LSFD": 0,
+        "training_steps": 0
+      },
+      "V5c": {
+        "LSFD": 55,
+        "pLSCF": 55,
+        "regular_LSFD": 55,
+        "secondary_LSFD": 0,
+        "training_steps": 0
+      }
+    },
+    "whole_chain": {
+      "LSFD": 804055,
+      "pLSCF": 135507,
+      "regular_LSFD": 255287,
+      "secondary_LSFD": 548768,
+      "training_steps": 0
+    }
+  },
+  "model_updates": 0,
+  "nodes": {
+    "V0": {
+      "decision_file": "V0.json",
+      "decision_sha256": "3d469e46000b6e20179b9558df2e648134fff195025bf5bfd494f79f847dc7d2",
+      "members": 89,
+      "run": "v01_d38d028d_20261231",
+      "seal_sha256": "65fe58e760d4d2b72b85e53380403b45c50df460052aa850c5ad8d8222ad8456",
+      "shared_seal": "V1"
+    },
+    "V1": {
+      "decision_file": "decision.json",
+      "decision_sha256": "1f53ed8ea1572dc017cab57e4d1c9855d0bc32f6bda90c545d6af0f9a34ac829",
+      "members": 89,
+      "run": "v01_d38d028d_20261231",
+      "seal_sha256": "65fe58e760d4d2b72b85e53380403b45c50df460052aa850c5ad8d8222ad8456",
+      "shared_seal": null
+    },
+    "V2b_V2c": {
+      "decision_file": "decision.json",
+      "decision_sha256": "587206859d63987c7abcf23238f24e2799e370cf1907ba8f0d4c12932172c580",
+      "members": 24,
+      "run": "v2b_7efd3f78_20270101",
+      "seal_sha256": "400f5ae880f29725c9198da65f9a9f005998e3eb5408295d7272864a464f45af",
+      "shared_seal": null
+    },
+    "V3b": {
+      "decision_file": "decision.json",
+      "decision_sha256": "29d2871de91979b5292bdf656e5242029b24642cc241f98ddb08e97425d6d198",
+      "members": 42,
+      "run": "v3b_7efd3f78_20270101",
+      "seal_sha256": "aa04ea28f48536cd40dcb37ef4b3f8992b9456cb0dd685c352b080623697001d",
+      "shared_seal": null
+    },
+    "V4": {
+      "decision_file": "decision.json",
+      "decision_sha256": "d1d7bb62060c6d16769a93cb1f904df5c1a8926a74a4452b5d47c7630b7855f5",
+      "members": 44,
+      "run": "v4_qtf_7efd3f78_20270101",
+      "seal_sha256": "52fc1c3692f4d82f5ed5fd56d05be1cae9ebda8a0355018f13dc87050db704bb",
+      "shared_seal": null
+    },
+    "V5a": {
+      "decision_file": "decision.json",
+      "decision_sha256": "75c592f1fe0ce20baa28aa34bd454fcb908de9823b13abc908fd6dc9f1d871a8",
+      "members": 25,
+      "run": "v5a_7efd3f78_20270101",
+      "seal_sha256": "ba7adbb46e3672e0999c40196dafcabc2cf6b51a24a293eb38d1098225d553f2",
+      "shared_seal": null
+    },
+    "V5c": {
+      "decision_file": "decision.json",
+      "decision_sha256": "d53c5bc8c82f1dfe8d858841eebe340910a804c6e15d313b2b75c702e1b9004b",
+      "members": 44,
+      "run": "v5c_closeout_20270101",
+      "seal_sha256": "e64f3e0337fcc30ad9e4a6867ff987982eae21f0375e870c38ce31d36c605157",
+      "shared_seal": null
+    }
+  },
+  "paper_sha256": "81f96267911fe92411a025e04717312adaf28179c0965e80b1016a62f9c6575a",
+  "plan": "d38d028d46479fe63d2c90649469a1200508a432",
+  "plan_tree": "071f43b870486d5ddf6b732fe8f59e83b236af68",
+  "release_identifier": "V5c is anchored by the containing Git commit",
+  "report_sha256": "01a34cf76a892dbeeda769b43b2d629ec457a3c4476c67a665efaa287b3cdc6b",
+  "roadmap_tree": "743372f32f8b5e3410fa86b1410c77666d82c3ad",
+  "route": "7efd3f7885cbd0e0fb459aa4b77d5fd414009846",
+  "source_commits": {
+    "V0": "04ac6dc7948c0581e8ce6133e0b5e46803c95521",
+    "V1": "04ac6dc7948c0581e8ce6133e0b5e46803c95521",
+    "V2b_V2c": "96b9166cb315d8ec32261031963346a3d4cd1237",
+    "V3b": "dcdb0e55a45c9be01144b061e350225d9b81d702",
+    "V4": "721f5c75f073b5443019749c88e42f20a60bf448",
+    "V5a": "d3fdb91df8efe23ebab296e877be9e1bb1af7740"
+  },
+  "stage": "V5c",
+  "status": "STOP_FOR_REVIEW",
+  "strict_single_channel": true,
+  "third_specimen_accessed": false,
+  "third_specimen_sealed": true,
+  "training": 0,
+  "training_steps": 0,
+  "v1": "04ac6dc7948c0581e8ce6133e0b5e46803c95521",
+  "v3b": "dcdb0e55a45c9be01144b061e350225d9b81d702",
+  "workflow_sha256": "7e5dd12f4d0e86be8e382896cbef684bae714f8d7e7709710001176649c1716c"
+}
