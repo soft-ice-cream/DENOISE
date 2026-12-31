@@ -1,0 +1,5 @@
+design,n,tests,rotations_per_test,per_hit_reference,per_hit_pool,per_hit_held,edges_per_test,edges_per_condition_and_method,unique_reference_sets,unique_small,unique_large,allowed_LOH
+D431,8,32,280,140,105,35,1680,53760,70,8,28,1
+D440,8,32,70,35,35,0,420,13440,70,28,70,0
+D341,8,32,280,105,140,35,1680,53760,56,28,70,1
+D441,9,4,630,280,280,70,3780,15120,126,36,126,1

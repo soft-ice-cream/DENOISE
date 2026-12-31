@@ -1,0 +1,365 @@
+{
+  "schema": 1,
+  "title": "少锤实验模态识别补充验证协议",
+  "status": "proposed_for_review",
+  "as_of": "2026-12-31",
+  "historical_commit": "b2849c6e48d0bcfcbe96e2874ca73fb39c5caeb6",
+  "eth_release_commit": "db3c865ffc92e48943bdd6e50f212bbea1be7029",
+  "scope": {
+    "this_delivery": "design_only",
+    "training": 0,
+    "model_calls": 0,
+    "third_specimen_sealed": true,
+    "third_specimen_accessed": false,
+    "auto_unseal": false,
+    "auto_train": false
+  },
+  "candidate": {
+    "backbone": "B2-TimeOnly",
+    "learned_parameters": 162628,
+    "checkpoint": "step25000-ema",
+    "endpoint": "outZ",
+    "mode": "A",
+    "chain": "B11",
+    "primary_seed_new_comparisons": 0,
+    "replication_seed": 1,
+    "historical_mean": "equal_scores_only",
+    "network_inputs": [
+      "y_2048",
+      "same_channel_psd_1025"
+    ],
+    "strict_single_channel": true
+  },
+  "locked": {
+    "fft_norm": "ortho",
+    "primary_gate": 3,
+    "diagnostic_gate": 4,
+    "mac_min": 0.8,
+    "eth": {
+      "healthy_tests": [
+        1,
+        32
+      ],
+      "sample_rate_hz": 100,
+      "points": 2048,
+      "band_hz": [
+        0.8,
+        20
+      ],
+      "orders": [
+        8,
+        40,
+        2
+      ],
+      "window": "exp20",
+      "duration_s": 20.48,
+      "link_bins": 1,
+      "match_bins": 2,
+      "reference_centers_hz": [
+        1.7,
+        2.58,
+        4.17,
+        6.3
+      ],
+      "ratios": [
+        "C/A",
+        "D/B",
+        "E/A",
+        "F/B"
+      ],
+      "native_psd": "first_pretrigger_Welch_256_128",
+      "stress_psd": "single.scalar_L4",
+      "historical_noise_seed": 20261230,
+      "extra_tests": [
+        4,
+        29,
+        30,
+        31
+      ],
+      "prior_scored_tests": [
+        9,
+        15,
+        26
+      ]
+    },
+    "qtf": {
+      "panels": [
+        "Q",
+        "T",
+        "F"
+      ],
+      "db": 5,
+      "cal": "L4",
+      "spectra": [
+        "W",
+        "Mx",
+        "X"
+      ],
+      "separate_appendix": [
+        "R"
+      ],
+      "baseline_names": [
+        "Wsingle",
+        "SC-MC"
+      ],
+      "max_abs_error_pp_exclusive": 0.05,
+      "strict_gate_conditions_file": "../research_review_20261231/results/b2_margins.csv"
+    },
+    "q_guard": {
+      "spectra": [
+        "Mx",
+        "X"
+      ],
+      "conditions": [
+        "Added20_L16",
+        "Added30_L16",
+        "Added30_L4",
+        "Added30_Hot",
+        "Probe30_L16"
+      ],
+      "clusters": 12,
+      "limits": {
+        "f1_lower_pp": -1,
+        "weak_lower_pp": -2,
+        "energy_upper_ratio": 1.05,
+        "forecast_upper_pct": 5
+      }
+    },
+    "invariants": {
+      "neighbor_change": 0,
+      "isolated_same_width": 0,
+      "off_row_gradient_b2": 0,
+      "permutation_error": 0,
+      "odd_max": 0,
+      "scale_factors": [
+        -3.7,
+        0.001,
+        1000
+      ],
+      "relative_scale_exclusive": 0.00001,
+      "unpadded_single_vs_batch_exclusive": 0.000001,
+      "zero_psd_error": 0,
+      "mixed_zero_max": 0,
+      "probe_gamma": 0,
+      "probe_error": 0
+    }
+  },
+  "planned": {
+    "contrasts": {
+      "screening_primary": {
+        "design": "D431",
+        "arm": "B11.s0",
+        "K": 1,
+        "baseline": "Raw",
+        "base_K": 2,
+        "db": 5,
+        "spectrum": "HetColor",
+        "repeats": "fresh4",
+        "endpoints": [
+          "lower_delta_F1_pp>0",
+          "upper_delta_LOH_abs<0"
+        ],
+        "strict_both": true
+      },
+      "secondaries": [
+        "Raw at same K",
+        "Wsingle at same K",
+        "SC-Tune at same K",
+        "B01 at same seed and K",
+        "B11.s1 replication",
+        "D440 K2 vs Raw4 F1 only and modal metrics",
+        "D341 K2 vs Raw4 with LOH",
+        "D441 all nine hits sensitivity"
+      ],
+      "phase_primary": "Cpair_common_ratio_keys",
+      "phase_sensitivity": [
+        "Chit",
+        "all_fixed_poles",
+        "reference_component_at_least_0.05_max",
+        "reference_component_at_least_0.01_max"
+      ],
+      "conditions": [
+        [
+          "HetColor",
+          5
+        ],
+        [
+          "Mx",
+          5
+        ],
+        [
+          "W",
+          5
+        ],
+        [
+          "HetColor",
+          10
+        ],
+        [
+          "Mx",
+          10
+        ],
+        [
+          "W",
+          10
+        ]
+      ],
+      "fresh_noise_seeds": [
+        2026123101,
+        2026123102,
+        2026123103,
+        2026123104
+      ],
+      "core_designs": [
+        "native",
+        "HetColor5_historical",
+        "HetColor5_fresh4"
+      ],
+      "full_arms": [
+        "Raw",
+        "Wsingle",
+        "SC-Tune.s0",
+        "SC-Tune.s1",
+        "B00.s0",
+        "B00.s1",
+        "B01.s0",
+        "B01.s1",
+        "B10.s0",
+        "B10.s1",
+        "B11.s0",
+        "B11.s1",
+        "Init-EBP",
+        "W-EBP"
+      ],
+      "extended_arms": [
+        "Raw",
+        "Wsingle",
+        "SC-Tune.s0",
+        "SC-Tune.s1",
+        "B01.s0",
+        "B01.s1",
+        "B11.s0",
+        "B11.s1"
+      ]
+    },
+    "rotations": [
+      {
+        "id": "D431",
+        "n": 8,
+        "ref": 4,
+        "pool": 3,
+        "held": 1,
+        "small": 1,
+        "large": 2,
+        "tests": 32,
+        "role": "primary"
+      },
+      {
+        "id": "D440",
+        "n": 8,
+        "ref": 4,
+        "pool": 4,
+        "held": 0,
+        "small": 2,
+        "large": 4,
+        "tests": 32,
+        "role": "secondary_no_LOH"
+      },
+      {
+        "id": "D341",
+        "n": 8,
+        "ref": 3,
+        "pool": 4,
+        "held": 1,
+        "small": 2,
+        "large": 4,
+        "tests": 32,
+        "role": "secondary_with_LOH"
+      },
+      {
+        "id": "D441",
+        "n": 9,
+        "ref": 4,
+        "pool": 4,
+        "held": 1,
+        "small": 2,
+        "large": 4,
+        "tests": 4,
+        "role": "nine_hit_sensitivity"
+      }
+    ],
+    "stats": {
+      "bootstrap_seed": 298021,
+      "draws": 4000,
+      "ci_quantiles": [
+        0.025,
+        0.975
+      ],
+      "primary_unit": "layout16",
+      "sensitivities": [
+        "test32",
+        "exact28",
+        "omit3_tests29",
+        "omit3_layout13",
+        "leave_one_layout_out"
+      ],
+      "screening_family_size": 12,
+      "missing": "NA_with_reasons",
+      "k8_disjoint_loh": false,
+      "empty_reference": "hold_F1_claim",
+      "reference_quality_diagnostic": {
+        "main_coverage_min": 0.9,
+        "native_four_vs_four_mean_f1_min_pct": 80
+      }
+    },
+    "proposed_tolerances": {
+      "engineering_approval": false,
+      "for": "relative replacement only, all endpoints must pass",
+      "f1_lower_pp": -1,
+      "loh_relative_upper_pct": 5,
+      "unmatched_upper_per_fit": 0.3,
+      "rejected_upper_per_fit": 0.1,
+      "mac_lower": -0.01,
+      "common_phase_upper_deg": 2,
+      "common_amplitude_upper_dB": 0.25,
+      "common_frequency_error_upper_bins": 0.1,
+      "common_damping_abs_error_upper_pp": 0.05,
+      "common_support_min": 0.8
+    },
+    "sensitivity_psd_multipliers": [
+      0,
+      0.5,
+      1,
+      2
+    ],
+    "field": {
+      "schedule_seed": 2026123120,
+      "schedule_kind": "hypothetical_development_slots_only",
+      "schedule_key": "seed|slot|layout|axis|purpose|event",
+      "pilot_new_development_structures": 3,
+      "layouts_per_structure": 4,
+      "axes_per_layout": 2,
+      "minimum_hits_for_8v8_plus_holdout": 17,
+      "preferred_roles": [
+        8,
+        8,
+        4
+      ],
+      "paired_sd_pp": [
+        2,
+        4,
+        6
+      ],
+      "distances_to_boundary_pp": [
+        1,
+        2,
+        4
+      ],
+      "power": [
+        0.8,
+        0.9
+      ],
+      "alpha_one_sided": 0.025
+    }
+  }
+}

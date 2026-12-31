@@ -1,0 +1,65 @@
+{
+  "auto_train": false,
+  "auto_unseal": false,
+  "checkpoint_files_opened": 0,
+  "design_code_sha256": "fb1844791de3851085de603c342d1c8dd327bcc2b197f0dd77f29826aaa86048",
+  "distinct_layouts": 16,
+  "historical_commit": "b2849c6e48d0bcfcbe96e2874ca73fb39c5caeb6",
+  "model_calls": 0,
+  "nested_balance": true,
+  "prior_ETH_release_calls": {
+    "LSFD": 46744,
+    "pLSCF": 23468
+  },
+  "projected_ETH_calls_excluding_replay_fixed_poles_and_QTF": {
+    "LSFD": 708568,
+    "pLSCF": 356552
+  },
+  "projected_V1_fixed_pole_extra_LSFD": 241920,
+  "projected_field_pilot_valid_hits": 480,
+  "raw_waveforms_read": 0,
+  "role_intersections": 0,
+  "sources_sha256": {
+    "FULL25K_SEAL.json": "9056937803b0b4ca3adc00284e0e8990363a960227955a14230b44cf6a04dabc",
+    "eb_calib/EB_CALIB_SEAL.json": "0817eb74022e98df5834ac03740468a94883436ab0f2a9cc4cce73e04b277886",
+    "eb_calib/results/invariants.json": "014e95e9ae8c14476edff99da9254a39368b1968f92fdc96736862689ca9cf4a",
+    "eth_multi_sensor/ETH_MULTI_SENSOR_SEAL.json": "396be60c9d7823c88a1d0b399425dcebd56357e772118c23af9b0ca5ebf6929d",
+    "eth_multi_sensor/results/hit_segmentation.csv": "83ff02650455a6de9a7f635cc8212efaebcf9f9929a248e5655a1b1b6ca30c40",
+    "eth_multi_sensor/results/schema_audit.json": "230da55a5dd02d24e7b2f4ff1dc555964c44f0d94cd90c6774fc7c57b4329542",
+    "research_review_20261231/results/audit.json": "772265273b563dd1306ef7d4b16d940df6a093ac209d201da09f7c7fe1530507",
+    "research_review_20261231/results/b2_margins.csv": "8cd5f8e67430cc333bb71ca40ea62af259a9570e93c620582e3605c27f5e883a",
+    "research_review_20261231/results/eth_gate3_tests.csv": "480e9482e4a01e298245665b99b43f830cb4d749e5daca10d39223dc2dcb2570",
+    "validation_plan_20261231/protocol.json": "12f7870a0dee3fc58001d7ba7707e4a20e5655fd808614e9303a9a920603388f"
+  },
+  "staged_rotations": 1260,
+  "status": "design_checked_no_study_run",
+  "study_evidence_generated": false,
+  "tables_sha256": {
+    "eth_layouts.csv": "495bd7ff48ba50d2b3079dd03dc98f9408d06b43fe8608bc500ca9da3051c9d9",
+    "eth_splits.csv": "4e9bd1951f83a688f7cf3fc34d97e85ac5bb32648837001c355df73e6850a045",
+    "field_roles.csv": "1de5af721401cf44b4d2f7002cd05f46d59204b9e5b4a76e8ace95541bac1476",
+    "historical_spread.csv": "275df08ad15b628235db288181315460610f23e0e971a66b5bf3c5a14c21c3b5",
+    "sample_size_scenarios.csv": "6f90e4b09ee857c6c8df1043cb56bbc67ff32a3a59a825c024539f26114d6e02",
+    "split_counts.csv": "90a123ee75db312df889c5550ebf3f5c79d36bcbc088f5acf46740fe47874d69",
+    "workload.csv": "0ec25e3f1130d99b3f4663fe4276ff01596f755afc3392a1f27e6c8709d6fffd"
+  },
+  "tests": 32,
+  "third_specimen_accessed": false,
+  "third_specimen_sealed": true,
+  "this_delivery": "design_only",
+  "training": 0,
+  "weight_ids_from_historical_manifests": {
+    "0": {
+      "file": "results/full25k/B2-TimeOnly-s0-step25000-ema.pt",
+      "seed": 0,
+      "sha256": "85693d9c1bc210dc5e7da8ec5fb3b87266f4204aefb68b2afd26beac9712abc8",
+      "step": 25000
+    },
+    "1": {
+      "file": "results/full25k/B2-TimeOnly-s1-step25000-ema.pt",
+      "seed": 1,
+      "sha256": "381dafd0566574e16836b6e1b4d84f1ddd63f94872d60dbf6f8928d078f5f066",
+      "step": 25000
+    }
+  }
+}

@@ -1,0 +1,13 @@
+reference,spectrum,db,K,raw_K,seed,layouts,old_mean_gap_pp,old_layout_sd_pp,approximate_95_half_width_pp
+historical_overlap,native,0,1,1,0,16,-3.797416,4.995208,2.447652
+historical_overlap,native,0,1,1,1,16,-3.641457,4.162295,2.039525
+historical_overlap,HetColor,5,1,2,0,16,7.719462,4.798000,2.351020
+historical_overlap,HetColor,5,1,2,1,16,8.578175,4.253063,2.084001
+historical_overlap,HetColor,5,1,4,0,16,0.250065,3.051301,1.495137
+historical_overlap,HetColor,5,1,4,1,16,1.108779,2.919281,1.430448
+historical_overlap,HetColor,5,2,4,0,16,2.571700,4.860303,2.381549
+historical_overlap,HetColor,5,2,4,1,16,2.723794,4.365037,2.138868
+historical_overlap,HetColor,5,2,8,0,16,-0.351513,4.707354,2.306603
+historical_overlap,HetColor,5,2,8,1,16,-0.199419,4.205822,2.060853
+historical_overlap,Mx,5,1,4,0,16,5.689021,5.285238,2.589767
+historical_overlap,Mx,5,1,4,1,16,6.168409,5.234100,2.564709
