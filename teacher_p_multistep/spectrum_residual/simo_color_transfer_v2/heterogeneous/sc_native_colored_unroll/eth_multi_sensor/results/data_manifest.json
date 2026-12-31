@@ -1,0 +1,268 @@
+{
+  "training": 0,
+  "third_specimen_sealed": true,
+  "third_specimen_accessed": false,
+  "model_calls": 0,
+  "stage": "A",
+  "doi": "10.5281/zenodo.15516419",
+  "downloads": {
+    "LabStructure_DynamicTestData.zip": {
+      "url": "https://zenodo.org/records/15516419/files/LabStructure_DynamicTestData.zip?download=1",
+      "md5": "1058d5c7cb370d0b9139ece36929ca0b",
+      "sha256": "61df61b0171bc2b7d4e557514164533acd112f7e5aa54ca2e9af5a78cefdd4d7",
+      "bytes": 497238336
+    },
+    "LabStructure_DynamicTestsOverview_DatasetGuide.pdf.pdf": {
+      "url": "https://zenodo.org/records/15516419/files/LabStructure_DynamicTestsOverview_DatasetGuide.pdf.pdf?download=1",
+      "md5": "9bc38813d874774fe9223fc1b1fca7b9",
+      "sha256": "9c1a8236329d5562c7d3458aea8acfd86b0eeba004a653545fa9910bb7a1bb92",
+      "bytes": 1690699
+    }
+  },
+  "frozen_sha256": {
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/results/full25k/B2-TimeOnly-s0-step25000-ema.pt": "85693d9c1bc210dc5e7da8ec5fb3b87266f4204aefb68b2afd26beac9712abc8",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/results/full25k/B2-TimeOnly-s1-step25000-ema.pt": "381dafd0566574e16836b6e1b4d84f1ddd63f94872d60dbf6f8928d078f5f066",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/eb_calib/eb_core.py": "a8f4ce7b989521903c0882e1a6c344aeaceb7e5e19bbfbf98e4dd870b351341a",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/single.py": "3c778beed9ae3f225863cd134fb803c326d3f506ab38f8c3dc3188ee678d279b",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/adapter.py": "a69d567527df4d2a9bc5abda2f1afaea2459866bcfac89350ffad52baff6a45a",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v1/methods.py": "44aa2f7a8b039f92dc29b197c2d7ffeebb1e58bd16cbbce9859465532b32e88b",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_guard/mg_gate.py": "8dd934836c4e0cbb7a37d42a5c8b8b35a0f09ddd5b63976b4e3c82c720ed8fa9",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_guard/mg_head.py": "a8128c59f3a7bed10cd5be9a91224cdc58c381cccadbac35497148646f53d45e",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_guard/mg_extension.py": "2c418f7f46455ed5a52f33b6d54e94177a683ac736a4ba11f56d886c6010b08d",
+    "teacher_p/weights/C-ema.pt": "bb1149b1357bae0cc61cbf143e1798d2af7a1c1bcbe6e9e29e42b11aae58f559",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_guard/artifacts/mgtrain/Tune0/weights_0512.pt": "05f521baf73da0d72d8571e1ab23c9fde976209b0f597994efb7b0ca38e7b56d",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_guard/artifacts/mgtrain/Tune1/weights_0512.pt": "ece5feb52ca3bfd75774fe7d787bb0c6315639086de60f1782978a9abd1dd8ba"
+  },
+  "guide_pages": 11,
+  "guide_tables": [
+    1,
+    4
+  ],
+  "random_excitation_extracted": false,
+  "impacts": [
+    {
+      "test": 1,
+      "files": {
+        "LabStructure_DynamicTestData/Phase1of2_Impacts/Test-1.mat": "12579b3f2486b12da936940a99125015c5ee14fcce795b21f997531c964ae094",
+        "LabStructure_DynamicTestData/Phase1of2_Impacts/Test-1_Impacts.txt": "6b356387640408391cff376aa32fe10b1c06963cdf17af9bd008a9d0e4da6ad3"
+      }
+    },
+    {
+      "test": 2,
+      "files": {
+        "LabStructure_DynamicTestData/Phase1of2_Impacts/Test-2.mat": "8441c152c903f2e63d7470f9035e78c8de033676582137408c521e9c6a53944d",
+        "LabStructure_DynamicTestData/Phase1of2_Impacts/Test-2_Impacts.txt": "2704b7476892cbf50987c2bb23c2518fcc6b516f0b864037167f3c31d7aa483d"
+      }
+    },
+    {
+      "test": 3,
+      "files": {
+        "LabStructure_DynamicTestData/Phase1of2_Impacts/Test-3.mat": "2181ec2f25184eefcc1c9c0e3a0531aefde5d4cdbbc5f96e2cd5818dfbbf241c",
+        "LabStructure_DynamicTestData/Phase1of2_Impacts/Test-3_Impacts.txt": "ec14ad6d70e495bcc4d89b330885c8610dbbcd557792d5747116f420a243d5ab"
+      }
+    },
+    {
+      "test": 4,
+      "files": {
+        "LabStructure_DynamicTestData/Phase1of2_Impacts/Test-4.mat": "a86d2961495c761820debc391674f647b02571092c24bc1c9e54c07dcaf438b8",
+        "LabStructure_DynamicTestData/Phase1of2_Impacts/Test-4_Impacts.txt": "5c31c1a3dbe383b355a3a2365968de725e53a8ff32678a0871eec014afbb32ca"
+      }
+    },
+    {
+      "test": 5,
+      "files": {
+        "LabStructure_DynamicTestData/Phase1of2_Impacts/Test-5.mat": "50cebad8df18a06346d60d924e8a15e767d13d1b22dd5d0f94be485f7140d571",
+        "LabStructure_DynamicTestData/Phase1of2_Impacts/Test-5_Impacts.txt": "3686dbc55229cd6cdfb114708db980fb2140ef6cabd00d9475fca231dd0be6f2"
+      }
+    },
+    {
+      "test": 6,
+      "files": {
+        "LabStructure_DynamicTestData/Phase1of2_Impacts/Test-6.mat": "bba5adc92712adaa30d161b2b34e7797625f2732c6546e323e61365529fad0f5",
+        "LabStructure_DynamicTestData/Phase1of2_Impacts/Test-6_Impacts.txt": "1dfd7cf7b07a7eb2bd125627e726e322a84b4d33bb695f3a6377ae5f2c80bb91"
+      }
+    },
+    {
+      "test": 7,
+      "files": {
+        "LabStructure_DynamicTestData/Phase1of2_Impacts/Test-7.mat": "b7f89cfcbde602470e95046ff4b85281e06f65cb2fde725d109fdbaca383bf09",
+        "LabStructure_DynamicTestData/Phase1of2_Impacts/Test-7_Impacts.txt": "92a57ccfcda1d79b89d21768882d3ab4105604c7696a1cd6313f2533e80ae7a0"
+      }
+    },
+    {
+      "test": 8,
+      "files": {
+        "LabStructure_DynamicTestData/Phase1of2_Impacts/Test-8.mat": "26b5453b50ce58d7b01bd48d6bf09c9ef0589d8cf01d8675f3c741c8d5567e1c",
+        "LabStructure_DynamicTestData/Phase1of2_Impacts/Test-8_Impacts.txt": "9d74c05b92d38c715f280b6784f8a9bde8b1fe8f1578e75992d10a708ec3ffef"
+      }
+    },
+    {
+      "test": 9,
+      "files": {
+        "LabStructure_DynamicTestData/Phase1of2_Impacts/Test-9.mat": "a7a27c7a5478475d2909fd99d1490c100e42d39c0fa4b126d3adbc95fa1711c8",
+        "LabStructure_DynamicTestData/Phase1of2_Impacts/Test-9_Impacts.txt": "02760692e49ee33112e15ca7a70c4b6d95772ec8c7df743de4167182d80787d2"
+      }
+    },
+    {
+      "test": 10,
+      "files": {
+        "LabStructure_DynamicTestData/Phase1of2_Impacts/Test-10.mat": "463ac432cde4a25bd4ade9dcb5726d8f9fc44ff7fddf0df5946f998ef80188aa",
+        "LabStructure_DynamicTestData/Phase1of2_Impacts/Test-10_Impacts.txt": "fb992d32f75bf6e967b5350bce33dba3aadf2b91e53b0c253770eedafdc28986"
+      }
+    },
+    {
+      "test": 11,
+      "files": {
+        "LabStructure_DynamicTestData/Phase1of2_Impacts/Test-11.mat": "81dc78fe937cd54e1958e742d53ce111b30f515b4d3b71c557adf1340003afb4",
+        "LabStructure_DynamicTestData/Phase1of2_Impacts/Test-11_Impacts.txt": "75215a7114efc6cdf5eb63e0faa943f6ac096a39f6dd3b7db8f221262973004d"
+      }
+    },
+    {
+      "test": 12,
+      "files": {
+        "LabStructure_DynamicTestData/Phase1of2_Impacts/Test-12.mat": "a31288aca0d914b22fe6930a79c8fd8fb24c1f2877bfd616f7004bc0f2a831ec",
+        "LabStructure_DynamicTestData/Phase1of2_Impacts/Test-12_Impacts.txt": "b38e0cbb69d47268e6c4febfcdb870a536216b975d0c31e2f3eeff76580e4da1"
+      }
+    },
+    {
+      "test": 13,
+      "files": {
+        "LabStructure_DynamicTestData/Phase1of2_Impacts/Test-13.mat": "41b98d48dbed4a6e0a6746b78700afaed35eee5ec945f5c1eb59b4e481d80d01",
+        "LabStructure_DynamicTestData/Phase1of2_Impacts/Test-13_Impacts.txt": "2e68c6263c61364f6294221f04986f0d647aefa34d8c2731de6294022e883f6b"
+      }
+    },
+    {
+      "test": 14,
+      "files": {
+        "LabStructure_DynamicTestData/Phase1of2_Impacts/Test-14.mat": "778970ebcbb8c4bc2d1fe707f69cd82af8acdfaec2e4cd015dc53f248ca530e3",
+        "LabStructure_DynamicTestData/Phase1of2_Impacts/Test-14_Impacts.txt": "5bf528606fabe1f3cb040fa44753a1b697941bd3291875e0e0d0be64e792d049"
+      }
+    },
+    {
+      "test": 15,
+      "files": {
+        "LabStructure_DynamicTestData/Phase1of2_Impacts/Test-15.mat": "35bc5f877f7785282472ed8f48affa9208d644e16f5e5365d8fbc0d26a6cffd8",
+        "LabStructure_DynamicTestData/Phase1of2_Impacts/Test-15_Impacts.txt": "102db90f2ad54c13abb73f5503142af81482c08e25d235ac869452b2137a1369"
+      }
+    },
+    {
+      "test": 16,
+      "files": {
+        "LabStructure_DynamicTestData/Phase1of2_Impacts/Test-16.mat": "92042ecca1de8752ce23d1819bbf00775055276cde4818c5e8f0f9386021a656",
+        "LabStructure_DynamicTestData/Phase1of2_Impacts/Test-16_Impacts.txt": "ad0cdb3666e51f863c0b07dceeac4a4118f72ca9ea2b00ec4bb8a56eda6bd0fe"
+      }
+    },
+    {
+      "test": 17,
+      "files": {
+        "LabStructure_DynamicTestData/Phase1of2_Impacts/Test-17.mat": "bebc0934d8201bd5f8b05eb6f5baedc297873249010f8e0c3f76cf38a6c7e8a7",
+        "LabStructure_DynamicTestData/Phase1of2_Impacts/Test-17_Impacts.txt": "e6c2934663dd1a6fea3003bd3260aca80a84642ea3ac03fceef2439e0b202fef"
+      }
+    },
+    {
+      "test": 18,
+      "files": {
+        "LabStructure_DynamicTestData/Phase1of2_Impacts/Test-18.mat": "1122de7092c98750c7c3f2739e83ee926b4e43f03774a453f0ffc48f604123a1",
+        "LabStructure_DynamicTestData/Phase1of2_Impacts/Test-18_Impacts.txt": "0afa5226657f81907044da6330d2534360c1198ef7ce5fdab50c5e2d4107821c"
+      }
+    },
+    {
+      "test": 19,
+      "files": {
+        "LabStructure_DynamicTestData/Phase1of2_Impacts/Test-19.mat": "9c92ec7d45e11b6169e02d9f2f046ebcb5f3eee4b326f9165b476cf6d318f867",
+        "LabStructure_DynamicTestData/Phase1of2_Impacts/Test-19_Impacts.txt": "73046b91366d2fc7e1e80f45f3ac1020aa6aee3745025f525ba86dad137ceb5e"
+      }
+    },
+    {
+      "test": 20,
+      "files": {
+        "LabStructure_DynamicTestData/Phase1of2_Impacts/Test-20.mat": "b2777462db2ff7f48dd8ae23eb9cb380198bf3bfc5c2119d8d7f689dcf9dedf7",
+        "LabStructure_DynamicTestData/Phase1of2_Impacts/Test-20_Impacts.txt": "3d6676440318878896a7be985027126c3d97152bfe6c389920c26fb22464dda7"
+      }
+    },
+    {
+      "test": 21,
+      "files": {
+        "LabStructure_DynamicTestData/Phase1of2_Impacts/Test-21.mat": "b3683eb12746438c5514ee1cb391584e7e5fb877638ca589075edb55af708da5",
+        "LabStructure_DynamicTestData/Phase1of2_Impacts/Test-21_Impacts.txt": "1f4f5947213339989bc38e63b65391f728ce75290a6946a9e652983eaca4ce21"
+      }
+    },
+    {
+      "test": 22,
+      "files": {
+        "LabStructure_DynamicTestData/Phase1of2_Impacts/Test-22.mat": "4f6e087e624f328c12a32b9ab94d376c38a8cf3724ebc4fe8153885bfafccaed",
+        "LabStructure_DynamicTestData/Phase1of2_Impacts/Test-22_Impacts.txt": "ce81390632d3994064d66253a757e9ca49a6ab20b9535df90ffd8cdc8ff11043"
+      }
+    },
+    {
+      "test": 23,
+      "files": {
+        "LabStructure_DynamicTestData/Phase1of2_Impacts/Test-23.mat": "8ace28d33873a0bab14ed51d672789a17e40bfc7310b060365eb85fc28f38922",
+        "LabStructure_DynamicTestData/Phase1of2_Impacts/Test-23_Impacts.txt": "c0ea06abcb7b1b698faf4d5835cc9747ba56908ad8258d1f206506dcde0d3917"
+      }
+    },
+    {
+      "test": 24,
+      "files": {
+        "LabStructure_DynamicTestData/Phase1of2_Impacts/Test-24.mat": "7b69d6c3a061479113cf2642a71d08aeb6ea6269f3f89a20c4fb313528842404",
+        "LabStructure_DynamicTestData/Phase1of2_Impacts/Test-24_Impacts.txt": "a971bd4ca06cf8d015a63ba56a7ad8e83f083ca082ee158be8f07bfce33de817"
+      }
+    },
+    {
+      "test": 25,
+      "files": {
+        "LabStructure_DynamicTestData/Phase1of2_Impacts/Test-25.mat": "73cba99e0348baff3d0d98b91098c00cd817573f7686e5bb1a07b26930078a8d",
+        "LabStructure_DynamicTestData/Phase1of2_Impacts/Test-25_Impacts.txt": "cae0fcf0d47b2da2961aaa75ccc828016e9eb01bc58951ee6489e8074ba0fb2f"
+      }
+    },
+    {
+      "test": 26,
+      "files": {
+        "LabStructure_DynamicTestData/Phase1of2_Impacts/Test-26.mat": "12d379dc78ab335310e927b38302ccc1a9271e319b6d129868efc2f7ba3f109e",
+        "LabStructure_DynamicTestData/Phase1of2_Impacts/Test-26_Impacts.txt": "c38476dda3b792ea256dc62699438d26f439cecb46047f0e29fc237dd79b0651"
+      }
+    },
+    {
+      "test": 27,
+      "files": {
+        "LabStructure_DynamicTestData/Phase1of2_Impacts/Test-27.mat": "f77c131c80d8350abfa47a7df9df46fb8c2aaf3c341f485186c13e2f928d1a58",
+        "LabStructure_DynamicTestData/Phase1of2_Impacts/Test-27_Impacts.txt": "eb48517ab4a140f890573bf4f8d0232c6a8d0169b1613a248134a017bc84f4c7"
+      }
+    },
+    {
+      "test": 28,
+      "files": {
+        "LabStructure_DynamicTestData/Phase1of2_Impacts/Test-28.mat": "d04b0bb8cb1d92e1628387e020dfa9b91802b754d0811106f295b6fd23a09d9d",
+        "LabStructure_DynamicTestData/Phase1of2_Impacts/Test-28_Impacts.txt": "7be5641db8d5e7e700a6117a4ae61ab2c4a10cc56c5b5be95a54bbf10820b611"
+      }
+    },
+    {
+      "test": 29,
+      "files": {
+        "LabStructure_DynamicTestData/Phase1of2_Impacts/Test-29.mat": "346daec6ba4f351722897178b3525eecbdd7197d7ef1f4f9d5b9faf23cfeac48",
+        "LabStructure_DynamicTestData/Phase1of2_Impacts/Test-29_Impacts.txt": "c6f851d6f1f50410d4c78d6d3b0683e30ba91f0e5ba3b3c3d4e3dff2d64b01a4"
+      }
+    },
+    {
+      "test": 30,
+      "files": {
+        "LabStructure_DynamicTestData/Phase1of2_Impacts/Test-30.mat": "3ae4f0e6ae20d8900ff3b742b8689c2e45d38773c151b8e7a85f5ba935069296",
+        "LabStructure_DynamicTestData/Phase1of2_Impacts/Test-30_Impacts.txt": "45df103a597258f97f039d16aac44172019aad8603b2e158627c317baee35a5b"
+      }
+    },
+    {
+      "test": 31,
+      "files": {
+        "LabStructure_DynamicTestData/Phase1of2_Impacts/Test-31.mat": "3677a05c06bace0f104b996de4d97071461009362ccd6c59f7d77ac0577c67fa",
+        "LabStructure_DynamicTestData/Phase1of2_Impacts/Test-31_Impacts.txt": "05a2f504c8954f623bfbcc460d6e1440a6b1e32ceec4e9bab5e6a83b87a80238"
+      }
+    },
+    {
+      "test": 32,
+      "files": {
+        "LabStructure_DynamicTestData/Phase1of2_Impacts/Test-32.mat": "fcea04ae568f644419985e910a28e86413171b05ec21d6d5d36f2fa4dcd45136",
+        "LabStructure_DynamicTestData/Phase1of2_Impacts/Test-32_Impacts.txt": "7ead26656251a017635d484910304201e725fa3ea6f0fd70fb9c9f3baf9900d8"
+      }
+    }
+  ]
+}

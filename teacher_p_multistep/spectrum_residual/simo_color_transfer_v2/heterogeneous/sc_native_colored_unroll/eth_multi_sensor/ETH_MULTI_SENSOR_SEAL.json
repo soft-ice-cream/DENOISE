@@ -1,0 +1,35 @@
+{
+  "training": 0,
+  "third_specimen_sealed": true,
+  "third_specimen_accessed": false,
+  "model_calls": 0,
+  "stage": "A",
+  "strict_single_channel": true,
+  "stage_B_authorized": false,
+  "decision": "HOLD_FOR_EVENT_SELECTION_AND_QUIET_REVIEW",
+  "frozen_sha256": {
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/results/full25k/B2-TimeOnly-s0-step25000-ema.pt": "85693d9c1bc210dc5e7da8ec5fb3b87266f4204aefb68b2afd26beac9712abc8",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/results/full25k/B2-TimeOnly-s1-step25000-ema.pt": "381dafd0566574e16836b6e1b4d84f1ddd63f94872d60dbf6f8928d078f5f066",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/eb_calib/eb_core.py": "a8f4ce7b989521903c0882e1a6c344aeaceb7e5e19bbfbf98e4dd870b351341a",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/single.py": "3c778beed9ae3f225863cd134fb803c326d3f506ab38f8c3dc3188ee678d279b",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/adapter.py": "a69d567527df4d2a9bc5abda2f1afaea2459866bcfac89350ffad52baff6a45a",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v1/methods.py": "44aa2f7a8b039f92dc29b197c2d7ffeebb1e58bd16cbbce9859465532b32e88b",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_guard/mg_gate.py": "8dd934836c4e0cbb7a37d42a5c8b8b35a0f09ddd5b63976b4e3c82c720ed8fa9",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_guard/mg_head.py": "a8128c59f3a7bed10cd5be9a91224cdc58c381cccadbac35497148646f53d45e",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_guard/mg_extension.py": "2c418f7f46455ed5a52f33b6d54e94177a683ac736a4ba11f56d886c6010b08d",
+    "teacher_p/weights/C-ema.pt": "bb1149b1357bae0cc61cbf143e1798d2af7a1c1bcbe6e9e29e42b11aae58f559",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_guard/artifacts/mgtrain/Tune0/weights_0512.pt": "05f521baf73da0d72d8571e1ab23c9fde976209b0f597994efb7b0ca38e7b56d",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_guard/artifacts/mgtrain/Tune1/weights_0512.pt": "ece5feb52ca3bfd75774fe7d787bb0c6315639086de60f1782978a9abd1dd8ba"
+  },
+  "external_sha256": {
+    "LabStructure_DynamicTestData.zip": "61df61b0171bc2b7d4e557514164533acd112f7e5aa54ca2e9af5a78cefdd4d7",
+    "LabStructure_DynamicTestsOverview_DatasetGuide.pdf.pdf": "9c1a8236329d5562c7d3458aea8acfd86b0eeba004a653545fa9910bb7a1bb92"
+  },
+  "sha256": {
+    "eth_intake_audit.py": "87f22faf49fb6090f7e54e2837b45c4a6c065e47385921c7242dec5da9ca65e7",
+    "ETH_INTAKE_AUDIT.md": "800df700114e89a13408065b98935dcd678478f36c1dfe6572c85835e9f1d167",
+    "results/data_manifest.json": "82bdb2bd6e0ce69c636bdb434ec694f4038d965865de6ca3ff82b930ef4185eb",
+    "results/schema_audit.json": "230da55a5dd02d24e7b2f4ff1dc555964c44f0d94cd90c6774fc7c57b4329542",
+    "results/hit_segmentation.csv": "83ff02650455a6de9a7f635cc8212efaebcf9f9929a248e5655a1b1b6ca30c40"
+  }
+}
