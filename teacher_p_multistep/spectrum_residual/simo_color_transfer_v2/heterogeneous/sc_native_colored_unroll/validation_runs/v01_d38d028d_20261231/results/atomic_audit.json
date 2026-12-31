@@ -1,0 +1,26 @@
+{
+  "LSFD": 0,
+  "V2_started": false,
+  "V3_started": false,
+  "V4_started": false,
+  "V5_started": false,
+  "model_calls": 0,
+  "note": "One deterministic nested edge per Test and stream, two gates and two R4s, five methods. All eligible primary group score means compared to the stored edge bank.",
+  "pLSCF": 0,
+  "pairing_checks": 3840,
+  "passed": true,
+  "plan": "d38d028d46479fe63d2c90649469a1200508a432",
+  "sample": "ff35a46591396cb15ab2da2263caaed59657870bc1bd6425d734a5b57dad3647",
+  "seed_base": 298021,
+  "shards": 192,
+  "source": "d968454af9773d1c6877d436a04cc0e8dac11b2613c33555f30360dbfdb5514d",
+  "stages": [
+    "V0",
+    "V1"
+  ],
+  "strict_single_channel": true,
+  "third_specimen_accessed": false,
+  "third_specimen_sealed": true,
+  "training": 0,
+  "vector_max_abs": 4.263256414560601e-14
+}

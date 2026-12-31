@@ -3,42 +3,1736 @@
   "V3_started": false,
   "V4_started": false,
   "V5_started": false,
-  "error": "{'base': 'success', 'align': 'success', 'width': 'success', 'reduce': 'failure'}",
-  "failed_steps": [
-    {
-      "name": "reduce",
-      "steps": [
-        "Frozen V0c reduce"
-      ]
+  "approved_scope": "QTF replay only. No change to ETH scientific criteria or original records.",
+  "archived_guard_vs_diag": {
+    "delta": {
+      "energy": {
+        "max_abs": 7.187698859711933e-09,
+        "worst": {
+          "cal": "L16",
+          "db": 30,
+          "gate": 3,
+          "kind": "Probe",
+          "method": "B2-TimeOnly+Protect",
+          "metric": "energy",
+          "panel": "Q",
+          "spectrum": "Mx",
+          "value": 7.187698859711933e-09
+        }
+      },
+      "f1": {
+        "max_abs": 0.020032051282043994,
+        "worst": {
+          "cal": "L16",
+          "db": 20,
+          "gate": 3,
+          "kind": "Added",
+          "method": "B2-TimeOnly+Protect",
+          "metric": "f1",
+          "panel": "Q",
+          "spectrum": "Mx",
+          "value": -0.020032051282043994
+        }
+      },
+      "forecast": {
+        "max_abs": 0.0003301182321724383,
+        "worst": {
+          "cal": "L16",
+          "db": 20,
+          "gate": 3,
+          "kind": "Added",
+          "method": "B2-TimeOnly+Protect",
+          "metric": "forecast",
+          "panel": "Q",
+          "spectrum": "Mx",
+          "value": -0.0003301182321724383
+        }
+      },
+      "weak": {
+        "max_abs": 0.0,
+        "worst": {
+          "cal": "L16",
+          "db": 20,
+          "gate": 3,
+          "kind": "Added",
+          "method": "B2-TimeOnly+Protect",
+          "metric": "weak",
+          "panel": "Q",
+          "spectrum": "Mx",
+          "value": 0.0
+        }
+      }
+    },
+    "hi": {
+      "energy": {
+        "max_abs": 2.4778228580046857e-08,
+        "worst": {
+          "cal": "L4",
+          "db": 30,
+          "gate": 3,
+          "kind": "Added",
+          "method": "B2-TimeOnly+Protect",
+          "metric": "energy",
+          "panel": "Q",
+          "spectrum": "Mx",
+          "value": 2.4778228580046857e-08
+        }
+      },
+      "f1": {
+        "max_abs": 0.007174930926426626,
+        "worst": {
+          "cal": "L16",
+          "db": 20,
+          "gate": 3,
+          "kind": "Added",
+          "method": "B2-TimeOnly+Protect",
+          "metric": "f1",
+          "panel": "Q",
+          "spectrum": "Mx",
+          "value": -0.007174930926426626
+        }
+      },
+      "forecast": {
+        "max_abs": 0.0006861295903792808,
+        "worst": {
+          "cal": "L16",
+          "db": 20,
+          "gate": 3,
+          "kind": "Added",
+          "method": "B2-TimeOnly+Protect",
+          "metric": "forecast",
+          "panel": "Q",
+          "spectrum": "Mx",
+          "value": -0.0006861295903792808
+        }
+      },
+      "weak": {
+        "max_abs": 0.0,
+        "worst": {
+          "cal": "L16",
+          "db": 20,
+          "gate": 3,
+          "kind": "Added",
+          "method": "B2-TimeOnly+Protect",
+          "metric": "weak",
+          "panel": "Q",
+          "spectrum": "Mx",
+          "value": 0.0
+        }
+      }
+    },
+    "lo": {
+      "energy": {
+        "max_abs": 3.1824493929022424e-08,
+        "worst": {
+          "cal": "L16",
+          "db": 30,
+          "gate": 3,
+          "kind": "Probe",
+          "method": "B2-TimeOnly+Protect",
+          "metric": "energy",
+          "panel": "Q",
+          "spectrum": "X",
+          "value": 3.1824493929022424e-08
+        }
+      },
+      "f1": {
+        "max_abs": 0.018336252231721417,
+        "worst": {
+          "cal": "L16",
+          "db": 20,
+          "gate": 3,
+          "kind": "Added",
+          "method": "B2-TimeOnly+Protect",
+          "metric": "f1",
+          "panel": "Q",
+          "spectrum": "Mx",
+          "value": -0.018336252231721417
+        }
+      },
+      "forecast": {
+        "max_abs": 0.0006134081144431036,
+        "worst": {
+          "cal": "L16",
+          "db": 20,
+          "gate": 3,
+          "kind": "Added",
+          "method": "B2-TimeOnly+Protect",
+          "metric": "forecast",
+          "panel": "Q",
+          "spectrum": "Mx",
+          "value": -0.0006134081144431036
+        }
+      },
+      "weak": {
+        "max_abs": 0.0,
+        "worst": {
+          "cal": "L16",
+          "db": 20,
+          "gate": 3,
+          "kind": "Added",
+          "method": "B2-TimeOnly+Protect",
+          "metric": "weak",
+          "panel": "Q",
+          "spectrum": "Mx",
+          "value": 0.0
+        }
+      }
     }
-  ],
-  "failures": [
-    {
-      "detail": "('5dB', 'loh_err', {'max_abs': 1.458968087897361e-06, 'worst': ['F', 'X', '3', 'B2-TimeOnly+EB+Protect-s0'], 'archive': 0.4613589241255109, 'replay': 0.4613603830935988})",
-      "frames": [
-        "qtf_v0.py:373 main",
-        "qtf_v0.py:336 reduce",
-        "qtf_v0.py:287 compare",
-        "vcommon.py:33 require"
+  },
+  "archived_main_vs_diag": {
+    "f1": {
+      "max_abs": 0.0,
+      "worst": {
+        "gate": 3,
+        "method": "B2-TimeOnly+Protect",
+        "panel": "F",
+        "spectrum": "Mx",
+        "value": 0.0
+      }
+    },
+    "loh_err": {
+      "max_abs": 2.797735487725106e-09,
+      "worst": {
+        "gate": 3,
+        "method": "B2-TimeOnly+Protect",
+        "panel": "T",
+        "spectrum": "Mx",
+        "value": -2.797735487725106e-09
+      }
+    },
+    "matched": {
+      "max_abs": 0.0,
+      "worst": {
+        "gate": 3,
+        "method": "B2-TimeOnly+Protect",
+        "panel": "F",
+        "spectrum": "Mx",
+        "value": 0.0
+      }
+    },
+    "unmatched": {
+      "max_abs": 0.0,
+      "worst": {
+        "gate": 3,
+        "method": "B2-TimeOnly+Protect",
+        "panel": "F",
+        "spectrum": "Mx",
+        "value": 0.0
+      }
+    }
+  },
+  "artifacts_verified": 43,
+  "baseline_count": 18,
+  "baseline_counts": {
+    "b2_batches": 0,
+    "b2_waveforms": 0,
+    "forward": 37152,
+    "h1": 1944,
+    "lsfd": 3888,
+    "plscf": 1944,
+    "raw_waveforms": 0
+  },
+  "baseline_environments": {
+    "F": {
+      "blas": [
+        {
+          "architecture": "Haswell",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "version": "0.3.29"
+        },
+        {
+          "architecture": null,
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        },
+        {
+          "architecture": "Haswell",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "version": "0.3.28"
+        }
       ],
-      "gate": "V0c/QTF",
-      "kind": "RuntimeError",
-      "run": "52968759314",
-      "shard": null,
-      "source": "3e8867f011898b3928310c836f8509d842a8eb08",
-      "stage": "reduce"
+      "cpu": "AMD EPYC 9V45 96-Core Processor",
+      "os": "ubuntu24",
+      "python": "3.11.18",
+      "versions": {
+        "numpy": "2.2.6",
+        "pandas": "2.2.3",
+        "scipy": "1.15.3",
+        "torch": "2.6.0+cpu"
+      }
+    },
+    "Q00": {
+      "blas": [
+        {
+          "architecture": "Haswell",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "version": "0.3.29"
+        },
+        {
+          "architecture": null,
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        }
+      ],
+      "cpu": "AMD EPYC 9V45 96-Core Processor",
+      "os": "ubuntu24",
+      "python": "3.11.18",
+      "versions": {
+        "numpy": "2.2.6",
+        "pandas": "2.2.3",
+        "scipy": "1.15.3",
+        "torch": "2.6.0+cpu"
+      }
+    },
+    "Q01": {
+      "blas": [
+        {
+          "architecture": "Haswell",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "version": "0.3.29"
+        },
+        {
+          "architecture": null,
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        }
+      ],
+      "cpu": "AMD EPYC 9V74 80-Core Processor",
+      "os": "ubuntu24",
+      "python": "3.11.18",
+      "versions": {
+        "numpy": "2.2.6",
+        "pandas": "2.2.3",
+        "scipy": "1.15.3",
+        "torch": "2.6.0+cpu"
+      }
+    },
+    "Q02": {
+      "blas": [
+        {
+          "architecture": "Haswell",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "version": "0.3.29"
+        },
+        {
+          "architecture": null,
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        }
+      ],
+      "cpu": "AMD EPYC 9V74 80-Core Processor",
+      "os": "ubuntu24",
+      "python": "3.11.18",
+      "versions": {
+        "numpy": "2.2.6",
+        "pandas": "2.2.3",
+        "scipy": "1.15.3",
+        "torch": "2.6.0+cpu"
+      }
+    },
+    "Q03": {
+      "blas": [
+        {
+          "architecture": "Haswell",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "version": "0.3.29"
+        },
+        {
+          "architecture": null,
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        }
+      ],
+      "cpu": "Intel(R) Xeon(R) 6975P-C",
+      "os": "ubuntu24",
+      "python": "3.11.18",
+      "versions": {
+        "numpy": "2.2.6",
+        "pandas": "2.2.3",
+        "scipy": "1.15.3",
+        "torch": "2.6.0+cpu"
+      }
+    },
+    "Q04": {
+      "blas": [
+        {
+          "architecture": "Haswell",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "version": "0.3.29"
+        },
+        {
+          "architecture": null,
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        }
+      ],
+      "cpu": "AMD EPYC 9V45 96-Core Processor",
+      "os": "ubuntu24",
+      "python": "3.11.18",
+      "versions": {
+        "numpy": "2.2.6",
+        "pandas": "2.2.3",
+        "scipy": "1.15.3",
+        "torch": "2.6.0+cpu"
+      }
+    },
+    "Q05": {
+      "blas": [
+        {
+          "architecture": "Haswell",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "version": "0.3.29"
+        },
+        {
+          "architecture": null,
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        }
+      ],
+      "cpu": "AMD EPYC 7763 64-Core Processor",
+      "os": "ubuntu24",
+      "python": "3.11.18",
+      "versions": {
+        "numpy": "2.2.6",
+        "pandas": "2.2.3",
+        "scipy": "1.15.3",
+        "torch": "2.6.0+cpu"
+      }
+    },
+    "Q06": {
+      "blas": [
+        {
+          "architecture": "Haswell",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "version": "0.3.29"
+        },
+        {
+          "architecture": null,
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        }
+      ],
+      "cpu": "AMD EPYC 9V45 96-Core Processor",
+      "os": "ubuntu24",
+      "python": "3.11.18",
+      "versions": {
+        "numpy": "2.2.6",
+        "pandas": "2.2.3",
+        "scipy": "1.15.3",
+        "torch": "2.6.0+cpu"
+      }
+    },
+    "Q07": {
+      "blas": [
+        {
+          "architecture": "Haswell",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "version": "0.3.29"
+        },
+        {
+          "architecture": null,
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        }
+      ],
+      "cpu": "Intel(R) Xeon(R) 6975P-C",
+      "os": "ubuntu24",
+      "python": "3.11.18",
+      "versions": {
+        "numpy": "2.2.6",
+        "pandas": "2.2.3",
+        "scipy": "1.15.3",
+        "torch": "2.6.0+cpu"
+      }
+    },
+    "Q08": {
+      "blas": [
+        {
+          "architecture": "Haswell",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "version": "0.3.29"
+        },
+        {
+          "architecture": null,
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        }
+      ],
+      "cpu": "AMD EPYC 9V74 80-Core Processor",
+      "os": "ubuntu24",
+      "python": "3.11.18",
+      "versions": {
+        "numpy": "2.2.6",
+        "pandas": "2.2.3",
+        "scipy": "1.15.3",
+        "torch": "2.6.0+cpu"
+      }
+    },
+    "Q09": {
+      "blas": [
+        {
+          "architecture": "Haswell",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "version": "0.3.29"
+        },
+        {
+          "architecture": null,
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        }
+      ],
+      "cpu": "AMD EPYC 9V74 80-Core Processor",
+      "os": "ubuntu24",
+      "python": "3.11.18",
+      "versions": {
+        "numpy": "2.2.6",
+        "pandas": "2.2.3",
+        "scipy": "1.15.3",
+        "torch": "2.6.0+cpu"
+      }
+    },
+    "Q10": {
+      "blas": [
+        {
+          "architecture": "Haswell",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "version": "0.3.29"
+        },
+        {
+          "architecture": null,
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        }
+      ],
+      "cpu": "AMD EPYC 9V74 80-Core Processor",
+      "os": "ubuntu24",
+      "python": "3.11.18",
+      "versions": {
+        "numpy": "2.2.6",
+        "pandas": "2.2.3",
+        "scipy": "1.15.3",
+        "torch": "2.6.0+cpu"
+      }
+    },
+    "Q11": {
+      "blas": [
+        {
+          "architecture": "Haswell",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "version": "0.3.29"
+        },
+        {
+          "architecture": null,
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        }
+      ],
+      "cpu": "AMD EPYC 9V45 96-Core Processor",
+      "os": "ubuntu24",
+      "python": "3.11.18",
+      "versions": {
+        "numpy": "2.2.6",
+        "pandas": "2.2.3",
+        "scipy": "1.15.3",
+        "torch": "2.6.0+cpu"
+      }
+    },
+    "T": {
+      "blas": [
+        {
+          "architecture": "Haswell",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "version": "0.3.29"
+        },
+        {
+          "architecture": null,
+          "internal_api": "openmp",
+          "num_threads": 1,
+          "version": null
+        },
+        {
+          "architecture": "Haswell",
+          "internal_api": "openblas",
+          "num_threads": 1,
+          "version": "0.3.28"
+        }
+      ],
+      "cpu": "AMD EPYC 9V74 80-Core Processor",
+      "os": "ubuntu24",
+      "python": "3.11.18",
+      "versions": {
+        "numpy": "2.2.6",
+        "pandas": "2.2.3",
+        "scipy": "1.15.3",
+        "torch": "2.6.0+cpu"
+      }
     }
+  },
+  "baseline_errors_pp": {
+    "F/Mx/SC-MC": 2.5501378786429996e-11,
+    "F/Mx/Wsingle": 2.1188384380366188e-11,
+    "F/W/SC-MC": 4.8331116886402015e-11,
+    "F/W/Wsingle": 2.560085476943641e-11,
+    "F/X/SC-MC": 4.980904577678302e-12,
+    "F/X/Wsingle": 9.71311919784057e-12,
+    "Q/Mx/SC-MC": 8.355982572538778e-12,
+    "Q/Mx/Wsingle": 1.332978172285948e-11,
+    "Q/W/SC-MC": 3.90087961932295e-11,
+    "Q/W/Wsingle": 2.7910118660656735e-11,
+    "Q/X/SC-MC": 2.665956344571896e-11,
+    "Q/X/Wsingle": 4.227729277772596e-11,
+    "T/Mx/SC-MC": 4.668265773943858e-12,
+    "T/Mx/Wsingle": 3.204547738278052e-11,
+    "T/W/SC-MC": 1.2434497875801753e-12,
+    "T/W/Wsingle": 3.212363708371413e-11,
+    "T/X/SC-MC": 1.439914854017843e-11,
+    "T/X/Wsingle": 5.158540261618327e-12
+  },
+  "baseline_hashes": {
+    "base-F.csv.gz": "200bf0aae8aa0ef9192ca1c5e1b45a62d3d27e0ec21e113c361aa8f7e148e38b",
+    "base-Q00.csv.gz": "cfda5ba291c18f0d2559931f7797b8d28f93a12d7ba31ca9e77e983dd622445b",
+    "base-Q01.csv.gz": "5533dced6e5e320a4376449541ba5b06de3081cb285998903235c9d419a1e8e0",
+    "base-Q02.csv.gz": "e5fa8d9a291e70cd9cb48db0cbaf48aa2082fc35924c10cb53330ccdb5bce1ac",
+    "base-Q03.csv.gz": "effe64d91a5436a9048281e8819a220e4921dbe353bfa931e67157c55810a81b",
+    "base-Q04.csv.gz": "89295401cb99b7ef055e5a76fbec9a9582d5e7678f899215373440c690a4559c",
+    "base-Q05.csv.gz": "bc2a32ef824b2a74532356f8a8ebdb91e854adf44d5df294db38252df85954ec",
+    "base-Q06.csv.gz": "6d799b3e1f4c2a3dfe69347f506c27ff30dcf12d5f259a23c9a50130583a745f",
+    "base-Q07.csv.gz": "b171db7915bc40de6fb0f98ae860c4d59d5cfc78f4f0ff7435b52454f633d682",
+    "base-Q08.csv.gz": "b8d27f553afb7661edfbf07d646a3de01fbd7999519f2353ca87c85c26cefc6f",
+    "base-Q09.csv.gz": "db261c758e151d880f0967f78517264997e5a091bdf6f5d907bafe9cfb481142",
+    "base-Q10.csv.gz": "0a805b982f17dcd9f41bfe4546c7df2d611621565ab4d4fcf4c4621d83afba6a",
+    "base-Q11.csv.gz": "dbc13544af243048e87c6dc078ee9c35eab03ae85828112cd888c50cf3fb4e92",
+    "base-T.csv.gz": "2d5f4c77bcd2e8bd1e4734374baf829ba9e3e4c1eb2e283b4151b1bc8562dab0"
+  },
+  "bootstrap": [
+    298021,
+    4000
+  ],
+  "calls": {
+    "b2_batches": 16296,
+    "b2_waveforms": 129312,
+    "eb_network_rows": 110880,
+    "eb_rows": 129312,
+    "gamma_active": 110880,
+    "gamma_zero": 18432,
+    "h1": 19272,
+    "lsfd": 38544,
+    "plscf": 19272,
+    "raw_waveforms": 46080,
+    "row_network_waveforms": 129312
+  },
+  "closure": "Offline reduction of signed historical inputs after user-approved cross-CPU comparison. Original Actions reduce failed.",
+  "continuous_limits_strict": {
+    "5dB": {
+      "loh_err": 1e-05
+    },
+    "guard": {
+      "energy": 1e-06,
+      "forecast": 0.001
+    }
+  },
+  "cross_cpu_max_abs": {
+    "5dB": {
+      "f1": 0.0,
+      "loh_err": 1.458968087897361e-06,
+      "matched": 0.0,
+      "n": 0.0,
+      "unmatched": 0.0,
+      "weak_pct": 0.0
+    },
+    "baseline_f1_pp": 4.8331116886402015e-11,
+    "gamma": {
+      "frac_one": 0.0,
+      "frac_zero": 0.0,
+      "max": 0.0,
+      "min": 0.0,
+      "n": 0.0,
+      "p05": 0.0,
+      "p50": 0.0,
+      "p95": 0.0
+    },
+    "gamma_rows": 0.0,
+    "guard": {
+      "delta": {
+        "energy": 1.7277854258423986e-08,
+        "f1": 0.0,
+        "forecast": 6.673122012657018e-05,
+        "weak": 0.0
+      },
+      "hi": {
+        "energy": 4.690025579012769e-08,
+        "f1": 0.0,
+        "forecast": 0.00013165735963482916,
+        "weak": 0.0
+      },
+      "lo": {
+        "energy": 6.170227100088521e-08,
+        "f1": 0.0,
+        "forecast": 3.9109673382498045e-05,
+        "weak": 0.0
+      },
+      "pass": 0.0,
+      "valid": 0.0
+    },
+    "width_guard_flips": 0,
+    "width_pair_checks": {
+      "changed_f1_folds": 0,
+      "changed_folds": 0,
+      "changed_hit_folds": 0,
+      "hit_changes": 0,
+      "pair_id_changes": 0,
+      "pair_membership_changes": 0
+    }
+  },
+  "endpoint": "outZ",
+  "exact_fields": [
+    "f1",
+    "matched",
+    "unmatched",
+    "weak_pct",
+    "n",
+    "pass",
+    "valid",
+    "gamma",
+    "width_guard_flips",
+    "pair_id_changes",
+    "pair_membership_changes",
+    "hit_changes"
+  ],
+  "frozen_methods": [
+    "B2-TimeOnly+Protect-s0",
+    "B2-TimeOnly+Protect-s1",
+    "B2-TimeOnly+EB+Protect-s0",
+    "B2-TimeOnly+EB+Protect-s1",
+    "raw"
   ],
   "gate": "V0c/QTF",
-  "jobs": {
-    "align": "success",
-    "base": "success",
-    "reduce": "failure",
-    "width": "success"
+  "guard_flips": 0,
+  "guard_rows": 240,
+  "historical_replay": {
+    "gamma": {
+      "cells": 19,
+      "fields": {
+        "frac_one": {
+          "archive": 0.9991319444444444,
+          "checked": 19,
+          "failures": 0,
+          "max_abs": 0.0,
+          "replay": 0.9991319444444444,
+          "rule": "equal",
+          "tolerance": 0,
+          "worst": [
+            "F",
+            "Mx",
+            "Added",
+            "5",
+            "L4"
+          ]
+        },
+        "frac_zero": {
+          "archive": 0.0,
+          "checked": 19,
+          "failures": 0,
+          "max_abs": 0.0,
+          "replay": 0.0,
+          "rule": "equal",
+          "tolerance": 0,
+          "worst": [
+            "F",
+            "Mx",
+            "Added",
+            "5",
+            "L4"
+          ]
+        },
+        "max": {
+          "archive": 1.0,
+          "checked": 19,
+          "failures": 0,
+          "max_abs": 0.0,
+          "replay": 1.0,
+          "rule": "equal",
+          "tolerance": 0,
+          "worst": [
+            "F",
+            "Mx",
+            "Added",
+            "5",
+            "L4"
+          ]
+        },
+        "min": {
+          "archive": 0.9241250648577705,
+          "checked": 19,
+          "failures": 0,
+          "max_abs": 0.0,
+          "replay": 0.9241250648577705,
+          "rule": "equal",
+          "tolerance": 0,
+          "worst": [
+            "F",
+            "Mx",
+            "Added",
+            "5",
+            "L4"
+          ]
+        },
+        "n": {
+          "archive": 2304.0,
+          "checked": 19,
+          "failures": 0,
+          "max_abs": 0.0,
+          "replay": 2304.0,
+          "rule": "equal",
+          "tolerance": 0,
+          "worst": [
+            "F",
+            "Mx",
+            "Added",
+            "5",
+            "L4"
+          ]
+        },
+        "p05": {
+          "archive": 1.0,
+          "checked": 19,
+          "failures": 0,
+          "max_abs": 0.0,
+          "replay": 1.0,
+          "rule": "equal",
+          "tolerance": 0,
+          "worst": [
+            "F",
+            "Mx",
+            "Added",
+            "5",
+            "L4"
+          ]
+        },
+        "p50": {
+          "archive": 1.0,
+          "checked": 19,
+          "failures": 0,
+          "max_abs": 0.0,
+          "replay": 1.0,
+          "rule": "equal",
+          "tolerance": 0,
+          "worst": [
+            "F",
+            "Mx",
+            "Added",
+            "5",
+            "L4"
+          ]
+        },
+        "p95": {
+          "archive": 1.0,
+          "checked": 19,
+          "failures": 0,
+          "max_abs": 0.0,
+          "replay": 1.0,
+          "rule": "equal",
+          "tolerance": 0,
+          "worst": [
+            "F",
+            "Mx",
+            "Added",
+            "5",
+            "L4"
+          ]
+        }
+      }
+    },
+    "guard": {
+      "cells": 240,
+      "fields": {
+        "delta": {
+          "by_metric": {
+            "energy": {
+              "archive": 0.72701943744772,
+              "checked": 60,
+              "failures": 0,
+              "max_abs": 1.7277854258423986e-08,
+              "replay": 0.7270194547255743,
+              "rule": "strict_lt",
+              "tolerance": 1e-06,
+              "worst": [
+                "Q",
+                "Mx",
+                "Added",
+                "30",
+                "L4",
+                "3",
+                "B2-TimeOnly+Protect-s1",
+                "energy"
+              ]
+            },
+            "f1": {
+              "archive": 7.149540679918189,
+              "checked": 60,
+              "failures": 0,
+              "max_abs": 0.0,
+              "replay": 7.149540679918189,
+              "rule": "equal",
+              "tolerance": 0,
+              "worst": [
+                "Q",
+                "Mx",
+                "Added",
+                "20",
+                "L16",
+                "3",
+                "B2-TimeOnly+EB+Protect",
+                "f1"
+              ]
+            },
+            "forecast": {
+              "archive": 16.810150446119998,
+              "checked": 60,
+              "failures": 0,
+              "max_abs": 6.673122012657018e-05,
+              "replay": 16.810217177340125,
+              "rule": "strict_lt",
+              "tolerance": 0.001,
+              "worst": [
+                "Q",
+                "X",
+                "Probe",
+                "30",
+                "L16",
+                "3",
+                "B2-TimeOnly+Protect-s1",
+                "forecast"
+              ]
+            },
+            "weak": {
+              "archive": 2.0,
+              "checked": 60,
+              "failures": 0,
+              "max_abs": 0.0,
+              "replay": 2.0,
+              "rule": "equal",
+              "tolerance": 0,
+              "worst": [
+                "Q",
+                "Mx",
+                "Added",
+                "20",
+                "L16",
+                "3",
+                "B2-TimeOnly+EB+Protect",
+                "weak"
+              ]
+            }
+          },
+          "max_abs": 6.673122012657018e-05
+        },
+        "hi": {
+          "by_metric": {
+            "energy": {
+              "archive": 0.7156218301291952,
+              "checked": 60,
+              "failures": 0,
+              "max_abs": 4.690025579012769e-08,
+              "replay": 0.7156217832289394,
+              "rule": "strict_lt",
+              "tolerance": 1e-06,
+              "worst": [
+                "Q",
+                "Mx",
+                "Added",
+                "30",
+                "Hot",
+                "3",
+                "B2-TimeOnly+EB+Protect-s0",
+                "energy"
+              ]
+            },
+            "f1": {
+              "archive": 8.197153425820593,
+              "checked": 60,
+              "failures": 0,
+              "max_abs": 0.0,
+              "replay": 8.197153425820593,
+              "rule": "equal",
+              "tolerance": 0,
+              "worst": [
+                "Q",
+                "Mx",
+                "Added",
+                "20",
+                "L16",
+                "3",
+                "B2-TimeOnly+EB+Protect",
+                "f1"
+              ]
+            },
+            "forecast": {
+              "archive": 27.933569601367683,
+              "checked": 60,
+              "failures": 0,
+              "max_abs": 0.00013165735963482916,
+              "replay": 27.93343794400805,
+              "rule": "strict_lt",
+              "tolerance": 0.001,
+              "worst": [
+                "Q",
+                "X",
+                "Probe",
+                "30",
+                "L16",
+                "3",
+                "B2-TimeOnly+Protect-s0",
+                "forecast"
+              ]
+            },
+            "weak": {
+              "archive": 6.818181818181813,
+              "checked": 60,
+              "failures": 0,
+              "max_abs": 0.0,
+              "replay": 6.818181818181813,
+              "rule": "equal",
+              "tolerance": 0,
+              "worst": [
+                "Q",
+                "Mx",
+                "Added",
+                "20",
+                "L16",
+                "3",
+                "B2-TimeOnly+EB+Protect",
+                "weak"
+              ]
+            }
+          },
+          "max_abs": 0.00013165735963482916
+        },
+        "lo": {
+          "by_metric": {
+            "energy": {
+              "archive": 0.07601115172114821,
+              "checked": 60,
+              "failures": 0,
+              "max_abs": 6.170227100088521e-08,
+              "replay": 0.07601121342341921,
+              "rule": "strict_lt",
+              "tolerance": 1e-06,
+              "worst": [
+                "Q",
+                "X",
+                "Probe",
+                "30",
+                "L16",
+                "3",
+                "B2-TimeOnly+Protect-s1",
+                "energy"
+              ]
+            },
+            "f1": {
+              "archive": 6.306133859025594,
+              "checked": 60,
+              "failures": 0,
+              "max_abs": 0.0,
+              "replay": 6.306133859025594,
+              "rule": "equal",
+              "tolerance": 0,
+              "worst": [
+                "Q",
+                "Mx",
+                "Added",
+                "20",
+                "L16",
+                "3",
+                "B2-TimeOnly+EB+Protect",
+                "f1"
+              ]
+            },
+            "forecast": {
+              "archive": 11.03871686303173,
+              "checked": 60,
+              "failures": 0,
+              "max_abs": 3.9109673382498045e-05,
+              "replay": 11.038755972705113,
+              "rule": "strict_lt",
+              "tolerance": 0.001,
+              "worst": [
+                "Q",
+                "X",
+                "Probe",
+                "30",
+                "L16",
+                "3",
+                "B2-TimeOnly+Protect-s1",
+                "forecast"
+              ]
+            },
+            "weak": {
+              "archive": 0.0,
+              "checked": 60,
+              "failures": 0,
+              "max_abs": 0.0,
+              "replay": 0.0,
+              "rule": "equal",
+              "tolerance": 0,
+              "worst": [
+                "Q",
+                "Mx",
+                "Added",
+                "20",
+                "L16",
+                "3",
+                "B2-TimeOnly+EB+Protect",
+                "weak"
+              ]
+            }
+          },
+          "max_abs": 3.9109673382498045e-05
+        },
+        "pass": {
+          "archive": 1.0,
+          "checked": 240,
+          "failures": 0,
+          "max_abs": 0.0,
+          "replay": 1.0,
+          "rule": "equal",
+          "tolerance": 0,
+          "worst": [
+            "Q",
+            "Mx",
+            "Added",
+            "20",
+            "L16",
+            "3",
+            "B2-TimeOnly+EB+Protect",
+            "energy"
+          ]
+        },
+        "valid": {
+          "archive": 4000.0,
+          "checked": 240,
+          "failures": 0,
+          "max_abs": 0.0,
+          "replay": 4000.0,
+          "rule": "equal",
+          "tolerance": 0,
+          "worst": [
+            "Q",
+            "Mx",
+            "Added",
+            "20",
+            "L16",
+            "3",
+            "B2-TimeOnly+EB+Protect",
+            "energy"
+          ]
+        }
+      }
+    },
+    "main": {
+      "cells": 180,
+      "fields": {
+        "f1": {
+          "archive": 54.477428502181404,
+          "checked": 180,
+          "failures": 0,
+          "max_abs": 0.0,
+          "replay": 54.477428502181404,
+          "rule": "equal",
+          "tolerance": 0,
+          "worst": [
+            "F",
+            "Mx",
+            "3",
+            "B2-TimeOnly+EB+Protect"
+          ]
+        },
+        "loh_err": {
+          "archive": 0.4613589241255109,
+          "checked": 180,
+          "failures": 0,
+          "max_abs": 1.458968087897361e-06,
+          "replay": 0.4613603830935988,
+          "rule": "strict_lt",
+          "tolerance": 1e-05,
+          "worst": [
+            "F",
+            "X",
+            "3",
+            "B2-TimeOnly+EB+Protect-s0"
+          ]
+        },
+        "matched": {
+          "archive": 6.963541666666667,
+          "checked": 180,
+          "failures": 0,
+          "max_abs": 0.0,
+          "replay": 6.963541666666667,
+          "rule": "equal",
+          "tolerance": 0,
+          "worst": [
+            "F",
+            "Mx",
+            "3",
+            "B2-TimeOnly+EB+Protect"
+          ]
+        },
+        "n": {
+          "archive": 192.0,
+          "checked": 180,
+          "failures": 0,
+          "max_abs": 0.0,
+          "replay": 192.0,
+          "rule": "equal",
+          "tolerance": 0,
+          "worst": [
+            "F",
+            "Mx",
+            "3",
+            "B2-TimeOnly+EB+Protect"
+          ]
+        },
+        "unmatched": {
+          "archive": 2.109375,
+          "checked": 180,
+          "failures": 0,
+          "max_abs": 0.0,
+          "replay": 2.109375,
+          "rule": "equal",
+          "tolerance": 0,
+          "worst": [
+            "F",
+            "Mx",
+            "3",
+            "B2-TimeOnly+EB+Protect"
+          ]
+        },
+        "weak_pct": {
+          "archive": 57.0,
+          "checked": 60,
+          "failures": 0,
+          "max_abs": 0.0,
+          "replay": 57.0,
+          "rule": "equal",
+          "tolerance": 0,
+          "worst": [
+            "Q",
+            "Mx",
+            "3",
+            "B2-TimeOnly+EB+Protect"
+          ]
+        }
+      }
+    }
   },
-  "passed": false,
+  "inner_files_verified": 128,
+  "input_archive_run": "52772652208",
+  "ledger_sha256": "962a09437fa73fbb5ffefebd401ecdb7ba169bce1723e37e27a68dd3f661d65d",
+  "mode_a_observations_exclude_R": true,
+  "model_calls_during_reduction": 0,
+  "new_shards": 0,
+  "ordered_gamma_rows": 129312,
+  "original_limit": 1e-08,
+  "original_over_limit": {
+    "guard_rows": 86,
+    "guard_values": 215,
+    "main": 4
+  },
+  "original_reducer_sha256": "e0b379c15c81000e9100d5b75263256083941208c8dfceb5b8eca186c717a8ef",
+  "pair_id": "index in the resolved list of the same fold and gate",
+  "passed": true,
   "plan": "d38d028d46479fe63d2c90649469a1200508a432",
+  "prior_hold_sha256": "f54a57cdec8be2ed116265bb4b37ab28b52e84f0bcfccfa79c1ad9cf1d3b90f1",
+  "prior_receipt_sha256": "e66a250541ea493ee3dc41813bdfc5cbc162417ef57dbda2e8d38ee9c304d321",
+  "qtf_diag_fx_sha256": "bb0b9b6ff90454a44b84202f5e2c73d0e2ffaa4bb27fd893f2090ca2022ef3b5",
+  "qtf_only": true,
+  "reducer_sha256": "b6b12abc087c085459c9986b2c44bc2ce8d0d266cb6c4c70e179c5f4c2f266f4",
+  "review_commit": "ee0360bd123cf2dcdc4e75b6073c4f76d65e2205",
   "run": "52968759314",
+  "scored_rows": 38544,
+  "sha256": {
+    "qtf_alignment.csv": "8ce2e9604f8f7e668168198f8e945aa2561eb4d1a9769403a2cb3aef69623504",
+    "qtf_flips.csv": "92fabb0f111c1333fafbb4bc259c43c1f87f5c14787fc9c48aa74e229afaff2f",
+    "qtf_width.csv": "6179b66a28d572a92b103297891c40d652395258e773422c0a773431df3a2673"
+  },
+  "shards": {
+    "F": {
+      "environment": {
+        "blas": [
+          {
+            "architecture": "Haswell",
+            "internal_api": "openblas",
+            "num_threads": 1,
+            "version": "0.3.29"
+          },
+          {
+            "architecture": null,
+            "internal_api": "openmp",
+            "num_threads": 1,
+            "version": null
+          },
+          {
+            "architecture": "Haswell",
+            "internal_api": "openblas",
+            "num_threads": 1,
+            "version": "0.3.28"
+          }
+        ],
+        "cpu": "AMD EPYC 9V74 80-Core Processor",
+        "os": "ubuntu24",
+        "python": "3.11.18",
+        "versions": {
+          "numpy": "2.2.6",
+          "pandas": "2.2.3",
+          "scipy": "1.15.3",
+          "torch": "2.6.0+cpu"
+        }
+      },
+      "files": {
+        "width-F-gammas.csv.gz": "3b403b4b3db1eef4d8d1bfaf8811bb019e0d1e3236f8a40159b05886e48ac1fd",
+        "width-F-scores.csv.gz": "c75f13999b4d96ce4cf1b950340e4ac909e1b8b2ec33ebc534c5c5b83eff786e"
+      }
+    },
+    "Q00": {
+      "environment": {
+        "blas": [
+          {
+            "architecture": "Haswell",
+            "internal_api": "openblas",
+            "num_threads": 1,
+            "version": "0.3.29"
+          },
+          {
+            "architecture": null,
+            "internal_api": "openmp",
+            "num_threads": 1,
+            "version": null
+          }
+        ],
+        "cpu": "Intel(R) Xeon(R) 6975P-C",
+        "os": "ubuntu24",
+        "python": "3.11.18",
+        "versions": {
+          "numpy": "2.2.6",
+          "pandas": "2.2.3",
+          "scipy": "1.15.3",
+          "torch": "2.6.0+cpu"
+        }
+      },
+      "files": {
+        "width-Q00-gammas.csv.gz": "e220aec146f934aeeb38a883a98ab590a3e2ae78fdc78a99e5749ff27416ab82",
+        "width-Q00-scores.csv.gz": "4bab36246352e9040d178bdee01b5fc6d0e3a114a70020ac125f39ab1800f8e4"
+      }
+    },
+    "Q01": {
+      "environment": {
+        "blas": [
+          {
+            "architecture": "Haswell",
+            "internal_api": "openblas",
+            "num_threads": 1,
+            "version": "0.3.29"
+          },
+          {
+            "architecture": null,
+            "internal_api": "openmp",
+            "num_threads": 1,
+            "version": null
+          }
+        ],
+        "cpu": "AMD EPYC 9V45 96-Core Processor",
+        "os": "ubuntu24",
+        "python": "3.11.18",
+        "versions": {
+          "numpy": "2.2.6",
+          "pandas": "2.2.3",
+          "scipy": "1.15.3",
+          "torch": "2.6.0+cpu"
+        }
+      },
+      "files": {
+        "width-Q01-gammas.csv.gz": "72651edcdae2a91aeb68ed352ea5635fefdb628b7bfcbab225e5903c28427fca",
+        "width-Q01-scores.csv.gz": "9652b02a61761cc4dbb498de0af04c41ae3fe254dc9170c2944f97171a01f862"
+      }
+    },
+    "Q02": {
+      "environment": {
+        "blas": [
+          {
+            "architecture": "Haswell",
+            "internal_api": "openblas",
+            "num_threads": 1,
+            "version": "0.3.29"
+          },
+          {
+            "architecture": null,
+            "internal_api": "openmp",
+            "num_threads": 1,
+            "version": null
+          }
+        ],
+        "cpu": "AMD EPYC 9V74 80-Core Processor",
+        "os": "ubuntu24",
+        "python": "3.11.18",
+        "versions": {
+          "numpy": "2.2.6",
+          "pandas": "2.2.3",
+          "scipy": "1.15.3",
+          "torch": "2.6.0+cpu"
+        }
+      },
+      "files": {
+        "width-Q02-gammas.csv.gz": "ebb46f9e94cd4c4c0734f1f507da53e9faf3ec7b3ad2d20404c8fa85a5c6f5db",
+        "width-Q02-scores.csv.gz": "c4311bbdaad611c5b9d8fa8f1a92a78267d5608c5900cfab85bacebee0d69ba7"
+      }
+    },
+    "Q03": {
+      "environment": {
+        "blas": [
+          {
+            "architecture": "Haswell",
+            "internal_api": "openblas",
+            "num_threads": 1,
+            "version": "0.3.29"
+          },
+          {
+            "architecture": null,
+            "internal_api": "openmp",
+            "num_threads": 1,
+            "version": null
+          }
+        ],
+        "cpu": "Intel(R) Xeon(R) 6975P-C",
+        "os": "ubuntu24",
+        "python": "3.11.18",
+        "versions": {
+          "numpy": "2.2.6",
+          "pandas": "2.2.3",
+          "scipy": "1.15.3",
+          "torch": "2.6.0+cpu"
+        }
+      },
+      "files": {
+        "width-Q03-gammas.csv.gz": "bff650d6341e41a8acbfbb52798f24302f0bf884a98f831aeb40c4ef9f905763",
+        "width-Q03-scores.csv.gz": "aa166bae673a1b0ad0d4371926bbf68b48493b46dcf6adc830fae7e7404baf5a"
+      }
+    },
+    "Q04": {
+      "environment": {
+        "blas": [
+          {
+            "architecture": "Haswell",
+            "internal_api": "openblas",
+            "num_threads": 1,
+            "version": "0.3.29"
+          },
+          {
+            "architecture": null,
+            "internal_api": "openmp",
+            "num_threads": 1,
+            "version": null
+          }
+        ],
+        "cpu": "AMD EPYC 7763 64-Core Processor",
+        "os": "ubuntu24",
+        "python": "3.11.18",
+        "versions": {
+          "numpy": "2.2.6",
+          "pandas": "2.2.3",
+          "scipy": "1.15.3",
+          "torch": "2.6.0+cpu"
+        }
+      },
+      "files": {
+        "width-Q04-gammas.csv.gz": "5d3273ca2c7962d767ece11423cf7d9b70baf140def7e36ebeadf78aaaa6c2e8",
+        "width-Q04-scores.csv.gz": "7c871596a911193530c3752efedfcb30f3c9a81bcbdff37c0c31bbc814f9a56c"
+      }
+    },
+    "Q05": {
+      "environment": {
+        "blas": [
+          {
+            "architecture": "Haswell",
+            "internal_api": "openblas",
+            "num_threads": 1,
+            "version": "0.3.29"
+          },
+          {
+            "architecture": null,
+            "internal_api": "openmp",
+            "num_threads": 1,
+            "version": null
+          }
+        ],
+        "cpu": "Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz",
+        "os": "ubuntu24",
+        "python": "3.11.18",
+        "versions": {
+          "numpy": "2.2.6",
+          "pandas": "2.2.3",
+          "scipy": "1.15.3",
+          "torch": "2.6.0+cpu"
+        }
+      },
+      "files": {
+        "width-Q05-gammas.csv.gz": "39a30fa80787932590970c4283651d67dc56612393a82d3aabe12e6c5df06156",
+        "width-Q05-scores.csv.gz": "105fdf5d7357e6c6775d958095e5169a3fd531425cdd69115f05c95b8120598f"
+      }
+    },
+    "Q06": {
+      "environment": {
+        "blas": [
+          {
+            "architecture": "Haswell",
+            "internal_api": "openblas",
+            "num_threads": 1,
+            "version": "0.3.29"
+          },
+          {
+            "architecture": null,
+            "internal_api": "openmp",
+            "num_threads": 1,
+            "version": null
+          }
+        ],
+        "cpu": "AMD EPYC 9V74 80-Core Processor",
+        "os": "ubuntu24",
+        "python": "3.11.18",
+        "versions": {
+          "numpy": "2.2.6",
+          "pandas": "2.2.3",
+          "scipy": "1.15.3",
+          "torch": "2.6.0+cpu"
+        }
+      },
+      "files": {
+        "width-Q06-gammas.csv.gz": "1050204078f41c1f6ede36dc55aa4b3ec5c30c217f3f49f2f44f82b0dff0033f",
+        "width-Q06-scores.csv.gz": "7e88645658f48711510d30791c25d2d54beadce112cc32720bf3225ced4596e0"
+      }
+    },
+    "Q07": {
+      "environment": {
+        "blas": [
+          {
+            "architecture": "Haswell",
+            "internal_api": "openblas",
+            "num_threads": 1,
+            "version": "0.3.29"
+          },
+          {
+            "architecture": null,
+            "internal_api": "openmp",
+            "num_threads": 1,
+            "version": null
+          }
+        ],
+        "cpu": "AMD EPYC 7763 64-Core Processor",
+        "os": "ubuntu24",
+        "python": "3.11.18",
+        "versions": {
+          "numpy": "2.2.6",
+          "pandas": "2.2.3",
+          "scipy": "1.15.3",
+          "torch": "2.6.0+cpu"
+        }
+      },
+      "files": {
+        "width-Q07-gammas.csv.gz": "0a29bd74930ef2481379e5d58121a5b5d84c4afa51719b436d281d8871a62920",
+        "width-Q07-scores.csv.gz": "e8bd5bd606a033e36f705af22446356d7627b60690b06d89e5f8e1b4e35fdccd"
+      }
+    },
+    "Q08": {
+      "environment": {
+        "blas": [
+          {
+            "architecture": "Haswell",
+            "internal_api": "openblas",
+            "num_threads": 1,
+            "version": "0.3.29"
+          },
+          {
+            "architecture": null,
+            "internal_api": "openmp",
+            "num_threads": 1,
+            "version": null
+          }
+        ],
+        "cpu": "AMD EPYC 7763 64-Core Processor",
+        "os": "ubuntu24",
+        "python": "3.11.18",
+        "versions": {
+          "numpy": "2.2.6",
+          "pandas": "2.2.3",
+          "scipy": "1.15.3",
+          "torch": "2.6.0+cpu"
+        }
+      },
+      "files": {
+        "width-Q08-gammas.csv.gz": "557a498e0a3080bd2127a7e4901877c44d531131827a5eef71b14e0bf9107a4b",
+        "width-Q08-scores.csv.gz": "9e9c82118923cf62bb4b8a0cc726a9b7674bfee13d96be60a8ce255917bf4c03"
+      }
+    },
+    "Q09": {
+      "environment": {
+        "blas": [
+          {
+            "architecture": "Haswell",
+            "internal_api": "openblas",
+            "num_threads": 1,
+            "version": "0.3.29"
+          },
+          {
+            "architecture": null,
+            "internal_api": "openmp",
+            "num_threads": 1,
+            "version": null
+          }
+        ],
+        "cpu": "AMD EPYC 9V45 96-Core Processor",
+        "os": "ubuntu24",
+        "python": "3.11.18",
+        "versions": {
+          "numpy": "2.2.6",
+          "pandas": "2.2.3",
+          "scipy": "1.15.3",
+          "torch": "2.6.0+cpu"
+        }
+      },
+      "files": {
+        "width-Q09-gammas.csv.gz": "8b0c12986babc75987d6b1919fb4ba91b8edd9b0ede475a3988ebe314f48084a",
+        "width-Q09-scores.csv.gz": "b855d444c8c7fc7c1ab12eda094b501a251be2842a396fc60c504dd8aeb4686c"
+      }
+    },
+    "Q10": {
+      "environment": {
+        "blas": [
+          {
+            "architecture": "Haswell",
+            "internal_api": "openblas",
+            "num_threads": 1,
+            "version": "0.3.29"
+          },
+          {
+            "architecture": null,
+            "internal_api": "openmp",
+            "num_threads": 1,
+            "version": null
+          }
+        ],
+        "cpu": "AMD EPYC 9V45 96-Core Processor",
+        "os": "ubuntu24",
+        "python": "3.11.18",
+        "versions": {
+          "numpy": "2.2.6",
+          "pandas": "2.2.3",
+          "scipy": "1.15.3",
+          "torch": "2.6.0+cpu"
+        }
+      },
+      "files": {
+        "width-Q10-gammas.csv.gz": "5ef511bd4a77027813526e3428d4cda78caeccac7e4f01adcfdf949ffcf20b20",
+        "width-Q10-scores.csv.gz": "9add47d83fc2340aa4562f1cb745474c3b0fa54b3bd475d7c4e29ea2d354a2b9"
+      }
+    },
+    "Q11": {
+      "environment": {
+        "blas": [
+          {
+            "architecture": "Haswell",
+            "internal_api": "openblas",
+            "num_threads": 1,
+            "version": "0.3.29"
+          },
+          {
+            "architecture": null,
+            "internal_api": "openmp",
+            "num_threads": 1,
+            "version": null
+          }
+        ],
+        "cpu": "AMD EPYC 9V74 80-Core Processor",
+        "os": "ubuntu24",
+        "python": "3.11.18",
+        "versions": {
+          "numpy": "2.2.6",
+          "pandas": "2.2.3",
+          "scipy": "1.15.3",
+          "torch": "2.6.0+cpu"
+        }
+      },
+      "files": {
+        "width-Q11-gammas.csv.gz": "506a7467f85158884f77f3fac40d6059c949e2bf6a3bf056eee156cf58b29f01",
+        "width-Q11-scores.csv.gz": "96ed5c61ba4cb23af218aff846f918bea22de5d8b152fa1b68f3df14220b1761"
+      }
+    },
+    "T": {
+      "environment": {
+        "blas": [
+          {
+            "architecture": "Haswell",
+            "internal_api": "openblas",
+            "num_threads": 1,
+            "version": "0.3.29"
+          },
+          {
+            "architecture": null,
+            "internal_api": "openmp",
+            "num_threads": 1,
+            "version": null
+          },
+          {
+            "architecture": "Haswell",
+            "internal_api": "openblas",
+            "num_threads": 1,
+            "version": "0.3.28"
+          }
+        ],
+        "cpu": "Intel(R) Xeon(R) 6975P-C",
+        "os": "ubuntu24",
+        "python": "3.11.18",
+        "versions": {
+          "numpy": "2.2.6",
+          "pandas": "2.2.3",
+          "scipy": "1.15.3",
+          "torch": "2.6.0+cpu"
+        }
+      },
+      "files": {
+        "width-T-gammas.csv.gz": "ecf31542dde63fa921b5eed9f1867661239d5e18890ceb3772bac451d9635b7d",
+        "width-T-scores.csv.gz": "998c1ec118164fe72bea1496be7d198d6cf34777a2a4cfc632e3af7b78454fb9"
+      }
+    }
+  },
+  "shared_rows": 26976,
   "source": "3e8867f011898b3928310c836f8509d842a8eb08",
   "stages": [
     "V0",
@@ -47,5 +1741,29 @@
   "strict_single_channel": true,
   "third_specimen_accessed": false,
   "third_specimen_sealed": true,
-  "training": 0
+  "training": 0,
+  "weights": {
+    "B2-TimeOnly-s0": {
+      "file": "results/full25k/B2-TimeOnly-s0-step25000-ema.pt",
+      "seed": 0,
+      "sha256": "85693d9c1bc210dc5e7da8ec5fb3b87266f4204aefb68b2afd26beac9712abc8",
+      "step": 25000
+    },
+    "B2-TimeOnly-s1": {
+      "file": "results/full25k/B2-TimeOnly-s1-step25000-ema.pt",
+      "seed": 1,
+      "sha256": "381dafd0566574e16836b6e1b4d84f1ddd63f94872d60dbf6f8928d078f5f066",
+      "step": 25000
+    }
+  },
+  "width_guard_flips": 0,
+  "width_guard_rows": 120,
+  "width_methods": [
+    "Protect-row-s0",
+    "Protect-row-s1"
+  ],
+  "width_order": [
+    "row-1 minus block-8"
+  ],
+  "width_reference_opportunities": 98328
 }

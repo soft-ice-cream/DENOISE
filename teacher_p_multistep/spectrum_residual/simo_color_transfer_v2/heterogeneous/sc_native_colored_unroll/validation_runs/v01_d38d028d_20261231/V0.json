@@ -1,0 +1,122 @@
+{
+  "QTF_flips": 0,
+  "QTF_replay_pLSCF": 21216,
+  "QTF_run": "52968759314",
+  "QTF_source": "3e8867f011898b3928310c836f8509d842a8eb08",
+  "V2_started": false,
+  "V3_started": false,
+  "V4_started": false,
+  "V5_started": false,
+  "alignment": "a693f1ca8b76f5c88702de551cc6ede3cd9b770603bbcc70e0f7bdadafc5602c",
+  "approved_change": {
+    "after": "e3460738842cb17c1f597973b814ee382a90dfff8c425ea743d985078fb1cc26",
+    "before": "329b4af789a334d7bb5a389e719710c7b67332c6c9113838de3b92ec390ab1b1",
+    "line": 219,
+    "previous_hold": "d14d2cfa1cd9bdd6625872827f92b1da716a642b87ea9ea1b60636767d91528e"
+  },
+  "continuous_limits_strict": {
+    "5dB": {
+      "loh_err": 1e-05
+    },
+    "guard": {
+      "energy": 1e-06,
+      "forecast": 0.001
+    }
+  },
+  "cross_cpu_max_abs": {
+    "5dB": {
+      "f1": 0.0,
+      "loh_err": 1.458968087897361e-06,
+      "matched": 0.0,
+      "n": 0.0,
+      "unmatched": 0.0,
+      "weak_pct": 0.0
+    },
+    "baseline_f1_pp": 4.8331116886402015e-11,
+    "gamma": {
+      "frac_one": 0.0,
+      "frac_zero": 0.0,
+      "max": 0.0,
+      "min": 0.0,
+      "n": 0.0,
+      "p05": 0.0,
+      "p50": 0.0,
+      "p95": 0.0
+    },
+    "gamma_rows": 0.0,
+    "guard": {
+      "delta": {
+        "energy": 1.7277854258423986e-08,
+        "f1": 0.0,
+        "forecast": 6.673122012657018e-05,
+        "weak": 0.0
+      },
+      "hi": {
+        "energy": 4.690025579012769e-08,
+        "f1": 0.0,
+        "forecast": 0.00013165735963482916,
+        "weak": 0.0
+      },
+      "lo": {
+        "energy": 6.170227100088521e-08,
+        "f1": 0.0,
+        "forecast": 3.9109673382498045e-05,
+        "weak": 0.0
+      },
+      "pass": 0.0,
+      "valid": 0.0
+    },
+    "width_guard_flips": 0,
+    "width_pair_checks": {
+      "changed_f1_folds": 0,
+      "changed_folds": 0,
+      "changed_hit_folds": 0,
+      "hit_changes": 0,
+      "pair_id_changes": 0,
+      "pair_membership_changes": 0
+    }
+  },
+  "eth_legacy_LSFD": 46744,
+  "eth_legacy_pLSCF": 23468,
+  "exact_fields": [
+    "f1",
+    "matched",
+    "unmatched",
+    "weak_pct",
+    "n",
+    "pass",
+    "valid",
+    "gamma",
+    "width_guard_flips",
+    "pair_id_changes",
+    "pair_membership_changes",
+    "hit_changes"
+  ],
+  "guard_flips": 0,
+  "new_QTF_shards": 0,
+  "passed": true,
+  "plan": "d38d028d46479fe63d2c90649469a1200508a432",
+  "qtf_abs_max_pp": 4.8331116886402015e-11,
+  "qtf_diag_fx_sha256": "bb0b9b6ff90454a44b84202f5e2c73d0e2ffaa4bb27fd893f2090ca2022ef3b5",
+  "receipts": {
+    "channel.json": "8708b81358ce834b7f14f087890202d60b4996b1594c9494dd4deb1c0e22b388",
+    "eth_v0c.json": "713dca0da94892e64761b37a833a7415d46f8d0e5f4acdd23c1f5254ef284045",
+    "flightcheck.json": "97ffeb1d4454fab57d0757c98aefa5a00f2f119799701286e076e36b0f319365",
+    "noise_replay.json": "cac0e3ce784d2018d8c840eeaeb16c8bdd5215296be9a9350b64203a0e6fe88e",
+    "qtf_status.json": "3db8b79703003d2d281cb56546fb663b7f2af480c555b15c4a6755aad04e0a1c"
+  },
+  "released_HOLD": "f54a57cdec8be2ed116265bb4b37ab28b52e84f0bcfccfa79c1ad9cf1d3b90f1",
+  "roles": 0,
+  "snapshot": "95c6c6c238aa60e91b0745378ec660ee4f8cae7ba61fc55a6f49a1cc8419a5aa",
+  "source_version": "67e1a44b2aafb40cbddc395c06417470cf9ff745",
+  "stage": "V0",
+  "stages": [
+    "V0",
+    "V1"
+  ],
+  "strict_single_channel": true,
+  "third_specimen_accessed": false,
+  "third_specimen_sealed": true,
+  "training": 0,
+  "verified_artifacts": 43
+}

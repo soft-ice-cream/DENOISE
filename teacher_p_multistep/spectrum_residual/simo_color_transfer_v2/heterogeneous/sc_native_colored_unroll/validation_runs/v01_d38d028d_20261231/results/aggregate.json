@@ -1,0 +1,55 @@
+{
+  "V2_started": false,
+  "V3_started": false,
+  "V4_started": false,
+  "V5_started": false,
+  "bootstrap_indices": "394d62e49708bf4d3a0b11f0176aca59db34197daee89c8b98d65f332059919d",
+  "exposure_order": [
+    "native",
+    "history",
+    "fresh1",
+    "fresh2",
+    "fresh3",
+    "fresh4"
+  ],
+  "grouped_schema": "[statistic,Test,exposure] and valid [edges,rotations]. -1 for raw counts.",
+  "passed": true,
+  "plan": "d38d028d46479fe63d2c90649469a1200508a432",
+  "source": {
+    "groups.npz": "6fbfa36f320c673af790fcd9cbae8fdfd27e3ee67a9ebc42c28fa5db5880acd4",
+    "keys.json": "64448a6b2c6286791de0e570208cf7a25486d0c37c986b9ae84c2f306618727e"
+  },
+  "stages": [
+    "V0",
+    "V1"
+  ],
+  "statistics": 16668,
+  "strict_single_channel": true,
+  "tables": {
+    "EBxP": 540,
+    "common_modes": 216,
+    "fixed_poles": 144,
+    "groups_gate3": 3840,
+    "groups_gate4": 3840,
+    "intervals": 1836,
+    "intervals_gate4": 1836,
+    "layouts": 128,
+    "method_summary": 240,
+    "native": 272,
+    "overlap": 48,
+    "paired_groups": 512,
+    "primary": 4,
+    "reference_change": 516,
+    "reference_sensitivity": 72,
+    "replicate": 4,
+    "sensitivity": 290,
+    "support_by_layout": 6912,
+    "timing": 240,
+    "transitions": 1080,
+    "two_seed_mean": 4
+  },
+  "third_specimen_accessed": false,
+  "third_specimen_sealed": true,
+  "training": 0,
+  "zero_new_model_calls": true
+}

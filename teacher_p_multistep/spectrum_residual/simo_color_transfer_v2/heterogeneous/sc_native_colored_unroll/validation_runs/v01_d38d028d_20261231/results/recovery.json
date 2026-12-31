@@ -1,0 +1,133 @@
+{
+  "LSFD": 0,
+  "V2_started": false,
+  "V3_started": false,
+  "V4_started": false,
+  "V5_started": false,
+  "added": "All relative errors against the pre-addition record for the candidate hit set. H1 and both fits are compared to the same native H1 (not to a modal fit).",
+  "counts": {
+    "missing_folds": 0,
+    "missing_repeats": 1631210,
+    "missing_spectral_cells": 0,
+    "missing_waveform_cells": 0,
+    "mode_links": 11362437
+  },
+  "external": {
+    "arm_order": [
+      "Raw",
+      "Wsingle",
+      "SC-Tune.s0",
+      "SC-Tune.s1",
+      "B00.s0",
+      "B00.s1",
+      "B01.s0",
+      "B01.s1",
+      "B10.s0",
+      "B10.s1",
+      "B11.s0",
+      "B11.s1",
+      "Init-EBP",
+      "W-EBP",
+      "Raw2"
+    ],
+    "design": "4c4461a3162f36168afc901d66a67a8ca58e93e633c95c38f451c25d53096b78",
+    "design_schema": "Indices zero-based, hit strings one-based. A row in (reference, fit_id) maps a disjoint fit to its R4. folds[arm,280,6] and groups[1190,4] index these rows. -1 pads Raw K2 repeat slots.",
+    "directory": "recovery",
+    "fields": [
+      "h1",
+      "fit3",
+      "fit4"
+    ],
+    "manifest": "11e214601d3728b6f0ebab6df55420495898948a8df5d7ed8d2a2f5ea8e67e64",
+    "masks": [
+      "band",
+      "peak",
+      "bg",
+      "band01",
+      "peak01",
+      "bg01"
+    ],
+    "retention": "retain for audit in external cache",
+    "shard_schema": "Txx_exposure.json stores Test results. NPZ spectral[disjoint, mask, field, ABCDEF+Fro], bin_counts[disjoint,mask], peak_mask[A,f], force01[fit,f], valid_folds[arm,mask,field,Fro+channel_mean], wave/front[fit,channel], waveform_folds[arm,wave+front,channel], pred_id/ref_mac[gate,disjoint,reference_mode], n_hits/freq_sd_hz/zeta_sd_pp[gate,group,reference_mode], pair_mac[gate,group,hit_pair,reference_mode]. Use reference_count[A] to ignore padding."
+  },
+  "gates": [
+    3,
+    4
+  ],
+  "input_seeds": {
+    "fresh1": 2026123101,
+    "fresh2": 2026123102,
+    "fresh3": 2026123103,
+    "fresh4": 2026123104,
+    "history": 20261230,
+    "native": null
+  },
+  "masks": "band uses 0.8-20 Hz; peak is union |f-f_ref| <= 2*100/2048 Hz; bg is its complement; suffix 01 additionally requires subset force power >= 1% of its band maximum. Raw and candidate use the identical same-hit force.",
+  "missing": "Empty CSV fields are NA. Empty masks and zero denominators stay NA. NPZ uses NaN on missing channels or metrics and -1 on absent IDs. Shards record valid fold counts, raw supports and per-mode sample sizes.",
+  "model_calls": 0,
+  "n_disjoint_scores": 1666560,
+  "native": "Changes only. Same native hit versus Raw. For fit compare to Raw fitted FRF of same gate and same hit set. No native clean target. LOH kept in main scoring.",
+  "pLSCF": 0,
+  "pairs_per_shard": 4340,
+  "passed": true,
+  "plan": "d38d028d46479fe63d2c90649469a1200508a432",
+  "primary_key": "test, exposure, method, K; gate=3 and gate=4 stored separately",
+  "reference": "R4_short",
+  "repeat": "A mode opportunity is one reference ID within a fixed A and partition. Each method has four singleton fits. Only Raw also has three distinct partitions of the remaining four hits into two disjoint pairs. repeat_ge2_pct counts opportunities hit at least twice. pair_repeat_pct counts distinct fit pairs both hitting the same reference, divided by all possible mode/fit pairs. repeat_given_hit_pct conditions on the first hit over ordered fit pairs. Frequency and damping sample SD and inter-fit repeat_mac_p10 require two hits. ref_mac_p10 is the separate P10 against R4 including MAC rejects. P10 pooled within one partition. No replacement of missing modes.",
+  "shards": 192,
+  "sources": {
+    "fits.json": "e930a28428b575eeb3030dc9d023f291fba1ca855bc8fe52c60f7e069ed0392d",
+    "gate_V1_0.json": "7c839b24882183df8ffc48ced36771f3b56bd6ebe2e73e18d9e5c189e55e51ce"
+  },
+  "stages": [
+    "V0",
+    "V1"
+  ],
+  "strict_single_channel": true,
+  "summary": "Descriptive candidate minus Raw of the same K. Test means require all four fresh inputs and, on .mean rows, both seeds. Stability seed means average two descriptive Test summaries and do not imply identical hit sets. 16 paired layout clusters, seed 298021, 4000 draws. 95% CIs require both axes everywhere. No cross-K or non-inferiority claim from this table.",
+  "tables": {
+    "reconstruction.csv": {
+      "rows": 2880,
+      "sha256": "f5cb64d8b105fe92322a44a5dc2f9c60c12d3d6fc06f8fad37cce0caf3d764ba"
+    },
+    "reconstruction_channels.csv": {
+      "rows": 2880,
+      "sha256": "ccdd204504a55f143c4e65e189be827ca177db410be104a57a72b0c11d908b3a"
+    },
+    "reconstruction_gate4.csv": {
+      "rows": 2880,
+      "sha256": "03027f30f8f6ad1b58554d3ec3a953c72c8edc8225d2d66f5fb7ba8341b5eada"
+    },
+    "recovery_summary.csv": {
+      "rows": 3600,
+      "sha256": "415ba5b6fb6c98da89d61787395f96de9f9dd9816904864a44afbe5c58ce0a3a"
+    },
+    "stability.csv": {
+      "rows": 2880,
+      "sha256": "d5afa709291c69957b56c72f2fdcc5e0233ce9695d7f87a3acfb60decf76b8cb"
+    },
+    "stability_gate4.csv": {
+      "rows": 2880,
+      "sha256": "45f7aee94b1001b0ef5db7e50b8117794329e7f6835f95b31684cb5b4f57fe44"
+    }
+  },
+  "third_specimen_accessed": false,
+  "third_specimen_sealed": true,
+  "training": 0,
+  "units": {
+    "bins": "mean number of RFFT bins",
+    "ch": "mean of individual channel relative L2 ratios",
+    "force01_power": "fraction of band force power retained",
+    "freq_sd_bins": "sample SD divided by the 100/2048 Hz short-bin spacing",
+    "freq_sd_hz": "sample SD Hz",
+    "fro": "relative complex matrix Frobenius norm",
+    "front": "relative L2, first 50 samples",
+    "mac": "0 to 1",
+    "pct": "percentage, paired differences in pp",
+    "sd_pct": "100 x sample SD divided by the frequency or damping of the same R4 mode",
+    "wave": "relative L2, 2048 samples",
+    "zeta_sd_pp": "sample SD x 100"
+  },
+  "version": "7bb7b5ebddd02ae179091dd3446fd18e1b9ec32086a75aaa7440939e0e80ab3d",
+  "weights": "Same-hit reconstruction averages six nested edges within each of 280 D431 folds, then folds. Channels and hits equally weighted. Gate-independent wave, front and H1 occur once in reconstruction.csv. Stability averages eligible modes within each repeat set, then partitions within A, then 70 A."
+}

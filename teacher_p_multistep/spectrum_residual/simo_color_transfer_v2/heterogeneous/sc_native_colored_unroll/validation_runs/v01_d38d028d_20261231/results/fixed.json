@@ -1,0 +1,28 @@
+{
+  "LSFD": 483840,
+  "V2_started": false,
+  "V3_started": false,
+  "V4_started": false,
+  "V5_started": false,
+  "calls": {
+    "R4_long": 241920,
+    "R4_short": 241920
+  },
+  "common_mac_rejects": 1496,
+  "common_roots": 19572,
+  "manifest": "a13493fcfea7ec83fa63b035084d072e6a96d61b62f393f049023eaa283777ab",
+  "pLSCF": 0,
+  "passed": true,
+  "plan": "d38d028d46479fe63d2c90649469a1200508a432",
+  "schema": "Test x input x window. Physical root alignment via frozen compare. root_fit=u-alpha_short, residue_unit from original lsfd sorted to reference IDs, 18 eligible fits per reference. Free F1, damping and LOH are never replaced.",
+  "shards": 192,
+  "stages": [
+    "V0",
+    "V1"
+  ],
+  "strict_single_channel": true,
+  "third_specimen_accessed": false,
+  "third_specimen_sealed": true,
+  "training": 0,
+  "version": "25e9e7a3c78ca3fbb26973b5d374cb0e2e5575f107f5549e7f65aff44981dd4d"
+}

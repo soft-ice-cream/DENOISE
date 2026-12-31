@@ -1,0 +1,51 @@
+{
+  "V2_started": false,
+  "V3_started": false,
+  "V4_started": false,
+  "V5_started": false,
+  "error": "{'base': 'success', 'align': 'success', 'width': 'success', 'reduce': 'failure'}",
+  "failed_steps": [
+    {
+      "name": "reduce",
+      "steps": [
+        "Frozen V0c reduce"
+      ]
+    }
+  ],
+  "failures": [
+    {
+      "detail": "('5dB', 'loh_err', {'max_abs': 1.458968087897361e-06, 'worst': ['F', 'X', '3', 'B2-TimeOnly+EB+Protect-s0'], 'archive': 0.4613589241255109, 'replay': 0.4613603830935988})",
+      "frames": [
+        "qtf_v0.py:373 main",
+        "qtf_v0.py:336 reduce",
+        "qtf_v0.py:287 compare",
+        "vcommon.py:33 require"
+      ],
+      "gate": "V0c/QTF",
+      "kind": "RuntimeError",
+      "run": "52968759314",
+      "shard": null,
+      "source": "3e8867f011898b3928310c836f8509d842a8eb08",
+      "stage": "reduce"
+    }
+  ],
+  "gate": "V0c/QTF",
+  "jobs": {
+    "align": "success",
+    "base": "success",
+    "reduce": "failure",
+    "width": "success"
+  },
+  "passed": false,
+  "plan": "d38d028d46479fe63d2c90649469a1200508a432",
+  "run": "52968759314",
+  "source": "3e8867f011898b3928310c836f8509d842a8eb08",
+  "stages": [
+    "V0",
+    "V1"
+  ],
+  "strict_single_channel": true,
+  "third_specimen_accessed": false,
+  "third_specimen_sealed": true,
+  "training": 0
+}

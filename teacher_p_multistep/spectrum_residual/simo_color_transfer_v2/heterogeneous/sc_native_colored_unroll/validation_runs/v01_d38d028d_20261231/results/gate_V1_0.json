@@ -1,0 +1,68 @@
+{
+  "LSFD": 4480,
+  "V2_started": false,
+  "V3_started": false,
+  "V4_started": false,
+  "V5_started": false,
+  "both_complete": 2232,
+  "both_complete_folds": 8928,
+  "full_modal_claim_on_hold": false,
+  "manifest": "6b349d45fa63193bac2f91ea276a3919d892554b6ca63be9cd3558be7360df93",
+  "max_root_error": 4.263257318062316e-14,
+  "model_calls": 0,
+  "pLSCF": 4480,
+  "passed": true,
+  "plan": "d38d028d46479fe63d2c90649469a1200508a432",
+  "quality": "12608fcf6376d97bbc8534826630600e27886e5d15b71aabb356d1b73bf47637",
+  "stability": "0b19aa82fe443449517cb632c577ea02cec7e00e48a5f05091d0e6d0de105e0e",
+  "stages": [
+    "V0",
+    "V1"
+  ],
+  "strict_single_channel": true,
+  "third_specimen_accessed": false,
+  "third_specimen_sealed": true,
+  "training": 0,
+  "version": "db61a2df95bddee2b9a82fdf148f5d45505b7624fd4c97bd31024f58c1dce2f1",
+  "warnings": [],
+  "windows": {
+    "R4_long": {
+      "all_folds": 8960,
+      "complement_directed": 2240,
+      "complement_f1": 91.17642502635891,
+      "complete4": 2240,
+      "complete4_folds": 8960,
+      "complete4_fraction": 1.0,
+      "coverage": 1.0,
+      "covered": 8960,
+      "empty": 0,
+      "opportunities": 8960,
+      "per_mode": [
+        2240,
+        2240,
+        2240,
+        2240
+      ],
+      "subsets": 2240
+    },
+    "R4_short": {
+      "all_folds": 8960,
+      "complement_directed": 2240,
+      "complement_f1": 86.13406090749177,
+      "complete4": 2232,
+      "complete4_folds": 8928,
+      "complete4_fraction": 0.9964285714285714,
+      "coverage": 0.9991071428571429,
+      "covered": 8952,
+      "empty": 0,
+      "opportunities": 8960,
+      "per_mode": [
+        2232,
+        2240,
+        2240,
+        2240
+      ],
+      "subsets": 2240
+    }
+  }
+}

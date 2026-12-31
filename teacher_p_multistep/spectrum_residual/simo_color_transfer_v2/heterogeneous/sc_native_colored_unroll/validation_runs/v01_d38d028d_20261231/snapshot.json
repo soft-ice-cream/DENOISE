@@ -1,0 +1,1170 @@
+{
+  "V2_authorized": false,
+  "V2_started": false,
+  "V3_started": false,
+  "V4_started": false,
+  "V5_started": false,
+  "approved_change": {
+    "after": "e3460738842cb17c1f597973b814ee382a90dfff8c425ea743d985078fb1cc26",
+    "before": "329b4af789a334d7bb5a389e719710c7b67332c6c9113838de3b92ec390ab1b1",
+    "line": 219,
+    "previous_hold": "d14d2cfa1cd9bdd6625872827f92b1da716a642b87ea9ea1b60636767d91528e"
+  },
+  "approved_noninferiority_limits": false,
+  "arms": {
+    "K": 1,
+    "arm": "B11.s0",
+    "ci_level": 0.95,
+    "direction": "candidate_minus_baseline",
+    "endpoints": [
+      "delta_F1_pp",
+      "delta_LOH_abs"
+    ],
+    "if_tier1_pass_and_W_EBP_CI_includes_zero": "protected_pipeline_engineering_gain_only",
+    "increment_scope": "same_D431_single_same_fresh4_same_layout_draws",
+    "learning_gain_requires": [
+      "tier1_pass",
+      "lower_delta_F1_pp_vs_W-EBP>0"
+    ],
+    "matrix": "decision.json",
+    "shared_bootstrap": "planned.stats",
+    "supplemental_only": [
+      "Init-EBP",
+      "B11.s1"
+    ],
+    "table": "primary.csv",
+    "tier1": "contrasts.screening_primary",
+    "tier1_signal": "signed_difference_in_LOH_errors",
+    "tier2": [
+      {
+        "K": 1,
+        "baseline": "W-EBP",
+        "label": "Wsingle+EB+P"
+      },
+      {
+        "K": 1,
+        "baseline": "Wsingle",
+        "label": "Wsingle"
+      },
+      {
+        "K": 1,
+        "baseline": "SC-Tune.s0",
+        "label": "SC-Tune-s0"
+      }
+    ]
+  },
+  "budget": {
+    "V1_K1": 21504,
+    "V1_K2_Raw": 5376,
+    "V1_R4_long": 2240,
+    "V1_R4_short": 2240,
+    "total": 31360
+  },
+  "edge_hash": "6fa3af77d84c68424299af9b80bfed0e7224b9891bb2a3f600355e60d7d9bcde",
+  "endpoint": "outZ",
+  "fit_order": [
+    [
+      "Raw",
+      [
+        1
+      ]
+    ],
+    [
+      "Raw",
+      [
+        2
+      ]
+    ],
+    [
+      "Raw",
+      [
+        3
+      ]
+    ],
+    [
+      "Raw",
+      [
+        4
+      ]
+    ],
+    [
+      "Raw",
+      [
+        5
+      ]
+    ],
+    [
+      "Raw",
+      [
+        6
+      ]
+    ],
+    [
+      "Raw",
+      [
+        7
+      ]
+    ],
+    [
+      "Raw",
+      [
+        8
+      ]
+    ],
+    [
+      "Wsingle",
+      [
+        1
+      ]
+    ],
+    [
+      "Wsingle",
+      [
+        2
+      ]
+    ],
+    [
+      "Wsingle",
+      [
+        3
+      ]
+    ],
+    [
+      "Wsingle",
+      [
+        4
+      ]
+    ],
+    [
+      "Wsingle",
+      [
+        5
+      ]
+    ],
+    [
+      "Wsingle",
+      [
+        6
+      ]
+    ],
+    [
+      "Wsingle",
+      [
+        7
+      ]
+    ],
+    [
+      "Wsingle",
+      [
+        8
+      ]
+    ],
+    [
+      "SC-Tune.s0",
+      [
+        1
+      ]
+    ],
+    [
+      "SC-Tune.s0",
+      [
+        2
+      ]
+    ],
+    [
+      "SC-Tune.s0",
+      [
+        3
+      ]
+    ],
+    [
+      "SC-Tune.s0",
+      [
+        4
+      ]
+    ],
+    [
+      "SC-Tune.s0",
+      [
+        5
+      ]
+    ],
+    [
+      "SC-Tune.s0",
+      [
+        6
+      ]
+    ],
+    [
+      "SC-Tune.s0",
+      [
+        7
+      ]
+    ],
+    [
+      "SC-Tune.s0",
+      [
+        8
+      ]
+    ],
+    [
+      "SC-Tune.s1",
+      [
+        1
+      ]
+    ],
+    [
+      "SC-Tune.s1",
+      [
+        2
+      ]
+    ],
+    [
+      "SC-Tune.s1",
+      [
+        3
+      ]
+    ],
+    [
+      "SC-Tune.s1",
+      [
+        4
+      ]
+    ],
+    [
+      "SC-Tune.s1",
+      [
+        5
+      ]
+    ],
+    [
+      "SC-Tune.s1",
+      [
+        6
+      ]
+    ],
+    [
+      "SC-Tune.s1",
+      [
+        7
+      ]
+    ],
+    [
+      "SC-Tune.s1",
+      [
+        8
+      ]
+    ],
+    [
+      "B00.s0",
+      [
+        1
+      ]
+    ],
+    [
+      "B00.s0",
+      [
+        2
+      ]
+    ],
+    [
+      "B00.s0",
+      [
+        3
+      ]
+    ],
+    [
+      "B00.s0",
+      [
+        4
+      ]
+    ],
+    [
+      "B00.s0",
+      [
+        5
+      ]
+    ],
+    [
+      "B00.s0",
+      [
+        6
+      ]
+    ],
+    [
+      "B00.s0",
+      [
+        7
+      ]
+    ],
+    [
+      "B00.s0",
+      [
+        8
+      ]
+    ],
+    [
+      "B00.s1",
+      [
+        1
+      ]
+    ],
+    [
+      "B00.s1",
+      [
+        2
+      ]
+    ],
+    [
+      "B00.s1",
+      [
+        3
+      ]
+    ],
+    [
+      "B00.s1",
+      [
+        4
+      ]
+    ],
+    [
+      "B00.s1",
+      [
+        5
+      ]
+    ],
+    [
+      "B00.s1",
+      [
+        6
+      ]
+    ],
+    [
+      "B00.s1",
+      [
+        7
+      ]
+    ],
+    [
+      "B00.s1",
+      [
+        8
+      ]
+    ],
+    [
+      "B01.s0",
+      [
+        1
+      ]
+    ],
+    [
+      "B01.s0",
+      [
+        2
+      ]
+    ],
+    [
+      "B01.s0",
+      [
+        3
+      ]
+    ],
+    [
+      "B01.s0",
+      [
+        4
+      ]
+    ],
+    [
+      "B01.s0",
+      [
+        5
+      ]
+    ],
+    [
+      "B01.s0",
+      [
+        6
+      ]
+    ],
+    [
+      "B01.s0",
+      [
+        7
+      ]
+    ],
+    [
+      "B01.s0",
+      [
+        8
+      ]
+    ],
+    [
+      "B01.s1",
+      [
+        1
+      ]
+    ],
+    [
+      "B01.s1",
+      [
+        2
+      ]
+    ],
+    [
+      "B01.s1",
+      [
+        3
+      ]
+    ],
+    [
+      "B01.s1",
+      [
+        4
+      ]
+    ],
+    [
+      "B01.s1",
+      [
+        5
+      ]
+    ],
+    [
+      "B01.s1",
+      [
+        6
+      ]
+    ],
+    [
+      "B01.s1",
+      [
+        7
+      ]
+    ],
+    [
+      "B01.s1",
+      [
+        8
+      ]
+    ],
+    [
+      "B10.s0",
+      [
+        1
+      ]
+    ],
+    [
+      "B10.s0",
+      [
+        2
+      ]
+    ],
+    [
+      "B10.s0",
+      [
+        3
+      ]
+    ],
+    [
+      "B10.s0",
+      [
+        4
+      ]
+    ],
+    [
+      "B10.s0",
+      [
+        5
+      ]
+    ],
+    [
+      "B10.s0",
+      [
+        6
+      ]
+    ],
+    [
+      "B10.s0",
+      [
+        7
+      ]
+    ],
+    [
+      "B10.s0",
+      [
+        8
+      ]
+    ],
+    [
+      "B10.s1",
+      [
+        1
+      ]
+    ],
+    [
+      "B10.s1",
+      [
+        2
+      ]
+    ],
+    [
+      "B10.s1",
+      [
+        3
+      ]
+    ],
+    [
+      "B10.s1",
+      [
+        4
+      ]
+    ],
+    [
+      "B10.s1",
+      [
+        5
+      ]
+    ],
+    [
+      "B10.s1",
+      [
+        6
+      ]
+    ],
+    [
+      "B10.s1",
+      [
+        7
+      ]
+    ],
+    [
+      "B10.s1",
+      [
+        8
+      ]
+    ],
+    [
+      "B11.s0",
+      [
+        1
+      ]
+    ],
+    [
+      "B11.s0",
+      [
+        2
+      ]
+    ],
+    [
+      "B11.s0",
+      [
+        3
+      ]
+    ],
+    [
+      "B11.s0",
+      [
+        4
+      ]
+    ],
+    [
+      "B11.s0",
+      [
+        5
+      ]
+    ],
+    [
+      "B11.s0",
+      [
+        6
+      ]
+    ],
+    [
+      "B11.s0",
+      [
+        7
+      ]
+    ],
+    [
+      "B11.s0",
+      [
+        8
+      ]
+    ],
+    [
+      "B11.s1",
+      [
+        1
+      ]
+    ],
+    [
+      "B11.s1",
+      [
+        2
+      ]
+    ],
+    [
+      "B11.s1",
+      [
+        3
+      ]
+    ],
+    [
+      "B11.s1",
+      [
+        4
+      ]
+    ],
+    [
+      "B11.s1",
+      [
+        5
+      ]
+    ],
+    [
+      "B11.s1",
+      [
+        6
+      ]
+    ],
+    [
+      "B11.s1",
+      [
+        7
+      ]
+    ],
+    [
+      "B11.s1",
+      [
+        8
+      ]
+    ],
+    [
+      "Init-EBP",
+      [
+        1
+      ]
+    ],
+    [
+      "Init-EBP",
+      [
+        2
+      ]
+    ],
+    [
+      "Init-EBP",
+      [
+        3
+      ]
+    ],
+    [
+      "Init-EBP",
+      [
+        4
+      ]
+    ],
+    [
+      "Init-EBP",
+      [
+        5
+      ]
+    ],
+    [
+      "Init-EBP",
+      [
+        6
+      ]
+    ],
+    [
+      "Init-EBP",
+      [
+        7
+      ]
+    ],
+    [
+      "Init-EBP",
+      [
+        8
+      ]
+    ],
+    [
+      "W-EBP",
+      [
+        1
+      ]
+    ],
+    [
+      "W-EBP",
+      [
+        2
+      ]
+    ],
+    [
+      "W-EBP",
+      [
+        3
+      ]
+    ],
+    [
+      "W-EBP",
+      [
+        4
+      ]
+    ],
+    [
+      "W-EBP",
+      [
+        5
+      ]
+    ],
+    [
+      "W-EBP",
+      [
+        6
+      ]
+    ],
+    [
+      "W-EBP",
+      [
+        7
+      ]
+    ],
+    [
+      "W-EBP",
+      [
+        8
+      ]
+    ],
+    [
+      "Raw",
+      [
+        1,
+        2
+      ]
+    ],
+    [
+      "Raw",
+      [
+        1,
+        3
+      ]
+    ],
+    [
+      "Raw",
+      [
+        1,
+        4
+      ]
+    ],
+    [
+      "Raw",
+      [
+        1,
+        5
+      ]
+    ],
+    [
+      "Raw",
+      [
+        1,
+        6
+      ]
+    ],
+    [
+      "Raw",
+      [
+        1,
+        7
+      ]
+    ],
+    [
+      "Raw",
+      [
+        1,
+        8
+      ]
+    ],
+    [
+      "Raw",
+      [
+        2,
+        3
+      ]
+    ],
+    [
+      "Raw",
+      [
+        2,
+        4
+      ]
+    ],
+    [
+      "Raw",
+      [
+        2,
+        5
+      ]
+    ],
+    [
+      "Raw",
+      [
+        2,
+        6
+      ]
+    ],
+    [
+      "Raw",
+      [
+        2,
+        7
+      ]
+    ],
+    [
+      "Raw",
+      [
+        2,
+        8
+      ]
+    ],
+    [
+      "Raw",
+      [
+        3,
+        4
+      ]
+    ],
+    [
+      "Raw",
+      [
+        3,
+        5
+      ]
+    ],
+    [
+      "Raw",
+      [
+        3,
+        6
+      ]
+    ],
+    [
+      "Raw",
+      [
+        3,
+        7
+      ]
+    ],
+    [
+      "Raw",
+      [
+        3,
+        8
+      ]
+    ],
+    [
+      "Raw",
+      [
+        4,
+        5
+      ]
+    ],
+    [
+      "Raw",
+      [
+        4,
+        6
+      ]
+    ],
+    [
+      "Raw",
+      [
+        4,
+        7
+      ]
+    ],
+    [
+      "Raw",
+      [
+        4,
+        8
+      ]
+    ],
+    [
+      "Raw",
+      [
+        5,
+        6
+      ]
+    ],
+    [
+      "Raw",
+      [
+        5,
+        7
+      ]
+    ],
+    [
+      "Raw",
+      [
+        5,
+        8
+      ]
+    ],
+    [
+      "Raw",
+      [
+        6,
+        7
+      ]
+    ],
+    [
+      "Raw",
+      [
+        6,
+        8
+      ]
+    ],
+    [
+      "Raw",
+      [
+        7,
+        8
+      ]
+    ]
+  ],
+  "implementation": {
+    "blas": [
+      {
+        "architecture": "Haswell",
+        "internal_api": "openblas",
+        "num_threads": 1,
+        "version": "0.3.29"
+      },
+      {
+        "architecture": null,
+        "internal_api": "openmp",
+        "num_threads": 1,
+        "version": null
+      },
+      {
+        "architecture": null,
+        "internal_api": "openmp",
+        "num_threads": 1,
+        "version": null
+      }
+    ],
+    "cpu": "Intel64 Family 6 Model 151 Stepping 2, GenuineIntel",
+    "platform": "Windows-10-10.0.26100-SP0",
+    "software": {
+      "device": "cpu",
+      "numpy": "2.2.6",
+      "pandas": "2.2.3",
+      "python": "3.10.6",
+      "scipy": "1.15.3",
+      "torch": "2.6.0+cu124"
+    },
+    "threads": {
+      "MKL_NUM_THREADS": "1",
+      "OMP_NUM_THREADS": "1",
+      "OPENBLAS_NUM_THREADS": "1"
+    }
+  },
+  "indices_sha256": "394d62e49708bf4d3a0b11f0176aca59db34197daee89c8b98d65f332059919d",
+  "method_order": [
+    "Raw",
+    "Wsingle",
+    "SC-Tune.s0",
+    "SC-Tune.s1",
+    "B00.s0",
+    "B00.s1",
+    "B01.s0",
+    "B01.s1",
+    "B10.s0",
+    "B10.s1",
+    "B11.s0",
+    "B11.s1",
+    "Init-EBP",
+    "W-EBP"
+  ],
+  "noise_streams": {
+    "fresh1": 2026123101,
+    "fresh2": 2026123102,
+    "fresh3": 2026123103,
+    "fresh4": 2026123104,
+    "history": 20261230,
+    "native": null
+  },
+  "plan": "d38d028d46479fe63d2c90649469a1200508a432",
+  "primary": {
+    "K": 1,
+    "arm": "B11.s0",
+    "base_K": 2,
+    "baseline": "Raw",
+    "db": 5,
+    "design": "D431",
+    "endpoints": [
+      "lower_delta_F1_pp>0",
+      "upper_delta_LOH_abs<0"
+    ],
+    "repeats": "fresh4",
+    "spectrum": "HetColor",
+    "strict_both": true
+  },
+  "protocol": "6b0ea878f87eec366050dd00b1056fd244684fdf78cfc04ac3d1e486924639d2",
+  "reference_gate": {
+    "before_new_method_comparisons": true,
+    "center_hz": [
+      1.7,
+      2.58,
+      4.17,
+      6.3
+    ],
+    "dispersion": [
+      "n",
+      "p10",
+      "median",
+      "p90",
+      "IQR",
+      "sample_sd"
+    ],
+    "fixed_poles": {
+      "double": [
+        "Raw"
+      ],
+      "score_as_detection": false,
+      "short_fit_transform": "v = u_debiased - alpha_exp20",
+      "single": [
+        "Raw",
+        "B11.s0",
+        "B11.s1"
+      ]
+    },
+    "long_crosscheck": [
+      "F1",
+      "damping_abs_pp",
+      "damping_relative_pct",
+      "fixed_pole_LSFD",
+      "unchanged_free_LOH"
+    ],
+    "main_folds_per_test": 280,
+    "main_mode_opportunities_per_reference_type": 8960,
+    "name": "Gate V1.0",
+    "pair_tolerance_hz": 0.09765625,
+    "parallel_sensitivity": [
+      "complete4_short",
+      "all_long",
+      "complete4_long",
+      "complete4_both"
+    ],
+    "primary": {
+      "alpha": "ln(10)/20.48",
+      "id": "R4_short",
+      "n": 2048,
+      "window": "exp20"
+    },
+    "reference_gate": 3,
+    "reference_hits": 4,
+    "sensitivity": {
+      "alpha": 0,
+      "id": "R4_long",
+      "independent_of_fit_and_held": true,
+      "n": 8192,
+      "same_ref_hits": true,
+      "use_for_inference": false,
+      "window": "rect"
+    },
+    "silent_drop": false,
+    "stability_anchor": "archived_native_first8_exp20_gate3_diagnostic_only",
+    "stability_outputs": [
+      "coverage_by_mode",
+      "complete4_fraction",
+      "dz_pct",
+      "MAC",
+      "n_unpaired",
+      "n_MAC_rejected",
+      "n_invalid"
+    ],
+    "subsets": 2240,
+    "subsets_per_test": 70,
+    "tests": 32
+  },
+  "resumed_from": "ee0360bd123cf2dcdc4e75b6073c4f76d65e2205",
+  "roles": "4e9bd1951f83a688f7cf3fc34d97e85ac5bb32648837001c355df73e6850a045",
+  "source_hashes": {
+    "audit_atoms.py": "49d29c6597431f9f9c8ea76610129db587e1dad09677a4a4cb1008ab579c40c3",
+    "candidates.py": "635f880cd5f80593823624dd1489bae608b1f403bebe243862deb25ca983f7b1",
+    "channel.py": "e880e9803f03e913804277b11fbacde27c124e290f03c8164750a3027d357522",
+    "checks.py": "e3460738842cb17c1f597973b814ee382a90dfff8c425ea743d985078fb1cc26",
+    "close_v0.py": "02cbbda9d74d342976219c60d7811ce6df7c2c6fabbfadd64f9a0b2eec75b97c",
+    "d431.py": "24da57421b6f1025c2a34c3e989614b59896c3b3d67f4c625c54297108a07821",
+    "edge_stats.py": "25f698256828a56d8b8e80779b134b2a1fb0098c3de7dfd7e352875df28339ca",
+    "exposures.py": "0f761afdd8ec0ddbcebee97fbe2e2a490b2a281db88dec888a3aeb3cef1b2351",
+    "fixed_poles.py": "106b3ecd754644c4779fc4234ba182109e7a49df4ea382f5674adbb3ff4ce973",
+    "flight.py": "518b243e332890904e211d43644aec1c8cd365155d59c8cee745c7778cd23518",
+    "free_scores.py": "3b6261f01d84b0798b75342dd246ea0a86fcce539837a2ff0c55ca6dceea4fa2",
+    "geometry.py": "935bde6f9fc288c4f8975b26a5c93b83e1ba0653ace620cb2c1ab58253d78203",
+    "integrity.py": "669c5b2c6e5ebb33e1490c9663f5d17b63aa3d2b5acf2ab556ae0aaef0d3a6f1",
+    "legacy.py": "bb64db22d76bd536687b18f7e37c802eb17c40d164862ac107d645e0ff73bb4e",
+    "legacy_phase.py": "3db5ac357fa30f19bfc4c0e12171df67cb062549507ad38058bb50b2704e7492",
+    "qtf_receipt.py": "f2cc80847dd9cf0759803c7f60a392ae7e858a429f627e1268c2b0b719e02305",
+    "qtf_v0.py": "b6b12abc087c085459c9986b2c44bc2ce8d0d266cb6c4c70e179c5f4c2f266f4",
+    "recovery.py": "5c01a0de248acc26eaeb5430662319fb2cf35a81492495d8888058f8ae20a735",
+    "reduce_groups.py": "5cc6ca7caf8568c45805c98fce473553aaa1837090f3fd45c86f9ce7e7ed69be",
+    "references.py": "a237ed9ec92292c209b09621adffd952e8c08cd29a1ee3b6a7e09c54e010bcbf",
+    "release_v1.py": "54a95861189432c90f587026892660cf6827061ec4759c7c7b8efbf65322ffc7",
+    "vcommon.py": "100b1372839a20947303a682fc026857fbc78109a879133233e082847cedd3ab",
+    "verify_delivery.py": "1204dbebb247808b690b13239243c7eb09c8a17d87ca97fa36052ca7f3930621"
+  },
+  "stages": [
+    "V0",
+    "V1"
+  ],
+  "stats": {
+    "bootstrap_seed": 298021,
+    "ci_quantiles": [
+      0.025,
+      0.975
+    ],
+    "draws": 4000,
+    "empty_reference": "hold_F1_claim",
+    "k8_disjoint_loh": false,
+    "missing": "NA_with_reasons",
+    "primary_unit": "layout16",
+    "reference_quality_diagnostic": {
+      "main_coverage_min": 0.9,
+      "native_four_vs_four_mean_f1_min_pct": 80
+    },
+    "screening_family_size": 12,
+    "sensitivities": [
+      "test32",
+      "exact28",
+      "omit3_tests29",
+      "omit3_layout13",
+      "leave_one_layout_out"
+    ]
+  },
+  "stop_after": "V1",
+  "stop_states": [
+    "technical_hold",
+    "scientific_not_passed",
+    "insufficient_evidence",
+    "completed"
+  ],
+  "strict_single_channel": true,
+  "third_specimen_accessed": false,
+  "third_specimen_sealed": true,
+  "training": 0,
+  "weights": {
+    "teacher_p/weights/C-ema.pt": "bb1149b1357bae0cc61cbf143e1798d2af7a1c1bcbe6e9e29e42b11aae58f559",
+    "teacher_p/weights/TEMPLATES.npz": "d282a73f7dfc4f993db243246d86864fd357f563dbb1d9058e8a06a632a1ebf9",
+    "teacher_p/weights/physical-input.pt": "1bd32d32a92c205df376ddd222dc25c7e1db1d9fb3b37fa00460322b3dc5d125",
+    "teacher_p/weights/physical-synthesis.pt": "136b4bb2c84e9a854596cb5a704012cd8d2165ef04bc11c577bd42a51459cf5f",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_guard/artifacts/mgtrain/Tune0/weights_0512.pt": "05f521baf73da0d72d8571e1ab23c9fde976209b0f597994efb7b0ca38e7b56d",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_guard/artifacts/mgtrain/Tune1/weights_0512.pt": "ece5feb52ca3bfd75774fe7d787bb0c6315639086de60f1782978a9abd1dd8ba",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/results/ablation3k/B2-MMSE-TopK-ema-s0-step3000.pt": "e2c302a5631bf71036732d1912c2d5e65dea416f4adfc3f041911ab10490ee69",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/results/ablation3k/B2-TimeOnly-ema-s0-step3000.pt": "7b515c2096da2296c2dcf2a225c2eb3bd04bf5205b3b9f130096a54114f2cf38",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/results/full25k/B2-MMSE-TopK-s0-step25000-ema.pt": "e602ace21a1004e5905d927f53c5938fe7abd76340ea60706a1315e186871b11",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/results/full25k/B2-TimeOnly-s0-step25000-ema.pt": "85693d9c1bc210dc5e7da8ec5fb3b87266f4204aefb68b2afd26beac9712abc8",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/results/full25k/B2-TimeOnly-s1-step25000-ema.pt": "381dafd0566574e16836b6e1b4d84f1ddd63f94872d60dbf6f8928d078f5f066"
+  }
+}
