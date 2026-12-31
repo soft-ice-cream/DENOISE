@@ -1,0 +1,120 @@
+{
+  "B2_rows_per_forward": 1,
+  "V2_started": false,
+  "V3_started": false,
+  "V4_started": false,
+  "V5_started": false,
+  "additional_CV7_fits_in_pLSCF": 1568,
+  "all_gates_max_abs": {
+    "native": 0.0,
+    "stress": 0.0
+  },
+  "archive": {
+    "files": 128,
+    "index": "replay/index.json",
+    "retention": "external, retain for review",
+    "schema": "stage_Test.modes.jsonl.gz with test, offset, db, spectrum, K, method, gate, hits, reference_count, pred, links, metric. Each pred has f, z, orders, six [real,imag] pairs. Raw K8 metric.loh in this log is pre-drop and not an endpoint. The historical stage_Test.json scores use loo7 for K8.",
+    "sha256": "7d506af460524cf707b5e5bc6c4e4c51bad8d9799a32172ce44de6ac28a7e2ef"
+  },
+  "auxiliary_checks": 98,
+  "bootstrap": {
+    "repetitions": 4000,
+    "seed": 298021
+  },
+  "counts": {
+    "native": {
+      "C_rows": 3456,
+      "LSFD": 4608,
+      "Tune_rows": 6912,
+      "Wsingle_rows": 1728,
+      "eb_network_rows": 3394,
+      "eb_rows": 3456,
+      "gamma_active": 3394,
+      "gamma_zero": 62,
+      "input_rows": 1728,
+      "pLSCF": 2304,
+      "protect_B2_rows": 3456
+    },
+    "reference": {
+      "LSFD": 192,
+      "pLSCF": 192
+    },
+    "stress": {
+      "C_rows": 18816,
+      "LSFD": 41944,
+      "Tune_rows": 37632,
+      "Wsingle_rows": 9408,
+      "eb_network_rows": 18816,
+      "eb_rows": 18816,
+      "gamma_active": 18816,
+      "input_rows": 9408,
+      "pLSCF": 20972,
+      "protect_B2_rows": 18816
+    }
+  },
+  "elapsed_seconds": 1082.9472099998966,
+  "eth_published_rows": 310,
+  "gamma_rows": 1536,
+  "historical_choice": "exp20",
+  "identity_audit": {
+    "J": 271094,
+    "U": 41315,
+    "gate_folds": 43416,
+    "indices": "zero-based sorted mode IDs",
+    "links": 294446,
+    "mismatches": 0,
+    "predicted_modes": 335761,
+    "reference_modes": 417728,
+    "rejected": 23352
+  },
+  "inference_device": "cpu",
+  "interval_endpoint_vectors": 1152,
+  "logging_off_on": "exact same solves, independent compare and original metric",
+  "max_interval_error": 0.0,
+  "max_mean_error": 0.0,
+  "ninth_mean_rows": 70,
+  "ninth_test_rows": 280,
+  "pLSCF_excludes_V1": true,
+  "passed": true,
+  "pilot_seconds": 158.13146830000915,
+  "pilot_tests": [
+    1,
+    2,
+    26,
+    4
+  ],
+  "plan": "d38d028d46479fe63d2c90649469a1200508a432",
+  "secondary_local_stageB_shards": 64,
+  "seed": 20261230,
+  "stages": [
+    "V0",
+    "V1"
+  ],
+  "strict_single_channel": true,
+  "test_max_error": 0.0,
+  "test_rows": 3712,
+  "third_specimen_accessed": false,
+  "third_specimen_sealed": true,
+  "totals": {
+    "C_rows": 22272,
+    "LSFD": 46744,
+    "Tune_rows": 44544,
+    "Wsingle_rows": 11136,
+    "eb_network_rows": 22210,
+    "eb_rows": 22272,
+    "gamma_active": 22210,
+    "gamma_zero": 62,
+    "input_rows": 11136,
+    "pLSCF": 23468,
+    "protect_B2_rows": 22272
+  },
+  "training": 0,
+  "workers": 7,
+  "worst_auxiliary": {
+    "failed": 0,
+    "key": "reference/1",
+    "max_abs": 0.0,
+    "n": 1072,
+    "worst": "root/long/0/f"
+  }
+}

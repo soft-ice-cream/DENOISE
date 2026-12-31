@@ -1,0 +1,342 @@
+{
+  "V2_started": false,
+  "V3_started": false,
+  "V4_started": false,
+  "V5_started": false,
+  "checks": [
+    {
+      "both_hash": "b361eba81a1b59553bc102ec2a67a975acc177c6402e2ecad9cc89986a0c02d3",
+      "events": 8,
+      "hammer_hash": "8481b05c9d67b32f2b0b516faf700ab4cdf1bee67e81870895027b76f59f7ca1",
+      "max_db_error": 3.552713678800501e-15,
+      "native_hash": "3e2c0658cbf2627f5096ce7467366f1010d4f8fa8dc3d190f594402fc9ebdf1c",
+      "offset1_overlap": 0,
+      "original_equals_replica": true,
+      "test": 1
+    },
+    {
+      "both_hash": "83439d64440d8c9a13ca5d1023cc529198258017585822ecfcf7e8b22a1de96e",
+      "events": 8,
+      "hammer_hash": "e0c94efb5e1f80f5b9ca0e5b9cb2653807835d1e90180f1a422a76211ea5efc2",
+      "max_db_error": 1.7763568394002505e-15,
+      "native_hash": "e56ffbfd6b79e170407a3210adfe30aec09e6b3e2dd1ea30a3cc9227802b549b",
+      "offset1_overlap": 0,
+      "original_equals_replica": true,
+      "test": 2
+    },
+    {
+      "both_hash": "9ab5cd77e496190646f8a5c5545bef8d7b7983fa7bb5690c6c6d5f5c565ddb7e",
+      "events": 8,
+      "hammer_hash": "1a6e366c11f5cb8d79b89fd984445eafbeaf6257dafdd928efd57a780fcc7f59",
+      "max_db_error": 1.7763568394002505e-15,
+      "native_hash": "a359c3b76eb9d7187743ecbbbbf9297e59fc8d530fa959cd5b4eb3f543ce04a8",
+      "offset1_overlap": 0,
+      "original_equals_replica": true,
+      "test": 3
+    },
+    {
+      "both_hash": "bd5f858c91c436c813cfed3e1bf6aab6ce4c6fce5e707136d961ea97afb70799",
+      "events": 8,
+      "hammer_hash": "78cea161481bcad26bd1744e2acfab8c64bf7206dfc0af55cfc0bf83dac687d6",
+      "max_db_error": 1.7763568394002505e-15,
+      "native_hash": "ca6f19112e963aec7d0164126327ac4e8cf62a35f19c80b0bba8603098e4db49",
+      "offset1_overlap": 7,
+      "original_equals_replica": true,
+      "test": 4
+    },
+    {
+      "both_hash": "806d1f6afa88f0dd77c8367f4c12763854425e3a929701a94415f19b1b6d0789",
+      "events": 8,
+      "hammer_hash": "763dc7e65471c128b66939d7725a311287c18e2195ab1f3ebc1b516f042fced6",
+      "max_db_error": 1.7763568394002505e-15,
+      "native_hash": "1bc1b5cc69d4eadbac5011ed8e6029e71043374069d70f0c12fc791d4385952d",
+      "offset1_overlap": 0,
+      "original_equals_replica": true,
+      "test": 5
+    },
+    {
+      "both_hash": "51b415957a37793d1dcf9f43d321bf443a1d1f289720743e7895238773ce175f",
+      "events": 8,
+      "hammer_hash": "c3f5be849025cfdb7103b2419b55b0aaa694126048d2fae954ef5974fcda248d",
+      "max_db_error": 1.7763568394002505e-15,
+      "native_hash": "77538e153da662ade6b3828899f8fdbe1aecc55e62f8d1053d729ae4e162d3e8",
+      "offset1_overlap": 0,
+      "original_equals_replica": true,
+      "test": 6
+    },
+    {
+      "both_hash": "f95ad157f34c3d4e00305335b9a682ff09dd9dbea4c0d268687e3036b1c1b4c9",
+      "events": 8,
+      "hammer_hash": "38970bdecd472e152faa3ff552147c5d2619b481e58ab47805c3a8c63b925551",
+      "max_db_error": 1.7763568394002505e-15,
+      "native_hash": "cfac375098d05684515f4dedc5604d6446c9ed5648d973bf4c38e87fdb4d69a3",
+      "offset1_overlap": 0,
+      "original_equals_replica": true,
+      "test": 7
+    },
+    {
+      "both_hash": "366637e0c0c20ceabeb13261d5a1386100448b401808e610ad01ca301a614767",
+      "events": 8,
+      "hammer_hash": "9d6fea3f22ee0f8689aab81ee37e22cb746b270fa0cb245426b6beaf4cb8121b",
+      "max_db_error": 8.881784197001252e-16,
+      "native_hash": "532b4edf31b6d8e0cfa6746ea32d1c6b2f21c4ec8457371cbbcb6753b2217f00",
+      "offset1_overlap": 0,
+      "original_equals_replica": true,
+      "test": 8
+    },
+    {
+      "both_hash": "073458a4893608d7a6b4e166c085d0cfbeb4872592df206403a478a96af91323",
+      "events": 8,
+      "hammer_hash": "bfd2d0b79c0cc04491712a5a90ac2fa9661f89b040a77eed48dab2c953c62475",
+      "max_db_error": 3.552713678800501e-15,
+      "native_hash": "27ca9696df79c082858ad7c723264f3b025f02353a9282bb1d3470bd6bce7096",
+      "offset1_overlap": 0,
+      "original_equals_replica": true,
+      "test": 9
+    },
+    {
+      "both_hash": "89c7de6145aa3784fc8449e7a03aca20f81fe131507c1caab80de2559e122d38",
+      "events": 8,
+      "hammer_hash": "18ae8cf6eaed371869360f85763bc8ed6b9c422f270c6ddea0cb5a15addd9867",
+      "max_db_error": 1.7763568394002505e-15,
+      "native_hash": "8b4baf25f653ca22c2b2a3acd1d8991a87b46c9086be3f3282a734e15b70eb60",
+      "offset1_overlap": 0,
+      "original_equals_replica": true,
+      "test": 10
+    },
+    {
+      "both_hash": "38ed0eeb78a6ca96c0d4b7f1f56788444bd4e786850c53922fe7026bd2106736",
+      "events": 8,
+      "hammer_hash": "27a9313b8f4f92319e87a3474c578be2db70c9d2227cfbb017e81298ede3d9c3",
+      "max_db_error": 1.7763568394002505e-15,
+      "native_hash": "34263e154c32cb66bae5a21b20d1862a6908ab25d8fa7a10cd17a57a545a4d6d",
+      "offset1_overlap": 0,
+      "original_equals_replica": true,
+      "test": 11
+    },
+    {
+      "both_hash": "68095911cb757836d51a0293b2ccc858238066e02c47654c5cafbb9487b2f372",
+      "events": 8,
+      "hammer_hash": "4cc4998fe49e21dd300857a9aea5e3302c0dd373ddae0c8f32b1902236cf5431",
+      "max_db_error": 3.552713678800501e-15,
+      "native_hash": "3382f9e054dbb6984babc6f6117f32e2397880a0122b4d11e1a70c3aa66ca5bf",
+      "offset1_overlap": 0,
+      "original_equals_replica": true,
+      "test": 12
+    },
+    {
+      "both_hash": "fe2d5f9e51f2652e99c0c5e80ce6b81974d130ff5ddfdcf2d49f09e609081dda",
+      "events": 8,
+      "hammer_hash": "9aad63b7f3b59d38e00c17a67d300f7ff4c6f8d96b860b757277b44a383dc7fa",
+      "max_db_error": 1.7763568394002505e-15,
+      "native_hash": "00350ea6c417c466dcafbb3c1e73245277ccda00078b303ba9e67669e05c0306",
+      "offset1_overlap": 0,
+      "original_equals_replica": true,
+      "test": 13
+    },
+    {
+      "both_hash": "bf0dbcdfb72c9b065afcfef35d99ba01545e06e7c8520080e68ddde986939ebf",
+      "events": 8,
+      "hammer_hash": "e31552cd68b2e03a6abd5db2756378fa13dc0e9f5ca2d9e5ec90750af18ec3b7",
+      "max_db_error": 1.7763568394002505e-15,
+      "native_hash": "f43f2e0054485a2c58c8cb7c6605725a56fcff29a4d80784ffc36e2630f3e02b",
+      "offset1_overlap": 0,
+      "original_equals_replica": true,
+      "test": 14
+    },
+    {
+      "both_hash": "c021fa9e3876f24286396e01f1ca2f1b6383fc3f10bc2a99b416bd57dc46c024",
+      "events": 8,
+      "hammer_hash": "32d84a1fd2c858656da18e33f0e0003977cde91b219ccc7c2f1bc0a9cc667066",
+      "max_db_error": 1.7763568394002505e-15,
+      "native_hash": "776bd442ae192c6845292008c9d5b907219ad71983188c9a9a5ad481e3da8f09",
+      "offset1_overlap": 0,
+      "original_equals_replica": true,
+      "test": 15
+    },
+    {
+      "both_hash": "401955157c815593305d3f85efbe3a61944f4487fab1869ef7968ef935607943",
+      "events": 8,
+      "hammer_hash": "33efa0618f3a07d627152ace5a28dce3cc9a1233e2ef9324255cae5f4d5ed3fa",
+      "max_db_error": 1.7763568394002505e-15,
+      "native_hash": "c1c2758e3d4aa503b593d17b82eae33915dbefa17a67b45e08e9b1caade39814",
+      "offset1_overlap": 0,
+      "original_equals_replica": true,
+      "test": 16
+    },
+    {
+      "both_hash": "c6456012779f66a4772c573590ec7a4edcb0b8e658c2915a77204c50db5695e4",
+      "events": 8,
+      "hammer_hash": "f03ee0cb0bfc47bac700c5f0c8fc267e1bf84dbc4e9d784dbc8b7270f2f8d805",
+      "max_db_error": 1.7763568394002505e-15,
+      "native_hash": "19dbca5a8491567b735319a7b6a28db5cf640f808e8c1c652eab4edfc859acc6",
+      "offset1_overlap": 0,
+      "original_equals_replica": true,
+      "test": 17
+    },
+    {
+      "both_hash": "9cf97e9f273ae3c5bb1e8a1a39fc790b4aea8113bbc2ba2c0bee261617227650",
+      "events": 8,
+      "hammer_hash": "b47f4bc05e71e96ef5d354efb80db50b5730665ab4ab67737c24e2b134279600",
+      "max_db_error": 1.7763568394002505e-15,
+      "native_hash": "07d38779c06aa384f94d20fc190b21527db07b4a008756fd82c7101c2261dfb7",
+      "offset1_overlap": 0,
+      "original_equals_replica": true,
+      "test": 18
+    },
+    {
+      "both_hash": "89c37de4ae9f159f100c17ad98eadf681fccfcf3ac58c1431832ce405dc014da",
+      "events": 8,
+      "hammer_hash": "b53f70bc400d54f5e163b5894f200ac1e88f4117bd489b50dab4c69f272985a4",
+      "max_db_error": 1.7763568394002505e-15,
+      "native_hash": "fdd33054d6dd0f565f340552fe490d471f47af04810723d58a7f0bc2742a181a",
+      "offset1_overlap": 0,
+      "original_equals_replica": true,
+      "test": 19
+    },
+    {
+      "both_hash": "da5d65d5b3369b7b2001a513cf1d5796ed3e45bebf3e00c220db8564596de51e",
+      "events": 8,
+      "hammer_hash": "4d34d8f272da677dd19ff1b7ed065f55542c3b00e47c9471fb2848c37bd91d23",
+      "max_db_error": 1.7763568394002505e-15,
+      "native_hash": "b0d0ef8eb361508815d2776b4149438a2c272e5f18e604695ce0374cff8269cf",
+      "offset1_overlap": 0,
+      "original_equals_replica": true,
+      "test": 20
+    },
+    {
+      "both_hash": "65d288f61dd4e3fde0c345fc22a8ca402fad3a48f85b75a23de147b566c1b610",
+      "events": 8,
+      "hammer_hash": "1b094618f6fb2937488fab6e2d527143592c986d72d14baea63369ed77064956",
+      "max_db_error": 1.7763568394002505e-15,
+      "native_hash": "9df31a27276b7c42f451d6751df1ebc7aed040c2f4305cc50923cd260fc1779c",
+      "offset1_overlap": 0,
+      "original_equals_replica": true,
+      "test": 21
+    },
+    {
+      "both_hash": "fa65b953b9718f27a8722790264ecadce23b6824b9677fa8638eb6b743ea208d",
+      "events": 8,
+      "hammer_hash": "9a29e51e38be97aa45436c610a14c42fc158fd3ed1f0fe1885ecdbab206198a1",
+      "max_db_error": 1.7763568394002505e-15,
+      "native_hash": "3834b840c5f9c3c8dcbe3c0b9725c2066c3e4dd50ed58de8f052959dd1e1478d",
+      "offset1_overlap": 0,
+      "original_equals_replica": true,
+      "test": 22
+    },
+    {
+      "both_hash": "15afed232e82cef2a4907b54ca14ae6bac0f93b656a056bbd6be389de2081f17",
+      "events": 8,
+      "hammer_hash": "3b7029b366c0fc8997f9720d7e130f53cc87de2f0243bf2ce634b2af49f895a3",
+      "max_db_error": 1.7763568394002505e-15,
+      "native_hash": "f8ff2efbc278781f4c6209d3f52238f8a1467f01fbbf0a1699168d4d11ea868b",
+      "offset1_overlap": 0,
+      "original_equals_replica": true,
+      "test": 23
+    },
+    {
+      "both_hash": "99ead276144e7ba82424ded36965e99858ae58e807ef0f0be6d1a13303c93208",
+      "events": 8,
+      "hammer_hash": "3fd6e19013db12f63a58ed18896e752813e24aed49b6182b47c62c274d36d064",
+      "max_db_error": 3.552713678800501e-15,
+      "native_hash": "cf16880b90849071353b928f54b44981497703e53fc63612090e7f846f269bf3",
+      "offset1_overlap": 0,
+      "original_equals_replica": true,
+      "test": 24
+    },
+    {
+      "both_hash": "b518dd1a67d8b6983b1508f11f6cbb5bde2157835e7e6ac260cc073efc42ca3c",
+      "events": 8,
+      "hammer_hash": "c8751124dea592bd87ce7df21d9fe8c6a4b5156b04587a092bffd38d2d2e5773",
+      "max_db_error": 1.7763568394002505e-15,
+      "native_hash": "58900e86682080eb68d9b7323908f6cf330cc037614c8b034f2376bf093d4311",
+      "offset1_overlap": 0,
+      "original_equals_replica": true,
+      "test": 25
+    },
+    {
+      "both_hash": "a168ac6d0bfea283b35070f7b9bf456ceedf7171463da9821490b7701d1856e6",
+      "events": 8,
+      "hammer_hash": "79c7345e1831ab5a46337986b7c93669bbd89e1517166f91e741e610a9c40dc5",
+      "max_db_error": 1.7763568394002505e-15,
+      "native_hash": "a89c87aea258128f1b22da4a6cd59910a9d4d95623e953eb14f9d4af7ed9b608",
+      "offset1_overlap": 0,
+      "original_equals_replica": true,
+      "test": 26
+    },
+    {
+      "both_hash": "b0923b45442c1d77dc400220d40bda0851ca29495733f7f646539b9f1ef36209",
+      "events": 8,
+      "hammer_hash": "79ce113d9ea33b53db6284019bd1d341508d27ece7d945c1f2b2d12b3c32e8b7",
+      "max_db_error": 1.7763568394002505e-15,
+      "native_hash": "2169ce2976b0536b691d17db79ab270736a64661ff6dc0512f5cc361505f8f24",
+      "offset1_overlap": 0,
+      "original_equals_replica": true,
+      "test": 27
+    },
+    {
+      "both_hash": "3860b4fd6c2bd52c15d29886b6585010c56d2ed601ac603f49a5dd8ebe689bcc",
+      "events": 8,
+      "hammer_hash": "79b940de75ddbe139b08f1b5a531108ea4dda89046d0a11aa72ba3416cb713d8",
+      "max_db_error": 3.552713678800501e-15,
+      "native_hash": "f1e4eb4afdd7a0af830163d95a1dee5d94cd58655647bb94f5def69b765225bc",
+      "offset1_overlap": 0,
+      "original_equals_replica": true,
+      "test": 28
+    },
+    {
+      "both_hash": "d31977426a2c6bcaaec64785f5d1afe416835845212c08f4fe524191623986d6",
+      "events": 8,
+      "hammer_hash": "1db5514808ea1dad5371d01c6605526793ee0d00b481062283f20ab89284dc67",
+      "max_db_error": 1.7763568394002505e-15,
+      "native_hash": "7edfd2cbbc322d1b4edc334a5411a7300a5f1e9881021da81d52b1e789984b34",
+      "offset1_overlap": 7,
+      "original_equals_replica": true,
+      "test": 29
+    },
+    {
+      "both_hash": "3fc85ae3af16c610945ea4797543f30706a26313a18bb1fa7b4395e76e310095",
+      "events": 8,
+      "hammer_hash": "bfec5570125aabf9c1ec15fd0ec57c43f8b04c46f445a54c5d6945113641b5ba",
+      "max_db_error": 1.7763568394002505e-15,
+      "native_hash": "29cf4ff978450a33224969638e23689cce8618cc603217bdd72bdfdf59445030",
+      "offset1_overlap": 7,
+      "original_equals_replica": true,
+      "test": 30
+    },
+    {
+      "both_hash": "b102f124a61cb1a6e2a68258c05c93a457459964df9e6f72563afd4555849056",
+      "events": 8,
+      "hammer_hash": "848e3eb6acb75f9b88c9c7c0de57abcbbc913db855a20b65a206aaae49afa894",
+      "max_db_error": 3.552713678800501e-15,
+      "native_hash": "641c36eb00d78cc8f97b50f53c630bb4e6adc73855e514fc3c4498dad0defdb3",
+      "offset1_overlap": 7,
+      "original_equals_replica": true,
+      "test": 31
+    },
+    {
+      "both_hash": "75a30bcb70545b9ab3a4ea6bebce405d2291c2e2ca335b05dda20a4377d969c1",
+      "events": 8,
+      "hammer_hash": "e087fc9a43576dbf7710868787ce8c857225bfa1edb8a044b70554d239bae104",
+      "max_db_error": 1.7763568394002505e-15,
+      "native_hash": "c4075a506b6148c1adc7f37e41a2b84c6cae9409b0ef1966e23d19ad8ae5bc21",
+      "offset1_overlap": 0,
+      "original_equals_replica": true,
+      "test": 32
+    }
+  ],
+  "events": "2e0de53950c952708755822f242c4172d9893b2126cbef0f7a8594804b04485c",
+  "model_calls": 0,
+  "pLSCF": 0,
+  "passed": true,
+  "plan": "d38d028d46479fe63d2c90649469a1200508a432",
+  "stages": [
+    "V0",
+    "V1"
+  ],
+  "stream": 20261230,
+  "strict_single_channel": true,
+  "third_specimen_accessed": false,
+  "third_specimen_sealed": true,
+  "training": 0
+}

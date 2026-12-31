@@ -216,7 +216,7 @@ def dispatch(models):
     reordered, rg = ch.outputs(models, y[flipped], s[flipped])
     require(same_bytes(rg[np.argsort(flipped)], g), 'Gamma permutation')
     for k, x in batch.items():
-        require(same_bytes(x[:1], single[k]) and same_bytes(x[:1], altered[k]) and
+        require(same_bytes(x[:1], single[k]) and same_bytes(x[:1], altered[k][:1]) and
                 same_bytes(x, reordered[k][np.argsort(flipped)]), ('V1 row isolation', k))
     return dict(arms=list(batch), all_zero_calls=dict(zero), mixed_calls=dict(calls),
                 gamma=g.tolist(), gamma_one_identity=True, all_bypass_bytes_equal=True,

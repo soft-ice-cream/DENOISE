@@ -1,0 +1,321 @@
+name: V0c QTF historical replay d38d028d
+
+# Single-use entry point. The receipt commit cannot match the trigger.
+on:
+  push:
+    branches: [main]
+    paths:
+      - teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/validation_runs/v01_d38d028d_20261231/qtf_v0.py
+
+permissions:
+  contents: read
+  actions: read
+
+defaults:
+  run:
+    shell: bash
+
+env:
+  A: teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/validation_runs/v01_d38d028d_20261231
+  OPENBLAS_CORETYPE: Haswell
+  OMP_NUM_THREADS: "1"
+  OPENBLAS_NUM_THREADS: "1"
+  MKL_NUM_THREADS: "1"
+  MPLBACKEND: Agg
+  NPY_DISABLE_CPU_FEATURES: AVX512F,AVX512_SKX,AVX512_CLX,AVX512_CNL,AVX512_ICL
+  PYTHONDONTWRITEBYTECODE: "1"
+  TEACHER_WEIGHTS_DIR: "${{ github.workspace }}/teacher_p/weights"
+  PYTHONPATH: "${{ github.workspace }}/scripts:${{ github.workspace }}/teacher_p_multistep/spectrum_residual:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_quiet:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_fidelity:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/cc_readout:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/headchoice:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/windowhead:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/crosshammer:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/residue:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/spatial:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/timing:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/frozen_audit_v1:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_guard:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/simo_color_transfer_v1:${{ github.workspace }}/teacher_p_multistep/spectrum_residual/p1_simo_validation_v1"
+  SPARSE: |
+    /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/results/full25k/
+    /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_sigma_decouple_probe/
+    /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/INPUTS.json
+    /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/artifacts/Q*/*/calls.csv.gz
+    /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/artifacts/Q*/*/scores.csv.gz
+    /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/artifacts/T*/*/calls.csv.gz
+    /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/artifacts/T*/*/scores.csv.gz
+    /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/artifacts/F*/*/calls.csv.gz
+    /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/artifacts/F*/*/scores.csv.gz
+    /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/artifacts/S*/*/calls.csv.gz
+    /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/artifacts/S*/*/scores.csv.gz
+    /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support/MANIFEST.json
+    /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support/sources.json
+    /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support/artifacts/Q*/OK.json
+    /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support/artifacts/Q*/*/ledger.json
+    /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support/artifacts/Q*/*/calls.csv.gz
+    /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support/artifacts/T*/OK.json
+    /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support/artifacts/T*/*/ledger.json
+    /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support/artifacts/T*/*/calls.csv.gz
+    /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support/artifacts/T*/*/complex.npz
+    /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support/artifacts/F*/OK.json
+    /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support/artifacts/F*/*/ledger.json
+    /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support/artifacts/F*/*/calls.csv.gz
+    /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support/artifacts/F*/*/complex.npz
+    /teacher_p/*.py
+    /teacher_p/manifest.json
+    /teacher_p_multistep/**/*.py
+    /teacher_p_multistep/*.py
+    /scripts/*.py
+    /teacher_p/weights/C-ema.pt
+    /teacher_p/weights/physical-input.pt
+    /teacher_p/weights/physical-synthesis.pt
+    /teacher_p/weights/TEMPLATES.npz
+    /teacher_p_multistep/spectrum_residual/templates.json
+    /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_5db_mainline/results/method_ledger.csv
+    /outputs/mandi/pilot/source.json
+    /outputs/mandi/pilot/measurements.npz
+    /outputs/mandi/inventory.csv
+    /teacher_p_multistep/spectrum_residual/frozen_audit_v1/LF.b64
+    /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/artifacts/modified/
+    /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/timing/artifacts/T*/
+    /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/windowhead/artifacts/A*/inputs.csv.gz
+    /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/windowhead/artifacts/B*/inputs.csv.gz
+    /.github/workflows/eb-calib.yml
+    /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/ABLATION3K_SEAL.json
+    /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/FULL25K_SEAL.json
+    /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/DIAG25K_SEAL.json
+    /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/eb_calib/
+    /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/results/ablation3k/B2-*-ema-s0-step3000.pt
+    /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/results/diag25k/protect_5db.csv
+    /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/results/diag25k/protect_guard.csv
+    /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/validation_plan_20261231/protocol.json
+    /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/validation_runs/v01_d38d028d_20261231/
+
+jobs:
+  base:
+    strategy:
+      fail-fast: true
+      matrix:
+        shard: [F, T, Q00, Q01, Q02, Q03, Q04, Q05, Q06, Q07, Q08, Q09, Q10, Q11]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 110
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: ${{ env.SPARSE }}
+      - name: Confirm clean checkout and prior gates
+        run: |
+          git pull --ff-only origin main
+          test -z "$(git status --porcelain)"
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          test ! -e "$A/results/qtf_status.json"
+          test ! -e "$A/HOLD.json"
+          echo "V01_CACHE=$RUNNER_TEMP/qtf" >> "$GITHUB_ENV"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install archived Ubuntu CPU environment
+        run: |
+          python -m pip install -q torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -q numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 threadpoolctl==3.6.0 matplotlib==3.10.3 openpyxl==3.1.5
+      - name: Frozen V0c base
+        run: python -B -u "$A/qtf_v0.py" base "${{ matrix.shard }}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v0c-base-${{ matrix.shard }}
+          if-no-files-found: error
+          path: |
+            ${{ runner.temp }}/qtf/base-*
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: receipt-failure-base-${{ matrix.shard }}
+          if-no-files-found: ignore
+          path: ${{ runner.temp }}/qtf/failure-*.json
+
+  align:
+    needs: base
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: ${{ env.SPARSE }}
+      - name: Confirm clean checkout and prior gates
+        run: |
+          git pull --ff-only origin main
+          test -z "$(git status --porcelain)"
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          test ! -e "$A/results/qtf_status.json"
+          test ! -e "$A/HOLD.json"
+          echo "V01_CACHE=$RUNNER_TEMP/qtf" >> "$GITHUB_ENV"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install archived Ubuntu CPU environment
+        run: |
+          python -m pip install -q torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -q numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 threadpoolctl==3.6.0 matplotlib==3.10.3 openpyxl==3.1.5
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: v0c-base-*
+          merge-multiple: true
+          path: ${{ runner.temp }}/qtf
+      - name: Frozen V0c align
+        run: python -B -u "$A/qtf_v0.py" align
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v0c-align
+          if-no-files-found: error
+          path: |
+            ${{ runner.temp }}/qtf/alignment.json
+            ${{ runner.temp }}/qtf/qtf_alignment.csv
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: receipt-failure-align
+          if-no-files-found: ignore
+          path: ${{ runner.temp }}/qtf/failure-*.json
+
+  width:
+    needs: align
+    strategy:
+      fail-fast: true
+      matrix:
+        shard: [F, T, Q00, Q01, Q02, Q03, Q04, Q05, Q06, Q07, Q08, Q09, Q10, Q11]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 110
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: ${{ env.SPARSE }}
+      - name: Confirm clean checkout and prior gates
+        run: |
+          git pull --ff-only origin main
+          test -z "$(git status --porcelain)"
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          test ! -e "$A/results/qtf_status.json"
+          test ! -e "$A/HOLD.json"
+          echo "V01_CACHE=$RUNNER_TEMP/qtf" >> "$GITHUB_ENV"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install archived Ubuntu CPU environment
+        run: |
+          python -m pip install -q torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -q numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 threadpoolctl==3.6.0 matplotlib==3.10.3 openpyxl==3.1.5
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: v0c-align
+          merge-multiple: true
+          path: ${{ runner.temp }}/qtf
+      - name: Frozen V0c width
+        run: python -B -u "$A/qtf_v0.py" width "${{ matrix.shard }}"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: v0c-width-${{ matrix.shard }}
+          if-no-files-found: error
+          path: |
+            ${{ runner.temp }}/qtf/width-*
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: receipt-failure-width-${{ matrix.shard }}
+          if-no-files-found: ignore
+          path: ${{ runner.temp }}/qtf/failure-*.json
+
+  reduce:
+    needs: [align, width]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 35
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: ${{ env.SPARSE }}
+      - name: Confirm clean checkout and prior gates
+        run: |
+          git pull --ff-only origin main
+          test -z "$(git status --porcelain)"
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          test ! -e "$A/results/qtf_status.json"
+          test ! -e "$A/HOLD.json"
+          echo "V01_CACHE=$RUNNER_TEMP/qtf" >> "$GITHUB_ENV"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Install archived Ubuntu CPU environment
+        run: |
+          python -m pip install -q torch==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          python -m pip install -q numpy==2.2.6 pandas==2.2.3 scipy==1.15.3 threadpoolctl==3.6.0 matplotlib==3.10.3 openpyxl==3.1.5
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: v0c-*
+          merge-multiple: true
+          path: ${{ runner.temp }}/qtf
+      - name: Frozen V0c reduce
+        run: python -B -u "$A/qtf_v0.py" reduce
+      - uses: actions/upload-artifact@v4
+        with:
+          name: receipt-verified
+          if-no-files-found: error
+          path: |
+            ${{ runner.temp }}/qtf/qtf_alignment.csv
+            ${{ runner.temp }}/qtf/qtf_width.csv
+            ${{ runner.temp }}/qtf/qtf_flips.csv
+            ${{ runner.temp }}/qtf/qtf_status.json
+      - uses: actions/upload-artifact@v4
+        if: failure()
+        with:
+          name: receipt-failure-reduce
+          if-no-files-found: ignore
+          path: ${{ runner.temp }}/qtf/failure-*.json
+
+  receipt:
+    needs: [base, align, width, reduce]
+    if: always() && github.ref == 'refs/heads/main'
+    permissions:
+      contents: write
+      actions: read
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/validation_runs/v01_d38d028d_20261231/
+      - name: Require an unchanged branch and no previous receipt
+        run: |
+          git pull --ff-only origin main
+          test -z "$(git status --porcelain)"
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          test ! -e "$A/results/qtf_status.json"
+          mkdir -p "$RUNNER_TEMP/qtf"
+          echo "V01_CACHE=$RUNNER_TEMP/qtf" >> "$GITHUB_ENV"
+      - uses: actions/download-artifact@v4
+        continue-on-error: true
+        with:
+          pattern: receipt-*
+          merge-multiple: true
+          path: ${{ runner.temp }}/qtf
+      - name: Identify any failed setup or execution steps
+        if: contains(needs.*.result, 'failure')
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID/jobs?per_page=100" \
+            --jq '[.jobs[] | select(.conclusion=="failure") | {name, steps:[.steps[]|select(.conclusion=="failure")|.name]}]' \
+            > "$V01_CACHE/failed_steps.json"
+      - name: Verify receipt by hash and scope
+        env:
+          JOB_OUTCOMES: ${{ toJSON(needs) }}
+        run: python3 -B "$A/qtf_receipt.py" emit
+      - name: Publish only the scoped receipt or HOLD evidence
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add --sparse -f -- "$A/results/qtf_status.json"
+          if python3 -c 'import json,sys; sys.exit(0 if json.load(open(sys.argv[1]))["passed"] else 1)' "$A/results/qtf_status.json"; then
+            git add --sparse -f -- "$A/results/qtf_alignment.csv" "$A/results/qtf_width.csv" "$A/results/qtf_flips.csv"
+          fi
+          git diff --cached --check
+          git diff --cached --name-status
+          git commit -m "Record V0c QTF audit $GITHUB_RUN_ID"
+          git push origin HEAD:main
+          test "$(git ls-remote origin refs/heads/main | cut -f1)" = "$(git rev-parse HEAD)"
+          python3 -B "$A/qtf_receipt.py" verify

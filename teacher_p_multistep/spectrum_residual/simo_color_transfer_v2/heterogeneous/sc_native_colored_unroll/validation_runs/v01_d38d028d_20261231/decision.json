@@ -1,70 +1,11 @@
 {
-  "V0a": "PASS",
-  "V0b": "TECHNICAL_HOLD",
-  "V0c": "NOT_STARTED",
-  "V1_fixed_LSFD": 0,
-  "V1_pLSCF": 0,
-  "V1_regular_LSFD": 0,
+  "ETH": "PASS",
+  "V0b": "PASS",
   "V1_started": false,
-  "actual_stages": [
-    "V0a",
-    "V0b (partial)"
-  ],
-  "contrasts": [
-    {
-      "K": 1,
-      "arm": "B11.s0",
-      "base_K": 2,
-      "baseline": "Raw",
-      "delta_F1_pp": null,
-      "delta_LOH_abs": null,
-      "status": "NOT_EVALUATED"
-    },
-    {
-      "K": 1,
-      "arm": "B11.s0",
-      "base_K": 1,
-      "baseline": "W-EBP",
-      "delta_F1_pp": null,
-      "delta_LOH_abs": null,
-      "status": "NOT_EVALUATED"
-    },
-    {
-      "K": 1,
-      "arm": "B11.s0",
-      "base_K": 1,
-      "baseline": "Wsingle",
-      "delta_F1_pp": null,
-      "delta_LOH_abs": null,
-      "status": "NOT_EVALUATED"
-    },
-    {
-      "K": 1,
-      "arm": "B11.s0",
-      "base_K": 1,
-      "baseline": "SC-Tune.s0",
-      "delta_F1_pp": null,
-      "delta_LOH_abs": null,
-      "status": "NOT_EVALUATED"
-    }
-  ],
-  "failed_gate": "V0b.channel",
-  "models_used_for_V0b": true,
-  "not_started": [
-    "V0c",
-    "Gate V1.0",
-    "V1 core",
-    "V2",
-    "V3",
-    "V4",
-    "V5"
-  ],
-  "passed": false,
   "plan": "d38d028d46479fe63d2c90649469a1200508a432",
-  "reason_code": "AUDIT_FIXTURE_ROW_SHAPE_MISMATCH",
-  "release_allowed": false,
   "scientific_decision": null,
-  "status": "HOLD",
+  "stage": "V0c",
+  "status": "awaiting_QTF",
   "strict_single_channel": true,
   "third_specimen_accessed": false,
   "third_specimen_sealed": true,

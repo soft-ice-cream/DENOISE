@@ -1,0 +1,341 @@
+{
+  "V2_started": false,
+  "V3_started": false,
+  "V4_started": false,
+  "V5_started": false,
+  "adapter": {
+    "all_bypass_bytes_equal": true,
+    "all_zero_calls": {},
+    "arms": [
+      "Raw",
+      "Wsingle",
+      "SC-Tune.s0",
+      "SC-Tune.s1",
+      "B00.s0",
+      "B00.s1",
+      "B01.s0",
+      "B01.s1",
+      "B10.s0",
+      "B10.s1",
+      "B11.s0",
+      "B11.s1",
+      "Init-EBP",
+      "W-EBP"
+    ],
+    "captures_exact": true,
+    "gamma": [
+      1.0,
+      0.2945763727275054,
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "gamma_one_identity": true,
+    "mixed_calls": {
+      "B2_calls": 12,
+      "B2_rows": 12,
+      "C_calls": 8,
+      "C_rows": 8,
+      "Mode_A_calls": 12,
+      "Mode_A_rows": 12,
+      "protect_calls": 24,
+      "protect_rows": 24
+    },
+    "neighbor_change": 0,
+    "permutation_error": 0,
+    "single_vs_batch": 0
+  },
+  "device": "cpu",
+  "direct_capture_comparison_rows": 8,
+  "endpoint": "outZ",
+  "frozen_and_adapter_counts": {
+    "B00_B01_network_rows": 122,
+    "B00_B10_reused_rows": 232,
+    "B10_B11_network_rows": 110,
+    "C_rows": 218,
+    "Init_EBP_rows": 55,
+    "Tune_rows": 436,
+    "W_EBP_rows": 55,
+    "Wsingle_rows": 109,
+    "eb_network_rows": 414,
+    "eb_rows": 482,
+    "gamma_active": 414,
+    "gamma_interior_rows": 3,
+    "gamma_one_rows": 52,
+    "gamma_zero": 68,
+    "gamma_zero_rows": 18,
+    "input_rows": 109,
+    "logical_B00.s0": 73,
+    "logical_B00.s1": 73,
+    "logical_B01.s0": 73,
+    "logical_B01.s1": 73,
+    "logical_B10.s0": 73,
+    "logical_B10.s1": 73,
+    "logical_B11.s0": 73,
+    "logical_B11.s1": 73,
+    "logical_Init-EBP": 73,
+    "logical_Raw": 73,
+    "logical_SC-Tune.s0": 73,
+    "logical_SC-Tune.s1": 73,
+    "logical_W-EBP": 73,
+    "logical_Wsingle": 73,
+    "panel_rows": 73,
+    "protect_B2_rows": 218,
+    "protect_EB_analytic_rows": 110,
+    "protect_EB_network_rows": 110,
+    "protect_Tune_rows": 122,
+    "zero_psd_rows": 12
+  },
+  "gamma_boundaries": [
+    {
+      "abs_error": 0.0,
+      "edge": 0.02,
+      "expected": 0.0,
+      "observed": 0.0,
+      "raw_target": 0.01999
+    },
+    {
+      "abs_error": 0.0,
+      "edge": 0.02,
+      "expected": 0.0,
+      "observed": 0.0,
+      "raw_target": 0.02
+    },
+    {
+      "abs_error": 0.0,
+      "edge": 0.02,
+      "expected": 4.6871093749996184e-09,
+      "observed": 4.6871093749996184e-09,
+      "raw_target": 0.02001
+    },
+    {
+      "abs_error": 0.0,
+      "edge": 0.1,
+      "expected": 0.09999999531289062,
+      "observed": 0.09999999531289062,
+      "raw_target": 0.09999000000000001
+    },
+    {
+      "abs_error": 1.3877787807814457e-17,
+      "edge": 0.1,
+      "expected": 0.1,
+      "observed": 0.10000000000000002,
+      "raw_target": 0.1
+    },
+    {
+      "abs_error": 0.0,
+      "edge": 0.1,
+      "expected": 0.10001,
+      "observed": 0.10001,
+      "raw_target": 0.10001
+    },
+    {
+      "abs_error": 1.1102230246251565e-16,
+      "edge": 1.0,
+      "expected": 0.99999,
+      "observed": 0.9999900000000002,
+      "raw_target": 0.99999
+    },
+    {
+      "abs_error": 2.220446049250313e-16,
+      "edge": 1.0,
+      "expected": 1.0,
+      "observed": 0.9999999999999998,
+      "raw_target": 1.0
+    },
+    {
+      "abs_error": 0.0,
+      "edge": 1.0,
+      "expected": 1.0,
+      "observed": 1.0,
+      "raw_target": 1.00001
+    }
+  ],
+  "gradient_input_probes": 2,
+  "legacy_width": {
+    "B2_width_both": 1,
+    "V1_input_rows": 1,
+    "differences": {
+      "B01.s0": {
+        "max_abs": 0.0,
+        "max_rel": 0.0
+      },
+      "B01.s1": {
+        "max_abs": 0.0,
+        "max_rel": 0.0
+      },
+      "B11.s0": {
+        "max_abs": 0.0,
+        "max_rel": 0.0
+      },
+      "B11.s1": {
+        "max_abs": 0.0,
+        "max_rel": 0.0
+      },
+      "Raw": {
+        "max_abs": 0.0,
+        "max_rel": 0.0
+      },
+      "SC-Tune.s0": {
+        "max_abs": 1.9109121229821113e-08,
+        "max_rel": 4.887103698667192e-08
+      },
+      "SC-Tune.s1": {
+        "max_abs": 1.6782868011988583e-08,
+        "max_rel": 4.7562693836239006e-08
+      },
+      "Wsingle": {
+        "max_abs": 0.0,
+        "max_rel": 0.0
+      }
+    },
+    "events": 8,
+    "gamma_max_abs": 0.0,
+    "historical_C_chunk": 16,
+    "legacy_input_rows": 48,
+    "test": 1
+  },
+  "mode": "A",
+  "passed": true,
+  "plan": "d38d028d46479fe63d2c90649469a1200508a432",
+  "rejected_inputs": {
+    "empty": "Expected nonempty [row,2048] response",
+    "extra_channel_axis": "Expected nonempty [row,2048] response",
+    "misaligned": "Expected aligned [row,1025] PSD",
+    "negative_psd": "Negative PSD",
+    "psd_Inf": "Expected finite real floating PSD",
+    "psd_NaN": "Expected finite real floating PSD",
+    "short_psd": "Expected aligned [row,1025] PSD",
+    "short_y": "Expected nonempty [row,2048] response",
+    "silent_force": "Nonfinite, complex or silent force",
+    "unsorted_time": "Time must be finite and strictly increasing",
+    "wrong_rate": "Time step differs from 100 Hz ETH acquisition",
+    "y_Inf": "Expected finite real floating response",
+    "y_NaN": "Expected finite real floating response"
+  },
+  "seed_checks": {
+    "0": {
+      "passed": true,
+      "real_Test1_event1": {
+        "cross_sensor_leakage": 0.0,
+        "gamma": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "odd_max": 0.0,
+        "passed": true,
+        "relative_scale": {
+          "-3.7": 1.2601595512458465e-07,
+          "0.001": 1.248627824539715e-07,
+          "1000.0": 1.349890646626333e-07
+        },
+        "sensor_permutation_err": 0.0,
+        "zero_noise_max": 0.0
+      },
+      "synthetic": {
+        "empty_interior_gamma": 0.0,
+        "inactive_bytes_equal": true,
+        "inactive_network_calls": 0,
+        "inactive_protect_calls": 0,
+        "inactive_rows": 11,
+        "isolated_same_width": 0.0,
+        "mixed_calls": {
+          "B2_calls": 4,
+          "B2_rows": 4,
+          "Mode_A_calls": 1,
+          "Mode_A_rows": 4,
+          "protect_calls": 1,
+          "protect_rows": 4
+        },
+        "mixed_positive_max": 0.0,
+        "mixed_zero_max": 0.0,
+        "neighbor_change": 0.0,
+        "odd_max": 0.0,
+        "off_row_gradient_b2": 0.0,
+        "permutation_error": 0.0,
+        "probe_error": 0.0,
+        "probe_gamma": [
+          0.0,
+          0.0
+        ],
+        "relative_scale": {
+          "-3.7": 5.170149382905497e-07,
+          "0.001": 5.2329758033302e-07,
+          "1000": 5.22340899088529e-07
+        },
+        "unpadded_single_vs_batch": 0.0,
+        "zero_psd_error": 0.0
+      }
+    },
+    "1": {
+      "passed": true,
+      "real_Test1_event1": {
+        "cross_sensor_leakage": 0.0,
+        "gamma": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "odd_max": 0.0,
+        "passed": true,
+        "relative_scale": {
+          "-3.7": 1.1508698044210912e-07,
+          "0.001": 1.1775579071571602e-07,
+          "1000.0": 1.192664562025048e-07
+        },
+        "sensor_permutation_err": 0.0,
+        "zero_noise_max": 0.0
+      },
+      "synthetic": {
+        "empty_interior_gamma": 0.0,
+        "inactive_bytes_equal": true,
+        "inactive_network_calls": 0,
+        "inactive_protect_calls": 0,
+        "inactive_rows": 11,
+        "isolated_same_width": 0.0,
+        "mixed_calls": {
+          "B2_calls": 4,
+          "B2_rows": 4,
+          "Mode_A_calls": 1,
+          "Mode_A_rows": 4,
+          "protect_calls": 1,
+          "protect_rows": 4
+        },
+        "mixed_positive_max": 0.0,
+        "mixed_zero_max": 0.0,
+        "neighbor_change": 0.0,
+        "odd_max": 0.0,
+        "off_row_gradient_b2": 0.0,
+        "permutation_error": 0.0,
+        "probe_error": 0.0,
+        "probe_gamma": [
+          0.0,
+          0.0
+        ],
+        "relative_scale": {
+          "-3.7": 5.161863781796025e-07,
+          "0.001": 5.172408293943599e-07,
+          "1000": 5.337527484656607e-07
+        },
+        "unpadded_single_vs_batch": 0.0,
+        "zero_psd_error": 0.0
+      }
+    }
+  },
+  "stages": [
+    "V0",
+    "V1"
+  ],
+  "strict_single_channel": true,
+  "third_specimen_accessed": false,
+  "third_specimen_sealed": true,
+  "training": 0
+}
