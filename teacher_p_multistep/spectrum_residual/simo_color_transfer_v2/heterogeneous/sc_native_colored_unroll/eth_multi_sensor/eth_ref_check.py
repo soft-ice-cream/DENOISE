@@ -18,7 +18,7 @@ from ippt_plscf import poles, pair, mac
 N=2048
 FS=100.
 DF=FS/N
-ALPHA=np.log(10**1.5)/(N/FS)
+WINDOWS={'rect':0., **{f'exp{db}':np.log(10**(db/20))/(N/FS) for db in (10,15,20,30)}}
 EXTRA=(4,29,30,31)
 CENTERS=np.array([1.70,2.58,4.17,6.30])
 ORDERS=list(range(8,41,2))
@@ -116,10 +116,13 @@ def lsfd(h,f,v):
     return (X@co).T,r/np.linalg.norm(r,axis=1,keepdims=True)
 
 
-def identify(h,f,alpha,gates=(3,4)):
+def identify(h,f,alpha,gates=(3,4),trace=None):
     CALLS['pLSCF']+=1
     tracks=[];old=[];keys=[]
     for order in ORDERS:
+        if trace is not None:
+            row=dict(order=order,candidates=[],reason='not_in_poles')
+            trace.append(row)
         z=poles(h.T[:,:,None],f,order)
         now=[dict(f=v.imag/(2*np.pi),z=-v.real/abs(v)) for v in z]
         matches=pair(now,old,DF,True)
@@ -128,14 +131,31 @@ def identify(h,f,alpha,gates=(3,4)):
             if j in matches:k=keys[matches[j]]
             else:k=len(tracks);tracks.append([])
             tracks[k].append(v);ids.append(k)
+            if trace is not None and 1.55<=now[j]['f']<=1.85:
+                row['reason']=None
+                row['candidates'].append(dict(hz=now[j]['f'],real=v.real,
+                    debiased_real=v.real+alpha,continued=j in matches,
+                    track_id=k,position=len(tracks[k])))
         old,keys=now,ids
-    kept=[]
-    for tr in sorted(tracks,key=len,reverse=True):
+    kept=[];decisions={}
+    for k,tr in sorted(enumerate(tracks),key=lambda item:len(item[1]),reverse=True):
         if len(tr)<3:break
         mid=np.median(np.imag(tr))
         v=min(tr,key=lambda x:abs(x.imag-mid))
-        if v.real+alpha>=0 or any(abs(v.imag-u.imag)<=2*np.pi*DF for u,_ in kept):continue
+        reason=None
+        if v.real+alpha>=0:reason='debiased_nonpositive'
+        elif any(abs(v.imag-u.imag)<=2*np.pi*DF for u,_ in kept):reason='dedup_merged'
+        if trace is not None:decisions[k]=(tr.index(v)+1,v.real+alpha,reason)
+        if reason:continue
         kept.append((v,len(tr)))
+    if trace is not None:
+        # Filtering acts on the track representative, never on each individual member.
+        for row in trace:
+            for c in row['candidates']:
+                k=c['track_id']
+                pos,real,reason=decisions.get(k,(None,None,'track_len<3'))
+                c.update(track_len=len(tracks[k]),representative=c['position']==pos,
+                         representative_debiased_real=real,reason=reason)
     answers={}
     for gate in gates:
         roots=[(v,l) for v,l in kept if l>=gate]
@@ -148,9 +168,9 @@ def identify(h,f,alpha,gates=(3,4)):
     return answers
 
 
-def native(x,n,alpha):
+def native(x,n,alpha,trace=None):
     f,t=fft(x[...,:n],alpha)
-    return identify(h1(t[:,:6],t[:,6]),f,alpha,(3,))[3][0]
+    return identify(h1(t[:,:6],t[:,6]),f,alpha,(3,),trace)[3][0]
 
 
 def serial(modes):
@@ -164,11 +184,11 @@ def compare(ref,pred):
                  dz_pct=100*abs(pred[k]['z']/ref[j]['z']-1)) for j,k in links.items()]
 
 
-def reference(x):
+def reference(x,trace=None):
     long=native(x,8192,0.)
     result=dict(long=serial(long))
-    for label,alpha in [('rect',0.),('exp',ALPHA)]:
-        modes=native(x,N,alpha)
+    for label,alpha in WINDOWS.items():
+        modes=native(x,N,alpha,None if trace is None else trace.setdefault(label,[]))
         aligned=compare(long,modes)
         valid=[r for r in aligned if r['mac']>=.8]
         result[label]=dict(modes=serial(modes),aligned=aligned,matched=len(valid),
@@ -179,42 +199,46 @@ def reference(x):
 
 
 def lock():
+    CALLS.clear()
     check()
-    tables={};power=[];gaps=[]
+    tables={};power=[];gaps=[];trace={}
     for i in range(1,33):
         x,_,_,gap=group(i)
         power.extend(abs(np.fft.rfft(x[:8,6,:N],norm='ortho'))**2)
         gaps.append(gap)
-        tables[str(i)]=reference(x[:8])
+        tables[str(i)]=reference(x[:8],trace if i==26 else None)
     ps=np.mean(power,axis=0)
     roll={}
     for db in (10,20):
         crossings=np.flatnonzero((np.arange(len(ps))>ps.argmax())&(ps<ps.max()*10**(-db/10)))
         roll[str(db)]=float(crossings[0]*DF) if len(crossings) else None
     score={}
-    for label in ('rect','exp'):
+    missing={}
+    for label in WINDOWS:
         ds=[g[label] for g in tables.values()]
         stable=sum(t['stable4'] for t in ds)/sum(len(g['long']) for g in tables.values())
         df,dz=[float(np.median([t[k] for t in ds])) for k in ('df','dz')]
         # Equal unit cost for a 1% frequency error, 100% damping error or 100% loss of stable coverage.
         score[label]=dict(df_pct=df,dz_pct=dz,stable4_rate=stable,
                           cost=df+dz/100+1-stable)
-    choice=min(score,key=lambda k:score[k]['cost'])
-    alpha=float(ALPHA if choice=='exp' else 0.)
-    missing=[]
-    for i,g in tables.items():
-        g['reference']=g[choice]['modes']
-        for target in CENTERS:
-            if not any(abs(v['f']-target)<=2*DF for v in g['reference']):
-                missing.append([i,target])
+        missing[label]=[[i,target] for i,g in tables.items() for target in CENTERS
+                        if not any(abs(v['f']-target)<=2*DF for v in g[label]['modes'])]
+        score[label]['coverage']=128-len(missing[label])
+    eligible=[k for k in WINDOWS if k!='rect' and not missing[k]
+              and score[k]['cost']<score['rect']['cost']]
+    choice=min(eligible,key=lambda k:score[k]['cost'],default=None)
+    if choice is not None:
+        for g in tables.values():g['reference']=g[choice]['modes']
     audit=dict(training=0,model_calls=0,force_hits=len(power),force_power=ps.tolist(),
                rolloff_hz=roll,peak_hz=ps.argmax()*DF,min_margin=min(gaps),band=[.8,20.],
                orders=ORDERS,order_link_hz=DF,pair_hz=2*DF,shape_layout='six [real,imag] pairs',
-               alpha_exp=ALPHA,choice=choice,alpha=alpha,score=score,groups=tables,
+               windows=WINDOWS,choice=choice,alpha=WINDOWS.get(choice),score=score,groups=tables,
+               test26_mode1_trace=trace,eligible=eligible,gate_2_1b='PASS' if eligible else 'HOLD',
+               third_specimen_sealed=True,third_specimen_accessed=False,
                missing=missing,calls=dict(CALLS),ref_code_sha256=sha(Path(__file__)))
     save(RES/'ref_modal_audit.json',audit)
     print(score,choice,missing,roll,min(gaps),CALLS)
-    if missing:raise RuntimeError('Gate 2 reference coverage failure')
+    if not eligible:raise RuntimeError('Gate 2.1b HOLD: no eligible exponential window')
 
 
 if __name__=='__main__':

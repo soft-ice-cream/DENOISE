@@ -1,0 +1,65 @@
+{
+  "training": 0,
+  "test": 1,
+  "event": 1,
+  "channels": "ABCDEF",
+  "strict_single_channel": true,
+  "third_specimen_sealed": true,
+  "third_specimen_accessed": false,
+  "mode": "A",
+  "endpoint": "outZ",
+  "sha256": {
+    "eth_models.py": "a80e458eca4227102d31b33c6e11114e332e53bd262472c3f43285d8d34b4215",
+    "eth_invariants.py": "b35677705747b088cbf935b7e86999058bf8e44844a25a6d44b3f7eaaaec0046",
+    "ref_modal_audit.json": "b8e8dc5e049a018cdff5384705ec1632cd2c50858205209fbf315e6cd15c5f02"
+  },
+  "seeds": {
+    "0": {
+      "cross_sensor_leakage": 0.0,
+      "sensor_permutation_err": 0.0,
+      "odd_max": 0.0,
+      "relative_scale": {
+        "-3.7": 1.2601595512458465e-07,
+        "0.001": 1.248627824539715e-07,
+        "1000.0": 1.349890646626333e-07
+      },
+      "zero_noise_max": 0.0,
+      "gamma": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "passed": true
+    },
+    "1": {
+      "cross_sensor_leakage": 0.0,
+      "sensor_permutation_err": 0.0,
+      "odd_max": 0.0,
+      "relative_scale": {
+        "-3.7": 1.1508698044210912e-07,
+        "0.001": 1.1775579071571602e-07,
+        "1000.0": 1.192664562025048e-07
+      },
+      "zero_noise_max": 0.0,
+      "gamma": [
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ],
+      "passed": true
+    }
+  },
+  "counts": {
+    "eb_rows": 96,
+    "gamma_zero": 12,
+    "gamma_active": 84,
+    "eb_network_rows": 84
+  },
+  "passed": true
+}
