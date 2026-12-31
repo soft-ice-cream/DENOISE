@@ -1,0 +1,6 @@
+stage,block,status,tests,events_or_pairs_per_test,exposures,methods,new_pLSCF,regular_LSFD,fixed_B11_inputs,short_refs_per_input,extra_fixed_LSFD_cap,authorized_now_pLSCF,scope
+V3b,scalar,frozen_design_pending,32,8,2,2,1024,2048,1024,35,35840,0,B11.s0|B11.s1 at 0.5S and 2S only
+V3b,A,frozen_design_pending,32,7,1,5,1120,2240,224,35,7840,0,Hits 2-8 per-channel pre-hit PSD with cached Raw as sixth arm
+V3b,B,frozen_design_pending,32,8,1,5,1280,2560,256,35,8960,0,Hits 1-8 flat diagnostic with cached Raw as sixth arm
+V2b,K1,illustration_only,32,8,8,6,12288,24576,,,,0,2 conditions x 4 realizations with Raw|Wsingle|W-EBP|SC-Tune.s0|B11.s0|B11.s1
+V2b,K2_Raw,illustration_only,32,28,8,1,7168,14336,,,,0,Same 8 exposures with Raw pairs only
