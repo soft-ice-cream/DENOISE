@@ -1,0 +1,152 @@
+{
+  "anchor": "V1 cached fresh1..4, no re-identification",
+  "arms_K1": [
+    "Raw",
+    "Wsingle",
+    "W-EBP",
+    "SC-Tune.s0",
+    "B11.s0",
+    "B11.s1"
+  ],
+  "arms_K2": [
+    "Raw"
+  ],
+  "bootstrap": {
+    "draws": 4000,
+    "family": [
+      "W5.f1",
+      "W5.loh",
+      "H10.f1",
+      "H10.loh"
+    ],
+    "sd_ddof": 1,
+    "seed": 298021,
+    "statistic": "max absolute standardized centered paired deviation",
+    "unit": "16 layouts"
+  },
+  "code": {
+    "inputs.json": "6bb5ac4697f350ca088e155668d5e20bb30c8338f3912f8e0fbf620778000898",
+    "provenance.json": "aaf6b31a3231418f04faa900dbb1a1dfdb2823defd5a91919cee1f11924edb3d",
+    "v2fit.py": "bd5c77cfa0fb11ca77ed6cd06b07c96b44a84b18c431c8c7d296650e93b25dfe",
+    "v2kit.py": "d617db5beadb55484034460cbb8e7b4d35a48a7da7ff6aed76d667e0960631d2",
+    "v2readout.py": "d10c8a9c5b5b4d400d04e4a1d853de7978bf64c2a56eec0aedb7b6da1b0c87ef",
+    "v2score.py": "7561a4c5b154bf9534635dfaa778682edb37532933913b3b8e30b53edb1ff7a3"
+  },
+  "conditions": {
+    "H10": [
+      "HetColor",
+      10
+    ],
+    "H5": [
+      "HetColor",
+      5
+    ],
+    "W5": [
+      "W",
+      5
+    ]
+  },
+  "count": {
+    "K1": 12288,
+    "K2_Raw": 7168,
+    "LSFD": 51200,
+    "diagnostic_LSFD": 12288,
+    "pLSCF": 19456,
+    "regular_LSFD": 38912
+  },
+  "dependencies": {
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/eth_multi_sensor/eth_models.py": "a80e458eca4227102d31b33c6e11114e332e53bd262472c3f43285d8d34b4215",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/eth_multi_sensor/eth_noise.py": "bee8b0ba2f0971748d8f954409add2688fe2a613468fbf8b9051b10e8972be59",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/eth_multi_sensor/eth_ref_check.py": "8f7f33efc9a53f83697e939479f81954c992f4ac90cca6f625793684eb620903",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/eth_multi_sensor/eth_score.py": "1e12307b0cd920ed34947461203f018bfd173c9a1d28a86b584911796ab9707a",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/post_v1_roadmap_20261231/budget.csv": "4ae9e3e27ed062f4996b956fc571318bb4e123cc7c628f4619e429d4de36a22c",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/validation_plan_20261231/design/eth_splits.csv": "4e9bd1951f83a688f7cf3fc34d97e85ac5bb32648837001c355df73e6850a045",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/validation_plan_20261231/protocol.json": "6b0ea878f87eec366050dd00b1056fd244684fdf78cfc04ac3d1e486924639d2",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/validation_runs/v01_d38d028d_20261231/channel.py": "e880e9803f03e913804277b11fbacde27c124e290f03c8164750a3027d357522",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/validation_runs/v01_d38d028d_20261231/d431.py": "24da57421b6f1025c2a34c3e989614b59896c3b3d67f4c625c54297108a07821",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/validation_runs/v01_d38d028d_20261231/geometry.py": "935bde6f9fc288c4f8975b26a5c93b83e1ba0653ace620cb2c1ab58253d78203",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/validation_runs/v01_d38d028d_20261231/primary.csv": "b2feb70664c78b7a7ac4329d6ff9f93fbeb2915619bef9f9604895e29efd1afc",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/validation_runs/v01_d38d028d_20261231/results/fits.json": "e930a28428b575eeb3030dc9d023f291fba1ca855bc8fe52c60f7e069ed0392d",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/validation_runs/v3b_7efd3f78_20270101/boundary.py": "be5f1f09668a09bb2566dc5d9371b2e24ebe76d1ba02362e553386d4bbd38f34",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/validation_runs/v3b_7efd3f78_20270101/v3_channel.py": "b2d14ae6abdc4d3476a8a5c0465719fb5dab3654bf2ec6c49e89b02f076f63a3",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/validation_runs/v5a_7efd3f78_20270101/phasekit.py": "ff4060fbe5d9c4b60c2df47fd3892698bb10c732eecd031d462ba19108382ce6"
+  },
+  "diagnostic": {
+    "main_decision": false,
+    "names": [
+      "poles+Raw1",
+      "poles+Wsingle"
+    ],
+    "source_poles": "B11.s0 same hit and gate"
+  },
+  "endpoint": "outZ",
+  "gates": [
+    3,
+    4
+  ],
+  "model_updates": 0,
+  "new_paired_seeds": [
+    2027010101,
+    2027010102,
+    2027010103,
+    2027010104
+  ],
+  "old_fresh_seeds": [
+    2026123101,
+    2026123102,
+    2026123103,
+    2026123104
+  ],
+  "plan": "d38d028d46479fe63d2c90649469a1200508a432",
+  "primary": "B11.s0",
+  "protocol_files": {
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/post_v1_roadmap_20261231/ROADMAP.md": "37dde3d24fb631040519072fdfb018f5b36b4d12523c61c1012acc5acb6d2841",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/validation_plan_20261231/DECISIONS.md": "040bc50dcc059ffe219c3cea4b619c717db8a98aaa5a11ff94ba973f1fa2cfd2",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/validation_plan_20261231/METHODS.md": "a92384d7576bc30af4e1e4ca7aef5d70b59b5a9d7c893163026ffc1cadee43e8"
+  },
+  "rare_modes": "Use original support, never fill absent ratios or restore rejected poles",
+  "registered_checks": [
+    "4 realizations",
+    "worst per endpoint",
+    "16 delete-one layouts",
+    "exact8 28 Tests",
+    "exclude Test 9 15 26",
+    "exclude L05 L08 L13",
+    "first and last 16 Tests"
+  ],
+  "registration_seconds": 7.812000000150874,
+  "roles": {
+    "bootstrap_sha256": "394d62e49708bf4d3a0b11f0176aca59db34197daee89c8b98d65f332059919d",
+    "layout_count": 16,
+    "leaks": 0,
+    "pair_sha256": "146a12b83baf105746f7894d1cb8c3b8441058ea09e4d5230fe9317cc46084df",
+    "pairs_per_test": 1680,
+    "reference_sets": 70,
+    "rotations": 280
+  },
+  "route": "7efd3f7885cbd0e0fb459aa4b77d5fd414009846",
+  "spectral_key": "[new_seed, test, physical_hit_1_based, 1]",
+  "spectrum_estimator": "L4 single.scalar",
+  "stage": "V2b/V2c",
+  "standard_normal_key": "[new_seed, test, physical_hit_1_based, 2] shared across both new conditions",
+  "strict_single_channel": true,
+  "third_specimen_accessed": false,
+  "third_specimen_sealed": true,
+  "time_blocks": [
+    "fit pair both 1..4",
+    "fit pair both 5..8",
+    "held 1..4",
+    "held 5..8",
+    "fit first half held second",
+    "fit second half held first",
+    "both fit hits before held",
+    "both fit hits after held"
+  ],
+  "training": 0,
+  "v1": "04ac6dc7948c0581e8ce6133e0b5e46803c95521",
+  "v3b": "dcdb0e55a45c9be01144b061e350225d9b81d702",
+  "windows": [
+    "R4_short",
+    "R4_long"
+  ]
+}

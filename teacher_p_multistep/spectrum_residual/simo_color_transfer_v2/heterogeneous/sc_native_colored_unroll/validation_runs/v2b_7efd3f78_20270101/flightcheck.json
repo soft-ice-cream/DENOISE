@@ -1,0 +1,144 @@
+{
+  "elapsed": 15.327999999979511,
+  "model_updates": 0,
+  "passed": true,
+  "plan": "d38d028d46479fe63d2c90649469a1200508a432",
+  "replicates": 2,
+  "reused_pilot": {
+    "K1": 48,
+    "K2_Raw": 28,
+    "LSFD": 152,
+    "files": {
+      "fits/T01_W5_1.json": "fd5cc30ad6de428444c5f516ed6921a23311e7261f111a850a0488ac55bcf395",
+      "fits/T01_W5_1.npz": "6e089091635af46a8a49874fe060a3cd1ae8513e89d83a3e5c00f7308d7c8031"
+    },
+    "gamma_median": 1.0,
+    "gamma_one": 47,
+    "gamma_zero": 0,
+    "id": 4,
+    "input": {
+      "condition": "W5",
+      "db": 5,
+      "error": 3.552713678800501e-15,
+      "force": "8481b05c9d67b32f2b0b516faf700ab4cdf1bee67e81870895027b76f59f7ca1",
+      "kind": "W",
+      "layout": "L01",
+      "native": "d2e41dda594897ed635caecf93a35459b75e97cece4b71c36712706a195b0f06",
+      "observation_and_psd": "cd8a47c9138aa2d9edb33509d0814c2d88a8b520b7562235660a5e47d5dbb371",
+      "realization": 1,
+      "seed": 2027010101,
+      "test": 1
+    },
+    "net": {
+      "C_rows": 96,
+      "Tune0_rows": 96,
+      "WE_P_active": 48,
+      "Wsingle_rows": 48,
+      "eb_network_rows": 96,
+      "eb_rows": 96,
+      "extra_Wiener": 1,
+      "gamma_active": 96,
+      "protect_Tune_rows": 48
+    },
+    "pLSCF": 76,
+    "part": "fits",
+    "seconds": 8.327999999979511,
+    "stage_snapshot": "1b7312692971e19564d524cd853fa9add12a01b9beb2eca794cdf58717ebabac"
+  },
+  "roles": {
+    "bootstrap_sha256": "394d62e49708bf4d3a0b11f0176aca59db34197daee89c8b98d65f332059919d",
+    "layout_count": 16,
+    "leaks": 0,
+    "pair_sha256": "146a12b83baf105746f7894d1cb8c3b8441058ea09e4d5230fe9317cc46084df",
+    "pairs_per_test": 1680,
+    "reference_sets": 70,
+    "rotations": 280
+  },
+  "route": "7efd3f7885cbd0e0fb459aa4b77d5fd414009846",
+  "serial": {
+    "counts": {
+      "C_rows": 32,
+      "Tune0_rows": 32,
+      "WE_P_active": 11,
+      "Wsingle_rows": 16,
+      "eb_network_rows": 22,
+      "eb_rows": 32,
+      "extra_Wiener": 5,
+      "gamma_active": 22,
+      "gamma_zero": 10,
+      "protect_Tune_rows": 16
+    },
+    "gamma": [
+      1.0,
+      0.2945763727275054,
+      0.0,
+      0.0
+    ],
+    "libraries": [
+      1,
+      1,
+      1,
+      1
+    ],
+    "methods": {
+      "B11.s0": {
+        "hash": "909ced3ee5b3abbec0f1b7f0c24d2725d2139a10bfea7eec788d68f80ba01ecb",
+        "neighbor": 0,
+        "odd": 0,
+        "scale": 2.2628269655190613e-07,
+        "single": 0,
+        "zero": 0
+      },
+      "B11.s1": {
+        "hash": "9b7ad55ba35473bf67ef1cbb8d5f795a1141f7fbab9816246716a9706ad754e7",
+        "neighbor": 0,
+        "odd": 0,
+        "scale": 1.9097420453814012e-07,
+        "single": 0,
+        "zero": 0
+      },
+      "Raw": {
+        "hash": "3e586b2de9ab7dd36a347002b8241a5493a095b45db95cfa22f3d76ce6e9399a",
+        "neighbor": 0,
+        "odd": 0,
+        "scale": 4.107519986992246e-17,
+        "single": 0,
+        "zero": 0
+      },
+      "SC-Tune.s0": {
+        "hash": "6338f798b0f6d9839ad0f11723f4932a0d8e66c27cbd152506f39fc46535a456",
+        "neighbor": 0,
+        "odd": 0,
+        "scale": 4.89438998251546e-16,
+        "single": 0,
+        "zero": 0
+      },
+      "W-EBP": {
+        "hash": "aa66cdc41081fc32d01055ee54581e50d0ee47391a0f06645ae355c787416faa",
+        "neighbor": 0,
+        "odd": 0,
+        "scale": 4.301737627739481e-16,
+        "single": 0,
+        "zero": 0
+      },
+      "Wsingle": {
+        "hash": "7d377a3dae33d50f54a4c9e97bcad91671b863ec907a81ee74fe9c47921d97b3",
+        "neighbor": 0,
+        "odd": 0,
+        "scale": 3.1877261179352603e-16,
+        "single": 0,
+        "zero": 0
+      }
+    },
+    "spectrum_and_geometry": "717973eb0b42301a68737666a26a66def4d1d958cee51361191b0a4e8f568cbf",
+    "threads": 1
+  },
+  "serial_parallel_bytes": true,
+  "snapshot": "1b7312692971e19564d524cd853fa9add12a01b9beb2eca794cdf58717ebabac",
+  "strict_single_channel": true,
+  "third_specimen_accessed": false,
+  "third_specimen_sealed": true,
+  "training": 0,
+  "v1": "04ac6dc7948c0581e8ce6133e0b5e46803c95521",
+  "v3b": "dcdb0e55a45c9be01144b061e350225d9b81d702"
+}
