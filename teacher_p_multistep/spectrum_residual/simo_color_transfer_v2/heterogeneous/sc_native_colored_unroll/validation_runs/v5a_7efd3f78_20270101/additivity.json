@@ -1,0 +1,38 @@
+{
+  "count": 128,
+  "first": 0.2970000000204891,
+  "max_L2": 3.324268893039817e-16,
+  "max_error": 4.4354344615492754e-17,
+  "model_calls": 0,
+  "model_updates": 0,
+  "overlaps": {
+    "Q": {
+      "clean": 0,
+      "eigen": 0,
+      "force": 0,
+      "group": 0,
+      "shape": 0,
+      "uid": 0
+    },
+    "mf_train": {
+      "clean": 0,
+      "eigen": 0,
+      "force": 0,
+      "group": 0,
+      "shape": 0,
+      "uid": 0
+    }
+  },
+  "parents": "cf895d4b128b7bcf317af8e0c8365a60488c24afea57f7ea32f45d67214cfd44",
+  "passed": true,
+  "plan": "d38d028d46479fe63d2c90649469a1200508a432",
+  "route": "7efd3f7885cbd0e0fb459aa4b77d5fd414009846",
+  "seconds": 25.828999999910593,
+  "serial_parallel": true,
+  "strict_single_channel": true,
+  "third_specimen_accessed": false,
+  "third_specimen_sealed": true,
+  "training": 0,
+  "v1": "04ac6dc7948c0581e8ce6133e0b5e46803c95521",
+  "v3b": "dcdb0e55a45c9be01144b061e350225d9b81d702"
+}

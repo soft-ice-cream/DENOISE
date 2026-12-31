@@ -1,0 +1,16 @@
+{
+  "at_utc": "2026-12-31T18:12:05.445311+00:00",
+  "error": "module 'checks' has no attribute 'same_bytes'",
+  "model_updates": 0,
+  "plan": "d38d028d46479fe63d2c90649469a1200508a432",
+  "reason": "technical",
+  "route": "7efd3f7885cbd0e0fb459aa4b77d5fd414009846",
+  "stage": "V5a.preflight",
+  "strict_single_channel": true,
+  "third_specimen_accessed": false,
+  "third_specimen_sealed": true,
+  "trace": "Traceback (most recent call last):\n  File \"<ROOT>\\teacher_p_multistep\\spectrum_residual\\simo_color_transfer_v2\\heterogeneous\\sc_native_colored_unroll\\validation_runs\\v5a_7efd3f78_20270101\\phasekit.py\", line 164, in gate\n    return fn()\n  File \"<ROOT>\\teacher_p_multistep\\spectrum_residual\\simo_color_transfer_v2\\heterogeneous\\sc_native_colored_unroll\\validation_runs\\v5a_7efd3f78_20270101\\v5a_panel.py\", line 107, in preflight\n    need(ck.same_bytes(g,og) and ck.same_bytes(g,rg[::-1]) and not zg.any(),'gamma symmetry')\nAttributeError: module 'checks' has no attribute 'same_bytes'\n",
+  "training": 0,
+  "v1": "04ac6dc7948c0581e8ce6133e0b5e46803c95521",
+  "v3b": "dcdb0e55a45c9be01144b061e350225d9b81d702"
+}

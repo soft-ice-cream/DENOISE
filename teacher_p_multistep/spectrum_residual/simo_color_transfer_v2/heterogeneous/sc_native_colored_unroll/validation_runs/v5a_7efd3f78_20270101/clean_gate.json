@@ -1,0 +1,20 @@
+{
+  "LSFD": 512,
+  "csv": "8efa08beba2a9f31bebdea77b9d94918cfb0e600f1dc49acccfea23b27f61e7a",
+  "model_calls": 0,
+  "model_updates": 0,
+  "pLSCF": 256,
+  "passed": true,
+  "plan": "d38d028d46479fe63d2c90649469a1200508a432",
+  "present": 128,
+  "present_g4": 128,
+  "removed": 0,
+  "removed_g4": 0,
+  "route": "7efd3f7885cbd0e0fb459aa4b77d5fd414009846",
+  "strict_single_channel": true,
+  "third_specimen_accessed": false,
+  "third_specimen_sealed": true,
+  "training": 0,
+  "v1": "04ac6dc7948c0581e8ce6133e0b5e46803c95521",
+  "v3b": "dcdb0e55a45c9be01144b061e350225d9b81d702"
+}

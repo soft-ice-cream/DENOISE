@@ -1,0 +1,6594 @@
+{
+  "bootstrap_seed": 298021,
+  "contrasts": [
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        1.4322916666666667,
+        0.26041666666666663,
+        2.734375
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "all",
+      "method": "SC-Tune.s0",
+      "net": [
+        30.989583333333336,
+        25.781250000000004,
+        36.71875
+      ],
+      "spectrum": "all",
+      "tpr": [
+        32.421875,
+        27.083333333333336,
+        38.151041666666664
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        2.34375,
+        1.3020833333333333,
+        3.515625
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "all",
+      "method": "SC-Tune.s0",
+      "net": [
+        29.296875,
+        24.73958333333333,
+        34.765625
+      ],
+      "spectrum": "all",
+      "tpr": [
+        31.640625,
+        26.822916666666668,
+        37.23958333333333
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        1.953125,
+        0.7812499999999999,
+        3.255208333333333
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "all",
+      "method": "SC-Tune.s1",
+      "net": [
+        31.510416666666664,
+        25.908203124999993,
+        37.89062500000001
+      ],
+      "spectrum": "all",
+      "tpr": [
+        33.463541666666664,
+        27.864583333333332,
+        39.713541666666664
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        2.8645833333333335,
+        1.8229166666666665,
+        3.9062499999999996
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "all",
+      "method": "SC-Tune.s1",
+      "net": [
+        29.817708333333332,
+        24.479166666666664,
+        35.93750000000001
+      ],
+      "spectrum": "all",
+      "tpr": [
+        32.682291666666664,
+        27.343749999999996,
+        38.932291666666664
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        0.78125,
+        -0.2604166666666667,
+        1.953125
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "all",
+      "method": "B01.s0",
+      "net": [
+        23.697916666666664,
+        18.75,
+        28.90625
+      ],
+      "spectrum": "all",
+      "tpr": [
+        24.479166666666664,
+        19.661458333333332,
+        29.55729166666666
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        1.6927083333333335,
+        0.9114583333333334,
+        2.473958333333334
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "all",
+      "method": "B01.s0",
+      "net": [
+        22.005208333333336,
+        17.578125,
+        26.692708333333336
+      ],
+      "spectrum": "all",
+      "tpr": [
+        23.697916666666668,
+        19.010416666666668,
+        28.515624999999993
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        1.8229166666666665,
+        0.6510416666666667,
+        2.994791666666666
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "all",
+      "method": "B01.s1",
+      "net": [
+        26.822916666666664,
+        22.001953124999996,
+        31.770833333333325
+      ],
+      "spectrum": "all",
+      "tpr": [
+        28.645833333333336,
+        23.697916666666664,
+        33.72721354166668
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        2.734375,
+        1.5624999999999998,
+        4.036458333333333
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "all",
+      "method": "B01.s1",
+      "net": [
+        25.130208333333332,
+        20.572916666666664,
+        29.81770833333333
+      ],
+      "spectrum": "all",
+      "tpr": [
+        27.864583333333336,
+        22.916666666666668,
+        32.942708333333336
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        0.78125,
+        -0.2604166666666667,
+        1.953125
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "all",
+      "method": "B11.s0",
+      "net": [
+        23.567708333333332,
+        18.619791666666664,
+        28.77604166666667
+      ],
+      "spectrum": "all",
+      "tpr": [
+        24.348958333333332,
+        19.53125,
+        29.42708333333333
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        1.6927083333333335,
+        0.9114583333333334,
+        2.473958333333334
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "all",
+      "method": "B11.s0",
+      "net": [
+        21.875,
+        17.447916666666664,
+        26.69270833333333
+      ],
+      "spectrum": "all",
+      "tpr": [
+        23.567708333333336,
+        18.880208333333336,
+        28.385416666666668
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        1.8229166666666665,
+        0.6510416666666667,
+        2.994791666666666
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "all",
+      "method": "B11.s1",
+      "net": [
+        26.953125,
+        22.005208333333332,
+        31.901041666666664
+      ],
+      "spectrum": "all",
+      "tpr": [
+        28.776041666666664,
+        23.697916666666668,
+        34.11458333333333
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        2.734375,
+        1.5624999999999998,
+        4.036458333333333
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "all",
+      "method": "B11.s1",
+      "net": [
+        25.260416666666664,
+        20.572916666666664,
+        30.078124999999996
+      ],
+      "spectrum": "all",
+      "tpr": [
+        27.994791666666664,
+        22.91666666666667,
+        33.203125
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        -0.390625,
+        -1.953125,
+        1.171875
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "all",
+      "method": "SC-Tune.s0",
+      "net": [
+        30.859375,
+        25.0,
+        38.28125
+      ],
+      "spectrum": "W",
+      "tpr": [
+        30.46875,
+        24.609375,
+        37.5
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        1.171875,
+        0.0,
+        2.34375
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "all",
+      "method": "SC-Tune.s0",
+      "net": [
+        28.515625,
+        22.265625,
+        35.546875
+      ],
+      "spectrum": "W",
+      "tpr": [
+        29.6875,
+        23.4375,
+        36.71875
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        -0.390625,
+        -2.34375,
+        1.5625
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "all",
+      "method": "SC-Tune.s1",
+      "net": [
+        30.859375,
+        25.0,
+        37.890625
+      ],
+      "spectrum": "W",
+      "tpr": [
+        30.46875,
+        25.0,
+        36.71875
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        1.171875,
+        0.0,
+        2.34375
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "all",
+      "method": "SC-Tune.s1",
+      "net": [
+        28.515625,
+        21.875,
+        35.9375
+      ],
+      "spectrum": "W",
+      "tpr": [
+        29.6875,
+        23.046875,
+        36.71875
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        0.390625,
+        -1.5625,
+        2.34375
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "all",
+      "method": "B01.s0",
+      "net": [
+        15.625,
+        9.375,
+        22.265625
+      ],
+      "spectrum": "W",
+      "tpr": [
+        16.015625,
+        9.765625,
+        21.875
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        1.953125,
+        0.78125,
+        3.515625
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "all",
+      "method": "B01.s0",
+      "net": [
+        13.28125,
+        6.640625,
+        19.53125
+      ],
+      "spectrum": "W",
+      "tpr": [
+        15.234375,
+        8.984375,
+        21.09375
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        1.953125,
+        0.0,
+        4.296875
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "all",
+      "method": "B01.s1",
+      "net": [
+        16.796875,
+        12.109375,
+        21.484375
+      ],
+      "spectrum": "W",
+      "tpr": [
+        18.75,
+        13.28125,
+        24.609375
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        3.515625,
+        1.5625,
+        5.859375
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "all",
+      "method": "B01.s1",
+      "net": [
+        14.453125,
+        9.375,
+        19.53125
+      ],
+      "spectrum": "W",
+      "tpr": [
+        17.96875,
+        12.890625,
+        23.046875
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        0.390625,
+        -1.5625,
+        2.34375
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "all",
+      "method": "B11.s0",
+      "net": [
+        15.625,
+        9.375,
+        22.265625
+      ],
+      "spectrum": "W",
+      "tpr": [
+        16.015625,
+        9.765625,
+        21.875
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        1.953125,
+        0.78125,
+        3.515625
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "all",
+      "method": "B11.s0",
+      "net": [
+        13.28125,
+        6.640625,
+        19.53125
+      ],
+      "spectrum": "W",
+      "tpr": [
+        15.234375,
+        8.984375,
+        21.09375
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        1.953125,
+        0.0,
+        4.296875
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "all",
+      "method": "B11.s1",
+      "net": [
+        17.1875,
+        12.109375,
+        21.884765625000036
+      ],
+      "spectrum": "W",
+      "tpr": [
+        19.140625,
+        13.671875,
+        25.0
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        3.515625,
+        1.5625,
+        5.859375
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "all",
+      "method": "B11.s1",
+      "net": [
+        14.84375,
+        9.375,
+        20.3125
+      ],
+      "spectrum": "W",
+      "tpr": [
+        18.359375,
+        12.890625,
+        23.828125
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        3.90625,
+        1.5625,
+        6.25
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "all",
+      "method": "SC-Tune.s0",
+      "net": [
+        33.984375,
+        27.734375,
+        39.84375
+      ],
+      "spectrum": "Mx",
+      "tpr": [
+        37.890625,
+        32.412109375,
+        43.75
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        3.90625,
+        1.953125,
+        6.25
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "all",
+      "method": "SC-Tune.s0",
+      "net": [
+        33.203125,
+        27.34375,
+        38.671875
+      ],
+      "spectrum": "Mx",
+      "tpr": [
+        37.109375,
+        31.25,
+        43.359375
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        4.6875,
+        1.953125,
+        7.421875
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "all",
+      "method": "SC-Tune.s1",
+      "net": [
+        35.9375,
+        28.90625,
+        43.359375
+      ],
+      "spectrum": "Mx",
+      "tpr": [
+        40.625,
+        34.375,
+        47.65625
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        4.6875,
+        2.34375,
+        7.03125
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "all",
+      "method": "SC-Tune.s1",
+      "net": [
+        35.15625,
+        28.515625,
+        41.796875
+      ],
+      "spectrum": "Mx",
+      "tpr": [
+        39.84375,
+        33.203125,
+        46.884765625000036
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        1.5625,
+        -0.390625,
+        3.515625
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "all",
+      "method": "B01.s0",
+      "net": [
+        22.265625,
+        16.015625,
+        28.90625
+      ],
+      "spectrum": "Mx",
+      "tpr": [
+        23.828125,
+        17.96875,
+        29.6875
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        1.5625,
+        0.0,
+        3.125
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "all",
+      "method": "B01.s0",
+      "net": [
+        21.484375,
+        16.40625,
+        27.34375
+      ],
+      "spectrum": "Mx",
+      "tpr": [
+        23.046875,
+        17.96875,
+        28.515625
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        2.734375,
+        1.171875,
+        4.296875
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "all",
+      "method": "B01.s1",
+      "net": [
+        26.953125,
+        18.359375,
+        35.15625
+      ],
+      "spectrum": "Mx",
+      "tpr": [
+        29.6875,
+        21.484375,
+        38.28125
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        2.734375,
+        0.78125,
+        4.6875
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "all",
+      "method": "B01.s1",
+      "net": [
+        26.171875,
+        18.75,
+        33.59375
+      ],
+      "spectrum": "Mx",
+      "tpr": [
+        28.90625,
+        21.484375,
+        36.71875
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        1.5625,
+        -0.390625,
+        3.515625
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "all",
+      "method": "B11.s0",
+      "net": [
+        22.265625,
+        16.015625,
+        28.90625
+      ],
+      "spectrum": "Mx",
+      "tpr": [
+        23.828125,
+        17.96875,
+        29.6875
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        1.5625,
+        0.0,
+        3.125
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "all",
+      "method": "B11.s0",
+      "net": [
+        21.484375,
+        16.40625,
+        27.34375
+      ],
+      "spectrum": "Mx",
+      "tpr": [
+        23.046875,
+        17.96875,
+        28.515625
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        2.734375,
+        1.171875,
+        4.296875
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "all",
+      "method": "B11.s1",
+      "net": [
+        26.953125,
+        18.359375,
+        35.15625
+      ],
+      "spectrum": "Mx",
+      "tpr": [
+        29.6875,
+        21.484375,
+        38.28125
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        2.734375,
+        0.78125,
+        4.6875
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "all",
+      "method": "B11.s1",
+      "net": [
+        26.171875,
+        18.75,
+        33.59375
+      ],
+      "spectrum": "Mx",
+      "tpr": [
+        28.90625,
+        21.484375,
+        36.71875
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        0.78125,
+        -0.78125,
+        2.734375
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "all",
+      "method": "SC-Tune.s0",
+      "net": [
+        28.125,
+        19.921875,
+        36.71875
+      ],
+      "spectrum": "X",
+      "tpr": [
+        28.90625,
+        20.703125,
+        37.5
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        1.953125,
+        0.390625,
+        3.90625
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "all",
+      "method": "SC-Tune.s0",
+      "net": [
+        26.171875,
+        18.740234375000004,
+        34.375
+      ],
+      "spectrum": "X",
+      "tpr": [
+        28.125,
+        20.703125,
+        35.9375
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        1.5625,
+        0.0,
+        3.515625
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "all",
+      "method": "SC-Tune.s1",
+      "net": [
+        27.734375,
+        19.921875,
+        36.328125
+      ],
+      "spectrum": "X",
+      "tpr": [
+        29.296875,
+        21.484375,
+        37.5
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        2.734375,
+        0.78125,
+        5.078125
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "all",
+      "method": "SC-Tune.s1",
+      "net": [
+        25.78125,
+        17.96875,
+        33.984375
+      ],
+      "spectrum": "X",
+      "tpr": [
+        28.515625,
+        21.484375,
+        36.328125
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        0.390625,
+        -1.5625,
+        2.34375
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "all",
+      "method": "B01.s0",
+      "net": [
+        33.203125,
+        26.171875,
+        41.015625
+      ],
+      "spectrum": "X",
+      "tpr": [
+        33.59375,
+        26.953125,
+        40.625
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        1.5625,
+        0.390625,
+        3.125
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "all",
+      "method": "B01.s0",
+      "net": [
+        31.25,
+        25.78125,
+        37.109375
+      ],
+      "spectrum": "X",
+      "tpr": [
+        32.8125,
+        27.34375,
+        38.671875
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        0.78125,
+        -1.171875,
+        2.734375
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "all",
+      "method": "B01.s1",
+      "net": [
+        36.71875,
+        30.078125,
+        43.359375
+      ],
+      "spectrum": "X",
+      "tpr": [
+        37.5,
+        30.859375,
+        44.140625
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        1.953125,
+        0.78125,
+        3.515625
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "all",
+      "method": "B01.s1",
+      "net": [
+        34.765625,
+        28.90625,
+        40.625
+      ],
+      "spectrum": "X",
+      "tpr": [
+        36.71875,
+        30.46875,
+        42.96875
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        0.390625,
+        -1.5625,
+        2.34375
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "all",
+      "method": "B11.s0",
+      "net": [
+        32.8125,
+        25.78125,
+        40.625
+      ],
+      "spectrum": "X",
+      "tpr": [
+        33.203125,
+        26.953125,
+        40.234375
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        1.5625,
+        0.390625,
+        3.125
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "all",
+      "method": "B11.s0",
+      "net": [
+        30.859375,
+        25.390625,
+        36.71875
+      ],
+      "spectrum": "X",
+      "tpr": [
+        32.421875,
+        26.953125,
+        38.671875
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        0.78125,
+        -1.171875,
+        2.734375
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "all",
+      "method": "B11.s1",
+      "net": [
+        36.71875,
+        30.078125,
+        43.359375
+      ],
+      "spectrum": "X",
+      "tpr": [
+        37.5,
+        30.859375,
+        44.140625
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        1.953125,
+        0.78125,
+        3.515625
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "all",
+      "method": "B11.s1",
+      "net": [
+        34.765625,
+        28.90625,
+        40.625
+      ],
+      "spectrum": "X",
+      "tpr": [
+        36.71875,
+        30.46875,
+        42.96875
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        -0.2604166666666667,
+        -1.0416666666666667,
+        0.5208333333333334
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "isolated",
+      "method": "SC-Tune.s0",
+      "net": [
+        33.33333333333333,
+        25.52083333333334,
+        42.447916666666664
+      ],
+      "spectrum": "all",
+      "tpr": [
+        33.072916666666664,
+        25.52083333333333,
+        42.18749999999999
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        0.5208333333333334,
+        0.0,
+        1.3020833333333335
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "isolated",
+      "method": "SC-Tune.s0",
+      "net": [
+        32.03125,
+        24.479166666666664,
+        40.371093750000036
+      ],
+      "spectrum": "all",
+      "tpr": [
+        32.55208333333333,
+        25.0,
+        40.885416666666664
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        -0.2604166666666667,
+        -1.0416666666666667,
+        0.5208333333333334
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "isolated",
+      "method": "SC-Tune.s1",
+      "net": [
+        34.635416666666664,
+        26.822916666666664,
+        43.489583333333336
+      ],
+      "spectrum": "all",
+      "tpr": [
+        34.375,
+        26.562499999999996,
+        43.48958333333333
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        0.5208333333333334,
+        0.0,
+        1.3020833333333335
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "isolated",
+      "method": "SC-Tune.s1",
+      "net": [
+        33.333333333333336,
+        25.781249999999996,
+        41.66666666666667
+      ],
+      "spectrum": "all",
+      "tpr": [
+        33.85416666666667,
+        26.30208333333333,
+        42.1875
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        -0.78125,
+        -2.0833333333333335,
+        0.0
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "isolated",
+      "method": "B01.s0",
+      "net": [
+        27.083333333333336,
+        21.354166666666664,
+        33.072916666666664
+      ],
+      "spectrum": "all",
+      "tpr": [
+        26.302083333333336,
+        20.572916666666664,
+        32.55208333333333
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "isolated",
+      "method": "B01.s0",
+      "net": [
+        25.78125,
+        20.3125,
+        31.510416666666664
+      ],
+      "spectrum": "all",
+      "tpr": [
+        25.78125,
+        20.3125,
+        31.510416666666664
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        -0.78125,
+        -2.0833333333333335,
+        0.0
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "isolated",
+      "method": "B01.s1",
+      "net": [
+        30.208333333333332,
+        24.99348958333333,
+        35.416666666666664
+      ],
+      "spectrum": "all",
+      "tpr": [
+        29.427083333333332,
+        24.21875,
+        34.635416666666664
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "isolated",
+      "method": "B01.s1",
+      "net": [
+        28.906249999999996,
+        23.95833333333333,
+        34.11458333333333
+      ],
+      "spectrum": "all",
+      "tpr": [
+        28.906249999999996,
+        23.95833333333333,
+        34.11458333333333
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        -0.78125,
+        -2.0833333333333335,
+        0.0
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "isolated",
+      "method": "B11.s0",
+      "net": [
+        27.083333333333336,
+        21.354166666666664,
+        33.072916666666664
+      ],
+      "spectrum": "all",
+      "tpr": [
+        26.302083333333336,
+        20.572916666666664,
+        32.55208333333333
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "isolated",
+      "method": "B11.s0",
+      "net": [
+        25.78125,
+        20.3125,
+        31.510416666666664
+      ],
+      "spectrum": "all",
+      "tpr": [
+        25.78125,
+        20.3125,
+        31.510416666666664
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        -0.78125,
+        -2.0833333333333335,
+        0.0
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "isolated",
+      "method": "B11.s1",
+      "net": [
+        30.46875,
+        25.0,
+        35.677083333333336
+      ],
+      "spectrum": "all",
+      "tpr": [
+        29.6875,
+        24.218750000000004,
+        34.895833333333336
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "isolated",
+      "method": "B11.s1",
+      "net": [
+        29.166666666666664,
+        23.958333333333332,
+        34.375
+      ],
+      "spectrum": "all",
+      "tpr": [
+        29.166666666666664,
+        23.958333333333332,
+        34.375
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "isolated",
+      "method": "SC-Tune.s0",
+      "net": [
+        31.25,
+        22.65625,
+        41.40625
+      ],
+      "spectrum": "W",
+      "tpr": [
+        31.25,
+        22.65625,
+        41.40625
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        0.78125,
+        0.0,
+        2.34375
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "isolated",
+      "method": "SC-Tune.s0",
+      "net": [
+        28.125,
+        19.53125,
+        39.0625
+      ],
+      "spectrum": "W",
+      "tpr": [
+        28.90625,
+        20.3125,
+        39.84375
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        -0.78125,
+        -2.34375,
+        0.0
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "isolated",
+      "method": "SC-Tune.s1",
+      "net": [
+        32.03125,
+        24.21875,
+        41.40625
+      ],
+      "spectrum": "W",
+      "tpr": [
+        31.25,
+        23.4375,
+        40.625
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "isolated",
+      "method": "SC-Tune.s1",
+      "net": [
+        28.90625,
+        21.074218750000007,
+        39.0625
+      ],
+      "spectrum": "W",
+      "tpr": [
+        28.90625,
+        21.074218750000007,
+        39.0625
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        -0.78125,
+        -2.34375,
+        0.0
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "isolated",
+      "method": "B01.s0",
+      "net": [
+        21.09375,
+        14.0625,
+        28.90625
+      ],
+      "spectrum": "W",
+      "tpr": [
+        20.3125,
+        12.5,
+        28.125
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "isolated",
+      "method": "B01.s0",
+      "net": [
+        17.96875,
+        11.71875,
+        24.21875
+      ],
+      "spectrum": "W",
+      "tpr": [
+        17.96875,
+        11.71875,
+        24.21875
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        -0.78125,
+        -2.34375,
+        0.0
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "isolated",
+      "method": "B01.s1",
+      "net": [
+        19.53125,
+        12.5,
+        26.5625
+      ],
+      "spectrum": "W",
+      "tpr": [
+        18.75,
+        11.71875,
+        26.5625
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "isolated",
+      "method": "B01.s1",
+      "net": [
+        16.40625,
+        10.15625,
+        22.65625
+      ],
+      "spectrum": "W",
+      "tpr": [
+        16.40625,
+        10.15625,
+        22.65625
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        -0.78125,
+        -2.34375,
+        0.0
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "isolated",
+      "method": "B11.s0",
+      "net": [
+        21.09375,
+        14.0625,
+        28.90625
+      ],
+      "spectrum": "W",
+      "tpr": [
+        20.3125,
+        12.5,
+        28.125
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "isolated",
+      "method": "B11.s0",
+      "net": [
+        17.96875,
+        11.71875,
+        24.21875
+      ],
+      "spectrum": "W",
+      "tpr": [
+        17.96875,
+        11.71875,
+        24.21875
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        -0.78125,
+        -2.34375,
+        0.0
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "isolated",
+      "method": "B11.s1",
+      "net": [
+        20.3125,
+        13.28125,
+        27.34375
+      ],
+      "spectrum": "W",
+      "tpr": [
+        19.53125,
+        12.5,
+        27.34375
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "isolated",
+      "method": "B11.s1",
+      "net": [
+        17.1875,
+        10.9375,
+        23.4375
+      ],
+      "spectrum": "W",
+      "tpr": [
+        17.1875,
+        10.9375,
+        23.4375
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        -0.78125,
+        -2.34375,
+        0.0
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "isolated",
+      "method": "SC-Tune.s0",
+      "net": [
+        37.5,
+        28.125,
+        47.65625
+      ],
+      "spectrum": "Mx",
+      "tpr": [
+        36.71875,
+        27.34375,
+        46.875
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "isolated",
+      "method": "SC-Tune.s0",
+      "net": [
+        40.625,
+        31.25,
+        50.78125
+      ],
+      "spectrum": "Mx",
+      "tpr": [
+        40.625,
+        31.25,
+        50.78125
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        -0.78125,
+        -2.34375,
+        0.0
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "isolated",
+      "method": "SC-Tune.s1",
+      "net": [
+        42.1875,
+        32.8125,
+        52.34375
+      ],
+      "spectrum": "Mx",
+      "tpr": [
+        41.40625,
+        32.03125,
+        51.5625
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "isolated",
+      "method": "SC-Tune.s1",
+      "net": [
+        45.3125,
+        35.15625,
+        55.46875
+      ],
+      "spectrum": "Mx",
+      "tpr": [
+        45.3125,
+        35.15625,
+        55.46875
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        -0.78125,
+        -2.34375,
+        0.0
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "isolated",
+      "method": "B01.s0",
+      "net": [
+        27.34375,
+        21.09375,
+        33.59375
+      ],
+      "spectrum": "Mx",
+      "tpr": [
+        26.5625,
+        21.09375,
+        32.03125
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "isolated",
+      "method": "B01.s0",
+      "net": [
+        30.46875,
+        23.4375,
+        37.5
+      ],
+      "spectrum": "Mx",
+      "tpr": [
+        30.46875,
+        23.4375,
+        37.5
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        -0.78125,
+        -2.34375,
+        0.0
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "isolated",
+      "method": "B01.s1",
+      "net": [
+        32.8125,
+        25.761718750000007,
+        40.625
+      ],
+      "spectrum": "Mx",
+      "tpr": [
+        32.03125,
+        24.21875,
+        39.84375
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "isolated",
+      "method": "B01.s1",
+      "net": [
+        35.9375,
+        28.125,
+        43.75
+      ],
+      "spectrum": "Mx",
+      "tpr": [
+        35.9375,
+        28.125,
+        43.75
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        -0.78125,
+        -2.34375,
+        0.0
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "isolated",
+      "method": "B11.s0",
+      "net": [
+        27.34375,
+        21.09375,
+        33.59375
+      ],
+      "spectrum": "Mx",
+      "tpr": [
+        26.5625,
+        21.09375,
+        32.03125
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "isolated",
+      "method": "B11.s0",
+      "net": [
+        30.46875,
+        23.4375,
+        37.5
+      ],
+      "spectrum": "Mx",
+      "tpr": [
+        30.46875,
+        23.4375,
+        37.5
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        -0.78125,
+        -2.34375,
+        0.0
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "isolated",
+      "method": "B11.s1",
+      "net": [
+        32.8125,
+        25.761718750000007,
+        40.625
+      ],
+      "spectrum": "Mx",
+      "tpr": [
+        32.03125,
+        24.21875,
+        39.84375
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "isolated",
+      "method": "B11.s1",
+      "net": [
+        35.9375,
+        28.125,
+        43.75
+      ],
+      "spectrum": "Mx",
+      "tpr": [
+        35.9375,
+        28.125,
+        43.75
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        0.0,
+        -2.34375,
+        2.34375
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "isolated",
+      "method": "SC-Tune.s0",
+      "net": [
+        31.25,
+        22.65625,
+        40.625
+      ],
+      "spectrum": "X",
+      "tpr": [
+        31.25,
+        22.65625,
+        41.40625
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        0.78125,
+        0.0,
+        2.34375
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "isolated",
+      "method": "SC-Tune.s0",
+      "net": [
+        27.34375,
+        20.3125,
+        35.15625
+      ],
+      "spectrum": "X",
+      "tpr": [
+        28.125,
+        20.3125,
+        36.71875
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        0.78125,
+        0.0,
+        2.34375
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "isolated",
+      "method": "SC-Tune.s1",
+      "net": [
+        29.6875,
+        21.09375,
+        39.0625
+      ],
+      "spectrum": "X",
+      "tpr": [
+        30.46875,
+        21.875,
+        39.84375
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        1.5625,
+        0.0,
+        3.90625
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "isolated",
+      "method": "SC-Tune.s1",
+      "net": [
+        25.78125,
+        17.96875,
+        34.375
+      ],
+      "spectrum": "X",
+      "tpr": [
+        27.34375,
+        19.53125,
+        35.9375
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        -0.78125,
+        -2.34375,
+        0.0
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "isolated",
+      "method": "B01.s0",
+      "net": [
+        32.8125,
+        24.21875,
+        42.1875
+      ],
+      "spectrum": "X",
+      "tpr": [
+        32.03125,
+        24.21875,
+        40.625
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "isolated",
+      "method": "B01.s0",
+      "net": [
+        28.90625,
+        21.875,
+        36.71875
+      ],
+      "spectrum": "X",
+      "tpr": [
+        28.90625,
+        21.875,
+        36.71875
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        -0.78125,
+        -2.34375,
+        0.0
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "isolated",
+      "method": "B01.s1",
+      "net": [
+        38.28125,
+        30.46875,
+        46.09375
+      ],
+      "spectrum": "X",
+      "tpr": [
+        37.5,
+        30.46875,
+        44.53125
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "isolated",
+      "method": "B01.s1",
+      "net": [
+        34.375,
+        28.125,
+        40.625
+      ],
+      "spectrum": "X",
+      "tpr": [
+        34.375,
+        28.125,
+        40.625
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        -0.78125,
+        -2.34375,
+        0.0
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "isolated",
+      "method": "B11.s0",
+      "net": [
+        32.8125,
+        24.21875,
+        42.1875
+      ],
+      "spectrum": "X",
+      "tpr": [
+        32.03125,
+        24.21875,
+        40.625
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "isolated",
+      "method": "B11.s0",
+      "net": [
+        28.90625,
+        21.875,
+        36.71875
+      ],
+      "spectrum": "X",
+      "tpr": [
+        28.90625,
+        21.875,
+        36.71875
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        -0.78125,
+        -2.34375,
+        0.0
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "isolated",
+      "method": "B11.s1",
+      "net": [
+        38.28125,
+        30.46875,
+        46.09375
+      ],
+      "spectrum": "X",
+      "tpr": [
+        37.5,
+        30.46875,
+        44.53125
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "isolated",
+      "method": "B11.s1",
+      "net": [
+        34.375,
+        28.125,
+        40.625
+      ],
+      "spectrum": "X",
+      "tpr": [
+        34.375,
+        28.125,
+        40.625
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        3.1250000000000004,
+        0.78125,
+        5.729166666666666
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "near",
+      "method": "SC-Tune.s0",
+      "net": [
+        28.645833333333332,
+        23.177083333333336,
+        34.121093750000036
+      ],
+      "spectrum": "all",
+      "tpr": [
+        31.770833333333336,
+        27.083333333333336,
+        36.71875
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        4.166666666666667,
+        1.822916666666667,
+        6.510416666666667
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "near",
+      "method": "SC-Tune.s0",
+      "net": [
+        26.5625,
+        20.572916666666664,
+        32.29166666666667
+      ],
+      "spectrum": "all",
+      "tpr": [
+        30.729166666666664,
+        25.78125,
+        35.67708333333333
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        4.166666666666667,
+        1.8229166666666665,
+        6.510416666666668
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "near",
+      "method": "SC-Tune.s1",
+      "net": [
+        28.385416666666668,
+        22.135416666666668,
+        35.416666666666664
+      ],
+      "spectrum": "all",
+      "tpr": [
+        32.552083333333336,
+        26.562500000000004,
+        38.54166666666667
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        5.208333333333334,
+        3.1250000000000004,
+        7.031250000000001
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "near",
+      "method": "SC-Tune.s1",
+      "net": [
+        26.302083333333336,
+        19.791666666666668,
+        33.333333333333336
+      ],
+      "spectrum": "all",
+      "tpr": [
+        31.510416666666668,
+        25.260416666666668,
+        38.28124999999999
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        2.34375,
+        0.2604166666666667,
+        4.427083333333334
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "near",
+      "method": "B01.s0",
+      "net": [
+        20.3125,
+        14.583333333333334,
+        26.302083333333332
+      ],
+      "spectrum": "all",
+      "tpr": [
+        22.65625,
+        16.927083333333336,
+        28.385416666666668
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        3.385416666666667,
+        1.8229166666666667,
+        4.947916666666668
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "near",
+      "method": "B01.s0",
+      "net": [
+        18.229166666666664,
+        13.281250000000002,
+        23.4375
+      ],
+      "spectrum": "all",
+      "tpr": [
+        21.614583333333336,
+        16.399739583333336,
+        27.083333333333336
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        4.427083333333334,
+        2.3437500000000004,
+        6.510416666666664
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "near",
+      "method": "B01.s1",
+      "net": [
+        23.4375,
+        17.1875,
+        29.947916666666668
+      ],
+      "spectrum": "all",
+      "tpr": [
+        27.864583333333336,
+        21.614583333333332,
+        34.635416666666664
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        5.46875,
+        3.1249999999999996,
+        8.072916666666666
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "near",
+      "method": "B01.s1",
+      "net": [
+        21.354166666666664,
+        14.583333333333336,
+        28.385416666666664
+      ],
+      "spectrum": "all",
+      "tpr": [
+        26.822916666666664,
+        19.791666666666668,
+        34.121093750000036
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        2.34375,
+        0.2604166666666667,
+        4.427083333333334
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "near",
+      "method": "B11.s0",
+      "net": [
+        20.052083333333336,
+        14.322916666666664,
+        26.30208333333333
+      ],
+      "spectrum": "all",
+      "tpr": [
+        22.395833333333336,
+        16.666666666666668,
+        28.131510416666693
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        3.385416666666667,
+        1.8229166666666667,
+        4.947916666666668
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "near",
+      "method": "B11.s0",
+      "net": [
+        17.96875,
+        12.760416666666668,
+        23.177083333333336
+      ],
+      "spectrum": "all",
+      "tpr": [
+        21.354166666666668,
+        15.88541666666667,
+        26.82291666666667
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        4.427083333333334,
+        2.3437500000000004,
+        6.510416666666664
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "near",
+      "method": "B11.s1",
+      "net": [
+        23.4375,
+        17.1875,
+        29.947916666666668
+      ],
+      "spectrum": "all",
+      "tpr": [
+        27.864583333333336,
+        21.614583333333332,
+        34.635416666666664
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        5.46875,
+        3.1249999999999996,
+        8.072916666666666
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "near",
+      "method": "B11.s1",
+      "net": [
+        21.354166666666664,
+        14.583333333333336,
+        28.385416666666664
+      ],
+      "spectrum": "all",
+      "tpr": [
+        26.822916666666664,
+        19.791666666666668,
+        34.121093750000036
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        -0.78125,
+        -3.90625,
+        2.34375
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "near",
+      "method": "SC-Tune.s0",
+      "net": [
+        30.46875,
+        22.65625,
+        38.28125
+      ],
+      "spectrum": "W",
+      "tpr": [
+        29.6875,
+        21.875,
+        36.71875
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        1.5625,
+        0.0,
+        3.90625
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "near",
+      "method": "SC-Tune.s0",
+      "net": [
+        28.90625,
+        17.96875,
+        39.0625
+      ],
+      "spectrum": "W",
+      "tpr": [
+        30.46875,
+        20.3125,
+        39.84375
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        0.0,
+        -3.1445312499999933,
+        3.90625
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "near",
+      "method": "SC-Tune.s1",
+      "net": [
+        29.6875,
+        23.4375,
+        36.71875
+      ],
+      "spectrum": "W",
+      "tpr": [
+        29.6875,
+        21.875,
+        36.71875
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        2.34375,
+        0.0,
+        4.6875
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "near",
+      "method": "SC-Tune.s1",
+      "net": [
+        28.125,
+        17.96875,
+        37.5
+      ],
+      "spectrum": "W",
+      "tpr": [
+        30.46875,
+        21.09375,
+        39.08203125000007
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        1.5625,
+        -2.34375,
+        5.46875
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "near",
+      "method": "B01.s0",
+      "net": [
+        10.15625,
+        2.34375,
+        17.96875
+      ],
+      "spectrum": "W",
+      "tpr": [
+        11.71875,
+        5.46875,
+        17.96875
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        3.90625,
+        1.5625,
+        7.03125
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "near",
+      "method": "B01.s0",
+      "net": [
+        8.59375,
+        0.0,
+        17.1875
+      ],
+      "spectrum": "W",
+      "tpr": [
+        12.5,
+        4.6875,
+        20.3125
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        4.6875,
+        1.5625,
+        8.59375
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "near",
+      "method": "B01.s1",
+      "net": [
+        14.0625,
+        7.792968750000007,
+        21.09375
+      ],
+      "spectrum": "W",
+      "tpr": [
+        18.75,
+        11.71875,
+        25.78125
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        7.03125,
+        3.125,
+        11.71875
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "near",
+      "method": "B01.s1",
+      "net": [
+        12.5,
+        3.125,
+        21.09375
+      ],
+      "spectrum": "W",
+      "tpr": [
+        19.53125,
+        11.71875,
+        26.5625
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        1.5625,
+        -2.34375,
+        5.46875
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "near",
+      "method": "B11.s0",
+      "net": [
+        10.15625,
+        2.34375,
+        17.96875
+      ],
+      "spectrum": "W",
+      "tpr": [
+        11.71875,
+        5.46875,
+        17.96875
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        3.90625,
+        1.5625,
+        7.03125
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "near",
+      "method": "B11.s0",
+      "net": [
+        8.59375,
+        0.0,
+        17.1875
+      ],
+      "spectrum": "W",
+      "tpr": [
+        12.5,
+        4.6875,
+        20.3125
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        4.6875,
+        1.5625,
+        8.59375
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "near",
+      "method": "B11.s1",
+      "net": [
+        14.0625,
+        7.792968750000007,
+        21.09375
+      ],
+      "spectrum": "W",
+      "tpr": [
+        18.75,
+        11.71875,
+        25.78125
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        7.03125,
+        3.125,
+        11.71875
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "near",
+      "method": "B11.s1",
+      "net": [
+        12.5,
+        3.125,
+        21.09375
+      ],
+      "spectrum": "W",
+      "tpr": [
+        19.53125,
+        11.71875,
+        26.5625
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        8.59375,
+        3.125,
+        13.28125
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "near",
+      "method": "SC-Tune.s0",
+      "net": [
+        30.46875,
+        19.53125,
+        41.40625
+      ],
+      "spectrum": "Mx",
+      "tpr": [
+        39.0625,
+        31.25,
+        46.875
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        7.8125,
+        3.90625,
+        12.5
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "near",
+      "method": "SC-Tune.s0",
+      "net": [
+        25.78125,
+        15.625,
+        35.9375
+      ],
+      "spectrum": "Mx",
+      "tpr": [
+        33.59375,
+        25.78125,
+        41.40625
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        10.15625,
+        3.90625,
+        16.40625
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "near",
+      "method": "SC-Tune.s1",
+      "net": [
+        29.6875,
+        18.75,
+        40.625
+      ],
+      "spectrum": "Mx",
+      "tpr": [
+        39.84375,
+        31.25,
+        49.21875
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        9.375,
+        4.6875,
+        14.0625
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "near",
+      "method": "SC-Tune.s1",
+      "net": [
+        25.0,
+        14.84375,
+        35.15625
+      ],
+      "spectrum": "Mx",
+      "tpr": [
+        34.375,
+        25.0,
+        44.53125
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        3.90625,
+        0.78125,
+        7.03125
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "near",
+      "method": "B01.s0",
+      "net": [
+        17.1875,
+        7.03125,
+        27.34375
+      ],
+      "spectrum": "Mx",
+      "tpr": [
+        21.09375,
+        12.5,
+        29.6875
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        3.125,
+        0.0,
+        6.25
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "near",
+      "method": "B01.s0",
+      "net": [
+        12.5,
+        4.6875,
+        20.3125
+      ],
+      "spectrum": "Mx",
+      "tpr": [
+        15.625,
+        7.8125,
+        23.4375
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        6.25,
+        3.125,
+        9.375
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "near",
+      "method": "B01.s1",
+      "net": [
+        21.09375,
+        9.375,
+        32.8125
+      ],
+      "spectrum": "Mx",
+      "tpr": [
+        27.34375,
+        16.40625,
+        39.0625
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        5.46875,
+        1.5625,
+        9.375
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "near",
+      "method": "B01.s1",
+      "net": [
+        16.40625,
+        5.46875,
+        27.34375
+      ],
+      "spectrum": "Mx",
+      "tpr": [
+        21.875,
+        11.71875,
+        32.8125
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        3.90625,
+        0.78125,
+        7.03125
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "near",
+      "method": "B11.s0",
+      "net": [
+        17.1875,
+        7.03125,
+        27.34375
+      ],
+      "spectrum": "Mx",
+      "tpr": [
+        21.09375,
+        12.5,
+        29.6875
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        3.125,
+        0.0,
+        6.25
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "near",
+      "method": "B11.s0",
+      "net": [
+        12.5,
+        4.6875,
+        20.3125
+      ],
+      "spectrum": "Mx",
+      "tpr": [
+        15.625,
+        7.8125,
+        23.4375
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        6.25,
+        3.125,
+        9.375
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "near",
+      "method": "B11.s1",
+      "net": [
+        21.09375,
+        9.375,
+        32.8125
+      ],
+      "spectrum": "Mx",
+      "tpr": [
+        27.34375,
+        16.40625,
+        39.0625
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        5.46875,
+        1.5625,
+        9.375
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "near",
+      "method": "B11.s1",
+      "net": [
+        16.40625,
+        5.46875,
+        27.34375
+      ],
+      "spectrum": "Mx",
+      "tpr": [
+        21.875,
+        11.71875,
+        32.8125
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        1.5625,
+        0.0,
+        4.6875
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "near",
+      "method": "SC-Tune.s0",
+      "net": [
+        25.0,
+        16.40625,
+        34.375
+      ],
+      "spectrum": "X",
+      "tpr": [
+        26.5625,
+        17.96875,
+        35.9375
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        3.125,
+        0.0,
+        7.03125
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "near",
+      "method": "SC-Tune.s0",
+      "net": [
+        25.0,
+        15.625,
+        35.15625
+      ],
+      "spectrum": "X",
+      "tpr": [
+        28.125,
+        20.3125,
+        36.71875
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        2.34375,
+        0.0,
+        4.6875
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "near",
+      "method": "SC-Tune.s1",
+      "net": [
+        25.78125,
+        17.1875,
+        34.375
+      ],
+      "spectrum": "X",
+      "tpr": [
+        28.125,
+        19.511718750000007,
+        36.71875
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        3.90625,
+        0.78125,
+        7.8125
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "near",
+      "method": "SC-Tune.s1",
+      "net": [
+        25.78125,
+        16.40625,
+        35.15625
+      ],
+      "spectrum": "X",
+      "tpr": [
+        29.6875,
+        21.875,
+        37.5
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        1.5625,
+        -2.34375,
+        5.46875
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "near",
+      "method": "B01.s0",
+      "net": [
+        33.59375,
+        25.761718750000007,
+        42.96875
+      ],
+      "spectrum": "X",
+      "tpr": [
+        35.15625,
+        28.125,
+        43.75
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        3.125,
+        0.78125,
+        6.25
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "near",
+      "method": "B01.s0",
+      "net": [
+        33.59375,
+        27.34375,
+        40.625
+      ],
+      "spectrum": "X",
+      "tpr": [
+        36.71875,
+        30.46875,
+        42.96875
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        2.34375,
+        -0.78125,
+        5.46875
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "near",
+      "method": "B01.s1",
+      "net": [
+        35.15625,
+        27.34375,
+        42.96875
+      ],
+      "spectrum": "X",
+      "tpr": [
+        37.5,
+        28.90625,
+        45.3125
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        3.90625,
+        1.5625,
+        7.03125
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "near",
+      "method": "B01.s1",
+      "net": [
+        35.15625,
+        26.5625,
+        43.75
+      ],
+      "spectrum": "X",
+      "tpr": [
+        39.0625,
+        30.46875,
+        48.4375
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        1.5625,
+        -2.34375,
+        5.46875
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "near",
+      "method": "B11.s0",
+      "net": [
+        32.8125,
+        25.0,
+        42.1875
+      ],
+      "spectrum": "X",
+      "tpr": [
+        34.375,
+        27.34375,
+        42.96875
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        3.125,
+        0.78125,
+        6.25
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "near",
+      "method": "B11.s0",
+      "net": [
+        32.8125,
+        26.5625,
+        39.84375
+      ],
+      "spectrum": "X",
+      "tpr": [
+        35.9375,
+        29.6875,
+        42.96875
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        2.34375,
+        -0.78125,
+        5.46875
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "near",
+      "method": "B11.s1",
+      "net": [
+        35.15625,
+        27.34375,
+        42.96875
+      ],
+      "spectrum": "X",
+      "tpr": [
+        37.5,
+        28.90625,
+        45.3125
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        3.90625,
+        1.5625,
+        7.03125
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "near",
+      "method": "B11.s1",
+      "net": [
+        35.15625,
+        26.5625,
+        43.75
+      ],
+      "spectrum": "X",
+      "tpr": [
+        39.0625,
+        30.46875,
+        48.4375
+      ]
+    }
+  ],
+  "diagnostic_gate": 4,
+  "draws": 4000,
+  "gate": 3,
+  "highest_MAC_false_events": [
+    {
+      "all_window_before_pairing": 1,
+      "any_root": 1,
+      "cluster": 8,
+      "f_star": 668.4509170494831,
+      "fpr": 1,
+      "fpr_mac": 0,
+      "gap_hz": 14.932295277493836,
+      "gate": 3,
+      "kind": "near",
+      "local_snr_db": -5.578675794330207,
+      "max_false_mac": 0.42336173074536176,
+      "method": "B11.s0",
+      "net": -1,
+      "paired": 1,
+      "parent": 71,
+      "rep": "O",
+      "roots": 3,
+      "spectrum": "W",
+      "target_mac": 0.5303417476807811,
+      "tpr": 0,
+      "window_assigned": 0,
+      "window_unassigned": 1,
+      "zeta": 0.01208782649183928
+    },
+    {
+      "all_window_before_pairing": 1,
+      "any_root": 1,
+      "cluster": 15,
+      "f_star": 656.338317381395,
+      "fpr": 1,
+      "fpr_mac": 0,
+      "gap_hz": 16.45134871331686,
+      "gate": 3,
+      "kind": "near",
+      "local_snr_db": -1.2763205887905569,
+      "max_false_mac": 0.30331684937693987,
+      "method": "B11.s0",
+      "net": -1,
+      "paired": 0,
+      "parent": 125,
+      "rep": "O",
+      "roots": 2,
+      "spectrum": "Mx",
+      "target_mac": null,
+      "tpr": 0,
+      "window_assigned": 0,
+      "window_unassigned": 1,
+      "zeta": 0.01846018364537258
+    },
+    {
+      "all_window_before_pairing": 1,
+      "any_root": 1,
+      "cluster": 14,
+      "f_star": 659.3846263999404,
+      "fpr": 1,
+      "fpr_mac": 0,
+      "gap_hz": 14.26151042359129,
+      "gate": 3,
+      "kind": "near",
+      "local_snr_db": 1.6538307948098343,
+      "max_false_mac": 0.2938088662762383,
+      "method": "B11.s0",
+      "net": -1,
+      "paired": 1,
+      "parent": 118,
+      "rep": "V",
+      "roots": 8,
+      "spectrum": "Mx",
+      "target_mac": 0.6954653219042736,
+      "tpr": 0,
+      "window_assigned": 0,
+      "window_unassigned": 1,
+      "zeta": 0.01818671410038237
+    },
+    {
+      "all_window_before_pairing": 1,
+      "any_root": 1,
+      "cluster": 0,
+      "f_star": 651.8678665715821,
+      "fpr": 1,
+      "fpr_mac": 0,
+      "gap_hz": 14.94788793120847,
+      "gate": 3,
+      "kind": "near",
+      "local_snr_db": 2.3999568546386096,
+      "max_false_mac": 0.22081945453999288,
+      "method": "B11.s0",
+      "net": -1,
+      "paired": 1,
+      "parent": 4,
+      "rep": "O",
+      "roots": 2,
+      "spectrum": "X",
+      "target_mac": 0.27558560276776384,
+      "tpr": 0,
+      "window_assigned": 0,
+      "window_unassigned": 1,
+      "zeta": 0.013214738580355464
+    },
+    {
+      "all_window_before_pairing": 1,
+      "any_root": 1,
+      "cluster": 11,
+      "f_star": 657.5701250580107,
+      "fpr": 1,
+      "fpr_mac": 0,
+      "gap_hz": 15.237626703858837,
+      "gate": 3,
+      "kind": "near",
+      "local_snr_db": -3.2711923734345123,
+      "max_false_mac": 0.1674305480937183,
+      "method": "B11.s0",
+      "net": -1,
+      "paired": 1,
+      "parent": 94,
+      "rep": "V",
+      "roots": 4,
+      "spectrum": "Mx",
+      "target_mac": 0.5665425293884973,
+      "tpr": 0,
+      "window_assigned": 0,
+      "window_unassigned": 1,
+      "zeta": 0.016185657780920064
+    },
+    {
+      "all_window_before_pairing": 1,
+      "any_root": 1,
+      "cluster": 4,
+      "f_star": 653.0721530642872,
+      "fpr": 1,
+      "fpr_mac": 0,
+      "gap_hz": 16.08937114594073,
+      "gate": 3,
+      "kind": "near",
+      "local_snr_db": 0.4855124550917803,
+      "max_false_mac": 0.15134116677236006,
+      "method": "B11.s0",
+      "net": -1,
+      "paired": 0,
+      "parent": 36,
+      "rep": "O",
+      "roots": 1,
+      "spectrum": "W",
+      "target_mac": null,
+      "tpr": 0,
+      "window_assigned": 0,
+      "window_unassigned": 1,
+      "zeta": 0.01616034380641955
+    },
+    {
+      "all_window_before_pairing": 1,
+      "any_root": 1,
+      "cluster": 7,
+      "f_star": 667.9733726647796,
+      "fpr": 1,
+      "fpr_mac": 0,
+      "gap_hz": 14.846601320023524,
+      "gate": 3,
+      "kind": "near",
+      "local_snr_db": 4.1312008522471295,
+      "max_false_mac": 0.1273450181958212,
+      "method": "B11.s0",
+      "net": -1,
+      "paired": 1,
+      "parent": 63,
+      "rep": "O",
+      "roots": 3,
+      "spectrum": "X",
+      "target_mac": 0.5872392939280804,
+      "tpr": 0,
+      "window_assigned": 0,
+      "window_unassigned": 1,
+      "zeta": 0.01961672714734954
+    },
+    {
+      "all_window_before_pairing": 1,
+      "any_root": 1,
+      "cluster": 9,
+      "f_star": 678.1303405048543,
+      "fpr": 1,
+      "fpr_mac": 0,
+      "gap_hz": 16.231989337982554,
+      "gate": 3,
+      "kind": "near",
+      "local_snr_db": 0.29266739173088746,
+      "max_false_mac": 0.11824581954184697,
+      "method": "B11.s0",
+      "net": -1,
+      "paired": 1,
+      "parent": 78,
+      "rep": "V",
+      "roots": 3,
+      "spectrum": "X",
+      "target_mac": 0.6701417097642481,
+      "tpr": 0,
+      "window_assigned": 0,
+      "window_unassigned": 1,
+      "zeta": 0.019304370385129176
+    },
+    {
+      "all_window_before_pairing": 1,
+      "any_root": 1,
+      "cluster": 9,
+      "f_star": 673.8666502896752,
+      "fpr": 1,
+      "fpr_mac": 0,
+      "gap_hz": 15.801964650702075,
+      "gate": 3,
+      "kind": "near",
+      "local_snr_db": -4.062220106488618,
+      "max_false_mac": 0.11449551118866912,
+      "method": "B11.s0",
+      "net": -1,
+      "paired": 0,
+      "parent": 79,
+      "rep": "O",
+      "roots": 3,
+      "spectrum": "W",
+      "target_mac": null,
+      "tpr": 0,
+      "window_assigned": 0,
+      "window_unassigned": 1,
+      "zeta": 0.017440951767385943
+    },
+    {
+      "all_window_before_pairing": 1,
+      "any_root": 1,
+      "cluster": 6,
+      "f_star": 657.1790101551734,
+      "fpr": 1,
+      "fpr_mac": 0,
+      "gap_hz": 17.19546498076454,
+      "gate": 3,
+      "kind": "near",
+      "local_snr_db": 1.1223311794774358,
+      "max_false_mac": 0.08419386698325627,
+      "method": "B11.s0",
+      "net": 0,
+      "paired": 1,
+      "parent": 52,
+      "rep": "O",
+      "roots": 3,
+      "spectrum": "W",
+      "target_mac": 0.8959025166629675,
+      "tpr": 1,
+      "window_assigned": 0,
+      "window_unassigned": 1,
+      "zeta": 0.015201066880505446
+    },
+    {
+      "all_window_before_pairing": 1,
+      "any_root": 1,
+      "cluster": 5,
+      "f_star": 658.3786867727846,
+      "fpr": 1,
+      "fpr_mac": 0,
+      "gap_hz": 16.680279699077232,
+      "gate": 3,
+      "kind": "near",
+      "local_snr_db": -2.596780256317393,
+      "max_false_mac": 0.07668025216698007,
+      "method": "B11.s0",
+      "net": -1,
+      "paired": 1,
+      "parent": 44,
+      "rep": "V",
+      "roots": 7,
+      "spectrum": "Mx",
+      "target_mac": 0.336031976124978,
+      "tpr": 0,
+      "window_assigned": 0,
+      "window_unassigned": 1,
+      "zeta": 0.01530047191988251
+    },
+    {
+      "all_window_before_pairing": 1,
+      "any_root": 1,
+      "cluster": 11,
+      "f_star": 657.5701250580107,
+      "fpr": 1,
+      "fpr_mac": 0,
+      "gap_hz": 15.237626703858837,
+      "gate": 3,
+      "kind": "near",
+      "local_snr_db": -3.866975317051104,
+      "max_false_mac": 0.049189677383575534,
+      "method": "B11.s0",
+      "net": -1,
+      "paired": 0,
+      "parent": 94,
+      "rep": "V",
+      "roots": 4,
+      "spectrum": "W",
+      "target_mac": null,
+      "tpr": 0,
+      "window_assigned": 0,
+      "window_unassigned": 1,
+      "zeta": 0.016185657780920064
+    }
+  ],
+  "limits": [
+    "Selected high damping and visible target family",
+    "One fold per parent, spectrum and noise replicate",
+    "Not evidence of physical identity for any individual ETH pole",
+    "Subgroups have marginal intervals only"
+  ],
+  "model_updates": 0,
+  "no_empty_truth_f1": true,
+  "paired_conditions": 768,
+  "plan": "d38d028d46479fe63d2c90649469a1200508a432",
+  "primary": "B11.s0",
+  "primary_contrasts": [
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": false,
+      "cost_if_tpr_up": false,
+      "fpr": [
+        0.78125,
+        -0.2604166666666667,
+        1.953125
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": false,
+      "kind": "all",
+      "method": "B11.s0",
+      "net": [
+        23.567708333333332,
+        18.619791666666664,
+        28.77604166666667
+      ],
+      "spectrum": "all",
+      "tpr": [
+        24.348958333333332,
+        19.53125,
+        29.42708333333333
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        1.6927083333333335,
+        0.9114583333333334,
+        2.473958333333334
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "all",
+      "method": "B11.s0",
+      "net": [
+        21.875,
+        17.447916666666664,
+        26.69270833333333
+      ],
+      "spectrum": "all",
+      "tpr": [
+        23.567708333333336,
+        18.880208333333336,
+        28.385416666666668
+      ]
+    }
+  ],
+  "primary_overall": {
+    "FPR_MAC_pct": 0.0,
+    "FPR_removed_pct": 1.953125,
+    "TPR_minus_FPR_pp": 44.661458333333336,
+    "TPR_target_pct": 46.614583333333336,
+    "assigned_to_rest": 0,
+    "gate": 3,
+    "kind": "all",
+    "method": "B11.s0",
+    "n_clusters": 16,
+    "n_pairs": 768,
+    "number_unassigned": 15,
+    "present_hits": 358,
+    "present_mac_rejected": 76,
+    "removed_any": 15,
+    "removed_like_target": 0,
+    "spectrum": "all"
+  },
+  "primary_pure": {
+    "at_least_one_pct": 95.18229166666667,
+    "gate": 3,
+    "kind": "all",
+    "method": "B11.s0",
+    "n_clusters": 16,
+    "n_pairs": 768,
+    "root_events": 731,
+    "root_total": 2775,
+    "spectrum": "all",
+    "stable_roots_mean": 3.61328125
+  },
+  "route": "7efd3f7885cbd0e0fb459aa4b77d5fd414009846",
+  "stage": "V5a",
+  "status": "completed",
+  "strict_single_channel": true,
+  "third_specimen_accessed": false,
+  "third_specimen_sealed": true,
+  "tradeoff_all_learning": [
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        1.4322916666666667,
+        0.26041666666666663,
+        2.734375
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "all",
+      "method": "SC-Tune.s0",
+      "net": [
+        30.989583333333336,
+        25.781250000000004,
+        36.71875
+      ],
+      "spectrum": "all",
+      "tpr": [
+        32.421875,
+        27.083333333333336,
+        38.151041666666664
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        2.34375,
+        1.3020833333333333,
+        3.515625
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "all",
+      "method": "SC-Tune.s0",
+      "net": [
+        29.296875,
+        24.73958333333333,
+        34.765625
+      ],
+      "spectrum": "all",
+      "tpr": [
+        31.640625,
+        26.822916666666668,
+        37.23958333333333
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        1.953125,
+        0.7812499999999999,
+        3.255208333333333
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "all",
+      "method": "SC-Tune.s1",
+      "net": [
+        31.510416666666664,
+        25.908203124999993,
+        37.89062500000001
+      ],
+      "spectrum": "all",
+      "tpr": [
+        33.463541666666664,
+        27.864583333333332,
+        39.713541666666664
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        2.8645833333333335,
+        1.8229166666666665,
+        3.9062499999999996
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "all",
+      "method": "SC-Tune.s1",
+      "net": [
+        29.817708333333332,
+        24.479166666666664,
+        35.93750000000001
+      ],
+      "spectrum": "all",
+      "tpr": [
+        32.682291666666664,
+        27.343749999999996,
+        38.932291666666664
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        1.6927083333333335,
+        0.9114583333333334,
+        2.473958333333334
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "all",
+      "method": "B01.s0",
+      "net": [
+        22.005208333333336,
+        17.578125,
+        26.692708333333336
+      ],
+      "spectrum": "all",
+      "tpr": [
+        23.697916666666668,
+        19.010416666666668,
+        28.515624999999993
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        1.8229166666666665,
+        0.6510416666666667,
+        2.994791666666666
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "all",
+      "method": "B01.s1",
+      "net": [
+        26.822916666666664,
+        22.001953124999996,
+        31.770833333333325
+      ],
+      "spectrum": "all",
+      "tpr": [
+        28.645833333333336,
+        23.697916666666664,
+        33.72721354166668
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        2.734375,
+        1.5624999999999998,
+        4.036458333333333
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "all",
+      "method": "B01.s1",
+      "net": [
+        25.130208333333332,
+        20.572916666666664,
+        29.81770833333333
+      ],
+      "spectrum": "all",
+      "tpr": [
+        27.864583333333336,
+        22.916666666666668,
+        32.942708333333336
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        1.6927083333333335,
+        0.9114583333333334,
+        2.473958333333334
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "all",
+      "method": "B11.s0",
+      "net": [
+        21.875,
+        17.447916666666664,
+        26.69270833333333
+      ],
+      "spectrum": "all",
+      "tpr": [
+        23.567708333333336,
+        18.880208333333336,
+        28.385416666666668
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        1.8229166666666665,
+        0.6510416666666667,
+        2.994791666666666
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "all",
+      "method": "B11.s1",
+      "net": [
+        26.953125,
+        22.005208333333332,
+        31.901041666666664
+      ],
+      "spectrum": "all",
+      "tpr": [
+        28.776041666666664,
+        23.697916666666668,
+        34.11458333333333
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        2.734375,
+        1.5624999999999998,
+        4.036458333333333
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "all",
+      "method": "B11.s1",
+      "net": [
+        25.260416666666664,
+        20.572916666666664,
+        30.078124999999996
+      ],
+      "spectrum": "all",
+      "tpr": [
+        27.994791666666664,
+        22.91666666666667,
+        33.203125
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        1.953125,
+        0.78125,
+        3.515625
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "all",
+      "method": "B01.s0",
+      "net": [
+        13.28125,
+        6.640625,
+        19.53125
+      ],
+      "spectrum": "W",
+      "tpr": [
+        15.234375,
+        8.984375,
+        21.09375
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        3.515625,
+        1.5625,
+        5.859375
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "all",
+      "method": "B01.s1",
+      "net": [
+        14.453125,
+        9.375,
+        19.53125
+      ],
+      "spectrum": "W",
+      "tpr": [
+        17.96875,
+        12.890625,
+        23.046875
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        1.953125,
+        0.78125,
+        3.515625
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "all",
+      "method": "B11.s0",
+      "net": [
+        13.28125,
+        6.640625,
+        19.53125
+      ],
+      "spectrum": "W",
+      "tpr": [
+        15.234375,
+        8.984375,
+        21.09375
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        3.515625,
+        1.5625,
+        5.859375
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "all",
+      "method": "B11.s1",
+      "net": [
+        14.84375,
+        9.375,
+        20.3125
+      ],
+      "spectrum": "W",
+      "tpr": [
+        18.359375,
+        12.890625,
+        23.828125
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        3.90625,
+        1.5625,
+        6.25
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "all",
+      "method": "SC-Tune.s0",
+      "net": [
+        33.984375,
+        27.734375,
+        39.84375
+      ],
+      "spectrum": "Mx",
+      "tpr": [
+        37.890625,
+        32.412109375,
+        43.75
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        3.90625,
+        1.953125,
+        6.25
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "all",
+      "method": "SC-Tune.s0",
+      "net": [
+        33.203125,
+        27.34375,
+        38.671875
+      ],
+      "spectrum": "Mx",
+      "tpr": [
+        37.109375,
+        31.25,
+        43.359375
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        4.6875,
+        1.953125,
+        7.421875
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "all",
+      "method": "SC-Tune.s1",
+      "net": [
+        35.9375,
+        28.90625,
+        43.359375
+      ],
+      "spectrum": "Mx",
+      "tpr": [
+        40.625,
+        34.375,
+        47.65625
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        4.6875,
+        2.34375,
+        7.03125
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "all",
+      "method": "SC-Tune.s1",
+      "net": [
+        35.15625,
+        28.515625,
+        41.796875
+      ],
+      "spectrum": "Mx",
+      "tpr": [
+        39.84375,
+        33.203125,
+        46.884765625000036
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        2.734375,
+        1.171875,
+        4.296875
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "all",
+      "method": "B01.s1",
+      "net": [
+        26.953125,
+        18.359375,
+        35.15625
+      ],
+      "spectrum": "Mx",
+      "tpr": [
+        29.6875,
+        21.484375,
+        38.28125
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        2.734375,
+        0.78125,
+        4.6875
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "all",
+      "method": "B01.s1",
+      "net": [
+        26.171875,
+        18.75,
+        33.59375
+      ],
+      "spectrum": "Mx",
+      "tpr": [
+        28.90625,
+        21.484375,
+        36.71875
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        2.734375,
+        1.171875,
+        4.296875
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "all",
+      "method": "B11.s1",
+      "net": [
+        26.953125,
+        18.359375,
+        35.15625
+      ],
+      "spectrum": "Mx",
+      "tpr": [
+        29.6875,
+        21.484375,
+        38.28125
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        2.734375,
+        0.78125,
+        4.6875
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "all",
+      "method": "B11.s1",
+      "net": [
+        26.171875,
+        18.75,
+        33.59375
+      ],
+      "spectrum": "Mx",
+      "tpr": [
+        28.90625,
+        21.484375,
+        36.71875
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        1.953125,
+        0.390625,
+        3.90625
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "all",
+      "method": "SC-Tune.s0",
+      "net": [
+        26.171875,
+        18.740234375000004,
+        34.375
+      ],
+      "spectrum": "X",
+      "tpr": [
+        28.125,
+        20.703125,
+        35.9375
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        2.734375,
+        0.78125,
+        5.078125
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "all",
+      "method": "SC-Tune.s1",
+      "net": [
+        25.78125,
+        17.96875,
+        33.984375
+      ],
+      "spectrum": "X",
+      "tpr": [
+        28.515625,
+        21.484375,
+        36.328125
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        1.5625,
+        0.390625,
+        3.125
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "all",
+      "method": "B01.s0",
+      "net": [
+        31.25,
+        25.78125,
+        37.109375
+      ],
+      "spectrum": "X",
+      "tpr": [
+        32.8125,
+        27.34375,
+        38.671875
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        1.953125,
+        0.78125,
+        3.515625
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "all",
+      "method": "B01.s1",
+      "net": [
+        34.765625,
+        28.90625,
+        40.625
+      ],
+      "spectrum": "X",
+      "tpr": [
+        36.71875,
+        30.46875,
+        42.96875
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        1.5625,
+        0.390625,
+        3.125
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "all",
+      "method": "B11.s0",
+      "net": [
+        30.859375,
+        25.390625,
+        36.71875
+      ],
+      "spectrum": "X",
+      "tpr": [
+        32.421875,
+        26.953125,
+        38.671875
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        1.953125,
+        0.78125,
+        3.515625
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "all",
+      "method": "B11.s1",
+      "net": [
+        34.765625,
+        28.90625,
+        40.625
+      ],
+      "spectrum": "X",
+      "tpr": [
+        36.71875,
+        30.46875,
+        42.96875
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        3.1250000000000004,
+        0.78125,
+        5.729166666666666
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "near",
+      "method": "SC-Tune.s0",
+      "net": [
+        28.645833333333332,
+        23.177083333333336,
+        34.121093750000036
+      ],
+      "spectrum": "all",
+      "tpr": [
+        31.770833333333336,
+        27.083333333333336,
+        36.71875
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        4.166666666666667,
+        1.822916666666667,
+        6.510416666666667
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "near",
+      "method": "SC-Tune.s0",
+      "net": [
+        26.5625,
+        20.572916666666664,
+        32.29166666666667
+      ],
+      "spectrum": "all",
+      "tpr": [
+        30.729166666666664,
+        25.78125,
+        35.67708333333333
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        4.166666666666667,
+        1.8229166666666665,
+        6.510416666666668
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "near",
+      "method": "SC-Tune.s1",
+      "net": [
+        28.385416666666668,
+        22.135416666666668,
+        35.416666666666664
+      ],
+      "spectrum": "all",
+      "tpr": [
+        32.552083333333336,
+        26.562500000000004,
+        38.54166666666667
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        5.208333333333334,
+        3.1250000000000004,
+        7.031250000000001
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "near",
+      "method": "SC-Tune.s1",
+      "net": [
+        26.302083333333336,
+        19.791666666666668,
+        33.333333333333336
+      ],
+      "spectrum": "all",
+      "tpr": [
+        31.510416666666668,
+        25.260416666666668,
+        38.28124999999999
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        2.34375,
+        0.2604166666666667,
+        4.427083333333334
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "near",
+      "method": "B01.s0",
+      "net": [
+        20.3125,
+        14.583333333333334,
+        26.302083333333332
+      ],
+      "spectrum": "all",
+      "tpr": [
+        22.65625,
+        16.927083333333336,
+        28.385416666666668
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        3.385416666666667,
+        1.8229166666666667,
+        4.947916666666668
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "near",
+      "method": "B01.s0",
+      "net": [
+        18.229166666666664,
+        13.281250000000002,
+        23.4375
+      ],
+      "spectrum": "all",
+      "tpr": [
+        21.614583333333336,
+        16.399739583333336,
+        27.083333333333336
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        4.427083333333334,
+        2.3437500000000004,
+        6.510416666666664
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "near",
+      "method": "B01.s1",
+      "net": [
+        23.4375,
+        17.1875,
+        29.947916666666668
+      ],
+      "spectrum": "all",
+      "tpr": [
+        27.864583333333336,
+        21.614583333333332,
+        34.635416666666664
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        5.46875,
+        3.1249999999999996,
+        8.072916666666666
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "near",
+      "method": "B01.s1",
+      "net": [
+        21.354166666666664,
+        14.583333333333336,
+        28.385416666666664
+      ],
+      "spectrum": "all",
+      "tpr": [
+        26.822916666666664,
+        19.791666666666668,
+        34.121093750000036
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        2.34375,
+        0.2604166666666667,
+        4.427083333333334
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "near",
+      "method": "B11.s0",
+      "net": [
+        20.052083333333336,
+        14.322916666666664,
+        26.30208333333333
+      ],
+      "spectrum": "all",
+      "tpr": [
+        22.395833333333336,
+        16.666666666666668,
+        28.131510416666693
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        3.385416666666667,
+        1.8229166666666667,
+        4.947916666666668
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "near",
+      "method": "B11.s0",
+      "net": [
+        17.96875,
+        12.760416666666668,
+        23.177083333333336
+      ],
+      "spectrum": "all",
+      "tpr": [
+        21.354166666666668,
+        15.88541666666667,
+        26.82291666666667
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        4.427083333333334,
+        2.3437500000000004,
+        6.510416666666664
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "near",
+      "method": "B11.s1",
+      "net": [
+        23.4375,
+        17.1875,
+        29.947916666666668
+      ],
+      "spectrum": "all",
+      "tpr": [
+        27.864583333333336,
+        21.614583333333332,
+        34.635416666666664
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        5.46875,
+        3.1249999999999996,
+        8.072916666666666
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "near",
+      "method": "B11.s1",
+      "net": [
+        21.354166666666664,
+        14.583333333333336,
+        28.385416666666664
+      ],
+      "spectrum": "all",
+      "tpr": [
+        26.822916666666664,
+        19.791666666666668,
+        34.121093750000036
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        3.90625,
+        1.5625,
+        7.03125
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "near",
+      "method": "B01.s0",
+      "net": [
+        8.59375,
+        0.0,
+        17.1875
+      ],
+      "spectrum": "W",
+      "tpr": [
+        12.5,
+        4.6875,
+        20.3125
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        4.6875,
+        1.5625,
+        8.59375
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "near",
+      "method": "B01.s1",
+      "net": [
+        14.0625,
+        7.792968750000007,
+        21.09375
+      ],
+      "spectrum": "W",
+      "tpr": [
+        18.75,
+        11.71875,
+        25.78125
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        7.03125,
+        3.125,
+        11.71875
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "near",
+      "method": "B01.s1",
+      "net": [
+        12.5,
+        3.125,
+        21.09375
+      ],
+      "spectrum": "W",
+      "tpr": [
+        19.53125,
+        11.71875,
+        26.5625
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        3.90625,
+        1.5625,
+        7.03125
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "near",
+      "method": "B11.s0",
+      "net": [
+        8.59375,
+        0.0,
+        17.1875
+      ],
+      "spectrum": "W",
+      "tpr": [
+        12.5,
+        4.6875,
+        20.3125
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        4.6875,
+        1.5625,
+        8.59375
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "near",
+      "method": "B11.s1",
+      "net": [
+        14.0625,
+        7.792968750000007,
+        21.09375
+      ],
+      "spectrum": "W",
+      "tpr": [
+        18.75,
+        11.71875,
+        25.78125
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        7.03125,
+        3.125,
+        11.71875
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "near",
+      "method": "B11.s1",
+      "net": [
+        12.5,
+        3.125,
+        21.09375
+      ],
+      "spectrum": "W",
+      "tpr": [
+        19.53125,
+        11.71875,
+        26.5625
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        8.59375,
+        3.125,
+        13.28125
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "near",
+      "method": "SC-Tune.s0",
+      "net": [
+        30.46875,
+        19.53125,
+        41.40625
+      ],
+      "spectrum": "Mx",
+      "tpr": [
+        39.0625,
+        31.25,
+        46.875
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        7.8125,
+        3.90625,
+        12.5
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "near",
+      "method": "SC-Tune.s0",
+      "net": [
+        25.78125,
+        15.625,
+        35.9375
+      ],
+      "spectrum": "Mx",
+      "tpr": [
+        33.59375,
+        25.78125,
+        41.40625
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        10.15625,
+        3.90625,
+        16.40625
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "near",
+      "method": "SC-Tune.s1",
+      "net": [
+        29.6875,
+        18.75,
+        40.625
+      ],
+      "spectrum": "Mx",
+      "tpr": [
+        39.84375,
+        31.25,
+        49.21875
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        9.375,
+        4.6875,
+        14.0625
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "near",
+      "method": "SC-Tune.s1",
+      "net": [
+        25.0,
+        14.84375,
+        35.15625
+      ],
+      "spectrum": "Mx",
+      "tpr": [
+        34.375,
+        25.0,
+        44.53125
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        3.90625,
+        0.78125,
+        7.03125
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "near",
+      "method": "B01.s0",
+      "net": [
+        17.1875,
+        7.03125,
+        27.34375
+      ],
+      "spectrum": "Mx",
+      "tpr": [
+        21.09375,
+        12.5,
+        29.6875
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        6.25,
+        3.125,
+        9.375
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "near",
+      "method": "B01.s1",
+      "net": [
+        21.09375,
+        9.375,
+        32.8125
+      ],
+      "spectrum": "Mx",
+      "tpr": [
+        27.34375,
+        16.40625,
+        39.0625
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        5.46875,
+        1.5625,
+        9.375
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "near",
+      "method": "B01.s1",
+      "net": [
+        16.40625,
+        5.46875,
+        27.34375
+      ],
+      "spectrum": "Mx",
+      "tpr": [
+        21.875,
+        11.71875,
+        32.8125
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        3.90625,
+        0.78125,
+        7.03125
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "near",
+      "method": "B11.s0",
+      "net": [
+        17.1875,
+        7.03125,
+        27.34375
+      ],
+      "spectrum": "Mx",
+      "tpr": [
+        21.09375,
+        12.5,
+        29.6875
+      ]
+    },
+    {
+      "baseline": "Wsingle",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        6.25,
+        3.125,
+        9.375
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "near",
+      "method": "B11.s1",
+      "net": [
+        21.09375,
+        9.375,
+        32.8125
+      ],
+      "spectrum": "Mx",
+      "tpr": [
+        27.34375,
+        16.40625,
+        39.0625
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        5.46875,
+        1.5625,
+        9.375
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "near",
+      "method": "B11.s1",
+      "net": [
+        16.40625,
+        5.46875,
+        27.34375
+      ],
+      "spectrum": "Mx",
+      "tpr": [
+        21.875,
+        11.71875,
+        32.8125
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        3.90625,
+        0.78125,
+        7.8125
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "near",
+      "method": "SC-Tune.s1",
+      "net": [
+        25.78125,
+        16.40625,
+        35.15625
+      ],
+      "spectrum": "X",
+      "tpr": [
+        29.6875,
+        21.875,
+        37.5
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        3.125,
+        0.78125,
+        6.25
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "near",
+      "method": "B01.s0",
+      "net": [
+        33.59375,
+        27.34375,
+        40.625
+      ],
+      "spectrum": "X",
+      "tpr": [
+        36.71875,
+        30.46875,
+        42.96875
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        3.90625,
+        1.5625,
+        7.03125
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "near",
+      "method": "B01.s1",
+      "net": [
+        35.15625,
+        26.5625,
+        43.75
+      ],
+      "spectrum": "X",
+      "tpr": [
+        39.0625,
+        30.46875,
+        48.4375
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        3.125,
+        0.78125,
+        6.25
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "near",
+      "method": "B11.s0",
+      "net": [
+        32.8125,
+        26.5625,
+        39.84375
+      ],
+      "spectrum": "X",
+      "tpr": [
+        35.9375,
+        29.6875,
+        42.96875
+      ]
+    },
+    {
+      "baseline": "Init-EBP",
+      "both_increases_supported": true,
+      "cost_if_tpr_up": true,
+      "fpr": [
+        3.90625,
+        1.5625,
+        7.03125
+      ],
+      "fpr_mac": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "gate": 3,
+      "higher_fpr": true,
+      "kind": "near",
+      "method": "B11.s1",
+      "net": [
+        35.15625,
+        26.5625,
+        43.75
+      ],
+      "spectrum": "X",
+      "tpr": [
+        39.0625,
+        30.46875,
+        48.4375
+      ]
+    }
+  ],
+  "tradeoff_definition": "point TPR increases and paired FPR 95% lower bound > 0",
+  "tradeoff_primary": true,
+  "training": 0,
+  "v1": "04ac6dc7948c0581e8ce6133e0b5e46803c95521",
+  "v3b": "dcdb0e55a45c9be01144b061e350225d9b81d702",
+  "worst_spectrum": {
+    "FPR_MAC_pct": 0.0,
+    "FPR_removed_pct": 2.34375,
+    "TPR_minus_FPR_pp": 41.796875,
+    "TPR_target_pct": 44.140625,
+    "assigned_to_rest": 0,
+    "gate": 3,
+    "kind": "all",
+    "method": "B11.s0",
+    "n_clusters": 16,
+    "n_pairs": 256,
+    "number_unassigned": 6,
+    "present_hits": 113,
+    "present_mac_rejected": 28,
+    "removed_any": 6,
+    "removed_like_target": 0,
+    "spectrum": "Mx"
+  }
+}

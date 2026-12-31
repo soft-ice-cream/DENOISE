@@ -1,0 +1,308 @@
+{
+  "adapter": {
+    "B01.s0": {
+      "isolated": 0,
+      "neighbor": 0,
+      "odd": 0,
+      "permutation": 0,
+      "zero": 0
+    },
+    "B01.s1": {
+      "isolated": 0,
+      "neighbor": 0,
+      "odd": 0,
+      "permutation": 0,
+      "zero": 0
+    },
+    "B11.s0": {
+      "isolated": 0,
+      "neighbor": 0,
+      "odd": 0,
+      "permutation": 0,
+      "zero": 0
+    },
+    "B11.s1": {
+      "isolated": 0,
+      "neighbor": 0,
+      "odd": 0,
+      "permutation": 0,
+      "zero": 0
+    },
+    "Init-EBP": {
+      "isolated": 0,
+      "neighbor": 0,
+      "odd": 0,
+      "permutation": 0,
+      "zero": 0
+    },
+    "Raw": {
+      "isolated": 0,
+      "neighbor": 0,
+      "odd": 0,
+      "permutation": 0,
+      "zero": 0
+    },
+    "SC-Tune.s0": {
+      "isolated": 0,
+      "neighbor": 0,
+      "odd": 0,
+      "permutation": 0,
+      "zero": 0
+    },
+    "SC-Tune.s1": {
+      "isolated": 0,
+      "neighbor": 0,
+      "odd": 0,
+      "permutation": 0,
+      "zero": 0
+    },
+    "Wsingle": {
+      "isolated": 0,
+      "neighbor": 0,
+      "odd": 0,
+      "permutation": 0,
+      "zero": 0
+    }
+  },
+  "arithmetic": {
+    "count": 128,
+    "first": 0.2970000000204891,
+    "max_L2": 3.324268893039817e-16,
+    "max_error": 4.4354344615492754e-17,
+    "model_calls": 0,
+    "model_updates": 0,
+    "overlaps": {
+      "Q": {
+        "clean": 0,
+        "eigen": 0,
+        "force": 0,
+        "group": 0,
+        "shape": 0,
+        "uid": 0
+      },
+      "mf_train": {
+        "clean": 0,
+        "eigen": 0,
+        "force": 0,
+        "group": 0,
+        "shape": 0,
+        "uid": 0
+      }
+    },
+    "parents": "cf895d4b128b7bcf317af8e0c8365a60488c24afea57f7ea32f45d67214cfd44",
+    "passed": true,
+    "plan": "d38d028d46479fe63d2c90649469a1200508a432",
+    "route": "7efd3f7885cbd0e0fb459aa4b77d5fd414009846",
+    "seconds": 25.828999999910593,
+    "serial_parallel": true,
+    "strict_single_channel": true,
+    "third_specimen_accessed": false,
+    "third_specimen_sealed": true,
+    "training": 0,
+    "v1": "04ac6dc7948c0581e8ce6133e0b5e46803c95521",
+    "v3b": "dcdb0e55a45c9be01144b061e350225d9b81d702"
+  },
+  "clean": {
+    "LSFD": 512,
+    "csv": "8efa08beba2a9f31bebdea77b9d94918cfb0e600f1dc49acccfea23b27f61e7a",
+    "model_calls": 0,
+    "model_updates": 0,
+    "pLSCF": 256,
+    "passed": true,
+    "plan": "d38d028d46479fe63d2c90649469a1200508a432",
+    "present": 128,
+    "present_g4": 128,
+    "removed": 0,
+    "removed_g4": 0,
+    "route": "7efd3f7885cbd0e0fb459aa4b77d5fd414009846",
+    "strict_single_channel": true,
+    "third_specimen_accessed": false,
+    "third_specimen_sealed": true,
+    "training": 0,
+    "v1": "04ac6dc7948c0581e8ce6133e0b5e46803c95521",
+    "v3b": "dcdb0e55a45c9be01144b061e350225d9b81d702"
+  },
+  "invariants": {
+    "0": {
+      "V5a_six_rows": {
+        "cross_sensor_leakage": 0.0,
+        "gamma": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "odd_max": 0.0,
+        "passed": true,
+        "relative_scale": {
+          "-3.7": 2.8905748724754714e-07,
+          "0.001": 2.9187085118589795e-07,
+          "1000.0": 2.846799101643198e-07
+        },
+        "sensor_permutation_err": 0.0,
+        "zero_noise_max": 0.0
+      },
+      "passed": true,
+      "synthetic": {
+        "empty_interior_gamma": 0.0,
+        "inactive_bytes_equal": true,
+        "inactive_network_calls": 0,
+        "inactive_protect_calls": 0,
+        "inactive_rows": 11,
+        "isolated_same_width": 0.0,
+        "mixed_calls": {
+          "B2_calls": 4,
+          "B2_rows": 4,
+          "Mode_A_calls": 1,
+          "Mode_A_rows": 4,
+          "protect_calls": 1,
+          "protect_rows": 4
+        },
+        "mixed_positive_max": 0.0,
+        "mixed_zero_max": 0.0,
+        "neighbor_change": 0.0,
+        "odd_max": 0.0,
+        "off_row_gradient_b2": 0.0,
+        "permutation_error": 0.0,
+        "probe_error": 0.0,
+        "probe_gamma": [
+          0.0,
+          0.0
+        ],
+        "relative_scale": {
+          "-3.7": 5.170149382905497e-07,
+          "0.001": 5.2329758033302e-07,
+          "1000": 5.22340899088529e-07
+        },
+        "unpadded_single_vs_batch": 0.0,
+        "zero_psd_error": 0.0
+      }
+    },
+    "1": {
+      "V5a_six_rows": {
+        "cross_sensor_leakage": 0.0,
+        "gamma": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "odd_max": 0.0,
+        "passed": true,
+        "relative_scale": {
+          "-3.7": 2.891387701822902e-07,
+          "0.001": 2.894104825672487e-07,
+          "1000.0": 2.781982030140621e-07
+        },
+        "sensor_permutation_err": 0.0,
+        "zero_noise_max": 0.0
+      },
+      "passed": true,
+      "synthetic": {
+        "empty_interior_gamma": 0.0,
+        "inactive_bytes_equal": true,
+        "inactive_network_calls": 0,
+        "inactive_protect_calls": 0,
+        "inactive_rows": 11,
+        "isolated_same_width": 0.0,
+        "mixed_calls": {
+          "B2_calls": 4,
+          "B2_rows": 4,
+          "Mode_A_calls": 1,
+          "Mode_A_rows": 4,
+          "protect_calls": 1,
+          "protect_rows": 4
+        },
+        "mixed_positive_max": 0.0,
+        "mixed_zero_max": 0.0,
+        "neighbor_change": 0.0,
+        "odd_max": 0.0,
+        "off_row_gradient_b2": 0.0,
+        "permutation_error": 0.0,
+        "probe_error": 0.0,
+        "probe_gamma": [
+          0.0,
+          0.0
+        ],
+        "relative_scale": {
+          "-3.7": 5.161863781796025e-07,
+          "0.001": 5.172408293943599e-07,
+          "1000": 5.337527484656607e-07
+        },
+        "unpadded_single_vs_batch": 0.0,
+        "zero_psd_error": 0.0
+      }
+    }
+  },
+  "model_updates": 0,
+  "passed": true,
+  "pilot_six_rows_seconds": 1.122551300097257,
+  "plan": "d38d028d46479fe63d2c90649469a1200508a432",
+  "preflight_local_calls": {
+    "C_rows": 50,
+    "Tune_rows": 100,
+    "Wsingle_rows": 25,
+    "eb_network_rows": 258,
+    "eb_rows": 314,
+    "gamma_active": 258,
+    "gamma_zero": 56,
+    "input_rows": 25,
+    "protect_B2_rows": 50
+  },
+  "probe": {
+    "B01.s0": "1a23cc3128a90ed88ac922e776d221289ed05b659b5145e065e74ac06cb550c2",
+    "B01.s1": "601bcc973a86382a708078d2191b22ddb2aef249b3931fff6fc690a4742b26c4",
+    "B11.s0": "1a23cc3128a90ed88ac922e776d221289ed05b659b5145e065e74ac06cb550c2",
+    "B11.s1": "601bcc973a86382a708078d2191b22ddb2aef249b3931fff6fc690a4742b26c4",
+    "Init-EBP": "67c496df25267b63939dd2cc2f44fc974658443d6549387df1fa67d6bd7c3ded",
+    "Raw": "07c9f1904a461792c04dd23712b0153b4b31b8727350c97267c86e11a77908ac",
+    "SC-Tune.s0": "40aa87c5865f682da526fb98e86fd37574af1e50c2f5e60aafb23b4d25a21eca",
+    "SC-Tune.s1": "748e545fcd733ef94372dfd243ddf46640db58a7898f8f3266bd9067462b8c2f",
+    "Wsingle": "99bc7bba3efba13dac6fb21a0b0a75ec0e556c82f7f3f52ce13537bcffdae11c",
+    "gamma": "961e76f1c44f5ce8d5761ea1aa65e20225642a79548cbe995da4644fae5f8c11",
+    "pair": {
+      "force": "f6b5735bdd2c1f71c1c17f7c940a188cf19f2399b8684b59e93254e781257cab",
+      "local_snr_db": -4.232808112895089,
+      "noise": "61dafb57628ca6746c338c630990f608f76b9b9162a1d18ace64da7f2568de86",
+      "psd": "c8fa741a9abf4ef20426d6ed55bb679bb64e304504de58dbfc56853c5e8d5860",
+      "quiet": "500cd063aed2e68b1ec86fc5e55f5d9a974e55415e71085a469dbc556d3f3718"
+    }
+  },
+  "route": "7efd3f7885cbd0e0fb459aa4b77d5fd414009846",
+  "serial_parallel_bytes": true,
+  "sha256": {
+    "clean_gate.json": "9d775bc5ded84d4d1c63b60c9915046e23c856a37cae9d41796f0988f845eb26",
+    "parents.csv": "cf895d4b128b7bcf317af8e0c8365a60488c24afea57f7ea32f45d67214cfd44",
+    "snapshot.json": "193c0b20b52a2d37d6c028b3edd648f89dacf09b504a4154a6abc225d1197245",
+    "v5a_panel.py": "a6c42a11ca4408cdf7546e9457754d4caba77f7ae783f476e40d4be029f913a2"
+  },
+  "strict_single_channel": true,
+  "third_specimen_accessed": false,
+  "third_specimen_sealed": true,
+  "threads": [
+    {
+      "family": "openblas",
+      "threads": 1
+    },
+    {
+      "family": "openmp",
+      "threads": 1
+    },
+    {
+      "family": "openmp",
+      "threads": 1
+    },
+    {
+      "family": "openblas",
+      "threads": 1
+    }
+  ],
+  "time_seconds": 18.875,
+  "training": 0,
+  "v1": "04ac6dc7948c0581e8ce6133e0b5e46803c95521",
+  "v3b": "dcdb0e55a45c9be01144b061e350225d9b81d702"
+}

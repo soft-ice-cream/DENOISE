@@ -1,0 +1,111 @@
+{
+  "LSFD_count": "one mfscore.estimate_modes per gate including empty nominations. The internal trace residue extraction is included in each pLSCF nomination.",
+  "MAC_min": 0.8,
+  "arms": [
+    "Raw",
+    "Wsingle",
+    "SC-Tune.s0",
+    "SC-Tune.s1",
+    "B01.s0",
+    "B01.s1",
+    "B11.s0",
+    "B11.s1",
+    "Init-EBP"
+  ],
+  "calls": {
+    "clean_LSFD": 512,
+    "clean_pLSCF": 256,
+    "scored_LSFD": 41472,
+    "scored_pLSCF": 20736
+  },
+  "cells": [
+    2,
+    3,
+    2,
+    3,
+    6,
+    7,
+    6,
+    7
+  ],
+  "clean_gate": "gate 3 joint hit and no remaining nomination within 8 Hz after physical removal. gate 4 reported separately.",
+  "clusters": 16,
+  "code": {
+    "admit.py": "0acd23bfbd7ae6e696594b64c3ae700ea9fe435fb866073ddd48a052b0bcd04f",
+    "families.py": "88bfdc4af1412d1a8133783447ea021721da2eba70c6d48b80bdfd536af5c022",
+    "phasekit.py": "ff4060fbe5d9c4b60c2df47fd3892698bb10c732eecd031d462ba19108382ce6",
+    "provenance.json": "3f6571d5898c0d04cc9023b6fff76fee7f8940c534bfe5d663bd802d9a03d0c0",
+    "registered.csv": "6228a4a4c805f496c36095dcd255b0ce9f7dc1c73d889831b7908ddf123b492f"
+  },
+  "concentration": "Local SNR is target-component energy over realized additive noise in +/- 8 Hz, summed over drives, fit hits and response components.",
+  "dependencies": {
+    "scripts/ippt_plscf.py": "e3eed604754c22e6cf1104c3157ca3ce95339e5cab6165a030c8c12df23c408b",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/headchoice/chains.py": "a911c7adab976897ba0202dd755df6ad87692de5f5efcbb4e26cfab5c1c0b939",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_fidelity/mfdata.py": "054c9741ea1266ba434df7f5967c8b3bb45c42ff29bc96179853262e3b17b5b8",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_fidelity/mfscore.py": "48624e7d573622224d6e92f0fca26c0b853fa61aae243649eead19a105075717",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support/sources.json": "f20971447d9737eb5640206bbfb3561a878640fad5a6ba76c3236eef23d7ce3e",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_quiet/qe_core.py": "86c8f13a8af0052bd23405b1d133043c000d46cdc82622850425b1f6d8ab6fd7",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/single.py": "3c778beed9ae3f225863cd134fb803c326d3f506ab38f8c3dc3188ee678d279b",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/eb_calib/eb_core.py": "a8f4ce7b989521903c0882e1a6c344aeaceb7e5e19bbfbf98e4dd870b351341a",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/eth_multi_sensor/eth_models.py": "a80e458eca4227102d31b33c6e11114e332e53bd262472c3f43285d8d34b4215",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/validation_runs/v01_d38d028d_20261231/channel.py": "e880e9803f03e913804277b11fbacde27c124e290f03c8164750a3027d357522",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/timing/known_system.py": "b5207cae8fa0379f6f211d931cc3a312933940eca0d33e5cfa178a25b16e6ac0",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/timing/paired.py": "cd46781ebe5fd005b2878640d2564d4f42fb302b1a7518df488594cb09207dc9"
+  },
+  "filter": "Only Q high-damping 6/10-mode families, first zeta >= 0.015, target -22..-15 dB, 500..980 Hz. Near 14..18.2 Hz and neighbor MAC <= 0.4, isolated >=72 Hz. First eligible. No clean score resampling.",
+  "frequency_hz": [
+    160,
+    1200,
+    4
+  ],
+  "gate": [
+    3,
+    4
+  ],
+  "grid": [
+    40,
+    300
+  ],
+  "grouping": "16 force clusters, 4 cells of each kind per cluster, paired O/V",
+  "input_shape": [
+    4,
+    2,
+    3,
+    2048
+  ],
+  "model_updates": 0,
+  "n": 128,
+  "paired_bootstrap": {
+    "draws": 4000,
+    "seed": 298021
+  },
+  "pilot_design_seconds": 0.005374199943616986,
+  "plan": "d38d028d46479fe63d2c90649469a1200508a432",
+  "realizations": [
+    "O",
+    "V"
+  ],
+  "reference_window_hz": 8,
+  "root": 2026123150,
+  "route": "7efd3f7885cbd0e0fb459aa4b77d5fd414009846",
+  "seed_mapping": "[root,1,c] -> force ID, [root,2,c,slot] -> structure rejection stream. Frozen Q expose/quiet use new UID, O/V, drive, hit. No state in key.",
+  "spectra": [
+    "W",
+    "Mx",
+    "X"
+  ],
+  "stage": "V5a",
+  "states": [
+    "present",
+    "removed",
+    "pure_noise"
+  ],
+  "strict_single_channel": true,
+  "third_specimen_accessed": false,
+  "third_specimen_sealed": true,
+  "time_seconds": 2.720655399840325,
+  "training": 0,
+  "v1": "04ac6dc7948c0581e8ce6133e0b5e46803c95521",
+  "v3b": "dcdb0e55a45c9be01144b061e350225d9b81d702",
+  "windows": "1025 positive frequencies incl. DC and Nyquist, L4 single.scalar, 5 dB calibrated on present."
+}
