@@ -1,23 +1,114 @@
 {
   "ETH": "PASS",
+  "V0a": "PASS",
   "V0b": "PASS",
+  "V0b_debug_LSFD": 16,
+  "V0b_debug_pLSCF": 16,
+  "V0c": "TECHNICAL_HOLD",
+  "V0c_ETH_totals": {
+    "C_rows": 22272,
+    "LSFD": 46744,
+    "Tune_rows": 44544,
+    "Wsingle_rows": 11136,
+    "eb_network_rows": 22210,
+    "eb_rows": 22272,
+    "gamma_active": 22210,
+    "gamma_zero": 62,
+    "input_rows": 11136,
+    "pLSCF": 23468,
+    "protect_B2_rows": 22272
+  },
+  "V0c_QTF_jobs": {
+    "align": "success",
+    "base": "success",
+    "reduce": "failure",
+    "width": "success"
+  },
+  "V1_fixed_LSFD": 0,
+  "V1_pLSCF": 0,
+  "V1_pLSCF_budget": 31360,
+  "V1_reference_count": {
+    "R4_long": 0,
+    "R4_short": 0
+  },
+  "V1_regular_LSFD": 0,
   "V1_started": false,
+  "V2_started": false,
+  "V3_started": false,
+  "V4_started": false,
+  "V5_started": false,
   "approved_change": {
     "after": "e3460738842cb17c1f597973b814ee382a90dfff8c425ea743d985078fb1cc26",
     "before": "329b4af789a334d7bb5a389e719710c7b67332c6c9113838de3b92ec390ab1b1",
     "line": 219,
     "previous_hold": "d14d2cfa1cd9bdd6625872827f92b1da716a642b87ea9ea1b60636767d91528e"
   },
+  "baseline_F1": {
+    "exclusive_abs_limit_pp": 0.05,
+    "expected": 18,
+    "max_error_pp": null,
+    "passed": 18
+  },
+  "executed_stages": [
+    "V0a inherited",
+    "V0b complete",
+    "V0c ETH complete",
+    "V0c QTF interrupted at reduce"
+  ],
+  "failed_gate": "V0c/QTF.reduce",
+  "first_failed_test": {
+    "archive": 0.4613589241255109,
+    "cal": "L4",
+    "cause_of_metric_difference": null,
+    "delta_signed": 1.458968087897361e-06,
+    "exclusive_abs_limit": 1e-08,
+    "key_columns": [
+      "panel",
+      "spectrum",
+      "gate",
+      "method"
+    ],
+    "limit_source": "qtf_v0.py:287",
+    "max_abs": 1.458968087897361e-06,
+    "metric": "loh_err",
+    "replay": 0.4613603830935988,
+    "table": "5dB",
+    "threshold_multiple": 145.8968087897361,
+    "total_cells_over_limit": null,
+    "worst": [
+      "F",
+      "X",
+      "3",
+      "B2-TimeOnly+EB+Protect-s0"
+    ]
+  },
+  "historical_width_guard_flips": null,
+  "not_started": [
+    "Gate V1.0",
+    "V1 core",
+    "V2",
+    "V3",
+    "V4",
+    "V5"
+  ],
+  "passed": false,
   "plan": "d38d028d46479fe63d2c90649469a1200508a432",
   "previous": "67e1a44b2aafb40cbddc395c06417470cf9ff745",
+  "primary_table_generated": false,
+  "reason_code": "QTF_5DB_LOH_ARCHIVE_TOLERANCE_EXCEEDED",
+  "receipt_commit": "fae20e1a6bc6b3ad77ea3927ce28429e16b19823",
+  "release_allowed": false,
+  "run": "52968759314",
+  "run_link": "https://github.com/soft-ice-cream/DENOISE/actions/runs/52968759314",
   "scientific_decision": null,
-  "scope": "Local V0 checkpoint only",
+  "scope": "V0 technical HOLD at QTF historical main-table comparison. No V1 evaluation. Hashes exclude this manifest.",
   "sha256": {
-    "REPORT.md": "2737d5a3e22f9a3795a0751ae7f6b1772a6848280cfe539f6c2804cca62c3867",
+    "HOLD.json": "f54a57cdec8be2ed116265bb4b37ab28b52e84f0bcfccfa79c1ad9cf1d3b90f1",
+    "REPORT.md": "e10a064064580085be4cf299f9eddda0773fabdc818af60153d31d5fbe8a4610",
     "channel.py": "e880e9803f03e913804277b11fbacde27c124e290f03c8164750a3027d357522",
     "checks.py": "e3460738842cb17c1f597973b814ee382a90dfff8c425ea743d985078fb1cc26",
     "d431.py": "24da57421b6f1025c2a34c3e989614b59896c3b3d67f4c625c54297108a07821",
-    "decision.json": "bb9972e257949b11f9aa138682d6518fa8f104a2ce9863b40e6a222c8094e8f2",
+    "decision.json": "333612c17c94a3900a8227037e842e531f2ff724f7b20877bbc5ade97d4e01e8",
     "evidence/67e1a44b/HOLD.json": "d14d2cfa1cd9bdd6625872827f92b1da716a642b87ea9ea1b60636767d91528e",
     "exposures.py": "0f761afdd8ec0ddbcebee97fbe2e2a490b2a281db88dec888a3aeb3cef1b2351",
     "flight.py": "518b243e332890904e211d43644aec1c8cd365155d59c8cee745c7778cd23518",
@@ -32,15 +123,24 @@
     "results/eth_v0c.json": "713dca0da94892e64761b37a833a7415d46f8d0e5f4acdd23c1f5254ef284045",
     "results/events.csv": "2e0de53950c952708755822f242c4172d9893b2126cbef0f7a8594804b04485c",
     "results/noise_replay.json": "cac0e3ce784d2018d8c840eeaeb16c8bdd5215296be9a9350b64203a0e6fe88e",
+    "results/qtf_status.json": "e66a250541ea493ee3dc41813bdfc5cbc162417ef57dbda2e8d38ee9c304d321",
     "results/roles.json": "cbfdf419e0442fd5ba25c1b52f2c85e3fc7a77a39b47536ec846fcea75eb1334",
     "run_manifest.json": "057ebcf6c25d969c7c0beef1261c0032cbdea5310af0ce5b60af529428dde086",
     "vcommon.py": "100b1372839a20947303a682fc026857fbc78109a879133233e082847cedd3ab"
   },
+  "source": "3e8867f011898b3928310c836f8509d842a8eb08",
   "stage": "V0c",
-  "status": "awaiting_QTF",
+  "stages": [
+    "V0",
+    "V1"
+  ],
+  "status": "HOLD",
   "strict_single_channel": true,
   "third_specimen_accessed": false,
   "third_specimen_sealed": true,
   "training": 0,
-  "workflow": "34a710315d3b259eba29d4096158096c4f4d47fdecd0f7940e6618d467b0b937"
+  "training_steps": 0,
+  "workflow": "34a710315d3b259eba29d4096158096c4f4d47fdecd0f7940e6618d467b0b937",
+  "workflow_path": ".github/workflows/v01-d38d028d.yml",
+  "workflow_sha256": "34a710315d3b259eba29d4096158096c4f4d47fdecd0f7940e6618d467b0b937"
 }

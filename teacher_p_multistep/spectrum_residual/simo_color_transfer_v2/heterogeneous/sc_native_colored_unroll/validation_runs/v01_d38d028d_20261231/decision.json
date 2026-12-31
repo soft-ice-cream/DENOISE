@@ -1,13 +1,128 @@
 {
   "ETH": "PASS",
+  "V0a": "PASS",
   "V0b": "PASS",
+  "V0c": "TECHNICAL_HOLD",
+  "V1_fixed_LSFD": 0,
+  "V1_pLSCF": 0,
+  "V1_regular_LSFD": 0,
   "V1_started": false,
+  "V2_started": false,
+  "V3_started": false,
+  "V4_started": false,
+  "V5_started": false,
+  "actual_stages": [
+    "V0a inherited",
+    "V0b complete",
+    "V0c ETH complete",
+    "V0c QTF interrupted at reduce"
+  ],
+  "baseline_F1": {
+    "exclusive_abs_limit_pp": 0.05,
+    "expected": 18,
+    "max_error_pp": null,
+    "passed": 18
+  },
+  "contrasts": [
+    {
+      "K": 1,
+      "arm": "B11.s0",
+      "base_K": 2,
+      "baseline": "Raw",
+      "delta_F1_pp": null,
+      "delta_LOH_abs": null,
+      "status": "NOT_EVALUATED"
+    },
+    {
+      "K": 1,
+      "arm": "B11.s0",
+      "base_K": 1,
+      "baseline": "W-EBP",
+      "delta_F1_pp": null,
+      "delta_LOH_abs": null,
+      "status": "NOT_EVALUATED"
+    },
+    {
+      "K": 1,
+      "arm": "B11.s0",
+      "base_K": 1,
+      "baseline": "Wsingle",
+      "delta_F1_pp": null,
+      "delta_LOH_abs": null,
+      "status": "NOT_EVALUATED"
+    },
+    {
+      "K": 1,
+      "arm": "B11.s0",
+      "base_K": 1,
+      "baseline": "SC-Tune.s0",
+      "delta_F1_pp": null,
+      "delta_LOH_abs": null,
+      "status": "NOT_EVALUATED"
+    }
+  ],
+  "executed_stages": [
+    "V0a inherited",
+    "V0b complete",
+    "V0c ETH complete",
+    "V0c QTF interrupted at reduce"
+  ],
+  "failed_gate": "V0c/QTF.reduce",
+  "first_failed_test": {
+    "archive": 0.4613589241255109,
+    "cal": "L4",
+    "cause_of_metric_difference": null,
+    "delta_signed": 1.458968087897361e-06,
+    "exclusive_abs_limit": 1e-08,
+    "key_columns": [
+      "panel",
+      "spectrum",
+      "gate",
+      "method"
+    ],
+    "limit_source": "qtf_v0.py:287",
+    "max_abs": 1.458968087897361e-06,
+    "metric": "loh_err",
+    "replay": 0.4613603830935988,
+    "table": "5dB",
+    "threshold_multiple": 145.8968087897361,
+    "total_cells_over_limit": null,
+    "worst": [
+      "F",
+      "X",
+      "3",
+      "B2-TimeOnly+EB+Protect-s0"
+    ]
+  },
+  "historical_width_guard_flips": null,
+  "models_used_for_V0b": true,
+  "not_started": [
+    "Gate V1.0",
+    "V1 core",
+    "V2",
+    "V3",
+    "V4",
+    "V5"
+  ],
+  "passed": false,
   "plan": "d38d028d46479fe63d2c90649469a1200508a432",
+  "primary_table_generated": false,
+  "reason_code": "QTF_5DB_LOH_ARCHIVE_TOLERANCE_EXCEEDED",
+  "receipt_commit": "fae20e1a6bc6b3ad77ea3927ce28429e16b19823",
+  "release_allowed": false,
+  "run": "52968759314",
+  "run_link": "https://github.com/soft-ice-cream/DENOISE/actions/runs/52968759314",
   "scientific_decision": null,
+  "source": "3e8867f011898b3928310c836f8509d842a8eb08",
   "stage": "V0c",
-  "status": "awaiting_QTF",
+  "stages": [
+    "V0",
+    "V1"
+  ],
+  "status": "HOLD",
   "strict_single_channel": true,
   "third_specimen_accessed": false,
   "third_specimen_sealed": true,
-  "training": 0
+  "training": 0,
+  "training_steps": 0
 }

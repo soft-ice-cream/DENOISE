@@ -1,0 +1,103 @@
+{
+  "V1_fixed_LSFD": 0,
+  "V1_pLSCF": 0,
+  "V1_started": false,
+  "V2_started": false,
+  "V3_started": false,
+  "V4_started": false,
+  "V5_started": false,
+  "baseline_F1": {
+    "exclusive_abs_limit_pp": 0.05,
+    "expected": 18,
+    "max_error_pp": null,
+    "passed": 18
+  },
+  "error": "{'base': 'success', 'align': 'success', 'width': 'success', 'reduce': 'failure'}",
+  "executed_stages": [
+    "V0a inherited",
+    "V0b complete",
+    "V0c ETH complete",
+    "V0c QTF interrupted at reduce"
+  ],
+  "failed_gate": "V0c/QTF.reduce",
+  "failed_steps": [
+    {
+      "name": "reduce",
+      "steps": [
+        "Frozen V0c reduce"
+      ]
+    }
+  ],
+  "failures": [
+    {
+      "detail": "('5dB', 'loh_err', {'max_abs': 1.458968087897361e-06, 'worst': ['F', 'X', '3', 'B2-TimeOnly+EB+Protect-s0'], 'archive': 0.4613589241255109, 'replay': 0.4613603830935988})",
+      "frames": [
+        "qtf_v0.py:373 main",
+        "qtf_v0.py:336 reduce",
+        "qtf_v0.py:287 compare",
+        "vcommon.py:33 require"
+      ],
+      "gate": "V0c/QTF",
+      "kind": "RuntimeError",
+      "run": "52968759314",
+      "shard": null,
+      "source": "3e8867f011898b3928310c836f8509d842a8eb08",
+      "stage": "reduce"
+    }
+  ],
+  "first_failed_test": {
+    "archive": 0.4613589241255109,
+    "cal": "L4",
+    "cause_of_metric_difference": null,
+    "delta_signed": 1.458968087897361e-06,
+    "exclusive_abs_limit": 1e-08,
+    "key_columns": [
+      "panel",
+      "spectrum",
+      "gate",
+      "method"
+    ],
+    "limit_source": "qtf_v0.py:287",
+    "max_abs": 1.458968087897361e-06,
+    "metric": "loh_err",
+    "replay": 0.4613603830935988,
+    "table": "5dB",
+    "threshold_multiple": 145.8968087897361,
+    "total_cells_over_limit": null,
+    "worst": [
+      "F",
+      "X",
+      "3",
+      "B2-TimeOnly+EB+Protect-s0"
+    ]
+  },
+  "gate": "V0c/QTF",
+  "historical_width_guard_flips": null,
+  "hold_note": "stages enumerates authorization only. No V1 work was executed.",
+  "jobs": {
+    "align": "success",
+    "base": "success",
+    "reduce": "failure",
+    "width": "success"
+  },
+  "original_receipt_sha256": "e66a250541ea493ee3dc41813bdfc5cbc162417ef57dbda2e8d38ee9c304d321",
+  "passed": false,
+  "plan": "d38d028d46479fe63d2c90649469a1200508a432",
+  "reason_code": "QTF_5DB_LOH_ARCHIVE_TOLERANCE_EXCEEDED",
+  "receipt_commit": "fae20e1a6bc6b3ad77ea3927ce28429e16b19823",
+  "retries": 0,
+  "run": "52968759314",
+  "run_link": "https://github.com/soft-ice-cream/DENOISE/actions/runs/52968759314",
+  "source": "3e8867f011898b3928310c836f8509d842a8eb08",
+  "stages": [
+    "V0",
+    "V1"
+  ],
+  "status": "HOLD",
+  "strict_single_channel": true,
+  "subsequent_checks_complete": false,
+  "third_specimen_accessed": false,
+  "third_specimen_sealed": true,
+  "training": 0,
+  "training_steps": 0
+}
