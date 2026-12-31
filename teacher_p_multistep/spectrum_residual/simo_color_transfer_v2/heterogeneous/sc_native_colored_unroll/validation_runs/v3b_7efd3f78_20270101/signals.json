@@ -1,0 +1,47 @@
+{
+  "K": 1,
+  "LSFD": 0,
+  "QTF_run": false,
+  "V2_started": false,
+  "V3a_started": false,
+  "V3c_started": false,
+  "V4_started": false,
+  "V5a_started": false,
+  "V5c_started": false,
+  "approval": "7efd3f7885cbd0e0fb459aa4b77d5fd414009846",
+  "auto_advance": false,
+  "bands": [
+    "1.70",
+    "2.58",
+    "4.17",
+    "6.30",
+    "background"
+  ],
+  "deployment_B": false,
+  "external_manifest": "1cd4d4ca871e29b1fec74f776f9af8b284819b55ac6fedd8c2c93a1b86845a44",
+  "extra_arms": false,
+  "files": {
+    "pole_tracks.csv": "9319dfcf67728e0bb04ca50f100523ec0e2ce0064d9cdb20ceb92a4c9cc2b5de",
+    "telemetry.csv": "0a089ac97b2f2c244e596d7d0f2c36e5358c8b860c2c86532b5882cec68e8b20"
+  },
+  "model_updates": 0,
+  "native_only": true,
+  "network_calls": 0,
+  "pLSCF": 0,
+  "passed": true,
+  "plan": "d38d028d46479fe63d2c90649469a1200508a432",
+  "reference": "R4_short",
+  "sources": {
+    "fits.json": "5cccd99ae3047e7c15b5e87082131e6a97d8f8ca0979f382055781b513db7dde",
+    "signals.py": "436090e44cee2e93ddf4d6e720b028505ada60040fb9d0054e023be293deac68",
+    "stats_v3b.py": "bf1274d8649bdd8219bde0725c9dfd4e6ee6c0da703878ba2924c9983f25120e",
+    "v3_channel.py": "b2d14ae6abdc4d3476a8a5c0465719fb5dab3654bf2ec6c49e89b02f076f63a3"
+  },
+  "stage": "V3b",
+  "strict_single_channel": true,
+  "telemetry_rows": 1260,
+  "third_specimen_accessed": false,
+  "third_specimen_sealed": true,
+  "trace_rows": 588,
+  "training": 0
+}

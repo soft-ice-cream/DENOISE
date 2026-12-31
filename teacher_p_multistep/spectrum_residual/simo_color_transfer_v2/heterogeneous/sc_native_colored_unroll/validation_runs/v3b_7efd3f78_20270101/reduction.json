@@ -1,0 +1,74 @@
+{
+  "K": 1,
+  "QTF_run": false,
+  "V2_started": false,
+  "V3a_started": false,
+  "V3c_started": false,
+  "V4_started": false,
+  "V5a_started": false,
+  "V5c_started": false,
+  "aggregation": "105 roles per event, then Test, available axes within layout, layouts",
+  "approval": "7efd3f7885cbd0e0fb459aa4b77d5fd414009846",
+  "auto_advance": false,
+  "counts": {
+    "fixed_LSFD": 52640,
+    "pLSCF": 3424,
+    "regular_LSFD": 6848
+  },
+  "deployment_B": false,
+  "draws": 4000,
+  "extra_arms": false,
+  "index": "default_rng integers(0,16,size=(4000,16),dtype=int64) row-major <i8",
+  "index_sha256": "394d62e49708bf4d3a0b11f0176aca59db34197daee89c8b98d65f332059919d",
+  "model_updates": 0,
+  "native_only": true,
+  "partial_strata": "descriptive only",
+  "passed": true,
+  "plan": "d38d028d46479fe63d2c90649469a1200508a432",
+  "reference": "R4_short",
+  "rows": {
+    "dose_pairs": 72,
+    "fixed_poles": 78,
+    "intervals": 2112,
+    "mode_transitions": 2940,
+    "psd_flat": 180,
+    "psd_stress": 48,
+    "psd_tail": 144,
+    "test_pairs": 7808
+  },
+  "seed": 298021,
+  "sha256": {
+    "dose_pairs.csv": "f13aa14ceaf12731a7a726ba67ea32bab55142670d0d768299c896d029982217",
+    "fixed_poles.csv": "1a3770d6e6cd1e95b755b8d87c90cc87f065bf80831fdd67f20284ee310b93d3",
+    "intervals.csv": "4fa6c3d6ce21c6b729fd3fe6d23d73fc3c0ef8ebc5c25b6f5fe5e65e95c3b001",
+    "mode_transitions.csv": "3f9ddc4f5b8bd91408f9d596fe6d2ed63a56707094be2f379bd675e8d58a2fd4",
+    "psd_flat.csv": "15efd8e4dfcd33b6a25bb1eab4af959a3562dc94ec010fbe2e9a5db48ab2d52c",
+    "psd_stress.csv": "7a788083fba2728edaaeeb789d9f29c780107ab37fc416c5262ea11b517eb985",
+    "psd_tail.csv": "f56a7924ef804695d3cec32d6c87d558464fa51808ea894636504b69b66dd075",
+    "test_pairs.csv": "77a6b4393540d748baf604679b6aa92ce049cd06912871d7da15bdd80afa298e"
+  },
+  "simultaneous": {
+    "cutoff": 2.3105846272289456,
+    "invalid": [],
+    "joint_improvement": false,
+    "order": [
+      "A:f1",
+      "A:loh",
+      "B:f1",
+      "B:loh"
+    ]
+  },
+  "sources": {
+    "fits.json": "5cccd99ae3047e7c15b5e87082131e6a97d8f8ca0979f382055781b513db7dde",
+    "reduce_v3b.py": "a194405c7473a01b87675b99497d3baf0330072ad9856c6cbe58db8306525d47",
+    "scores.json": "5125509758770e9e041da9eb55017baf574ea00f911271d3053d7d8ce0d5e6ce",
+    "signals.json": "e8813a083022402312ce3d69fb0d11ac364984525e58f5ffc9dc85575f088af5",
+    "stats_v3b.py": "bf1274d8649bdd8219bde0725c9dfd4e6ee6c0da703878ba2924c9983f25120e",
+    "summarize.py": "af399f08591d647d4cd9268a081c552f3541724eac6df00e203ed76f700a8e4d"
+  },
+  "stage": "V3b",
+  "strict_single_channel": true,
+  "third_specimen_accessed": false,
+  "third_specimen_sealed": true,
+  "training": 0
+}

@@ -1,0 +1,378 @@
+{
+  "K": 1,
+  "QTF_run": false,
+  "V2_started": false,
+  "V3a_started": false,
+  "V3c_started": false,
+  "V4_started": false,
+  "V5a_started": false,
+  "V5c_started": false,
+  "adapter": {
+    "A": {
+      "arms": {
+        "B01.s0": {
+          "bypass_rows": 2,
+          "neighbor": 0,
+          "odd": 0.0,
+          "permutation": 0,
+          "single": 0
+        },
+        "B11.s0": {
+          "bypass_rows": 4,
+          "neighbor": 0,
+          "odd": 0.0,
+          "permutation": 0,
+          "single": 0
+        },
+        "SC-Tune.s0": {
+          "bypass_rows": 2,
+          "neighbor": 0,
+          "odd": 0.0,
+          "permutation": 0,
+          "single": 0
+        },
+        "W-EBP": {
+          "bypass_rows": 4,
+          "neighbor": 0,
+          "odd": 0.0,
+          "permutation": 0,
+          "single": 0
+        },
+        "Wsingle": {
+          "bypass_rows": 2,
+          "neighbor": 0,
+          "odd": 0.0,
+          "permutation": 0,
+          "single": 0
+        }
+      },
+      "gamma": [
+        1.0,
+        0.2945763727275054,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "zero_calls": {}
+    },
+    "half": {
+      "arms": {
+        "B11.s0": {
+          "bypass_rows": 4,
+          "neighbor": 0,
+          "odd": 0.0,
+          "permutation": 0,
+          "single": 0
+        },
+        "B11.s1": {
+          "bypass_rows": 4,
+          "neighbor": 0,
+          "odd": 0.0,
+          "permutation": 0,
+          "single": 0
+        }
+      },
+      "gamma": [
+        1.0,
+        0.2945763727275054,
+        0.0,
+        0.0,
+        0.0,
+        0.0
+      ],
+      "zero_calls": {}
+    }
+  },
+  "approval": "7efd3f7885cbd0e0fb459aa4b77d5fd414009846",
+  "auto_advance": false,
+  "blas": [
+    {
+      "architecture": "Haswell",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "version": "0.3.29"
+    },
+    {
+      "architecture": null,
+      "internal_api": "openmp",
+      "num_threads": 1,
+      "version": null
+    },
+    {
+      "architecture": null,
+      "internal_api": "openmp",
+      "num_threads": 1,
+      "version": null
+    },
+    {
+      "architecture": "Haswell",
+      "internal_api": "openblas",
+      "num_threads": 1,
+      "version": "0.3.28"
+    }
+  ],
+  "deployment_B": false,
+  "extra_arms": false,
+  "fixed_LSFD": 0,
+  "gamma_boundaries": [
+    {
+      "abs_error": 0.0,
+      "edge": 0.02,
+      "expected": 0.0,
+      "observed": 0.0,
+      "raw_target": 0.01999
+    },
+    {
+      "abs_error": 0.0,
+      "edge": 0.02,
+      "expected": 0.0,
+      "observed": 0.0,
+      "raw_target": 0.02
+    },
+    {
+      "abs_error": 0.0,
+      "edge": 0.02,
+      "expected": 4.6871093749996184e-09,
+      "observed": 4.6871093749996184e-09,
+      "raw_target": 0.02001
+    },
+    {
+      "abs_error": 0.0,
+      "edge": 0.1,
+      "expected": 0.09999999531289062,
+      "observed": 0.09999999531289062,
+      "raw_target": 0.09999000000000001
+    },
+    {
+      "abs_error": 1.3877787807814457e-17,
+      "edge": 0.1,
+      "expected": 0.1,
+      "observed": 0.10000000000000002,
+      "raw_target": 0.1
+    },
+    {
+      "abs_error": 0.0,
+      "edge": 0.1,
+      "expected": 0.10001,
+      "observed": 0.10001,
+      "raw_target": 0.10001
+    },
+    {
+      "abs_error": 1.1102230246251565e-16,
+      "edge": 1.0,
+      "expected": 0.99999,
+      "observed": 0.9999900000000002,
+      "raw_target": 0.99999
+    },
+    {
+      "abs_error": 2.220446049250313e-16,
+      "edge": 1.0,
+      "expected": 1.0,
+      "observed": 0.9999999999999998,
+      "raw_target": 1.0
+    },
+    {
+      "abs_error": 0.0,
+      "edge": 1.0,
+      "expected": 1.0,
+      "observed": 1.0,
+      "raw_target": 1.00001
+    }
+  ],
+  "input_jacobian_probes": 2,
+  "invalid_inputs": {
+    "empty": "Expected nonempty [row,2048] response",
+    "extra_channel_axis": "Expected nonempty [row,2048] response",
+    "misaligned": "Expected aligned [row,1025] PSD",
+    "negative_psd": "Negative PSD",
+    "psd_Inf": "Expected finite real floating PSD",
+    "psd_NaN": "Expected finite real floating PSD",
+    "short_psd": "Expected aligned [row,1025] PSD",
+    "short_y": "Expected nonempty [row,2048] response",
+    "silent_force": "Nonfinite, complex or silent force",
+    "unsorted_time": "Time must be finite and strictly increasing",
+    "wrong_rate": "Time step differs from 100 Hz ETH acquisition",
+    "y_Inf": "Expected finite real floating response",
+    "y_NaN": "Expected finite real floating response"
+  },
+  "limit": {
+    "isolated_same_width": 0,
+    "mixed_zero_max": 0,
+    "neighbor_change": 0,
+    "odd_max": 0,
+    "off_row_gradient_b2": 0,
+    "permutation_error": 0,
+    "probe_error": 0,
+    "probe_gamma": 0,
+    "relative_scale_exclusive": 1e-05,
+    "scale_factors": [
+      -3.7,
+      0.001,
+      1000
+    ],
+    "unpadded_single_vs_batch_exclusive": 1e-06,
+    "zero_psd_error": 0
+  },
+  "mixed_zero_eb_rows": 3072,
+  "model_updates": 0,
+  "native_only": true,
+  "pLSCF": 0,
+  "parameters_frozen": true,
+  "passed": true,
+  "plan": "d38d028d46479fe63d2c90649469a1200508a432",
+  "reference": "R4_short",
+  "regular_LSFD": 0,
+  "seed_checks": {
+    "0": {
+      "passed": true,
+      "real_Test1_event1": {
+        "cross_sensor_leakage": 0.0,
+        "gamma": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "odd_max": 0.0,
+        "passed": true,
+        "relative_scale": {
+          "-3.7": 1.2601595512458465e-07,
+          "0.001": 1.248627824539715e-07,
+          "1000.0": 1.349890646626333e-07
+        },
+        "sensor_permutation_err": 0.0,
+        "zero_noise_max": 0.0
+      },
+      "synthetic": {
+        "empty_interior_gamma": 0.0,
+        "inactive_bytes_equal": true,
+        "inactive_network_calls": 0,
+        "inactive_protect_calls": 0,
+        "inactive_rows": 11,
+        "isolated_same_width": 0.0,
+        "mixed_calls": {
+          "B2_calls": 4,
+          "B2_rows": 4,
+          "Mode_A_calls": 1,
+          "Mode_A_rows": 4,
+          "protect_calls": 1,
+          "protect_rows": 4
+        },
+        "mixed_positive_max": 0.0,
+        "mixed_zero_max": 0.0,
+        "neighbor_change": 0.0,
+        "odd_max": 0.0,
+        "off_row_gradient_b2": 0.0,
+        "permutation_error": 0.0,
+        "probe_error": 0.0,
+        "probe_gamma": [
+          0.0,
+          0.0
+        ],
+        "relative_scale": {
+          "-3.7": 5.170149382905497e-07,
+          "0.001": 5.2329758033302e-07,
+          "1000": 5.22340899088529e-07
+        },
+        "unpadded_single_vs_batch": 0.0,
+        "zero_psd_error": 0.0
+      }
+    },
+    "1": {
+      "passed": true,
+      "real_Test1_event1": {
+        "cross_sensor_leakage": 0.0,
+        "gamma": [
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0,
+          1.0
+        ],
+        "odd_max": 0.0,
+        "passed": true,
+        "relative_scale": {
+          "-3.7": 1.1508698044210912e-07,
+          "0.001": 1.1775579071571602e-07,
+          "1000.0": 1.192664562025048e-07
+        },
+        "sensor_permutation_err": 0.0,
+        "zero_noise_max": 0.0
+      },
+      "synthetic": {
+        "empty_interior_gamma": 0.0,
+        "inactive_bytes_equal": true,
+        "inactive_network_calls": 0,
+        "inactive_protect_calls": 0,
+        "inactive_rows": 11,
+        "isolated_same_width": 0.0,
+        "mixed_calls": {
+          "B2_calls": 4,
+          "B2_rows": 4,
+          "Mode_A_calls": 1,
+          "Mode_A_rows": 4,
+          "protect_calls": 1,
+          "protect_rows": 4
+        },
+        "mixed_positive_max": 0.0,
+        "mixed_zero_max": 0.0,
+        "neighbor_change": 0.0,
+        "odd_max": 0.0,
+        "off_row_gradient_b2": 0.0,
+        "permutation_error": 0.0,
+        "probe_error": 0.0,
+        "probe_gamma": [
+          0.0,
+          0.0
+        ],
+        "relative_scale": {
+          "-3.7": 5.161863781796025e-07,
+          "0.001": 5.172408293943599e-07,
+          "1000": 5.337527484656607e-07
+        },
+        "unpadded_single_vs_batch": 0.0,
+        "zero_psd_error": 0.0
+      }
+    }
+  },
+  "sources": {
+    "boundary.py": "be5f1f09668a09bb2566dc5d9371b2e24ebe76d1ba02362e553386d4bbd38f34",
+    "preflight.py": "8a263d925b662716b84fa116bc8931c9706878f744fe986077dc6dd85fb2342b",
+    "run_manifest.json": "83cc2122d437cdffbdb5deef004f729e56325a5246e6bb49d9e853aaa57cabe8",
+    "v3_channel.py": "b2d14ae6abdc4d3476a8a5c0465719fb5dab3654bf2ec6c49e89b02f076f63a3"
+  },
+  "stage": "V3b",
+  "strict_single_channel": true,
+  "tech_counts": {
+    "B01_rows": 17,
+    "C_rows": 34,
+    "Tune0_rows": 34,
+    "W_EBP_active": 9,
+    "Wsingle_rows": 17,
+    "eb_network_rows": 235,
+    "eb_rows": 3387,
+    "gamma_active": 235,
+    "gamma_one_inputs": 10,
+    "gamma_partial_inputs": 8,
+    "gamma_zero": 3152,
+    "gamma_zero_inputs": 16,
+    "inputs": 62,
+    "logical_B01.s0": 17,
+    "logical_B11.s0": 34,
+    "logical_B11.s1": 17,
+    "logical_SC-Tune.s0": 17,
+    "logical_W-EBP": 17,
+    "logical_Wsingle": 17,
+    "protect_Tune_rows": 17,
+    "zero_psd": 28
+  },
+  "third_specimen_accessed": false,
+  "third_specimen_sealed": true,
+  "training": 0,
+  "zero_control_calls": {},
+  "zero_control_change": 0
+}

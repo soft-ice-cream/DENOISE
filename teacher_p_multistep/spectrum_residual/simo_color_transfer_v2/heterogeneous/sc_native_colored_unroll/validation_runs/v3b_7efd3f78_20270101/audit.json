@@ -1,0 +1,48 @@
+{
+  "K": 1,
+  "QTF_run": false,
+  "V2_started": false,
+  "V3a_started": false,
+  "V3c_started": false,
+  "V4_started": false,
+  "V5a_started": false,
+  "V5c_started": false,
+  "approval": "7efd3f7885cbd0e0fb459aa4b77d5fd414009846",
+  "auto_advance": false,
+  "deployment_B": false,
+  "extra_arms": false,
+  "files": {
+    "external_index.json": "6688778ae1e4ae3a42dcbdd1048f93686ceac39b4cebd4f85541158f37ea3aea",
+    "extra_pairs.csv": "738bf26be95b14fd6a4654177e145e6959a09a95049b62053039a453c66e8ff7",
+    "fixed_events.csv": "c8d9ba6fdcae0d2bef5a3b7ce88338b24632c52a3df53858acc2dd1cfd1a0916",
+    "mode_events.csv": "54205611b1e2852db1595e3fab3abcbad42a83137ec99443b821d63db0972ce9"
+  },
+  "model_updates": 0,
+  "native_only": true,
+  "outside_files": {
+    "fits": 128,
+    "inputs": 33,
+    "scores": 64,
+    "signals": 64
+  },
+  "passed": true,
+  "per_pole_data_published": false,
+  "plan": "d38d028d46479fe63d2c90649469a1200508a432",
+  "raw_data_published": false,
+  "reference": "R4_short",
+  "rows": {
+    "extra_pairs.csv": 6848,
+    "fixed_events.csv": 3008,
+    "mode_events.csv": 1792
+  },
+  "sources": {
+    "pack_evidence.py": "74997c981833e77aec418f34d337348cb8f648a9024f32f50cba3099092173ef",
+    "reduction.json": "ef8d54c6a597c2eee8a15d87298e3bf30e47c9dacb9ad74e527f22848ac97fd7",
+    "run_manifest.json": "83cc2122d437cdffbdb5deef004f729e56325a5246e6bb49d9e853aaa57cabe8"
+  },
+  "stage": "V3b",
+  "strict_single_channel": true,
+  "third_specimen_accessed": false,
+  "third_specimen_sealed": true,
+  "training": 0
+}

@@ -1,0 +1,1771 @@
+{
+  "fits": [
+    {
+      "files": {
+        "T01.json": "f19403c8a924df7cba949f55ca784089e98064aa76e2f6128eca049ed35bca73",
+        "T01.npz": "c9dcd945407c2bc4f599531aa084994864ececa9c7670422f69f1a37ca3373cf",
+        "T01.trace.json.gz": "2c62fd639a53e3eba7190b194f70d9c363773135d87505f3b709c10817b61cab",
+        "T01.tracks.csv": "d3380b51e27bf1c791ab0f63647ab82c2fa616d376c9509b7e71c36547164699"
+      },
+      "network": {
+        "B01_rows": 90,
+        "B2_rows": 372,
+        "C_rows": 180,
+        "Tune0_rows": 180,
+        "W_EBP_active": 90,
+        "Wsingle_rows": 90,
+        "eb_network_rows": 282,
+        "eb_rows": 282,
+        "gamma_active": 282,
+        "gamma_one_inputs": 159,
+        "gamma_partial_inputs": 27,
+        "gamma_zero": 0,
+        "inputs": 186,
+        "logical_B01.s0": 90,
+        "logical_B11.s0": 186,
+        "logical_B11.s1": 96,
+        "logical_SC-Tune.s0": 90,
+        "logical_W-EBP": 90,
+        "logical_Wsingle": 90,
+        "protect_Tune_rows": 90,
+        "protect_rows": 552
+      },
+      "pLSCF": 107,
+      "per_variant": {
+        "A": 35,
+        "B": 40,
+        "double": 16,
+        "half": 16
+      },
+      "regular_LSFD": 214,
+      "test": 1
+    },
+    {
+      "files": {
+        "T02.json": "9df16c8a3d943f83f848dc529ff0db38165bae5f6c72a4f6db3874b5ca65d967",
+        "T02.npz": "68ecc0141680b1c7afcfc724dd1b4ed4cab46b1b70d28e89cb1b45c3fa95c434",
+        "T02.trace.json.gz": "72419b8955c3a11d8afe2d8a4c116e35d191b547d12a28d1493212e970a8bb85",
+        "T02.tracks.csv": "c408f6929cc5e65f3530e6387e3f7bc17eb3b81e991436a972939bb25d6d2a7d"
+      },
+      "network": {
+        "B01_rows": 90,
+        "B2_rows": 372,
+        "C_rows": 180,
+        "Tune0_rows": 180,
+        "W_EBP_active": 90,
+        "Wsingle_rows": 90,
+        "eb_network_rows": 282,
+        "eb_rows": 282,
+        "gamma_active": 282,
+        "gamma_one_inputs": 151,
+        "gamma_partial_inputs": 35,
+        "gamma_zero": 0,
+        "inputs": 186,
+        "logical_B01.s0": 90,
+        "logical_B11.s0": 186,
+        "logical_B11.s1": 96,
+        "logical_SC-Tune.s0": 90,
+        "logical_W-EBP": 90,
+        "logical_Wsingle": 90,
+        "protect_Tune_rows": 90,
+        "protect_rows": 552
+      },
+      "pLSCF": 107,
+      "per_variant": {
+        "A": 35,
+        "B": 40,
+        "double": 16,
+        "half": 16
+      },
+      "regular_LSFD": 214,
+      "test": 2
+    },
+    {
+      "files": {
+        "T03.json": "1636b20b2d7c44c8ffcf06cdf0189fd128b563b5ad3b5f78e0f6b230bc7cc105",
+        "T03.npz": "dd6a373f616acfab808b7f51928ccd769da71e6f573310615088dd3d36d97c60",
+        "T03.trace.json.gz": "ee48d761da451de9980d17bd86aea561cd7e475aa4a0cfc9ebb67ebc5b86b90d",
+        "T03.tracks.csv": "28ef2bde4097bb7cc3515540f9ef8b61fecb8af07f42e69df758b8aaed95a4fd"
+      },
+      "network": {
+        "B01_rows": 90,
+        "B2_rows": 372,
+        "C_rows": 180,
+        "Tune0_rows": 180,
+        "W_EBP_active": 90,
+        "Wsingle_rows": 90,
+        "eb_network_rows": 282,
+        "eb_rows": 282,
+        "gamma_active": 282,
+        "gamma_one_inputs": 144,
+        "gamma_partial_inputs": 42,
+        "gamma_zero": 0,
+        "inputs": 186,
+        "logical_B01.s0": 90,
+        "logical_B11.s0": 186,
+        "logical_B11.s1": 96,
+        "logical_SC-Tune.s0": 90,
+        "logical_W-EBP": 90,
+        "logical_Wsingle": 90,
+        "protect_Tune_rows": 90,
+        "protect_rows": 552
+      },
+      "pLSCF": 107,
+      "per_variant": {
+        "A": 35,
+        "B": 40,
+        "double": 16,
+        "half": 16
+      },
+      "regular_LSFD": 214,
+      "test": 3
+    },
+    {
+      "files": {
+        "T04.json": "d0eeabc90dc12fa7fd488bf5e95143ae9abb49250a9d7d86a904209dbad4d2d8",
+        "T04.npz": "8ac1ddd1beb95063d28566e1ff66a7a81275fac2ffce3e73eb496dd8e42bd266",
+        "T04.trace.json.gz": "3e9c77fd166c46e3307ec5aa591385c175d9ac61ac08440c5abbd660d115c7bf",
+        "T04.tracks.csv": "c741e18c57bad9df279de8a031a9f911a5896de7400c993fb432df72c22afbed"
+      },
+      "network": {
+        "B01_rows": 90,
+        "B2_rows": 372,
+        "C_rows": 180,
+        "Tune0_rows": 180,
+        "W_EBP_active": 90,
+        "Wsingle_rows": 90,
+        "eb_network_rows": 282,
+        "eb_rows": 282,
+        "gamma_active": 282,
+        "gamma_one_inputs": 141,
+        "gamma_partial_inputs": 45,
+        "gamma_zero": 0,
+        "inputs": 186,
+        "logical_B01.s0": 90,
+        "logical_B11.s0": 186,
+        "logical_B11.s1": 96,
+        "logical_SC-Tune.s0": 90,
+        "logical_W-EBP": 90,
+        "logical_Wsingle": 90,
+        "protect_Tune_rows": 90,
+        "protect_rows": 552
+      },
+      "pLSCF": 107,
+      "per_variant": {
+        "A": 35,
+        "B": 40,
+        "double": 16,
+        "half": 16
+      },
+      "regular_LSFD": 214,
+      "test": 4
+    },
+    {
+      "files": {
+        "T05.json": "762509ef4d467817ab1bacee56c47c59ae1642d87b882c61c714c5ed76bd9ec0",
+        "T05.npz": "c73a8c95138222694f69c75fee56cf8823aefea2a3f7c7056efbceb8d2ebee7a",
+        "T05.trace.json.gz": "1ecd079bb9d36d32b077b893f2538e522cba3fbaac91eb8f521ccf4122284941",
+        "T05.tracks.csv": "20316dab0eeebbb5f6898488fcff613883f34830f98147a4cf2a0500ab11bb2f"
+      },
+      "network": {
+        "B01_rows": 90,
+        "B2_rows": 372,
+        "C_rows": 180,
+        "Tune0_rows": 180,
+        "W_EBP_active": 90,
+        "Wsingle_rows": 90,
+        "eb_network_rows": 282,
+        "eb_rows": 282,
+        "gamma_active": 282,
+        "gamma_one_inputs": 160,
+        "gamma_partial_inputs": 26,
+        "gamma_zero": 0,
+        "inputs": 186,
+        "logical_B01.s0": 90,
+        "logical_B11.s0": 186,
+        "logical_B11.s1": 96,
+        "logical_SC-Tune.s0": 90,
+        "logical_W-EBP": 90,
+        "logical_Wsingle": 90,
+        "protect_Tune_rows": 90,
+        "protect_rows": 552
+      },
+      "pLSCF": 107,
+      "per_variant": {
+        "A": 35,
+        "B": 40,
+        "double": 16,
+        "half": 16
+      },
+      "regular_LSFD": 214,
+      "test": 5
+    },
+    {
+      "files": {
+        "T06.json": "d4f3cbd7e01017a6563da4a202fda135505fe1cd2a57d73428ba98e1d04b3ca8",
+        "T06.npz": "91170ad53fdc61a0bb0e71f6ec3a831cb2cad6df8bbe6909bf65cd4d4ec19bd1",
+        "T06.trace.json.gz": "24c58d88e70796735215701f59d5b5bbd3622edcc9f776ca95cddc48bcd8fd6e",
+        "T06.tracks.csv": "95ac282d82412bd04c3e751a68e2eda92290617501b9e14005e087da84498667"
+      },
+      "network": {
+        "B01_rows": 90,
+        "B2_rows": 372,
+        "C_rows": 180,
+        "Tune0_rows": 180,
+        "W_EBP_active": 90,
+        "Wsingle_rows": 90,
+        "eb_network_rows": 282,
+        "eb_rows": 282,
+        "gamma_active": 282,
+        "gamma_one_inputs": 138,
+        "gamma_partial_inputs": 48,
+        "gamma_zero": 0,
+        "inputs": 186,
+        "logical_B01.s0": 90,
+        "logical_B11.s0": 186,
+        "logical_B11.s1": 96,
+        "logical_SC-Tune.s0": 90,
+        "logical_W-EBP": 90,
+        "logical_Wsingle": 90,
+        "protect_Tune_rows": 90,
+        "protect_rows": 552
+      },
+      "pLSCF": 107,
+      "per_variant": {
+        "A": 35,
+        "B": 40,
+        "double": 16,
+        "half": 16
+      },
+      "regular_LSFD": 214,
+      "test": 6
+    },
+    {
+      "files": {
+        "T07.json": "b8fb34bcd871a527593113e8c736c9a58367e11b6a35dca70032fd02bd1eb1a9",
+        "T07.npz": "405465ffa97c4700d7fc2b63aa15b0332c186a8e78a7eb45fb63b141d1a69f06",
+        "T07.trace.json.gz": "ae0bd599ab74816ff73320a46b5c9474522036b12f090a5a1cc010e17f5f8f46",
+        "T07.tracks.csv": "d6b9f6c2e4d17a55d43af8dc433634e5a308dfc763d0ea4d2c65f28ab9f2f056"
+      },
+      "network": {
+        "B01_rows": 90,
+        "B2_rows": 372,
+        "C_rows": 180,
+        "Tune0_rows": 180,
+        "W_EBP_active": 90,
+        "Wsingle_rows": 90,
+        "eb_network_rows": 282,
+        "eb_rows": 282,
+        "gamma_active": 282,
+        "gamma_one_inputs": 32,
+        "gamma_partial_inputs": 154,
+        "gamma_zero": 0,
+        "inputs": 186,
+        "logical_B01.s0": 90,
+        "logical_B11.s0": 186,
+        "logical_B11.s1": 96,
+        "logical_SC-Tune.s0": 90,
+        "logical_W-EBP": 90,
+        "logical_Wsingle": 90,
+        "protect_Tune_rows": 90,
+        "protect_rows": 552
+      },
+      "pLSCF": 107,
+      "per_variant": {
+        "A": 35,
+        "B": 40,
+        "double": 16,
+        "half": 16
+      },
+      "regular_LSFD": 214,
+      "test": 7
+    },
+    {
+      "files": {
+        "T08.json": "9996b80d327f97024ce7ba83693aa8f82596dac86fbbf1779773065da34ab698",
+        "T08.npz": "ecaa8432bef05519330899b7ae809ec44b10d79a6a5771b0ede1638eaf6c0019",
+        "T08.trace.json.gz": "266221dfb1ae3657a4716659476b07841394304888e51ffdc3a75bb54a52a580",
+        "T08.tracks.csv": "15305269e724beba303a550360923075dc28fec2ac4eda9e635087e37b381eaf"
+      },
+      "network": {
+        "B01_rows": 90,
+        "B2_rows": 372,
+        "C_rows": 180,
+        "Tune0_rows": 180,
+        "W_EBP_active": 90,
+        "Wsingle_rows": 90,
+        "eb_network_rows": 282,
+        "eb_rows": 282,
+        "gamma_active": 282,
+        "gamma_one_inputs": 133,
+        "gamma_partial_inputs": 53,
+        "gamma_zero": 0,
+        "inputs": 186,
+        "logical_B01.s0": 90,
+        "logical_B11.s0": 186,
+        "logical_B11.s1": 96,
+        "logical_SC-Tune.s0": 90,
+        "logical_W-EBP": 90,
+        "logical_Wsingle": 90,
+        "protect_Tune_rows": 90,
+        "protect_rows": 552
+      },
+      "pLSCF": 107,
+      "per_variant": {
+        "A": 35,
+        "B": 40,
+        "double": 16,
+        "half": 16
+      },
+      "regular_LSFD": 214,
+      "test": 8
+    },
+    {
+      "files": {
+        "T09.json": "47fb62b792fc5d210396a69c267229694eed8737d24a8306c7f9a9b6f64e2d9b",
+        "T09.npz": "4e8f4db839f024ca439dfdf7153332a32f0ba2c42a4cdc42efe062ee45b97cd2",
+        "T09.trace.json.gz": "f2b8680d8bf4a5e118d9b804b16ccc1b15d3f4465de0cc740556b8b3f7a05d5c",
+        "T09.tracks.csv": "5e1bd85f2bdf7457b817fe5dd7731777a649a2d8769e7ad61131e57d164ecccc"
+      },
+      "network": {
+        "B01_rows": 90,
+        "B2_rows": 372,
+        "C_rows": 180,
+        "Tune0_rows": 180,
+        "W_EBP_active": 90,
+        "Wsingle_rows": 90,
+        "eb_network_rows": 282,
+        "eb_rows": 282,
+        "gamma_active": 282,
+        "gamma_one_inputs": 119,
+        "gamma_partial_inputs": 67,
+        "gamma_zero": 0,
+        "inputs": 186,
+        "logical_B01.s0": 90,
+        "logical_B11.s0": 186,
+        "logical_B11.s1": 96,
+        "logical_SC-Tune.s0": 90,
+        "logical_W-EBP": 90,
+        "logical_Wsingle": 90,
+        "protect_Tune_rows": 90,
+        "protect_rows": 552
+      },
+      "pLSCF": 107,
+      "per_variant": {
+        "A": 35,
+        "B": 40,
+        "double": 16,
+        "half": 16
+      },
+      "regular_LSFD": 214,
+      "test": 9
+    },
+    {
+      "files": {
+        "T10.json": "98893a593e8bcbd62299a95689d6583012a3f3cb300779b18b96d9092bbef554",
+        "T10.npz": "e4fbb8401f9e9454b793600340b7cd7332be70dd026fd5c9d20fda8739b4b8b4",
+        "T10.trace.json.gz": "ae75782aeff135849964f33001f8b88899e42c64ef0db2b2353de88dfc685617",
+        "T10.tracks.csv": "6820626d819dae60e56bcf3505af399c5df25467cf84e9e263f415d1a847aa15"
+      },
+      "network": {
+        "B01_rows": 90,
+        "B2_rows": 372,
+        "C_rows": 180,
+        "Tune0_rows": 180,
+        "W_EBP_active": 90,
+        "Wsingle_rows": 90,
+        "eb_network_rows": 282,
+        "eb_rows": 282,
+        "gamma_active": 282,
+        "gamma_one_inputs": 132,
+        "gamma_partial_inputs": 54,
+        "gamma_zero": 0,
+        "inputs": 186,
+        "logical_B01.s0": 90,
+        "logical_B11.s0": 186,
+        "logical_B11.s1": 96,
+        "logical_SC-Tune.s0": 90,
+        "logical_W-EBP": 90,
+        "logical_Wsingle": 90,
+        "protect_Tune_rows": 90,
+        "protect_rows": 552
+      },
+      "pLSCF": 107,
+      "per_variant": {
+        "A": 35,
+        "B": 40,
+        "double": 16,
+        "half": 16
+      },
+      "regular_LSFD": 214,
+      "test": 10
+    },
+    {
+      "files": {
+        "T11.json": "69fbf69a7b93d4bdde8ecacab25aaa22471d9b0aeae1a85161d18d517b24fd57",
+        "T11.npz": "2679a73a59abac4ce6fbd721d46fb0d1fd5c2664fc5dd8976fecc6534b3b806b",
+        "T11.trace.json.gz": "85d58a1ead1da08607386222340154693edbc2045eae96a96f1aad6273c9f948",
+        "T11.tracks.csv": "6e952a09a15751da8fbd21349b4a508706caf1ad67c6fafb795e85ea1be643e7"
+      },
+      "network": {
+        "B01_rows": 90,
+        "B2_rows": 372,
+        "C_rows": 180,
+        "Tune0_rows": 180,
+        "W_EBP_active": 90,
+        "Wsingle_rows": 90,
+        "eb_network_rows": 282,
+        "eb_rows": 282,
+        "gamma_active": 282,
+        "gamma_one_inputs": 143,
+        "gamma_partial_inputs": 43,
+        "gamma_zero": 0,
+        "inputs": 186,
+        "logical_B01.s0": 90,
+        "logical_B11.s0": 186,
+        "logical_B11.s1": 96,
+        "logical_SC-Tune.s0": 90,
+        "logical_W-EBP": 90,
+        "logical_Wsingle": 90,
+        "protect_Tune_rows": 90,
+        "protect_rows": 552
+      },
+      "pLSCF": 107,
+      "per_variant": {
+        "A": 35,
+        "B": 40,
+        "double": 16,
+        "half": 16
+      },
+      "regular_LSFD": 214,
+      "test": 11
+    },
+    {
+      "files": {
+        "T12.json": "bdf630e4d41a50e8be49e5addc4e30522cd077306ca5f203ddbb82ce8ca0b399",
+        "T12.npz": "2ace5e1bdd3cb2cf08fa63ccd4678eb237f7761b5ff4607ae2cbe60abb9ee793",
+        "T12.trace.json.gz": "63c4af9a45702e2c3bcdcdf1e67a322b35f7fc746fdc9b4412db08eaa34c8a5f",
+        "T12.tracks.csv": "790bdb50f09f9be718837dedef630be3252ae0580f8a41517af48fbb0aaa1ce2"
+      },
+      "network": {
+        "B01_rows": 90,
+        "B2_rows": 372,
+        "C_rows": 180,
+        "Tune0_rows": 180,
+        "W_EBP_active": 90,
+        "Wsingle_rows": 90,
+        "eb_network_rows": 282,
+        "eb_rows": 282,
+        "gamma_active": 282,
+        "gamma_one_inputs": 167,
+        "gamma_partial_inputs": 19,
+        "gamma_zero": 0,
+        "inputs": 186,
+        "logical_B01.s0": 90,
+        "logical_B11.s0": 186,
+        "logical_B11.s1": 96,
+        "logical_SC-Tune.s0": 90,
+        "logical_W-EBP": 90,
+        "logical_Wsingle": 90,
+        "protect_Tune_rows": 90,
+        "protect_rows": 552
+      },
+      "pLSCF": 107,
+      "per_variant": {
+        "A": 35,
+        "B": 40,
+        "double": 16,
+        "half": 16
+      },
+      "regular_LSFD": 214,
+      "test": 12
+    },
+    {
+      "files": {
+        "T13.json": "fcffd34bec642833d5170390e087202a65094c1be5bc5d8ad260b9e2135255cf",
+        "T13.npz": "b0796b7d8cc1ca8079f202b788beed88229c94d1463315c48bcc8715c286e861",
+        "T13.trace.json.gz": "192634729e38b2ba1af8aee7b7f0d53930d09c60271a420f3d4504c7a0ccc872",
+        "T13.tracks.csv": "215e6b86f9a64b4dd2c4d33b43a9a14da67bdc121e2ffee2a877139d334564e0"
+      },
+      "network": {
+        "B01_rows": 90,
+        "B2_rows": 372,
+        "C_rows": 180,
+        "Tune0_rows": 180,
+        "W_EBP_active": 90,
+        "Wsingle_rows": 90,
+        "eb_network_rows": 282,
+        "eb_rows": 282,
+        "gamma_active": 282,
+        "gamma_one_inputs": 90,
+        "gamma_partial_inputs": 96,
+        "gamma_zero": 0,
+        "inputs": 186,
+        "logical_B01.s0": 90,
+        "logical_B11.s0": 186,
+        "logical_B11.s1": 96,
+        "logical_SC-Tune.s0": 90,
+        "logical_W-EBP": 90,
+        "logical_Wsingle": 90,
+        "protect_Tune_rows": 90,
+        "protect_rows": 552
+      },
+      "pLSCF": 107,
+      "per_variant": {
+        "A": 35,
+        "B": 40,
+        "double": 16,
+        "half": 16
+      },
+      "regular_LSFD": 214,
+      "test": 13
+    },
+    {
+      "files": {
+        "T14.json": "f89635f8b5d46489ed4639317486933b050e60c7371a20277e90f7f0a62827cc",
+        "T14.npz": "447d658c425754d8950ac8817386580e9bf618a1f0ab3c13d0035058a3c1f90c",
+        "T14.trace.json.gz": "5dcdaede3de041f6283cc59c0e2d81698076573c1eeb8deb7ec532600d7b18ec",
+        "T14.tracks.csv": "145c02e10e6a1835386567a7a2deec8b9f8782a81681cac851ab57eb0eefdad0"
+      },
+      "network": {
+        "B01_rows": 90,
+        "B2_rows": 372,
+        "C_rows": 180,
+        "Tune0_rows": 180,
+        "W_EBP_active": 90,
+        "Wsingle_rows": 90,
+        "eb_network_rows": 282,
+        "eb_rows": 282,
+        "gamma_active": 282,
+        "gamma_one_inputs": 123,
+        "gamma_partial_inputs": 63,
+        "gamma_zero": 0,
+        "inputs": 186,
+        "logical_B01.s0": 90,
+        "logical_B11.s0": 186,
+        "logical_B11.s1": 96,
+        "logical_SC-Tune.s0": 90,
+        "logical_W-EBP": 90,
+        "logical_Wsingle": 90,
+        "protect_Tune_rows": 90,
+        "protect_rows": 552
+      },
+      "pLSCF": 107,
+      "per_variant": {
+        "A": 35,
+        "B": 40,
+        "double": 16,
+        "half": 16
+      },
+      "regular_LSFD": 214,
+      "test": 14
+    },
+    {
+      "files": {
+        "T15.json": "bcd782ae64d0aba11d6ad955fee2d388a940b9c4ac4d8c4e2187df7e22ebff8f",
+        "T15.npz": "a75e805caf4f2673c71ecdf3a9f490270f0c8dc4ca306608a419883f855a34f2",
+        "T15.trace.json.gz": "45e53e0dce45ef3c3bb953786409b9968893778999c33c26f1c6a8e88e76d008",
+        "T15.tracks.csv": "d84e9d891adbe934a16fc204b14e58a3e42d5d56d00520daecea9809d933245e"
+      },
+      "network": {
+        "B01_rows": 90,
+        "B2_rows": 372,
+        "C_rows": 180,
+        "Tune0_rows": 180,
+        "W_EBP_active": 90,
+        "Wsingle_rows": 90,
+        "eb_network_rows": 282,
+        "eb_rows": 282,
+        "gamma_active": 282,
+        "gamma_one_inputs": 113,
+        "gamma_partial_inputs": 73,
+        "gamma_zero": 0,
+        "inputs": 186,
+        "logical_B01.s0": 90,
+        "logical_B11.s0": 186,
+        "logical_B11.s1": 96,
+        "logical_SC-Tune.s0": 90,
+        "logical_W-EBP": 90,
+        "logical_Wsingle": 90,
+        "protect_Tune_rows": 90,
+        "protect_rows": 552
+      },
+      "pLSCF": 107,
+      "per_variant": {
+        "A": 35,
+        "B": 40,
+        "double": 16,
+        "half": 16
+      },
+      "regular_LSFD": 214,
+      "test": 15
+    },
+    {
+      "files": {
+        "T16.json": "51b66c148385527617d0e59ed2a5f78035980f5df85371ac8ffeede495d903ed",
+        "T16.npz": "3eb37e7d842dbb9bb179c17e88fc9e7f8dbf050085da320930a0d0cead2e8295",
+        "T16.trace.json.gz": "1f276679543ba7f280ec0f8252ab40836cbbeddd2fff5a838d76da2de3951ce6",
+        "T16.tracks.csv": "d93f200d657090f77db947a4150b4c403e8b5d4a065abf239b701d4f72c19864"
+      },
+      "network": {
+        "B01_rows": 90,
+        "B2_rows": 372,
+        "C_rows": 180,
+        "Tune0_rows": 180,
+        "W_EBP_active": 90,
+        "Wsingle_rows": 90,
+        "eb_network_rows": 282,
+        "eb_rows": 282,
+        "gamma_active": 282,
+        "gamma_one_inputs": 74,
+        "gamma_partial_inputs": 112,
+        "gamma_zero": 0,
+        "inputs": 186,
+        "logical_B01.s0": 90,
+        "logical_B11.s0": 186,
+        "logical_B11.s1": 96,
+        "logical_SC-Tune.s0": 90,
+        "logical_W-EBP": 90,
+        "logical_Wsingle": 90,
+        "protect_Tune_rows": 90,
+        "protect_rows": 552
+      },
+      "pLSCF": 107,
+      "per_variant": {
+        "A": 35,
+        "B": 40,
+        "double": 16,
+        "half": 16
+      },
+      "regular_LSFD": 214,
+      "test": 16
+    },
+    {
+      "files": {
+        "T17.json": "ed9d5823dfa2d106e525643c33f141fdb457341a08ba7d834fb30497de3e2f52",
+        "T17.npz": "a1cca107e6fd72c3e3b87fe564b79150e5eeef9fe3ac7cb5a8594042fb45c71c",
+        "T17.trace.json.gz": "8b0da5755b2b7b1995b59876f9ffa6d9a94972ad77cbc94a14c1f7c26e53e65f",
+        "T17.tracks.csv": "4425f6c82645ee3492bbab2820eb29c407b519deb904a050d154a5154388de54"
+      },
+      "network": {
+        "B01_rows": 90,
+        "B2_rows": 372,
+        "C_rows": 180,
+        "Tune0_rows": 180,
+        "W_EBP_active": 90,
+        "Wsingle_rows": 90,
+        "eb_network_rows": 282,
+        "eb_rows": 282,
+        "gamma_active": 282,
+        "gamma_one_inputs": 73,
+        "gamma_partial_inputs": 113,
+        "gamma_zero": 0,
+        "inputs": 186,
+        "logical_B01.s0": 90,
+        "logical_B11.s0": 186,
+        "logical_B11.s1": 96,
+        "logical_SC-Tune.s0": 90,
+        "logical_W-EBP": 90,
+        "logical_Wsingle": 90,
+        "protect_Tune_rows": 90,
+        "protect_rows": 552
+      },
+      "pLSCF": 107,
+      "per_variant": {
+        "A": 35,
+        "B": 40,
+        "double": 16,
+        "half": 16
+      },
+      "regular_LSFD": 214,
+      "test": 17
+    },
+    {
+      "files": {
+        "T18.json": "eef79db20093b26196bedd3d450acc81a5c7053353cfdbb778049f84094b22c8",
+        "T18.npz": "0821f34699476b3eeeea404c02ecd8cdbb4f6182ff9be3671ff9e3a49962cd38",
+        "T18.trace.json.gz": "7ca6dd2a4b117a95df2c42fce240adbf55a8be4499dfa9e4153b1a06587492a4",
+        "T18.tracks.csv": "f8abf8ffdad2ab0b11401f12f8e3f8b838ce547d83de83425133c9bdf7cf9371"
+      },
+      "network": {
+        "B01_rows": 90,
+        "B2_rows": 372,
+        "C_rows": 180,
+        "Tune0_rows": 180,
+        "W_EBP_active": 90,
+        "Wsingle_rows": 90,
+        "eb_network_rows": 282,
+        "eb_rows": 282,
+        "gamma_active": 282,
+        "gamma_one_inputs": 120,
+        "gamma_partial_inputs": 66,
+        "gamma_zero": 0,
+        "inputs": 186,
+        "logical_B01.s0": 90,
+        "logical_B11.s0": 186,
+        "logical_B11.s1": 96,
+        "logical_SC-Tune.s0": 90,
+        "logical_W-EBP": 90,
+        "logical_Wsingle": 90,
+        "protect_Tune_rows": 90,
+        "protect_rows": 552
+      },
+      "pLSCF": 107,
+      "per_variant": {
+        "A": 35,
+        "B": 40,
+        "double": 16,
+        "half": 16
+      },
+      "regular_LSFD": 214,
+      "test": 18
+    },
+    {
+      "files": {
+        "T19.json": "41ceb16ce27f663032fb2e4195b3b155e26625015762fd937f0487b56ae29da6",
+        "T19.npz": "4a76951f2af37e7585a032894cc0478313ac0a1aed05c53e110245456781d05e",
+        "T19.trace.json.gz": "b827c6b2bfcedb4731ac62dc14b146ce2fc9aac973c1b416b9cc18031a4114dd",
+        "T19.tracks.csv": "64fd6d9df849a07bf4a6ca1988227bfbb3462d43c1a10efbf73a96831bc8cd10"
+      },
+      "network": {
+        "B01_rows": 90,
+        "B2_rows": 300,
+        "C_rows": 180,
+        "Tune0_rows": 180,
+        "W_EBP_active": 82,
+        "Wsingle_rows": 90,
+        "eb_network_rows": 210,
+        "eb_rows": 282,
+        "gamma_active": 210,
+        "gamma_one_inputs": 54,
+        "gamma_partial_inputs": 92,
+        "gamma_zero": 72,
+        "gamma_zero_inputs": 40,
+        "inputs": 186,
+        "logical_B01.s0": 90,
+        "logical_B11.s0": 186,
+        "logical_B11.s1": 96,
+        "logical_SC-Tune.s0": 90,
+        "logical_W-EBP": 90,
+        "logical_Wsingle": 90,
+        "protect_Tune_rows": 90,
+        "protect_rows": 472
+      },
+      "pLSCF": 107,
+      "per_variant": {
+        "A": 35,
+        "B": 40,
+        "double": 16,
+        "half": 16
+      },
+      "regular_LSFD": 214,
+      "test": 19
+    },
+    {
+      "files": {
+        "T20.json": "a8b7b2a929cb82e4b9a0819c1dd42d159f80c76a9540ac8d33148fa89788f9f6",
+        "T20.npz": "25911acf43383572be88a1f0e431ccc1da436f61405de1e6f3007f4062d318de",
+        "T20.trace.json.gz": "0144061224266ca2964d1ed9be260eaf100538f02c6901e0e131df9a04846320",
+        "T20.tracks.csv": "5dcf63cb41c617e481bcccf4cbc81e06e26e3c895bb7d80cb241f5d66745a28f"
+      },
+      "network": {
+        "B01_rows": 90,
+        "B2_rows": 372,
+        "C_rows": 180,
+        "Tune0_rows": 180,
+        "W_EBP_active": 90,
+        "Wsingle_rows": 90,
+        "eb_network_rows": 282,
+        "eb_rows": 282,
+        "gamma_active": 282,
+        "gamma_one_inputs": 132,
+        "gamma_partial_inputs": 54,
+        "gamma_zero": 0,
+        "inputs": 186,
+        "logical_B01.s0": 90,
+        "logical_B11.s0": 186,
+        "logical_B11.s1": 96,
+        "logical_SC-Tune.s0": 90,
+        "logical_W-EBP": 90,
+        "logical_Wsingle": 90,
+        "protect_Tune_rows": 90,
+        "protect_rows": 552
+      },
+      "pLSCF": 107,
+      "per_variant": {
+        "A": 35,
+        "B": 40,
+        "double": 16,
+        "half": 16
+      },
+      "regular_LSFD": 214,
+      "test": 20
+    },
+    {
+      "files": {
+        "T21.json": "2b66ca5386aebc8c38894693b9fc1b1bab1f88988a5d246f84a6bc47d1106674",
+        "T21.npz": "23de3d71e8d7a866a01dad31bc4d890e2d32d9e949053ce0569859e47946982e",
+        "T21.trace.json.gz": "b6dd40d4b6ca9bd7bf8be5d875f04bcd041f75c81ad94f3502fb8a23a13099cb",
+        "T21.tracks.csv": "1717e590b3df777045883819c47707acb4c79ddbb348a1c6e3d5a6173f18f2d7"
+      },
+      "network": {
+        "B01_rows": 90,
+        "B2_rows": 335,
+        "C_rows": 180,
+        "Tune0_rows": 180,
+        "W_EBP_active": 89,
+        "Wsingle_rows": 90,
+        "eb_network_rows": 245,
+        "eb_rows": 282,
+        "gamma_active": 245,
+        "gamma_one_inputs": 44,
+        "gamma_partial_inputs": 123,
+        "gamma_zero": 37,
+        "gamma_zero_inputs": 19,
+        "inputs": 186,
+        "logical_B01.s0": 90,
+        "logical_B11.s0": 186,
+        "logical_B11.s1": 96,
+        "logical_SC-Tune.s0": 90,
+        "logical_W-EBP": 90,
+        "logical_Wsingle": 90,
+        "protect_Tune_rows": 90,
+        "protect_rows": 514
+      },
+      "pLSCF": 107,
+      "per_variant": {
+        "A": 35,
+        "B": 40,
+        "double": 16,
+        "half": 16
+      },
+      "regular_LSFD": 214,
+      "test": 21
+    },
+    {
+      "files": {
+        "T22.json": "50d70145be0fdbc2b23117e474896b2a55aab654e40949a28d98245c0b58f507",
+        "T22.npz": "020be8243f7ae4ecc8efa45c4409e0e317b9d9f95fc3903f2a19f99ca9bcdec6",
+        "T22.trace.json.gz": "68a6d9ae6823c8f2b4739b0bd5bf0bedfff65e8a8a7c77e1fd4cba912afb26c4",
+        "T22.tracks.csv": "0783643f10932509e6e8d89b803e00ae96ac46eb7fedfcc949266a862c24d7fe"
+      },
+      "network": {
+        "B01_rows": 90,
+        "B2_rows": 372,
+        "C_rows": 180,
+        "Tune0_rows": 180,
+        "W_EBP_active": 90,
+        "Wsingle_rows": 90,
+        "eb_network_rows": 282,
+        "eb_rows": 282,
+        "gamma_active": 282,
+        "gamma_one_inputs": 135,
+        "gamma_partial_inputs": 51,
+        "gamma_zero": 0,
+        "inputs": 186,
+        "logical_B01.s0": 90,
+        "logical_B11.s0": 186,
+        "logical_B11.s1": 96,
+        "logical_SC-Tune.s0": 90,
+        "logical_W-EBP": 90,
+        "logical_Wsingle": 90,
+        "protect_Tune_rows": 90,
+        "protect_rows": 552
+      },
+      "pLSCF": 107,
+      "per_variant": {
+        "A": 35,
+        "B": 40,
+        "double": 16,
+        "half": 16
+      },
+      "regular_LSFD": 214,
+      "test": 22
+    },
+    {
+      "files": {
+        "T23.json": "165f3e0355831a9efce45c5fa207262babfb318b6377261f29972f1e5077a373",
+        "T23.npz": "8d0ff46a5abcc40ccb195a6d7a64c9fdd90faaeb715e6e0027cce8d0a8195da5",
+        "T23.trace.json.gz": "02e2c48c6eb043d2fe86d0e27f3561e5912abb76100039f5ef23a1552812210b",
+        "T23.tracks.csv": "5c001fd82c90a6034f1d9e370161fdbbb469345f83ceb88773b9db39aaee2169"
+      },
+      "network": {
+        "B01_rows": 90,
+        "B2_rows": 372,
+        "C_rows": 180,
+        "Tune0_rows": 180,
+        "W_EBP_active": 90,
+        "Wsingle_rows": 90,
+        "eb_network_rows": 282,
+        "eb_rows": 282,
+        "gamma_active": 282,
+        "gamma_one_inputs": 126,
+        "gamma_partial_inputs": 60,
+        "gamma_zero": 0,
+        "inputs": 186,
+        "logical_B01.s0": 90,
+        "logical_B11.s0": 186,
+        "logical_B11.s1": 96,
+        "logical_SC-Tune.s0": 90,
+        "logical_W-EBP": 90,
+        "logical_Wsingle": 90,
+        "protect_Tune_rows": 90,
+        "protect_rows": 552
+      },
+      "pLSCF": 107,
+      "per_variant": {
+        "A": 35,
+        "B": 40,
+        "double": 16,
+        "half": 16
+      },
+      "regular_LSFD": 214,
+      "test": 23
+    },
+    {
+      "files": {
+        "T24.json": "310a01f9fa9e424d6456a33a637f2fe066eabf0e2e75ce86b7de5b35bb44d536",
+        "T24.npz": "672bf80405ae2154fd0fda09fce815d52d23b847573acc819dedb672446936af",
+        "T24.trace.json.gz": "27d613c2beb597b1bc521142752241ad110560bc61ddedab70875be12036cd33",
+        "T24.tracks.csv": "407b4cee63ac8bab6ee6956021f265ca8e87dbd8aa8b49f87bc12f6c834823af"
+      },
+      "network": {
+        "B01_rows": 90,
+        "B2_rows": 372,
+        "C_rows": 180,
+        "Tune0_rows": 180,
+        "W_EBP_active": 90,
+        "Wsingle_rows": 90,
+        "eb_network_rows": 282,
+        "eb_rows": 282,
+        "gamma_active": 282,
+        "gamma_one_inputs": 132,
+        "gamma_partial_inputs": 54,
+        "gamma_zero": 0,
+        "inputs": 186,
+        "logical_B01.s0": 90,
+        "logical_B11.s0": 186,
+        "logical_B11.s1": 96,
+        "logical_SC-Tune.s0": 90,
+        "logical_W-EBP": 90,
+        "logical_Wsingle": 90,
+        "protect_Tune_rows": 90,
+        "protect_rows": 552
+      },
+      "pLSCF": 107,
+      "per_variant": {
+        "A": 35,
+        "B": 40,
+        "double": 16,
+        "half": 16
+      },
+      "regular_LSFD": 214,
+      "test": 24
+    },
+    {
+      "files": {
+        "T25.json": "168bbdb3940a321b2040d87c165313912ec53be8cb7b1eb3b88bedf1a6ee3e5e",
+        "T25.npz": "0f6499a1796efb3bb95d024ab25481e1cbaffe65ac317edf6dd2bfd91020e7b4",
+        "T25.trace.json.gz": "8b879eacddbd68b3f3a8964a2b609724f99e52741201c27fefc930bcd25bc3e9",
+        "T25.tracks.csv": "ee39708e593dc604300d20b5cfb95f6e81a58fa66a044feb4bb8c7bc25dfbd9d"
+      },
+      "network": {
+        "B01_rows": 90,
+        "B2_rows": 340,
+        "C_rows": 180,
+        "Tune0_rows": 180,
+        "W_EBP_active": 90,
+        "Wsingle_rows": 90,
+        "eb_network_rows": 250,
+        "eb_rows": 282,
+        "gamma_active": 250,
+        "gamma_one_inputs": 49,
+        "gamma_partial_inputs": 121,
+        "gamma_zero": 32,
+        "gamma_zero_inputs": 16,
+        "inputs": 186,
+        "logical_B01.s0": 90,
+        "logical_B11.s0": 186,
+        "logical_B11.s1": 96,
+        "logical_SC-Tune.s0": 90,
+        "logical_W-EBP": 90,
+        "logical_Wsingle": 90,
+        "protect_Tune_rows": 90,
+        "protect_rows": 520
+      },
+      "pLSCF": 107,
+      "per_variant": {
+        "A": 35,
+        "B": 40,
+        "double": 16,
+        "half": 16
+      },
+      "regular_LSFD": 214,
+      "test": 25
+    },
+    {
+      "files": {
+        "T26.json": "af1be5df36b6e838a049b62be0ce3f416b56c97e876a5221d8dce676d199f7b5",
+        "T26.npz": "32a1f72d2c63857ea45e70319c3745fe20ae33831593aed087e64a248693500d",
+        "T26.trace.json.gz": "89b8d0a659a2e3c8880707732a0068b62d5e38ed14388272edd3ce2514c6f374",
+        "T26.tracks.csv": "3aebcbc937972ec795f05d93d03688e941c10966528af5890bb31ccbc7ee4252"
+      },
+      "network": {
+        "B01_rows": 90,
+        "B2_rows": 372,
+        "C_rows": 180,
+        "Tune0_rows": 180,
+        "W_EBP_active": 90,
+        "Wsingle_rows": 90,
+        "eb_network_rows": 282,
+        "eb_rows": 282,
+        "gamma_active": 282,
+        "gamma_one_inputs": 131,
+        "gamma_partial_inputs": 55,
+        "gamma_zero": 0,
+        "inputs": 186,
+        "logical_B01.s0": 90,
+        "logical_B11.s0": 186,
+        "logical_B11.s1": 96,
+        "logical_SC-Tune.s0": 90,
+        "logical_W-EBP": 90,
+        "logical_Wsingle": 90,
+        "protect_Tune_rows": 90,
+        "protect_rows": 552
+      },
+      "pLSCF": 107,
+      "per_variant": {
+        "A": 35,
+        "B": 40,
+        "double": 16,
+        "half": 16
+      },
+      "regular_LSFD": 214,
+      "test": 26
+    },
+    {
+      "files": {
+        "T27.json": "6f87349a4a663e6837d28da8330975733301a26964dd2a9274b4f3521c7dc330",
+        "T27.npz": "75ee0851e5cc2b1b58b73d4847b0dc3c669de149dbe5bb3c1c06f5fc2ed9e0d3",
+        "T27.trace.json.gz": "ed7a6cef219c3743525170621f93168ea1a928e1e75d08bb886aaa7d993b4545",
+        "T27.tracks.csv": "09dc1c873ff74d0e0caf2620ba445a8317e3377035d81b77abe22ec0ce42a381"
+      },
+      "network": {
+        "B01_rows": 90,
+        "B2_rows": 372,
+        "C_rows": 180,
+        "Tune0_rows": 180,
+        "W_EBP_active": 90,
+        "Wsingle_rows": 90,
+        "eb_network_rows": 282,
+        "eb_rows": 282,
+        "gamma_active": 282,
+        "gamma_one_inputs": 125,
+        "gamma_partial_inputs": 61,
+        "gamma_zero": 0,
+        "inputs": 186,
+        "logical_B01.s0": 90,
+        "logical_B11.s0": 186,
+        "logical_B11.s1": 96,
+        "logical_SC-Tune.s0": 90,
+        "logical_W-EBP": 90,
+        "logical_Wsingle": 90,
+        "protect_Tune_rows": 90,
+        "protect_rows": 552
+      },
+      "pLSCF": 107,
+      "per_variant": {
+        "A": 35,
+        "B": 40,
+        "double": 16,
+        "half": 16
+      },
+      "regular_LSFD": 214,
+      "test": 27
+    },
+    {
+      "files": {
+        "T28.json": "4ce10e9051a6676883557220b1d68461ce6bb501dca7cb1d781e649f03db8ac6",
+        "T28.npz": "125b0fc48fac3a7eebbb89a44f3a1f341a12fbfef8898aa723b45f1c0d7b15c0",
+        "T28.trace.json.gz": "20eeb68afca064c9b8df38845043fa5957a6557c064370ab411b481a1d60800b",
+        "T28.tracks.csv": "43ff678144531d243a0ab1efca9f51325838385d1647bd1192a7a23e1156eead"
+      },
+      "network": {
+        "B01_rows": 90,
+        "B2_rows": 372,
+        "C_rows": 180,
+        "Tune0_rows": 180,
+        "W_EBP_active": 90,
+        "Wsingle_rows": 90,
+        "eb_network_rows": 282,
+        "eb_rows": 282,
+        "gamma_active": 282,
+        "gamma_one_inputs": 115,
+        "gamma_partial_inputs": 71,
+        "gamma_zero": 0,
+        "inputs": 186,
+        "logical_B01.s0": 90,
+        "logical_B11.s0": 186,
+        "logical_B11.s1": 96,
+        "logical_SC-Tune.s0": 90,
+        "logical_W-EBP": 90,
+        "logical_Wsingle": 90,
+        "protect_Tune_rows": 90,
+        "protect_rows": 552
+      },
+      "pLSCF": 107,
+      "per_variant": {
+        "A": 35,
+        "B": 40,
+        "double": 16,
+        "half": 16
+      },
+      "regular_LSFD": 214,
+      "test": 28
+    },
+    {
+      "files": {
+        "T29.json": "9a2043a6e890151ae377249bbc28a7cbb90dd0660738e9b4e7667f36364ff0cf",
+        "T29.npz": "8eb2a6e42ab6298ab4b04bb1637e12374a6701440b430cd45246ce2176cd6a36",
+        "T29.trace.json.gz": "84868f885dfa72325294e963c9af6fb74770215c84d69c28ffabbc46afacd1ca",
+        "T29.tracks.csv": "1cb748c8c90ed3a406d9d198922bb31cf31d12a364fef0392e894bd2b4723d2d"
+      },
+      "network": {
+        "B01_rows": 90,
+        "B2_rows": 372,
+        "C_rows": 180,
+        "Tune0_rows": 180,
+        "W_EBP_active": 90,
+        "Wsingle_rows": 90,
+        "eb_network_rows": 282,
+        "eb_rows": 282,
+        "gamma_active": 282,
+        "gamma_one_inputs": 121,
+        "gamma_partial_inputs": 65,
+        "gamma_zero": 0,
+        "inputs": 186,
+        "logical_B01.s0": 90,
+        "logical_B11.s0": 186,
+        "logical_B11.s1": 96,
+        "logical_SC-Tune.s0": 90,
+        "logical_W-EBP": 90,
+        "logical_Wsingle": 90,
+        "protect_Tune_rows": 90,
+        "protect_rows": 552
+      },
+      "pLSCF": 107,
+      "per_variant": {
+        "A": 35,
+        "B": 40,
+        "double": 16,
+        "half": 16
+      },
+      "regular_LSFD": 214,
+      "test": 29
+    },
+    {
+      "files": {
+        "T30.json": "d72fac4f4b746402a02c859059d654760612a185a1df683a226451f5bc052bb2",
+        "T30.npz": "d7d72d8d7628439db38d16fec25eb66130c8badfa5fc2101ce76e22127e943ae",
+        "T30.trace.json.gz": "1433de0a74d7b5cd9db0cd7d89762e2d426553b6ea10868f9efd520de55b9b01",
+        "T30.tracks.csv": "21758c87906ad29c5d28aa9b745db877405dc5272fb08685b952016c607aa8ed"
+      },
+      "network": {
+        "B01_rows": 90,
+        "B2_rows": 372,
+        "C_rows": 180,
+        "Tune0_rows": 180,
+        "W_EBP_active": 90,
+        "Wsingle_rows": 90,
+        "eb_network_rows": 282,
+        "eb_rows": 282,
+        "gamma_active": 282,
+        "gamma_one_inputs": 138,
+        "gamma_partial_inputs": 48,
+        "gamma_zero": 0,
+        "inputs": 186,
+        "logical_B01.s0": 90,
+        "logical_B11.s0": 186,
+        "logical_B11.s1": 96,
+        "logical_SC-Tune.s0": 90,
+        "logical_W-EBP": 90,
+        "logical_Wsingle": 90,
+        "protect_Tune_rows": 90,
+        "protect_rows": 552
+      },
+      "pLSCF": 107,
+      "per_variant": {
+        "A": 35,
+        "B": 40,
+        "double": 16,
+        "half": 16
+      },
+      "regular_LSFD": 214,
+      "test": 30
+    },
+    {
+      "files": {
+        "T31.json": "f027e075bca4d17b41536922664f7f6fe78c848273aff8f8dcd00ca30c005140",
+        "T31.npz": "474a183901dee85464036cedd5e145fd8cdf54afc4fb8499adf97d9d71f95185",
+        "T31.trace.json.gz": "ac0a0304ee0471706a71950daf59728e5bb03b9183fcd6d02688debff62a4d74",
+        "T31.tracks.csv": "c1bcb44e5a01d4420289d3622d4a9e96ee7dec77e615c016a08fdf92d3679fa0"
+      },
+      "network": {
+        "B01_rows": 90,
+        "B2_rows": 372,
+        "C_rows": 180,
+        "Tune0_rows": 180,
+        "W_EBP_active": 90,
+        "Wsingle_rows": 90,
+        "eb_network_rows": 282,
+        "eb_rows": 282,
+        "gamma_active": 282,
+        "gamma_one_inputs": 111,
+        "gamma_partial_inputs": 75,
+        "gamma_zero": 0,
+        "inputs": 186,
+        "logical_B01.s0": 90,
+        "logical_B11.s0": 186,
+        "logical_B11.s1": 96,
+        "logical_SC-Tune.s0": 90,
+        "logical_W-EBP": 90,
+        "logical_Wsingle": 90,
+        "protect_Tune_rows": 90,
+        "protect_rows": 552
+      },
+      "pLSCF": 107,
+      "per_variant": {
+        "A": 35,
+        "B": 40,
+        "double": 16,
+        "half": 16
+      },
+      "regular_LSFD": 214,
+      "test": 31
+    },
+    {
+      "files": {
+        "T32.json": "fc282259809cf3df60a3c5c78e927ae614c2efdbd47d5e125f02c46b6796f770",
+        "T32.npz": "b1a8a4c5181d4680251c3ff180bce9f4d1608dd58873de11bd68f1cf1dccfb49",
+        "T32.trace.json.gz": "4cf98ab62769092c33abdc434867a2aa2728fd1d993f8b1ba594552e8a73d3e7",
+        "T32.tracks.csv": "3679b5cb85fe893b8681276188ae0d2db5236229ed92bddcc2db39b796fd5c4d"
+      },
+      "network": {
+        "B01_rows": 90,
+        "B2_rows": 372,
+        "C_rows": 180,
+        "Tune0_rows": 180,
+        "W_EBP_active": 90,
+        "Wsingle_rows": 90,
+        "eb_network_rows": 282,
+        "eb_rows": 282,
+        "gamma_active": 282,
+        "gamma_one_inputs": 111,
+        "gamma_partial_inputs": 75,
+        "gamma_zero": 0,
+        "inputs": 186,
+        "logical_B01.s0": 90,
+        "logical_B11.s0": 186,
+        "logical_B11.s1": 96,
+        "logical_SC-Tune.s0": 90,
+        "logical_W-EBP": 90,
+        "logical_Wsingle": 90,
+        "protect_Tune_rows": 90,
+        "protect_rows": 552
+      },
+      "pLSCF": 107,
+      "per_variant": {
+        "A": 35,
+        "B": 40,
+        "double": 16,
+        "half": 16
+      },
+      "regular_LSFD": 214,
+      "test": 32
+    }
+  ],
+  "scores": [
+    {
+      "files": {
+        "T01.json": "f9a41f04245482aec2fae28bbf66a0e5eedaac724ca81ecdf82bb1174d417fd5",
+        "T01.npz": "3d68ee9bef174d83978fe34db5c1519ca7971ef4ed5db97b2373d5169118c3a8"
+      },
+      "fixed_LSFD": 1645,
+      "fixed_pairs": 94,
+      "free_events": 214,
+      "metric_checks": 214,
+      "pLSCF": 0,
+      "test": 1,
+      "transitions": 2140
+    },
+    {
+      "files": {
+        "T02.json": "79d183c93fd1aafe6b3b67e2e67c7f29f4c0a35a2fdaa023d030e92a09013346",
+        "T02.npz": "fc00229491dce1c56a945c2ac3cbbc53d7bec8ccfa4ff900d3a2546cfdac447a"
+      },
+      "fixed_LSFD": 1645,
+      "fixed_pairs": 94,
+      "free_events": 214,
+      "metric_checks": 214,
+      "pLSCF": 0,
+      "test": 2,
+      "transitions": 2140
+    },
+    {
+      "files": {
+        "T03.json": "db185b985342f43761e3f94dc265a2549b2efeaea8a83ee6e40e078e19c2c3c0",
+        "T03.npz": "443aa29027b0bc911aaf05557cbc8d7d5a2542add3afb116d9643f3c817b4af0"
+      },
+      "fixed_LSFD": 1645,
+      "fixed_pairs": 94,
+      "free_events": 214,
+      "metric_checks": 214,
+      "pLSCF": 0,
+      "test": 3,
+      "transitions": 2140
+    },
+    {
+      "files": {
+        "T04.json": "284764a5a1dc0544d236ee1d0a7e803334f6d463f7712dd9362c53dff341b470",
+        "T04.npz": "4be0f71b025e2cb805b16f9ac5574843a1d5b9277ce0f14178d2257ba3cab059"
+      },
+      "fixed_LSFD": 1645,
+      "fixed_pairs": 94,
+      "free_events": 214,
+      "metric_checks": 214,
+      "pLSCF": 0,
+      "test": 4,
+      "transitions": 2140
+    },
+    {
+      "files": {
+        "T05.json": "b3ff2f410d2a4e282698cf69bd5cc86d8576e86599a3b6ac0929d19361f567b7",
+        "T05.npz": "d4f5ff0a63cbdfef90b1de67fcf433bbe12740dd1c605e79dd0acad994795660"
+      },
+      "fixed_LSFD": 1645,
+      "fixed_pairs": 94,
+      "free_events": 214,
+      "metric_checks": 214,
+      "pLSCF": 0,
+      "test": 5,
+      "transitions": 2140
+    },
+    {
+      "files": {
+        "T06.json": "2cb114c8d543cbeaa60df0e9082fe3ccd949de38fd0b2c51d4863d2d537ef6fb",
+        "T06.npz": "094c60d70b1123c70352e4fe6b153b0be7b08ff034d8974ef07ea70784f7bff4"
+      },
+      "fixed_LSFD": 1645,
+      "fixed_pairs": 94,
+      "free_events": 214,
+      "metric_checks": 214,
+      "pLSCF": 0,
+      "test": 6,
+      "transitions": 2140
+    },
+    {
+      "files": {
+        "T07.json": "98bfc8508119b994f6d181990a4167e1114924682e94c70026854cddfa63cca7",
+        "T07.npz": "9acbcbc29a181011704a26416ac54c8de2b4911a4c4f910485cfb2a217e3cc33"
+      },
+      "fixed_LSFD": 1645,
+      "fixed_pairs": 94,
+      "free_events": 214,
+      "metric_checks": 214,
+      "pLSCF": 0,
+      "test": 7,
+      "transitions": 2140
+    },
+    {
+      "files": {
+        "T08.json": "2f67a5de46147ebe5f2e66c7e6fbf994c92e286789cee521d7b82516be8b3c42",
+        "T08.npz": "47bcf53d27cf6aa673cd67d76dd8ec1134e119abb58561ee9b03398a8a443935"
+      },
+      "fixed_LSFD": 1645,
+      "fixed_pairs": 94,
+      "free_events": 214,
+      "metric_checks": 214,
+      "pLSCF": 0,
+      "test": 8,
+      "transitions": 2140
+    },
+    {
+      "files": {
+        "T09.json": "ee874454a200c1b3b732ebe857d4a80db7cbc8f0a0d58cb5329382447d350795",
+        "T09.npz": "eeb6f70d3cef7331706ef9c7cc40e3af3b6ad4dda841f35ca2cf1c166eefe928"
+      },
+      "fixed_LSFD": 1645,
+      "fixed_pairs": 94,
+      "free_events": 214,
+      "metric_checks": 214,
+      "pLSCF": 0,
+      "test": 9,
+      "transitions": 2140
+    },
+    {
+      "files": {
+        "T10.json": "216cc00080b4830d42164242027ffb79a9612b65e34642a29a8a79605a3fcc6c",
+        "T10.npz": "50e0005c9f51bba12529a8fdf2a650635e621ac50df58646a2a1a57e9e531b13"
+      },
+      "fixed_LSFD": 1645,
+      "fixed_pairs": 94,
+      "free_events": 214,
+      "metric_checks": 214,
+      "pLSCF": 0,
+      "test": 10,
+      "transitions": 2140
+    },
+    {
+      "files": {
+        "T11.json": "546f0715017e86711a9bdec42fb10d033c23c6dc3cdc37b222cafc80f84e4b79",
+        "T11.npz": "813df1477c23f020a08fd9c09ed348ca4a0247e31ef5a6e9baf2260eda68b197"
+      },
+      "fixed_LSFD": 1645,
+      "fixed_pairs": 94,
+      "free_events": 214,
+      "metric_checks": 214,
+      "pLSCF": 0,
+      "test": 11,
+      "transitions": 2140
+    },
+    {
+      "files": {
+        "T12.json": "94ff23e04c7651fc97be857b84a43ab4e71b4a6b14da61249b81ca1db89c518f",
+        "T12.npz": "cf38c3ae39c90a6251c390580fd23bb5135be6a546996b01cd4f16b5dc062e76"
+      },
+      "fixed_LSFD": 1645,
+      "fixed_pairs": 94,
+      "free_events": 214,
+      "metric_checks": 214,
+      "pLSCF": 0,
+      "test": 12,
+      "transitions": 2140
+    },
+    {
+      "files": {
+        "T13.json": "4879f8d2b97de1cac0b1055580a6dad7cb83ad5970240df901f9bd1c78276a12",
+        "T13.npz": "03e7c97163c71ed6a49ce0b3fcab342cb691d373b0470b03a18930ab382d3425"
+      },
+      "fixed_LSFD": 1645,
+      "fixed_pairs": 94,
+      "free_events": 214,
+      "metric_checks": 214,
+      "pLSCF": 0,
+      "test": 13,
+      "transitions": 2140
+    },
+    {
+      "files": {
+        "T14.json": "57f497385dec5f59667b50f0b22f47fba1d63677924230d73fe4793eb5354ef4",
+        "T14.npz": "b1eee1985fdec3d53708946c5594e9a1ee4708317b3f8177fe9dd86e1b812ddc"
+      },
+      "fixed_LSFD": 1645,
+      "fixed_pairs": 94,
+      "free_events": 214,
+      "metric_checks": 214,
+      "pLSCF": 0,
+      "test": 14,
+      "transitions": 2140
+    },
+    {
+      "files": {
+        "T15.json": "d0b40dc5a81be6219d1710a4d4d14e1466a2d98a19126f0761f5e90f74170978",
+        "T15.npz": "bd93683043633ee767552c44cf9440dde013a5909ed9076784c81805dba4efea"
+      },
+      "fixed_LSFD": 1645,
+      "fixed_pairs": 94,
+      "free_events": 214,
+      "metric_checks": 214,
+      "pLSCF": 0,
+      "test": 15,
+      "transitions": 2140
+    },
+    {
+      "files": {
+        "T16.json": "2f46f1789c8044bce1b7cb783c9aeb170790374ea2049d4cde417837f04fbcd5",
+        "T16.npz": "b71c875dde5d43b98487900080d8135173a0f84e9c7b4f5d1c23f7f78a700d04"
+      },
+      "fixed_LSFD": 1645,
+      "fixed_pairs": 94,
+      "free_events": 214,
+      "metric_checks": 214,
+      "pLSCF": 0,
+      "test": 16,
+      "transitions": 2140
+    },
+    {
+      "files": {
+        "T17.json": "e234b5c1264ce5ee31188295fed960044cd00a0565318aa6a2aa112454b8ac9a",
+        "T17.npz": "a22dae47da8d3d4bfd6aba8a9b4baacc80d1d13ebc9b7c0f2bc058c84dd1b370"
+      },
+      "fixed_LSFD": 1645,
+      "fixed_pairs": 94,
+      "free_events": 214,
+      "metric_checks": 214,
+      "pLSCF": 0,
+      "test": 17,
+      "transitions": 2140
+    },
+    {
+      "files": {
+        "T18.json": "24f35adf8156529265572775d0efced5e404e989b25847e32803e2cd10114370",
+        "T18.npz": "b9096314a1888231083fb9341e6c173df8fda3c9afa5d16c04e5e63a1e895fd0"
+      },
+      "fixed_LSFD": 1645,
+      "fixed_pairs": 94,
+      "free_events": 214,
+      "metric_checks": 214,
+      "pLSCF": 0,
+      "test": 18,
+      "transitions": 2140
+    },
+    {
+      "files": {
+        "T19.json": "c2b110c2c8194b64e92dd0c990d7ba68eed60b669dd2d08f089ba3f11c3b41fc",
+        "T19.npz": "6da81e9d11baf2140aa78274fdaccefede72d85ea218ee23c04e60bcc4aba0f5"
+      },
+      "fixed_LSFD": 1645,
+      "fixed_pairs": 94,
+      "free_events": 214,
+      "metric_checks": 214,
+      "pLSCF": 0,
+      "test": 19,
+      "transitions": 2140
+    },
+    {
+      "files": {
+        "T20.json": "d42a3bb9efcbb91c89539cb9ffc984be067e233cfee3a6185fc88139b98cce9b",
+        "T20.npz": "1052117142486b8f9e181d52f98031649554a4f3a87a9845e4c5a011ae4d686e"
+      },
+      "fixed_LSFD": 1645,
+      "fixed_pairs": 94,
+      "free_events": 214,
+      "metric_checks": 214,
+      "pLSCF": 0,
+      "test": 20,
+      "transitions": 2140
+    },
+    {
+      "files": {
+        "T21.json": "87076a2ea09eee28b76d84632a7ec0cccf16b31206d0f92e67d3c4c55c78bc3c",
+        "T21.npz": "df4249d9c701efa8ae3d1912be0ea1158eb0771f3902a3603ed05733730394a4"
+      },
+      "fixed_LSFD": 1645,
+      "fixed_pairs": 94,
+      "free_events": 214,
+      "metric_checks": 214,
+      "pLSCF": 0,
+      "test": 21,
+      "transitions": 2140
+    },
+    {
+      "files": {
+        "T22.json": "f830db326d63264fe4c1c956ca54fbbb6085277835f2b82cea220b064cb626d6",
+        "T22.npz": "c7729f33204f73b625c25acedb695b2487edfc48c60e684e746d44780b5bf07b"
+      },
+      "fixed_LSFD": 1645,
+      "fixed_pairs": 94,
+      "free_events": 214,
+      "metric_checks": 214,
+      "pLSCF": 0,
+      "test": 22,
+      "transitions": 2140
+    },
+    {
+      "files": {
+        "T23.json": "a1c87d16965a42ff6206f45a1d16b89313c803ccd6016c722171924fa2c9748c",
+        "T23.npz": "ccdf6c18930a1b1c105efbfc07ce6ee15b2dbf697af9fd3da40f89b20a7ce3be"
+      },
+      "fixed_LSFD": 1645,
+      "fixed_pairs": 94,
+      "free_events": 214,
+      "metric_checks": 214,
+      "pLSCF": 0,
+      "test": 23,
+      "transitions": 2140
+    },
+    {
+      "files": {
+        "T24.json": "d7320629fe979f04968d6d0cdeddbc9334e2c50e5c5cd9c9299531f64bf598c6",
+        "T24.npz": "424df322bde1472b64bc4a32ca5f2ba68b7a3cb61c11bb0a1623472ab430f609"
+      },
+      "fixed_LSFD": 1645,
+      "fixed_pairs": 94,
+      "free_events": 214,
+      "metric_checks": 214,
+      "pLSCF": 0,
+      "test": 24,
+      "transitions": 2140
+    },
+    {
+      "files": {
+        "T25.json": "c57aea6dda4fb67a71a8831c428d1749e408e67273657a568e47d9a3c99f8825",
+        "T25.npz": "bef63110dc742e68b02f65601aacff4a2251aa4481d9a8b8a4e37bcd4161e4a3"
+      },
+      "fixed_LSFD": 1645,
+      "fixed_pairs": 94,
+      "free_events": 214,
+      "metric_checks": 214,
+      "pLSCF": 0,
+      "test": 25,
+      "transitions": 2140
+    },
+    {
+      "files": {
+        "T26.json": "ea092dd28b9d0750e80bd1c2788f6155a7648525961f0c8b9ff8dc9ab542efa1",
+        "T26.npz": "4fa8b499330286a531d90b33d3e81da997a1ae3f57e0a3073bd36786aaf9547c"
+      },
+      "fixed_LSFD": 1645,
+      "fixed_pairs": 94,
+      "free_events": 214,
+      "metric_checks": 214,
+      "pLSCF": 0,
+      "test": 26,
+      "transitions": 2140
+    },
+    {
+      "files": {
+        "T27.json": "4f2a058d8910178cea2428e63408f2d750b8f9dd039b84754a29f4197b73701b",
+        "T27.npz": "5419e668d1e5f3a9b5732c04b3d1214aed430d848fef5a95466f3ddb884dc7c7"
+      },
+      "fixed_LSFD": 1645,
+      "fixed_pairs": 94,
+      "free_events": 214,
+      "metric_checks": 214,
+      "pLSCF": 0,
+      "test": 27,
+      "transitions": 2140
+    },
+    {
+      "files": {
+        "T28.json": "eeed0d691f45e977f58ee1898a7d4e7295049281b6708759bb3e6f6390c637b0",
+        "T28.npz": "d67ba6b864f48d5f1a14ac9fdd24595390b51a5fc4917a3e9b6e97848ce6b728"
+      },
+      "fixed_LSFD": 1645,
+      "fixed_pairs": 94,
+      "free_events": 214,
+      "metric_checks": 214,
+      "pLSCF": 0,
+      "test": 28,
+      "transitions": 2140
+    },
+    {
+      "files": {
+        "T29.json": "21072970cd5a6b9e9d870b55b8cf6b99505db72d49cc007bd12f36adfaa038dd",
+        "T29.npz": "2fa84b737b1dc084ea3389e2a2143a33a4b442a8106ff4d20deccf2477e50dcc"
+      },
+      "fixed_LSFD": 1645,
+      "fixed_pairs": 94,
+      "free_events": 214,
+      "metric_checks": 214,
+      "pLSCF": 0,
+      "test": 29,
+      "transitions": 2140
+    },
+    {
+      "files": {
+        "T30.json": "eff55d30c9e8c3a31e3d1339ae5b62939b6ffdd87a8e9a131e76c96ed7a7b33a",
+        "T30.npz": "49548a5286cb9a730f4d3abc9ba9372c6372a9d64f560015664de670c2daa443"
+      },
+      "fixed_LSFD": 1645,
+      "fixed_pairs": 94,
+      "free_events": 214,
+      "metric_checks": 214,
+      "pLSCF": 0,
+      "test": 30,
+      "transitions": 2140
+    },
+    {
+      "files": {
+        "T31.json": "bcd128ec5ebb132bb446066838468e85ca621926daa70de528c64e136a7595ad",
+        "T31.npz": "6428f30c099bd36458f0ac6859b4e4d3693b0dfda9416e65317eb831c4f726cb"
+      },
+      "fixed_LSFD": 1645,
+      "fixed_pairs": 94,
+      "free_events": 214,
+      "metric_checks": 214,
+      "pLSCF": 0,
+      "test": 31,
+      "transitions": 2140
+    },
+    {
+      "files": {
+        "T32.json": "f57bb1b45952062ec5da342852f1a7f670ab4fd102349e052de6f7c6cfdc014d",
+        "T32.npz": "1676d41dac59667569df0460e0eb1d158c8aa900d5352184b47ae26215adba9a"
+      },
+      "fixed_LSFD": 1645,
+      "fixed_pairs": 94,
+      "free_events": 214,
+      "metric_checks": 214,
+      "pLSCF": 0,
+      "test": 32,
+      "transitions": 2140
+    }
+  ],
+  "signals": {
+    "fits/T01.telemetry.csv": "26285db978eda0c0ab69def7e888ef3011bf7490c067f739f9e0efcd781e6678",
+    "fits/T02.telemetry.csv": "38d80462f65a122e7b9efbf868844c893404da11d24bca7bff8b884a19d926b1",
+    "fits/T03.telemetry.csv": "6e1427aede76e5473b1852acdf37fb051407441f7afc4b61c3d66ab1ca05333d",
+    "fits/T04.telemetry.csv": "0e2f69cffee9051dc07eff93b2eeb62231e20dab36d7ff83beb14bc5c06797e4",
+    "fits/T05.telemetry.csv": "25b9751ea370752f34e8aba72af8a8e1e6865060540ecbd2da6e112d3333bb30",
+    "fits/T06.telemetry.csv": "bad5f647c0a6544306c0cf5b7db1cd53a4a37c49ff865536bead340b87afa03d",
+    "fits/T07.telemetry.csv": "4cb4c527fa7891d88dbeb80bbc1c4ca48fefe190ede1fcf56cf9dcc07ce8e374",
+    "fits/T08.telemetry.csv": "4eb69552613c423a958c04ae05958ef7d5200d577e1ef1bda45e9662039132f1",
+    "fits/T09.telemetry.csv": "0373af214979ca88e23672fda4b341431f708f6528a903dc65eeb95297e2eaaa",
+    "fits/T10.telemetry.csv": "611dfa45d48e05aa71f58168dfc5acf6531e2dde80df6477eee6ad678ee51ede",
+    "fits/T11.telemetry.csv": "478d71e500a07d35d71e7e2d599100ba8f30503dd92c1f85bde3685c6bf34e52",
+    "fits/T12.telemetry.csv": "86ae187d3dd3560e047c70bf7b1eca282ffee7da56517f6edd56fa4356f00f7e",
+    "fits/T13.telemetry.csv": "c09dbbab958071acdc2d6edb2ac47652029dfcbc4448592e0b213cf4726402b2",
+    "fits/T14.telemetry.csv": "20de4f31420c5f0f98bc1aacafe7acdc3c8588deabeb91f83ef43145d55ce669",
+    "fits/T15.telemetry.csv": "7e87e3636afd16963b6ca8f9e8aa64d0d809c1610f0960a24070cf072edf008c",
+    "fits/T16.telemetry.csv": "8901811937d9892c04bb9cecadd118cc5585ed1e5434a4402544f9e7bb72d7bb",
+    "fits/T17.telemetry.csv": "3d67d38f460973f2a2d7bbd346fdc723668488f315c4e98956b7636165e9e083",
+    "fits/T18.telemetry.csv": "feeb193052fc2fd300c93aa16170affdf4a8d6f8bcd820fbe32c7f5d71721251",
+    "fits/T19.telemetry.csv": "f50615d7a9cef1972a8da04570b7b5c5e4ce8403bab3fef7662641fbb22e96c3",
+    "fits/T20.telemetry.csv": "c357bf794ec1d3151eac348222cc05e07fe59824834c6d1a24c0c23f58b5ad6a",
+    "fits/T21.telemetry.csv": "064105fbfb042169fbf300c1227ccbe7ccdc8581af982069d446ce33dda5ca9d",
+    "fits/T22.telemetry.csv": "b2644ab78f912845cae026f88647bbba120d8bf702ea227cd0bef49442d6e62b",
+    "fits/T23.telemetry.csv": "7fceb9eefaad413981b7e6c9a58e47763ca951dde5dda2e6fb33208898f2a451",
+    "fits/T24.telemetry.csv": "64b05a8432f8a5514903838054325e302c86e1f1dab1adf41903484a985fd138",
+    "fits/T25.telemetry.csv": "273a28135685b2b62718e480b88924bff9a177db82694f1270efbca7eeaf7f44",
+    "fits/T26.telemetry.csv": "06be9648ecf54e2a51768383b6025fa9f29821e65781bd123702b1ded517df53",
+    "fits/T27.telemetry.csv": "df7b0ff70a568ad898deb7ea22437c563f48fbbf8504cf7edc0cc9fbaf7015ca",
+    "fits/T28.telemetry.csv": "38811c9f079f204461509ab272149acfa105dd272651c562edd8294c76612a7e",
+    "fits/T29.telemetry.csv": "0e6128516b58698b4f23d6cfffc7d601766204e79df521fed53dc3a28cc4f185",
+    "fits/T30.telemetry.csv": "31ee241949b07068b5e27b25aa8fd16e91881a94d04035f775ebeb3babcf5661",
+    "fits/T31.telemetry.csv": "48221b32c77a84000358c44d3d74f09f6af3c9835d67514d667b98204980cc32",
+    "fits/T32.telemetry.csv": "7b98ed996e7d43e1df0119825463bf59edd7fb10889196f07aa231a5fc20da2f",
+    "signals/T01.npz": "c51a0a9c497b39280cdd9ed10648227c24ac108cbde8f1fb10fb803feb5ef530",
+    "signals/T02.npz": "48e7a756a9c56fa05f0e8385a5a54545d2298258719e2b1308b442018adcd20f",
+    "signals/T03.npz": "4d4a4c6aaaadb1241d80e789aa3e8d305efd8072876bf36c310dc2e6d380895c",
+    "signals/T04.npz": "033bf9c3f444551133633e73b397c2359efa585a5124a7ea222b1a75b2da334d",
+    "signals/T05.npz": "4f7353a70a7d79c19b8ef2f93be90fe886c732a1621defff25ddb1d50db86835",
+    "signals/T06.npz": "3007d2f4306f3f288e2f229b405ea2f4059a1a095b2b5386232ce39ff329099b",
+    "signals/T07.npz": "9274cc17f9ec24959b9f72c9f6a1055c1b856f49ac544e84ee55367645466f87",
+    "signals/T08.npz": "57d30d2939e658cbbbe16e1cc23427a751cdbfdde400681b54dddd14121db671",
+    "signals/T09.npz": "ca0deac57c26a05aafc11d464e97ba332cade8976e1dfeba38a52d649e17b2b6",
+    "signals/T10.npz": "3e7e90cd8e9b1b37feb1610831ccbf3c892b7dca13a45e67090ac9e5a334c616",
+    "signals/T11.npz": "9abb6f3d77c758abce7cb3efe518872d6faf0434499adda75194e91d01ce60b2",
+    "signals/T12.npz": "7d5a51d05edc00dd5dd89c98f9d668681a50c84e4ebb15eb29c9d13f496f43ea",
+    "signals/T13.npz": "634b4b755a65665c8ba49a6e237456fac46ba5482a84a3249ceacff0c0076d79",
+    "signals/T14.npz": "42a050e807a17e44b228d0ac90b17471b4f898b79daea956cd06e13d9c548862",
+    "signals/T15.npz": "7e0266df28cbccecd6fb316c9df79f2873ee610772fc9b5cd9016cba3ff84bda",
+    "signals/T16.npz": "c0cf3d5dc94991cafa7183794c170fe782909cb78eb7f262165b068d2b9af1e1",
+    "signals/T17.npz": "0d5ea9fe2972c4618b6a8269bb96589be774653ef149c53117970ffae47e40a6",
+    "signals/T18.npz": "122bc54e7e9d05da28784c09eb00f6878f626060ed4df14fbe76dc27b8b8696c",
+    "signals/T19.npz": "685ae2d87ccc6474bad901a6ea50fb2319ccaa3cf3c3b4ba5d370acc3a4197a9",
+    "signals/T20.npz": "7a040d5daa0cf03dbc47d0327b6f141955c6907363ec012702a5b7e49ccb9d88",
+    "signals/T21.npz": "6f5c2c521a3b434fc8a90384640ec2fa825c4c3ef94359884878278fb7904683",
+    "signals/T22.npz": "9b2551e73a047b143f9f657973f6acd58344bc6eaabe881d673e9eafad1d619b",
+    "signals/T23.npz": "ce1f913fd78916b46c913ac5374366811132be9e6ae9770e6c98bc1e89e26bf8",
+    "signals/T24.npz": "d7cbc13d64bdda02bdb37f83a921781571196be9d86772520ad5a56658a4429a",
+    "signals/T25.npz": "9dd3b95c81fa08f58363b436b29378d667908e336c6b70168bcda6490f4da112",
+    "signals/T26.npz": "b786551b9e82b1346cd5733c4e6a2a5e345b798aaea0639a7ff329851ae01177",
+    "signals/T27.npz": "126b383d91bad0f338d3dba9d36f3a76b8900536eecd9503dce6558133668f94",
+    "signals/T28.npz": "df3187e7b4e4bd9cf1fa492c0ef34c5d52d18833dd42ea03c91d1025fa00c823",
+    "signals/T29.npz": "a91dc647443aa8ee29c50229465bdf060c8536f19e187d42f1087360cbdd7265",
+    "signals/T30.npz": "a50f5eab5b1932f6bdb078039b28968fb390edc3c031ffe3a622c929a7ded462",
+    "signals/T31.npz": "615260d377a957c251806d033a329b9ec79064b8f372e79d18978c9cfc37ee15",
+    "signals/T32.npz": "e0231903817fd5369ceac1dafcce1497a0c565c727b94351faecf7b18724d6af"
+  }
+}

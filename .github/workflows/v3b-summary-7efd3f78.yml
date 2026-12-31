@@ -1,0 +1,56 @@
+name: V3b independent native PSD summary
+on:
+  push:
+    branches: [main]
+    paths:
+      - teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/validation_runs/v3b_7efd3f78_20270101/decision.json
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: Verify V3b grouped results and seal
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    env:
+      A: teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/validation_runs/v3b_7efd3f78_20270101
+      OPENBLAS_NUM_THREADS: "1"
+      OMP_NUM_THREADS: "1"
+      PYTHONDONTWRITEBYTECODE: "1"
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/validation_runs/v3b_7efd3f78_20270101/
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/post_v1_roadmap_20261231/
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/validation_plan_20261231/
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/validation_runs/v01_d38d028d_20261231/SEAL.json
+            /teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/eth_multi_sensor/results/hit_segmentation.csv
+            /.github/workflows/v3b-summary-7efd3f78.yml
+      - name: Check the clean published commit
+        run: |
+          git pull --ff-only origin main
+          test "$(git rev-parse HEAD)" = "$GITHUB_SHA"
+          test -z "$(git status --porcelain)"
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Independently reconstruct grouped estimates and paired intervals
+        run: |
+          python -m pip install -q numpy==2.2.6
+          python -B "$A/verify_delivery.py"
+          test -z "$(git status --porcelain)"
+      - name: Preserve a technical hold if verification fails
+        if: failure()
+        run: |
+          if [ ! -f "$A/HOLD.json" ]; then
+            mkdir -p "$A"
+            printf '{"stage":"V3b.ubuntu_summary","sha":"%s","run_id":"%s","error":"See first failing step in Actions","training":0,"third_specimen_sealed":true,"third_specimen_accessed":false}\n' "$GITHUB_SHA" "$GITHUB_RUN_ID" > "$A/HOLD.json"
+          fi
+      - if: failure()
+        uses: actions/upload-artifact@v4
+        with:
+          name: v3b-hold
+          path: teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/validation_runs/v3b_7efd3f78_20270101/HOLD.json
