@@ -270,33 +270,67 @@ def flips(scores, guards):
     return out.sort_values(key)
 
 
+# Applies only to audited cross-CPU replay, not to signal processing or ETH.
+CPU_LIMITS = {'5dB': {'loh_err': 1e-5}, 'guard': {'energy': 1e-6, 'forecast': 1e-3}}
+EXACT = ['f1', 'matched', 'unmatched', 'weak_pct', 'n', 'pass', 'valid',
+         'gamma', 'width_guard_flips', 'pair_id_changes', 'pair_membership_changes', 'hit_changes']
+
+
 def compare(label, archived, replay, keys, metrics):
     a, b = [x.set_index(keys, verify_integrity=True).sort_index() for x in (archived, replay)]
     require(a.index.equals(b.index), (label, 'cell mismatch', len(a), len(b)))
-    check = {}
+    check, failures = {}, []
     for col in metrics:
         require(a[col].isna().equals(b[col].isna()), (label, col, 'missing value mismatch'))
         d = (a[col] - b[col]).abs().dropna()
         require(len(d) and np.isfinite(d).all(), (label, col, 'non-finite'))
-        pos = d.idxmax()
-        check[col] = dict(max_abs=float(d.loc[pos]), worst=[str(v) for v in pos],
-                          archive=float(a.loc[pos,col]), replay=float(b.loc[pos,col]))
-        if col in ('n','valid','pass'):
-            require(d.max() == 0, (label, col, check[col]))
+        def detail(values, limit):
+            pos = values.idxmax()
+            bad = values.ne(0) if not limit else values.ge(limit)
+            report = dict(max_abs=float(values.loc[pos]), worst=[str(v) for v in pos],
+                          archive=float(a.loc[pos,col]), replay=float(b.loc[pos,col]),
+                          tolerance=limit, rule='equal' if not limit else 'strict_lt',
+                          checked=len(values), failures=int(bad.sum()))
+            if bad.any():
+                failures.append((label, col, report))
+            return report
+        if label == 'guard' and col in ('delta','lo','hi'):
+            family = d.index.get_level_values('metric')
+            require(set(family) == {'energy','forecast','weak','f1'}, ('guard metrics', col))
+            by_metric = {m:detail(d[family == m], CPU_LIMITS['guard'].get(m,0))
+                         for m in sorted(set(family))}
+            check[col] = dict(by_metric=by_metric, max_abs=float(d.max()))
         else:
-            require(d.max() < 1e-8, (label, col, check[col]))
+            # All unspecified metrics, counts, gamma summaries and decisions are exact.
+            check[col] = detail(d, CPU_LIMITS.get(label,{}).get(col,0) if label!='guard' else 0)
+    require(not failures, ('cross-CPU replay exceeded approved limits', failures))
     return dict(cells=len(a), fields=check)
 
 
-def reduce(dest):
+def cross_cpu_maxima(history, width, flips):
+    def values(block):
+        return {k: ({m:t['max_abs'] for m,t in v['by_metric'].items()}
+                    if 'by_metric' in v else v['max_abs']) for k,v in history[block]['fields'].items()}
+    changes = {k:sum(int(row[k]) for row in width) for k in PAIR[1:]}
+    require(len(flips)==120 and int(flips.flip.sum())==0 and not any(changes.values()),
+            ('width agreement', changes, int(flips.flip.sum())))
+    return {'5dB':values('main'), 'guard':values('guard'),
+            'gamma':values('gamma'), 'width_guard_flips':int(flips.flip.sum()),
+            'width_pair_checks':changes}
+
+
+def reduce(dest, *, verified_origin=None):
+    # In offline closure the IDs come from the SHA-verified historical manifest.
+    origin = identity() if verified_origin is None else verified_origin
+    require(set(origin) == {'source','run'}, 'origin')
     fuse = read(dest/'alignment.json')
-    require(all(fuse[k] == v for k,v in identity().items()) and fuse['table'] == sha(dest/REPORTS[0]),
+    require(all(fuse[k] == v for k,v in origin.items()) and fuse['table'] == sha(dest/REPORTS[0]),
             'alignment identity')
     scores, gammas, counts = [], [], Counter()
     shards = {}
     for part in SHARDS:
         meta = read(dest/f'width-{part}.json')
-        require(all(meta[k] == v for k,v in identity().items()) and meta['shard'] == part
+        require(all(meta[k] == v for k,v in origin.items()) and meta['shard'] == part
                 and meta['alignment'] == sha(dest/'alignment.json')
                 and meta['weights'] == {m:ev.ck.identity(m) for m in (ev.S0, ev.S1)}, part)
         x = dest/f'width-{part}-scores.csv.gz'
@@ -337,7 +371,9 @@ def reduce(dest):
         guard=compare('guard',old_guard,guards,COND+['method','metric'],['delta','lo','hi','valid','pass']),
         gamma=compare('gamma',old_g[old_g.spectrum.isin(fp.PRIMARY)],cur_g,COND[:-1],
                       ['n','p05','p50','p95','min','max','frac_one','frac_zero']))
-    result = dict(**BOUNDARY, plan=PIN, **identity(), passed=True, gate='V0c/QTF',
+    max_diff = cross_cpu_maxima(history, widths, f)
+    result = dict(**BOUNDARY, plan=PIN, **origin, cross_cpu_max_abs=max_diff,
+       continuous_limits_strict=CPU_LIMITS, exact_fields=EXACT, passed=True, gate='V0c/QTF',
        qtf_only=True, endpoint='outZ', baseline_errors_pp=fuse['errors_pp'],
        baseline_count=18, baseline_counts=fuse['counts'], baseline_hashes=fuse['folds'],
        baseline_environments=fuse['environments'], ledger_sha256=fuse['ledger'],
