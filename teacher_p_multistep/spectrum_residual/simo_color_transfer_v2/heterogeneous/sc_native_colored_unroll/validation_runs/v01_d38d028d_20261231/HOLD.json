@@ -1,0 +1,19 @@
+{
+  "V2_started": false,
+  "V3_started": false,
+  "V4_started": false,
+  "V5_started": false,
+  "error": "('V1 row isolation', 'Raw')",
+  "failed_gate": "V0b.channel",
+  "kind": "RuntimeError",
+  "plan": "d38d028d46479fe63d2c90649469a1200508a432",
+  "stages": [
+    "V0",
+    "V1"
+  ],
+  "strict_single_channel": true,
+  "third_specimen_accessed": false,
+  "third_specimen_sealed": true,
+  "trace": "Traceback (most recent call last):\n  File \"<repo>\\teacher_p_multistep\\spectrum_residual\\simo_color_transfer_v2\\heterogeneous\\sc_native_colored_unroll\\validation_runs\\v01_d38d028d_20261231\\vcommon.py\", line 107, in gate\n    return fn()\n  File \"<repo>\\teacher_p_multistep\\spectrum_residual\\simo_color_transfer_v2\\heterogeneous\\sc_native_colored_unroll\\validation_runs\\v01_d38d028d_20261231\\checks.py\", line 260, in main\n    adapter = dispatch(models)\n  File \"<repo>\\teacher_p_multistep\\spectrum_residual\\simo_color_transfer_v2\\heterogeneous\\sc_native_colored_unroll\\validation_runs\\v01_d38d028d_20261231\\checks.py\", line 219, in dispatch\n    require(same_bytes(x[:1], single[k]) and same_bytes(x[:1], altered[k]) and\n  File \"<repo>\\teacher_p_multistep\\spectrum_residual\\simo_color_transfer_v2\\heterogeneous\\sc_native_colored_unroll\\validation_runs\\v01_d38d028d_20261231\\vcommon.py\", line 33, in require\n    raise RuntimeError(str(reason))\nRuntimeError: ('V1 row isolation', 'Raw')\n",
+  "training": 0
+}

@@ -1,0 +1,69 @@
+{
+  "V1_started": false,
+  "console_before_exception": [
+    "V0b input guards and EB boundary vectors passed",
+    "V0b candidate seed=0 passed",
+    "V0b candidate seed=1 passed"
+  ],
+  "failed_gate": "V0b.channel",
+  "first_error": {
+    "expr": "require(same_bytes(x[:1], single[k]) and same_bytes(x[:1], altered[k]) and",
+    "file": "checks.py",
+    "lhs": [
+      1,
+      2048
+    ],
+    "line": 219,
+    "max_numeric_error": null,
+    "method": "Raw",
+    "observed_exceptions": 1,
+    "other_unadjudicated_arms": [
+      "Wsingle",
+      "SC-Tune.s0",
+      "SC-Tune.s1",
+      "B00.s0",
+      "B00.s1",
+      "B01.s0",
+      "B01.s1",
+      "B10.s0",
+      "B10.s1",
+      "B11.s0",
+      "B11.s1",
+      "Init-EBP",
+      "W-EBP"
+    ],
+    "reached_numeric_comparison": false,
+    "rhs": [
+      6,
+      2048
+    ],
+    "shape_source": "Source inspection of dispatch and channel.outputs",
+    "trace": "HOLD.json"
+  },
+  "full_channel_metrics_persisted": false,
+  "inference_in_V0b": true,
+  "parameter_updates": 0,
+  "passed": false,
+  "per_seed_max_values": null,
+  "plan": "d38d028d46479fe63d2c90649469a1200508a432",
+  "reason_code": "AUDIT_FIXTURE_ROW_SHAPE_MISMATCH",
+  "remaining": [
+    "adapter_isolation",
+    "legacy_width",
+    "role_perturbation",
+    "parallel_equivalence",
+    "cache_fault_injection"
+  ],
+  "retry_count": 0,
+  "seed_checks_completed": [
+    0,
+    1
+  ],
+  "static_results": "results/roles.json",
+  "status": "HOLD",
+  "strict_single_channel": true,
+  "third_specimen_accessed": false,
+  "third_specimen_sealed": true,
+  "tool_exit_code": 1,
+  "training": 0
+}

@@ -1,0 +1,45 @@
+{
+  "V0c_started": false,
+  "V1_started": false,
+  "V2_to_V5_started": false,
+  "executed": [
+    "V0a",
+    "V0b (partial)"
+  ],
+  "model_inference_in_V0b": true,
+  "plan": "d38d028d46479fe63d2c90649469a1200508a432",
+  "primary_table_generated": false,
+  "run": "v01_d38d028d_20261231",
+  "scope": "V0 technical HOLD evidence only",
+  "sha256": {
+    "HOLD.json": "d14d2cfa1cd9bdd6625872827f92b1da716a642b87ea9ea1b60636767d91528e",
+    "REPORT.md": "fe9b2290c2905c570e427e9444974e1eb57fbe27902e5663e2302ace3541808e",
+    "channel.py": "e880e9803f03e913804277b11fbacde27c124e290f03c8164750a3027d357522",
+    "checks.py": "329b4af789a334d7bb5a389e719710c7b67332c6c9113838de3b92ec390ab1b1",
+    "d431.py": "24da57421b6f1025c2a34c3e989614b59896c3b3d67f4c625c54297108a07821",
+    "decision.json": "7287b99afbc4e7bf5d6972f55f4659ebe8b0ddcb4e494db0acfe03243da6fed0",
+    "flight.py": "518b243e332890904e211d43644aec1c8cd365155d59c8cee745c7778cd23518",
+    "flightcheck.json": "c51ab828bb3102c4504786d8f0ee1f2fb6193474f86ea6836126318677d9a503",
+    "geometry.py": "935bde6f9fc288c4f8975b26a5c93b83e1ba0653ace620cb2c1ab58253d78203",
+    "integrity.py": "669c5b2c6e5ebb33e1490c9663f5d17b63aa3d2b5acf2ab556ae0aaef0d3a6f1",
+    "results/roles.json": "cbfdf419e0442fd5ba25c1b52f2c85e3fc7a77a39b47536ec846fcea75eb1334",
+    "run_manifest.json": "057ebcf6c25d969c7c0beef1261c0032cbdea5310af0ce5b60af529428dde086",
+    "vcommon.py": "100b1372839a20947303a682fc026857fbc78109a879133233e082847cedd3ab"
+  },
+  "software": {
+    "device": "cpu",
+    "numpy": "2.2.6",
+    "pandas": "2.2.3",
+    "python": "3.10.6",
+    "scipy": "1.15.3",
+    "torch": "2.6.0+cu124"
+  },
+  "source_inputs": "run_manifest.json",
+  "status": "HOLD",
+  "strict_single_channel": true,
+  "technical_passed": false,
+  "third_specimen_accessed": false,
+  "third_specimen_sealed": true,
+  "training": 0,
+  "weights_modified": false
+}

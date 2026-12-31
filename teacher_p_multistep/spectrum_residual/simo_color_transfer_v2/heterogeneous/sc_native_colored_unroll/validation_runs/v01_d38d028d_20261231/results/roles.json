@@ -1,0 +1,24 @@
+{
+  "geometry": {
+    "mac_error": 0.0,
+    "max_error": 4.2407395752846885e-15,
+    "nonzero_1e16_inverse_preserved": true,
+    "single_link": 1,
+    "two_candidates": 2,
+    "wrap_deg": 1.9999999999999918,
+    "zero_marked_NA": true
+  },
+  "passed": true,
+  "plan": "d38d028d46479fe63d2c90649469a1200508a432",
+  "roles": {
+    "D431_per_test": 280,
+    "edges_per_test": 1680,
+    "layouts": 16,
+    "main": 256,
+    "ninth": 4,
+    "overlap": 0,
+    "registry": "46974b860b4cd7e136cb39fe20503f67f381e1e5ab8e0fa62b72c2855241552d",
+    "shared_structure": true,
+    "tests": 32
+  }
+}

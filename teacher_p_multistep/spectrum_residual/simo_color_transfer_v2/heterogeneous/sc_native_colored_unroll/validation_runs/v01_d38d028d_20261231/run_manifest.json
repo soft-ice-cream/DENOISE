@@ -1,0 +1,100 @@
+{
+  "V2_started": false,
+  "V3_started": false,
+  "V4_started": false,
+  "V5_started": false,
+  "cache_outside_git": true,
+  "eligible_tests": 32,
+  "engineering_tolerances_approved": false,
+  "external_download_hashes": 2,
+  "external_phase1_hashes": 64,
+  "hardware": "Intel64 Family 6 Model 151 Stepping 2, GenuineIntel",
+  "layouts": 16,
+  "ledger_sha256": "83ff02650455a6de9a7f635cc8212efaebcf9f9929a248e5655a1b1b6ca30c40",
+  "main_events": 256,
+  "matched_weights": {
+    "teacher_p/weights/C-ema.pt": "bb1149b1357bae0cc61cbf143e1798d2af7a1c1bcbe6e9e29e42b11aae58f559",
+    "teacher_p/weights/TEMPLATES.npz": "d282a73f7dfc4f993db243246d86864fd357f563dbb1d9058e8a06a632a1ebf9",
+    "teacher_p/weights/physical-input.pt": "1bd32d32a92c205df376ddd222dc25c7e1db1d9fb3b37fa00460322b3dc5d125",
+    "teacher_p/weights/physical-synthesis.pt": "136b4bb2c84e9a854596cb5a704012cd8d2165ef04bc11c577bd42a51459cf5f",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_guard/artifacts/mgtrain/Tune0/weights_0512.pt": "05f521baf73da0d72d8571e1ab23c9fde976209b0f597994efb7b0ca38e7b56d",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_guard/artifacts/mgtrain/Tune1/weights_0512.pt": "ece5feb52ca3bfd75774fe7d787bb0c6315639086de60f1782978a9abd1dd8ba",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/results/ablation3k/B2-MMSE-TopK-ema-s0-step3000.pt": "e2c302a5631bf71036732d1912c2d5e65dea416f4adfc3f041911ab10490ee69",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/results/ablation3k/B2-TimeOnly-ema-s0-step3000.pt": "7b515c2096da2296c2dcf2a225c2eb3bd04bf5205b3b9f130096a54114f2cf38",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/results/full25k/B2-MMSE-TopK-s0-step25000-ema.pt": "e602ace21a1004e5905d927f53c5938fe7abd76340ea60706a1315e186871b11",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/results/full25k/B2-TimeOnly-s0-step25000-ema.pt": "85693d9c1bc210dc5e7da8ec5fb3b87266f4204aefb68b2afd26beac9712abc8",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/results/full25k/B2-TimeOnly-s1-step25000-ema.pt": "381dafd0566574e16836b6e1b4d84f1ddd63f94872d60dbf6f8928d078f5f066"
+  },
+  "model_calls": 0,
+  "outputs_start_empty": true,
+  "passed": true,
+  "plan": "d38d028d46479fe63d2c90649469a1200508a432",
+  "platform": "Windows-10-10.0.26100-SP0",
+  "primary": {
+    "K": 1,
+    "arm": "B11.s0",
+    "base_K": 2,
+    "baseline": "Raw",
+    "db": 5,
+    "design": "D431",
+    "endpoints": [
+      "lower_delta_F1_pp>0",
+      "upper_delta_LOH_abs<0"
+    ],
+    "repeats": "fresh4",
+    "spectrum": "HetColor",
+    "strict_both": true
+  },
+  "protocol_sha256": "6b0ea878f87eec366050dd00b1056fd244684fdf78cfc04ac3d1e486924639d2",
+  "python_environment": {
+    "device": "cpu",
+    "numpy": "2.2.6",
+    "pandas": "2.2.3",
+    "python": "3.10.6",
+    "scipy": "1.15.3",
+    "torch": "2.6.0+cu124"
+  },
+  "repository_checks": {
+    "REVIEW_SHA256.txt": 14,
+    "SHA256SUMS.txt": 17,
+    "eb_calib": 26,
+    "eth": 23,
+    "eth_dependencies": 87,
+    "eth_frozen": 12,
+    "full25k": 933,
+    "teacher": 4
+  },
+  "role_intersections": 0,
+  "roles_per_test": 280,
+  "run": "v01_d38d028d_20261231",
+  "seals_sha256": {
+    "teacher_p/manifest.json": "6800fba50ab678d4459e310194051d0fb005629887ef2e9e47ccaa5b0d52dbdb",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/FULL25K_SEAL.json": "9056937803b0b4ca3adc00284e0e8990363a960227955a14230b44cf6a04dabc",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/eb_calib/EB_CALIB_SEAL.json": "0817eb74022e98df5834ac03740468a94883436ab0f2a9cc4cce73e04b277886",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/eth_multi_sensor/ETH_MULTI_SENSOR_SEAL.json": "396be60c9d7823c88a1d0b399425dcebd56357e772118c23af9b0ca5ebf6929d",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/research_review_20261231/REVIEW_SHA256.txt": "3a5bcd6bb4e5754780bc098d1d84f439b747aa41ffd0e6afdaa5235c069d81aa",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/validation_plan_20261231/SHA256SUMS.txt": "e48f6e3b1672eacfab7014076cb146aaf03b6ba1bcecf17b762ec39d7b043f53"
+  },
+  "seed_replay": 20261230,
+  "sparse_git_objects": [
+    ".github/workflows/eb-calib.yml",
+    "teacher_p/weights/physical-input.pt",
+    "teacher_p/weights/physical-synthesis.pt",
+    "teacher_p/weights/TEMPLATES.npz"
+  ],
+  "split_sha256": "4e9bd1951f83a688f7cf3fc34d97e85ac5bb32648837001c355df73e6850a045",
+  "stages": [
+    "V0",
+    "V1"
+  ],
+  "strict_single_channel": true,
+  "third_specimen_accessed": false,
+  "third_specimen_sealed": true,
+  "threads": {
+    "MKL_NUM_THREADS": "1",
+    "OMP_NUM_THREADS": "1",
+    "OPENBLAS_NUM_THREADS": "1"
+  },
+  "training": 0,
+  "unique_inputs": 979
+}
