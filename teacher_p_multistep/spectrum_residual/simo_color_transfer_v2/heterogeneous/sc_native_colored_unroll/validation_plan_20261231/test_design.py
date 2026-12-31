@@ -1,5 +1,6 @@
 """Read-only protocol and allocation tests. No waveform files or inference."""
 import csv
+from copy import deepcopy
 import hashlib
 import itertools
 import json
@@ -156,15 +157,88 @@ class AllocationTests(unittest.TestCase):
         for r in work:
             self.assertEqual(int(r["tests"])*int(r["exposures"])*int(r["fits_per_test_exposure"]),
                              int(r["pLSCF"]))
-        self.assertEqual(sum(int(r["pLSCF"]) for r in work[:2]), 99008)
-        self.assertEqual(sum(int(r["pLSCF"]) for r in work), 356552)
-        self.assertEqual(sum(int(r["LSFD"]) for r in work), 708568)
+        by_name = {r["block"]: int(r["pLSCF"]) for r in work}
+        self.assertEqual(len(by_name), len(work))
+        self.assertEqual({k: n for k, n in by_name.items() if k.startswith("V1_")},
+                         {"V1_R4_short": 2240, "V1_R4_long": 2240,
+                          "V1_K1": 32*6*8*14, "V1_K2_Raw": 32*6*math.comb(8, 2)})
+        self.assertEqual(sum(n for k, n in by_name.items() if k.startswith("V1_")), 31360)
+        self.assertEqual(99008-13*5376+2240, 31360)
+        self.assertEqual(by_name["V2_breadth"], 229120)
+        self.assertEqual(by_name["V2_core_K2"], 7*5376)
+        self.assertTrue(all(r["status"] == "conditional_on_V1_review"
+                            for r in work if r["block"].startswith("V2_")))
+        self.assertEqual([by_name[k] for k in ("V3_PSD", "V3_A", "V3_B")],
+                         [1024, 32*7*5, 32*8*5])
+        self.assertEqual(sum(by_name.values()), 328936)  # Scenario, no automatic approval.
+        self.assertEqual(sum(int(r["LSFD"]) for r in work), 651096)
         audit = json.loads((d.DEST / "audit.json").read_bytes())
-        self.assertEqual(audit["projected_V1_fixed_pole_extra_LSFD"], 241920)
+        costs = audit["projected_ETH_calls_excluding_replay_fixed_poles_and_QTF"]
+        self.assertEqual(costs["V1"], {"pLSCF": 31360, "LSFD": 58240})
+        self.assertFalse(costs["V2_budget_locked"])
+        self.assertEqual(costs["V2_default_pLSCF"], 0)
+        self.assertEqual(costs["V3_later"]["pLSCF"], 3424)
+        self.assertEqual(costs["V1_fixed_pole_extra_LSFD_by_reference"],
+                         {"R4_short": 241920, "R4_long": 241920})
+        self.assertEqual(audit["projected_V1_fixed_pole_extra_LSFD"], 2*241920)
         grid = table("design/sample_size_scenarios.csv")
         self.assertEqual(len(grid), 18)
         self.assertEqual([int(r["independent_units"]) for r in grid if float(r["power"]) == .9],
                          [43, 11, 3, 169, 43, 11, 379, 95, 24])
+
+    def test_reference_gate_and_decision_rows(self):
+        gate = d.check_v1(self.p, self.s)
+        self.assertEqual(gate["references"], {"R4_short": 2240, "R4_long": 2240})
+        self.assertEqual(gate["center_checks_per_type"], 32*70*4)
+        self.assertEqual(gate["all_folds"], 32*280)
+        self.assertEqual(gate["tier2_baselines"], ["W-EBP", "Wsingle", "SC-Tune.s0"])
+        self.assertFalse(gate["actual_scores_computed"])
+        self.assertEqual(self.p["planned"]["v1"]["decision"]["if_tier1_pass_and_W_EBP_CI_includes_zero"],
+                         "protected_pipeline_engineering_gain_only")
+        with self.assertRaises(ValueError):
+            d.check_v1(self.p, self.s[1:])  # A lost fold must not shrink the denominator.
+        for key, value in (("silent_drop", True), ("main_folds_per_test", 279)):
+            other = deepcopy(self.p)
+            other["planned"]["v1"]["reference_gate"][key] = value
+            with self.assertRaises(ValueError):
+                d.check_v1(other, self.s)
+        other = deepcopy(self.p)
+        other["planned"]["v1"]["decision"]["tier2"].pop()
+        with self.assertRaises(ValueError):
+            d.check_v1(other, self.s)
+
+    def test_no_implicit_expansion(self):
+        for section, key, value in (("v1", "K2_methods", ["Raw", "B11.s0"]),
+                                    ("v2", "default_run", True)):
+            plan = deepcopy(self.p["planned"])
+            plan[section][key] = value
+            with self.assertRaises(ValueError):
+                d.workload(plan)
+        plan = deepcopy(self.p["planned"])
+        plan["v2"]["breadth"]["selected_conditions"] = [["W", 10]]
+        with self.assertRaises(ValueError):
+            d.workload(plan)
+
+    def test_stage_a_metadata_and_v3_windows(self):
+        meta = d.check_background(self.p)
+        self.assertEqual(meta["stage_A_peak_proximity"], [138, 192])
+        self.assertEqual(meta["A_strata_by_previous_tail_db"],
+                         {"low": 79, "middle": 57, "high": 88})
+        self.assertEqual((meta["A_events"], meta["B_events"]), (224, 256))
+        self.assertEqual(meta["A_previous_long_overlap_events"], 35)
+        self.assertEqual(meta["A_max_previous_long_overlap_samples"], 190)
+        self.assertGreater(meta["A_min_short_gap_samples"], 0)
+        self.assertGreaterEqual(meta["min_8192_margin_samples"], 0)
+        self.assertEqual(meta["B_median_bins"], [410, 921])
+        self.assertEqual(meta["B_replacement_bins"], [17, 204])
+        for key, param, value in (("A", "window_relative_to_t0_half_open", [-531, -19]),
+                                  ("A", "disallow_long_reference", False),
+                                  ("B", "deployable", True),
+                                  ("B", "replace_band_hz_inclusive", [0, 10])):
+            other = deepcopy(self.p)
+            other["planned"]["v3_counterfactuals"][key][param] = value
+            with self.assertRaises(ValueError):
+                d.check_background(other)
 
     def test_accounting_examples(self):
         # Synthetic arithmetic only. Joint hits, rejected links, unmatched proposals.
@@ -187,8 +261,12 @@ class AllocationTests(unittest.TestCase):
 
     def test_inventory_and_checksum(self):
         matrix = table("EXPERIMENTS.csv")
-        self.assertEqual(len(matrix), 27)
-        self.assertEqual(len(set(r["编号"] for r in matrix)), 27)
+        self.assertEqual(len(matrix), 29)
+        self.assertEqual(len(set(r["编号"] for r in matrix)), 29)
+        by_id = {r["编号"]: r for r in matrix}
+        self.assertEqual(by_id["V2b"]["状态"], "conditional_on_V1_review")
+        self.assertEqual({by_id[k]["拟交付结果"] for k in ("V1c", "V1f")}, {"primary.csv"})
+        self.assertTrue({"V3b-A", "V3b-B"} <= set(by_id))
         self.assertEqual(len([r for r in matrix if r["优先级"] == "首轮"]), 10)
         self.assertTrue(all(None not in r and all(r.values()) for r in matrix))
         self.assertEqual(matrix[-1]["状态"], "继续封存")

@@ -1,9 +1,61 @@
 {
+  "V3_design_metadata": {
+    "A_events": 224,
+    "A_max_previous_long_overlap_samples": 190,
+    "A_min_short_gap_samples": 5954,
+    "A_previous_long_overlap_events": 35,
+    "A_score_reference": "R4_short",
+    "A_strata_by_previous_tail_db": {
+      "high": 88,
+      "low": 79,
+      "middle": 57
+    },
+    "B_deployable": false,
+    "B_events": 256,
+    "B_median_bins": [
+      410,
+      921
+    ],
+    "B_replacement_bins": [
+      17,
+      204
+    ],
+    "min_8192_margin_samples": 276,
+    "stage_A_is_causal_proof": false,
+    "stage_A_peak_proximity": [
+      138,
+      192
+    ]
+  },
   "auto_train": false,
   "auto_unseal": false,
   "checkpoint_files_opened": 0,
-  "design_code_sha256": "fb1844791de3851085de603c342d1c8dd327bcc2b197f0dd77f29826aaa86048",
+  "design_code_sha256": "b9b7e194a113f3882d8757e171f4d2197dd48bd8bd1e9e0af526db8091b20e7e",
   "distinct_layouts": 16,
+  "gate_V1_0": {
+    "actual_scores_computed": false,
+    "all_folds": 8960,
+    "center_checks_per_type": 8960,
+    "main_folds_per_test": 280,
+    "name": "Gate V1.0",
+    "reference_pairs": 2240,
+    "references": {
+      "R4_long": 2240,
+      "R4_short": 2240
+    },
+    "sensitivity": [
+      "complete4_short",
+      "all_long",
+      "complete4_long",
+      "complete4_both"
+    ],
+    "status": "planned_only",
+    "tier2_baselines": [
+      "W-EBP",
+      "Wsingle",
+      "SC-Tune.s0"
+    ]
+  },
   "historical_commit": "b2849c6e48d0bcfcbe96e2874ca73fb39c5caeb6",
   "model_calls": 0,
   "nested_balance": true,
@@ -12,10 +64,30 @@
     "pLSCF": 23468
   },
   "projected_ETH_calls_excluding_replay_fixed_poles_and_QTF": {
-    "LSFD": 708568,
-    "pLSCF": 356552
+    "V1": {
+      "LSFD": 58240,
+      "pLSCF": 31360
+    },
+    "V1_fixed_pole_extra_LSFD_by_reference": {
+      "R4_long": 241920,
+      "R4_short": 241920
+    },
+    "V2_budget_locked": false,
+    "V2_conditional_scenario": {
+      "LSFD": 586008,
+      "pLSCF": 294152
+    },
+    "V2_default_pLSCF": 0,
+    "V3_later": {
+      "LSFD": 6848,
+      "pLSCF": 3424
+    },
+    "all_rows_scenario_not_default": {
+      "LSFD": 651096,
+      "pLSCF": 328936
+    }
   },
-  "projected_V1_fixed_pole_extra_LSFD": 241920,
+  "projected_V1_fixed_pole_extra_LSFD": 483840,
   "projected_field_pilot_valid_hits": 480,
   "raw_waveforms_read": 0,
   "role_intersections": 0,
@@ -29,7 +101,7 @@
     "research_review_20261231/results/audit.json": "772265273b563dd1306ef7d4b16d940df6a093ac209d201da09f7c7fe1530507",
     "research_review_20261231/results/b2_margins.csv": "8cd5f8e67430cc333bb71ca40ea62af259a9570e93c620582e3605c27f5e883a",
     "research_review_20261231/results/eth_gate3_tests.csv": "480e9482e4a01e298245665b99b43f830cb4d749e5daca10d39223dc2dcb2570",
-    "validation_plan_20261231/protocol.json": "12f7870a0dee3fc58001d7ba7707e4a20e5655fd808614e9303a9a920603388f"
+    "validation_plan_20261231/protocol.json": "6b0ea878f87eec366050dd00b1056fd244684fdf78cfc04ac3d1e486924639d2"
   },
   "staged_rotations": 1260,
   "status": "design_checked_no_study_run",
@@ -41,7 +113,7 @@
     "historical_spread.csv": "275df08ad15b628235db288181315460610f23e0e971a66b5bf3c5a14c21c3b5",
     "sample_size_scenarios.csv": "6f90e4b09ee857c6c8df1043cb56bbc67ff32a3a59a825c024539f26114d6e02",
     "split_counts.csv": "90a123ee75db312df889c5550ebf3f5c79d36bcbc088f5acf46740fe47874d69",
-    "workload.csv": "0ec25e3f1130d99b3f4663fe4276ff01596f755afc3392a1f27e6c8709d6fffd"
+    "workload.csv": "31b9e10f4a359dbe84c758c9f34da201d0018c5e88afb5f607e3dd29d599fa1a"
   },
   "tests": 32,
   "third_specimen_accessed": false,

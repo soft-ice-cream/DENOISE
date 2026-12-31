@@ -1,9 +1,14 @@
-block,tests,exposures,fits_per_test_exposure,pLSCF,LSFD,basis
-V1_R4,32,1,70,2240,2240,all native four-hit references
-V1_C12,32,6,504,96768,193536,"14 arms, K=1 and 2"
-V2_R3,32,1,56,1792,1792,native triplets for D341
-V2_C4,32,6,70,13440,26880,Raw4 only
-V2_extra_R4,4,1,126,504,504,nine-hit reference sets
-V2_extra_C124,4,6,486,11664,23328,"eight arms K=1 and 2, Raw4"
-V2_breadth,32,20,358,229120,458240,"other five settings, K=1 and 2, Raw4"
-V3_PSD,32,1,32,1024,2048,native singles B11 x two seeds x half and double PSD
+block,status,tests,exposures,fits_per_test_exposure,pLSCF,LSFD,basis
+V1_R4_short,planned_V1,32,1,70,2240,2240,Gate V1.0 native R4 N=2048 exp20 gate=3
+V1_R4_long,planned_V1,32,1,70,2240,2240,Gate V1.0 native R4 N=8192 rect gate=3
+V1_K1,planned_V1,32,6,112,21504,43008,K=1 all 14 arms
+V1_K2_Raw,planned_V1,32,6,28,5376,10752,K=2 Raw only
+V2_R3,conditional_on_V1_review,32,1,56,1792,1792,native triplets for D341
+V2_C4,conditional_on_V1_review,32,6,70,13440,26880,Raw4 only
+V2_core_K2,conditional_on_V1_review,32,6,196,37632,75264,7 non-Raw K=2 arms on core exposures only (5376 per approved arm)
+V2_extra_R4,conditional_on_V1_review,4,1,126,504,504,nine-hit references
+V2_extra_C124,conditional_on_V1_review,4,6,486,11664,23328,nine-hit scenario: 8 arms K=1 and 2 plus Raw4
+V2_breadth,conditional_on_V1_review,32,20,358,229120,458240,5 extra conditions with illustrative 8 arms plus Raw4
+V3_PSD,later_V3,32,1,32,1024,2048,native K=1 B11 two seeds x 0.5 and 2 (0 and 1 reuse cached fits)
+V3_A,later_V3,32,1,35,1120,2240,causal pre-hit tail hits 2..8 K=1 five new fits plus cached Raw
+V3_B,later_V3,32,1,40,1280,2560,flat diagnostic only hits 1..8 K=1 five new fits plus cached Raw

@@ -1,5 +1,5 @@
 {
-  "schema": 1,
+  "schema": 2,
   "title": "少锤实验模态识别补充验证协议",
   "status": "proposed_for_review",
   "as_of": "2026-12-31",
@@ -136,8 +136,8 @@
         0.001,
         1000
       ],
-      "relative_scale_exclusive": 0.00001,
-      "unpadded_single_vs_batch_exclusive": 0.000001,
+      "relative_scale_exclusive": 1e-05,
+      "unpadded_single_vs_batch_exclusive": 1e-06,
       "zero_psd_error": 0,
       "mixed_zero_max": 0,
       "probe_gamma": 0,
@@ -162,14 +162,13 @@
         "strict_both": true
       },
       "secondaries": [
-        "Raw at same K",
-        "Wsingle at same K",
-        "SC-Tune at same K",
-        "B01 at same seed and K",
-        "B11.s1 replication",
-        "D440 K2 vs Raw4 F1 only and modal metrics",
-        "D341 K2 vs Raw4 with LOH",
-        "D441 all nine hits sensitivity"
+        "Raw K1 at same K",
+        "B01 K1 at same seed",
+        "Init-EBP K1 diagnostic",
+        "B11.s1 K1 replication",
+        "D440 K2 vs Raw4 modal metrics only (conditional V2)",
+        "D341 K2 vs Raw4 with LOH (conditional V2)",
+        "D441 all nine hits sensitivity (conditional V2)"
       ],
       "phase_primary": "Cpair_common_ratio_keys",
       "phase_sensitivity": [
@@ -240,7 +239,15 @@
         "B01.s1",
         "B11.s0",
         "B11.s1"
-      ]
+      ],
+      "labels": {
+        "Raw": "Raw",
+        "Wsingle": "Wsingle",
+        "W-EBP": "Wsingle+EB+P",
+        "B01.s0": "B2-s0+P",
+        "B11.s0": "B2-s0+EB+P",
+        "SC-Tune.s0": "SC-Tune-s0"
+      }
     },
     "rotations": [
       {
@@ -360,6 +367,255 @@
         0.9
       ],
       "alpha_one_sided": 0.025
+    },
+    "v1": {
+      "design": "D431",
+      "exposures": 6,
+      "K1_methods_from": "contrasts.full_arms",
+      "K2_methods": [
+        "Raw"
+      ],
+      "per_test_K2_combinations": 28,
+      "reference_gate": {
+        "name": "Gate V1.0",
+        "before_new_method_comparisons": true,
+        "reference_hits": 4,
+        "subsets_per_test": 70,
+        "tests": 32,
+        "subsets": 2240,
+        "main_mode_opportunities_per_reference_type": 8960,
+        "primary": {
+          "id": "R4_short",
+          "n": 2048,
+          "window": "exp20",
+          "alpha": "ln(10)/20.48"
+        },
+        "sensitivity": {
+          "id": "R4_long",
+          "n": 8192,
+          "window": "rect",
+          "alpha": 0,
+          "same_ref_hits": true,
+          "independent_of_fit_and_held": true,
+          "use_for_inference": false
+        },
+        "reference_gate": 3,
+        "pair_tolerance_hz": 0.09765625,
+        "center_hz": [
+          1.7,
+          2.58,
+          4.17,
+          6.3
+        ],
+        "stability_anchor": "archived_native_first8_exp20_gate3_diagnostic_only",
+        "stability_outputs": [
+          "coverage_by_mode",
+          "complete4_fraction",
+          "dz_pct",
+          "MAC",
+          "n_unpaired",
+          "n_MAC_rejected",
+          "n_invalid"
+        ],
+        "dispersion": [
+          "n",
+          "p10",
+          "median",
+          "p90",
+          "IQR",
+          "sample_sd"
+        ],
+        "main_folds_per_test": 280,
+        "silent_drop": false,
+        "parallel_sensitivity": [
+          "complete4_short",
+          "all_long",
+          "complete4_long",
+          "complete4_both"
+        ],
+        "long_crosscheck": [
+          "F1",
+          "damping_abs_pp",
+          "damping_relative_pct",
+          "fixed_pole_LSFD",
+          "unchanged_free_LOH"
+        ],
+        "fixed_poles": {
+          "single": [
+            "Raw",
+            "B11.s0",
+            "B11.s1"
+          ],
+          "double": [
+            "Raw"
+          ],
+          "short_fit_transform": "v = u_debiased - alpha_exp20",
+          "score_as_detection": false
+        }
+      },
+      "decision": {
+        "table": "primary.csv",
+        "matrix": "decision.json",
+        "arm": "B11.s0",
+        "K": 1,
+        "shared_bootstrap": "planned.stats",
+        "ci_level": 0.95,
+        "endpoints": [
+          "delta_F1_pp",
+          "delta_LOH_abs"
+        ],
+        "direction": "candidate_minus_baseline",
+        "tier1": "contrasts.screening_primary",
+        "tier2": [
+          {
+            "baseline": "W-EBP",
+            "label": "Wsingle+EB+P",
+            "K": 1
+          },
+          {
+            "baseline": "Wsingle",
+            "label": "Wsingle",
+            "K": 1
+          },
+          {
+            "baseline": "SC-Tune.s0",
+            "label": "SC-Tune-s0",
+            "K": 1
+          }
+        ],
+        "increment_scope": "same_D431_single_same_fresh4_same_layout_draws",
+        "learning_gain_requires": [
+          "tier1_pass",
+          "lower_delta_F1_pp_vs_W-EBP>0"
+        ],
+        "if_tier1_pass_and_W_EBP_CI_includes_zero": "protected_pipeline_engineering_gain_only",
+        "supplemental_only": [
+          "Init-EBP",
+          "B11.s1"
+        ],
+        "tier1_signal": "signed_difference_in_LOH_errors"
+      },
+      "pLSCF": {
+        "V1_R4_short": 2240,
+        "V1_R4_long": 2240,
+        "V1_K1": 21504,
+        "V1_K2_Raw": 5376,
+        "total": 31360
+      }
+    },
+    "v2": {
+      "status": "conditional_on_V1_review",
+      "default_run": false,
+      "review_required": "V1_decision_manual_review",
+      "breadth": {
+        "status": "conditional_on_V1_review",
+        "additional_conditions": 5,
+        "candidate_pLSCF": 229120,
+        "selected_conditions": null,
+        "selected_methods": null,
+        "budget_locked": false
+      },
+      "core_K2": {
+        "status": "conditional_on_V1_review",
+        "reuse": [
+          "Raw"
+        ],
+        "candidate_methods_from": "contrasts.extended_arms_except_Raw",
+        "pLSCF_per_method_all_core": 5376
+      }
+    },
+    "v3_counterfactuals": {
+      "source": "Stage_A",
+      "near_modal_peaks": 138,
+      "pretrigger_rows": 192,
+      "cause_established": false,
+      "input": "native",
+      "K": 1,
+      "reference": "R4_short",
+      "repeat_inference_per_split": false,
+      "cache_key": [
+        "test",
+        "event",
+        "channel",
+        "psd_variant",
+        "method"
+      ],
+      "arms": [
+        "Raw",
+        "Wsingle",
+        "W-EBP",
+        "B01.s0",
+        "B11.s0",
+        "SC-Tune.s0"
+      ],
+      "reuse_v1_fit": [
+        "Raw"
+      ],
+      "metrics": [
+        "F1",
+        "LOH",
+        "MAC",
+        "gamma"
+      ],
+      "gamma_on": [
+        "W-EBP",
+        "B11.s0"
+      ],
+      "gamma_other": null,
+      "A": {
+        "id": "prehit_tail",
+        "event_range_inclusive": [
+          2,
+          8
+        ],
+        "window_relative_to_t0_half_open": [
+          -532,
+          -20
+        ],
+        "sample_count": 512,
+        "seconds": 5.12,
+        "welch": "eth_ref_check.ambient",
+        "window": "hann",
+        "nperseg": 256,
+        "noverlap": 128,
+        "spectrum_source": "same_channel_before_current_onset",
+        "tail_db_source": "hit_segmentation.csv previous event m-1 of same test",
+        "strata_db": [
+          "< -3",
+          "[-3,3]",
+          "> +3"
+        ],
+        "stratification_only": true,
+        "disallow_long_reference": true,
+        "tail_db_unit": "event_level_score_strata_only_never_model_input"
+      },
+      "B": {
+        "id": "flat_electronic_floor",
+        "event_range_inclusive": [
+          1,
+          8
+        ],
+        "base_psd": "per_channel_first_pretrigger_Welch",
+        "median_band_hz_inclusive": [
+          20,
+          45
+        ],
+        "replace_band_hz_inclusive": [
+          0.8,
+          10
+        ],
+        "units": "linear_power",
+        "outside": "unchanged",
+        "diagnostic_only": true,
+        "deployable": false
+      },
+      "incremental_pLSCF": {
+        "V3_PSD": 1024,
+        "V3_A": 1120,
+        "V3_B": 1280,
+        "total": 3424
+      }
     }
-  }
+  },
+  "revision_of": "367d4ea66661024f852bd6c5c270b8a7b44db0fe"
 }

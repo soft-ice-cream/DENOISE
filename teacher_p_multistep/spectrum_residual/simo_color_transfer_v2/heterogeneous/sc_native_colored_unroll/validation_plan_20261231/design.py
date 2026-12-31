@@ -193,29 +193,211 @@ def field_schedule(cfg):
     return rows
 
 
+def check_v1(spec, schedule):
+    """Validate prospective role counts. No measured poles or scores are computed."""
+    p, eth = spec["planned"], spec["locked"]["eth"]
+    cfg, arms = p["v1"], p["contrasts"]["full_arms"]
+    gate, decision = cfg["reference_gate"], cfg["decision"]
+    short, long = gate["primary"], gate["sensitivity"]
+    check(cfg["design"] == "D431" and cfg["K1_methods_from"] == "contrasts.full_arms"
+          and cfg["K2_methods"] == ["Raw"] and cfg["per_test_K2_combinations"] == 28,
+          "V1 has only one double-hit arm")
+    check(spec["schema"] == 2 and gate["name"] == "Gate V1.0" and gate["before_new_method_comparisons"]
+          and gate["reference_gate"] == spec["locked"]["primary_gate"] == 3
+          and not gate["silent_drop"], "reference gate")
+    check((short["n"], short["window"]) == (eth["points"], eth["window"]) == (2048, "exp20")
+          and (long["n"], long["window"], long["alpha"]) == (8192, "rect", 0)
+          and long["same_ref_hits"] and long["independent_of_fit_and_held"]
+          and not long["use_for_inference"], "short and long R4")
+    check(gate["center_hz"] == eth["reference_centers_hz"] == [1.7, 2.58, 4.17, 6.3]
+          and gate["pair_tolerance_hz"] == eth["match_bins"]*eth["sample_rate_hz"]/short["n"],
+          "four reference centers or pairing tolerance")
+    refs = Counter(r["ref_hits"] for r in schedule if r["design"] == "D431")
+    check(len(refs) == gate["subsets_per_test"] == 70 and set(refs.values()) == {4}
+          and sum(refs.values()) == gate["main_folds_per_test"] == 280
+          and all(len(key.split()) == gate["reference_hits"] == 4 for key in refs),
+          "all four held-hit choices must remain for every reference")
+    total = len(refs)*gate["tests"]
+    check(total == gate["subsets"] == 2240 and total*len(gate["center_hz"]) ==
+          gate["main_mode_opportunities_per_reference_type"] == 8960
+          and "complete4_short" in gate["parallel_sensitivity"], "Gate V1.0 denominators")
+    first = p["contrasts"]["screening_primary"]
+    check((first["arm"], first["K"], first["baseline"], first["base_K"]) ==
+          ("B11.s0", 1, "Raw", 2) and first["strict_both"] and
+          first["endpoints"] == ["lower_delta_F1_pp>0", "upper_delta_LOH_abs<0"],
+          "engineering comparison")
+    second = [(x["baseline"], x["K"]) for x in decision["tier2"]]
+    labels = p["contrasts"]["labels"]
+    check([labels[row["baseline"]] for row in decision["tier2"]] ==
+          [row["label"] for row in decision["tier2"]]
+          and labels[first["arm"]] == "B2-s0+EB+P"
+          and decision["tier1_signal"] == "signed_difference_in_LOH_errors"
+          and decision["if_tier1_pass_and_W_EBP_CI_includes_zero"] ==
+          "protected_pipeline_engineering_gain_only", "method labels and claim boundary")
+    check(second == [("W-EBP", 1), ("Wsingle", 1), ("SC-Tune.s0", 1)]
+          and all(m in arms for m, _ in second)
+          and decision["arm"] == first["arm"] and decision["K"] == first["K"]
+          and decision["table"] == "primary.csv" and decision["matrix"] == "decision.json"
+          and decision["learning_gain_requires"] == ["tier1_pass", "lower_delta_F1_pp_vs_W-EBP>0"]
+          and decision["ci_level"] == .95 and p["stats"]["primary_unit"] == "layout16"
+          and p["stats"]["ci_quantiles"] == [.025, .975], "paired method increments")
+    return dict(name=gate["name"], status="planned_only", reference_pairs=total,
+                references={short["id"]: total, long["id"]: total},
+                center_checks_per_type=total*4, main_folds_per_test=sum(refs.values()),
+                all_folds=gate["tests"]*sum(refs.values()), actual_scores_computed=False,
+                sensitivity=gate["parallel_sensitivity"], tier2_baselines=[m for m, _ in second])
+
+
+def check_background(spec):
+    """Audit Stage A metadata only, including the previous-event tail_db convention."""
+    p, eth = spec["planned"], spec["locked"]["eth"]
+    cfg = p["v3_counterfactuals"]
+    a, b = cfg["A"], cfg["B"]
+    metadata = read_json(ETH / "results/schema_audit.json")
+    tests = {x["test"]: x for x in metadata["tests"]}
+    bands = metadata["noise"]["modal_bands_hz"]
+    peaks = [x for test in tests.values() for x in test["quiet"]["peak_hz"]]
+    near = sum(any(lo <= x <= hi for lo, hi in bands) for x in peaks)
+    check(len(peaks) == cfg["pretrigger_rows"] == 192 and near ==
+          metadata["noise"]["peaks_near_response"] == cfg["near_modal_peaks"] == 138
+          and not cfg["cause_established"], "Stage A spectral overlap")
+    check(cfg["K"] == 1 and cfg["input"] == "native" and cfg["reference"] == "R4_short"
+          and not cfg["repeat_inference_per_split"] and cfg["reuse_v1_fit"] == ["Raw"]
+          and cfg["arms"] == ["Raw", "Wsingle", "W-EBP", "B01.s0", "B11.s0", "SC-Tune.s0"]
+          and set(cfg["arms"]) <= set(p["contrasts"]["full_arms"])
+          and cfg["gamma_on"] == ["W-EBP", "B11.s0"] and cfg["gamma_other"] is None,
+          "V3 native single-hit arms")
+    left, right = a["window_relative_to_t0_half_open"]
+    check((left, right) == (-532, -20) and right-left == a["sample_count"] == 512
+          and a["seconds"] == (right-left)/eth["sample_rate_hz"] == 5.12
+          and (a["window"], a["nperseg"], a["noverlap"]) == ("hann", 256, 128)
+          and a["event_range_inclusive"] == [2, 8] and a["disallow_long_reference"]
+          and a["strata_db"] == ["< -3", "[-3,3]", "> +3"] and a["stratification_only"]
+          and a["tail_db_source"] == "hit_segmentation.csv previous event m-1 of same test",
+          "causal pre-hit window and stratification")
+    rows = read_csv(ETH / "results/hit_segmentation.csv")
+    events = {(int(r["test"]), int(r["event"])): r for r in rows}
+    check(len(events) == len(rows) == 260 and metadata["sample_index_base"] == 0, "event IDs")
+    strata = Counter()
+    gaps, overlaps, headroom = [], [], []
+    for i, test in tests.items():
+        for m in range(1, 9):
+            r = events[i, m]
+            t0 = int(r["t0"])
+            end = int(events[i, m+1]["t0"])-4 if (i, m+1) in events else test["n"]
+            headroom.append(end-((t0-4)+8192))
+            check(t0 >= 4 and headroom[-1] >= 0, "8192-sample reference crosses event")
+            if m == 1:
+                continue
+            prev = events[i, m-1]
+            check(int(prev["t0"])+int(prev["next_samples"]) == t0, "previous event")
+            db = float(prev["tail_db"])
+            check(math.isfinite(db), "Stage A tail_db")
+            strata["low" if db < -3 else "high" if db > 3 else "middle"] += 1
+            start, stop = t0+left, t0+right
+            previous_start = int(prev["t0"])-4
+            gaps.append(start-(previous_start+2048))
+            overlaps.append(max(0, min(stop, previous_start+8192)-start))
+            check(gaps[-1] >= 0 and 0 <= start < stop < t0-4, "short reference overlap")
+    check(sum(strata.values()) == 224 and set(strata) == {"low", "middle", "high"},
+          "all causal-window events retained")
+    check(b["diagnostic_only"] and not b["deployable"] and b["event_range_inclusive"] == [1, 8]
+          and b["units"] == "linear_power" and b["outside"] == "unchanged",
+          "flat floor is diagnostic only")
+
+    def bins(band):
+        lo, hi = band
+        return [k for k in range(eth["points"]//2+1)
+                if lo <= k*eth["sample_rate_hz"]/eth["points"] <= hi]
+
+    high, low = bins(b["median_band_hz_inclusive"]), bins(b["replace_band_hz_inclusive"])
+    check(high == list(range(410, 922)) and low == list(range(17, 205)), "V3 flat-band bins")
+    return dict(stage_A_peak_proximity=[near, len(peaks)], stage_A_is_causal_proof=False,
+                min_8192_margin_samples=min(headroom), A_events=len(gaps),
+                A_strata_by_previous_tail_db=dict(strata), A_min_short_gap_samples=min(gaps),
+                A_previous_long_overlap_events=sum(n > 0 for n in overlaps),
+                A_max_previous_long_overlap_samples=max(overlaps), A_score_reference="R4_short",
+                B_events=len(tests)*8, B_median_bins=[high[0], high[-1]],
+                B_replacement_bins=[low[0], low[-1]], B_deployable=False)
+
+
 def workload(planned):
-    """Budget of distinct fits per block. Not a log of completed evaluation."""
-    conf = planned["contrasts"]
-    fresh = len(conf["fresh_noise_seeds"])
-    core = len(conf["full_arms"])
-    ext = len(conf["extended_arms"])
-    # Columns are block, trials, scenarios, fits per trial and scenario,
-    # LSFD gates, basis.  Counts exclude fixed-pole re-fits and unit tests.
-    jobs = [
-        ("V1_R4", 32, 1, math.comb(8, 4), 1, "all native four-hit references"),
-        ("V1_C12", 32, fresh+2, core*(8+math.comb(8, 2)), 2, "14 arms, K=1 and 2"),
-        ("V2_R3", 32, 1, math.comb(8, 3), 1, "native triplets for D341"),
-        ("V2_C4", 32, fresh+2, math.comb(8, 4), 2, "Raw4 only"),
-        ("V2_extra_R4", 4, 1, math.comb(9, 4), 1, "nine-hit reference sets"),
-        ("V2_extra_C124", 4, fresh+2, ext*(9+math.comb(9, 2))+math.comb(9, 4),
-         2, "eight arms K=1 and 2, Raw4"),
-        ("V2_breadth", 32, (len(conf["conditions"])-1)*fresh,
-         ext*(8+math.comb(8, 2))+math.comb(8, 4), 2, "other five settings, K=1 and 2, Raw4"),
-        ("V3_PSD", 32, 1, 8*2*2, 2, "native singles B11 x two seeds x half and double PSD")
-    ]
-    return [dict(block=tag, tests=tests, exposures=cells, fits_per_test_exposure=per,
-                 pLSCF=tests*cells*per, LSFD=tests*cells*per*gates, basis=basis)
-            for tag, tests, cells, per, gates, basis in jobs]
+    """Incremental ETH fits. Conditional estimates never schedule a method or condition."""
+    conf, v1, v2, cf = (planned[k] for k in ("contrasts", "v1", "v2", "v3_counterfactuals"))
+    fresh, core = len(conf["fresh_noise_seeds"]), len(conf["full_arms"])
+    ext, cells = len(conf["extended_arms"]), v1["exposures"]
+    breadth = v2["breadth"]
+    held = "conditional_on_V1_review"
+    check(cells == fresh+2 == 6 and v1["K2_methods"] == ["Raw"], "V1 exposure budget")
+    check(v2["status"] == breadth["status"] == v2["core_K2"]["status"] == held
+          and not v2["default_run"] and not breadth["budget_locked"]
+          and breadth["selected_methods"] is None and breadth["selected_conditions"] is None
+          and len(conf["conditions"])-1 == breadth["additional_conditions"] == 5
+          and v2["core_K2"]["reuse"] == ["Raw"] and "Raw" in conf["extended_arms"],
+          "V2 requires manual V1 review")
+    tests = v1["reference_gate"]["tests"]
+    pairs = math.comb(8, 2)
+    check(tests*cells*pairs == v2["core_K2"]["pLSCF_per_method_all_core"], "K2 unit cost")
+    methods = len(set(cf["arms"])-set(cf["reuse_v1_fit"]))
+    scalar = set(planned["sensitivity_psd_multipliers"])-{0, 1}
+    check(scalar == {.5, 2}, "V3 scalar pressure")
+    rows = []
+
+    def add(block, status, n, exposures, fits, gates, basis):
+        count = n*exposures*fits
+        rows.append(dict(block=block, status=status, tests=n, exposures=exposures,
+                         fits_per_test_exposure=fits, pLSCF=count, LSFD=count*gates, basis=basis))
+
+    # Gate V1.0 uses the same A in both references. Results are reused over four H choices.
+    for key in ("primary", "sensitivity"):
+        gate = v1["reference_gate"]
+        ref = gate[key]
+        add("V1_"+ref["id"], "planned_V1", tests, 1, math.comb(8, gate["reference_hits"]),
+            1, f"Gate V1.0 native R4 N={ref['n']} {ref['window']} gate=3")
+    add("V1_K1", "planned_V1", tests, cells, core*8, 2, "K=1 all 14 arms")
+    add("V1_K2_Raw", "planned_V1", tests, cells, pairs, 2, "K=2 Raw only")
+    add("V2_R3", held, tests, 1, math.comb(8, 3), 1, "native triplets for D341")
+    add("V2_C4", held, tests, cells, math.comb(8, 4), 2, "Raw4 only")
+    add("V2_core_K2", held, tests, cells, (ext-1)*pairs, 2,
+        "7 non-Raw K=2 arms on core exposures only (5376 per approved arm)")
+    add("V2_extra_R4", held, 4, 1, math.comb(9, 4), 1, "nine-hit references")
+    add("V2_extra_C124", held, 4, cells, ext*(9+math.comb(9, 2))+math.comb(9, 4), 2,
+        "nine-hit scenario: 8 arms K=1 and 2 plus Raw4")
+    add("V2_breadth", held, tests, breadth["additional_conditions"]*fresh,
+        ext*(8+pairs)+math.comb(8, 4), 2, "5 extra conditions with illustrative 8 arms plus Raw4")
+    check(rows[-1]["pLSCF"] == breadth["candidate_pLSCF"], "V2 breadth scenario")
+    add("V3_PSD", "later_V3", tests, 1, 8*2*len(scalar), 2,
+        "native K=1 B11 two seeds x 0.5 and 2 (0 and 1 reuse cached fits)")
+    for key, label in (("A", "causal pre-hit tail"), ("B", "flat diagnostic only")):
+        first, last = cf[key]["event_range_inclusive"]
+        add("V3_"+key, "later_V3", tests, 1, (last-first+1)*methods, 2,
+            f"{label} hits {first}..{last} K=1 five new fits plus cached Raw")
+    return rows
+
+
+def budgets(planned, rows):
+    def total(status=None):
+        return {name: sum(r[name] for r in rows if status is None or r["status"] == status)
+                for name in ("pLSCF", "LSFD")}
+
+    gate = planned["v1"]["reference_gate"]
+    fixed = gate["fixed_poles"]
+    check(fixed["single"] == ["Raw", "B11.s0", "B11.s1"] and fixed["double"] == ["Raw"]
+          and not fixed["score_as_detection"], "fixed roots diagnostic")
+    fixed_each = gate["subsets"] * planned["v1"]["exposures"] * (
+        4*len(fixed["single"])+math.comb(4, 2)*len(fixed["double"]))
+    by_ref = {gate[k]["id"]: fixed_each for k in ("primary", "sensitivity")}
+    v1 = total("planned_V1")
+    for prefix, expected in (("V1_", planned["v1"]["pLSCF"]),
+                             ("V3_", planned["v3_counterfactuals"]["incremental_pLSCF"])):
+        actual = {r["block"]: r["pLSCF"] for r in rows if r["block"].startswith(prefix)}
+        check(dict(actual, total=sum(actual.values())) == expected, prefix+"protocol estimates")
+    check(v1 == {"pLSCF": 31360, "LSFD": 58240}, "V1 workload")
+    check(total("later_V3") == {"pLSCF": 3424, "LSFD": 6848}, "V3 workload")
+    return dict(V1=v1, V2_conditional_scenario=total("conditional_on_V1_review"),
+                V2_default_pLSCF=0, V2_budget_locked=False, V3_later=total("later_V3"),
+                V1_fixed_pole_extra_LSFD_by_reference=by_ref,
+                all_rows_scenario_not_default=total())
 
 
 def power_grid(spec):
@@ -287,7 +469,10 @@ def design():
     check([r["rotations_per_test"] for r in summary] == [280, 70, 280, 630], "rotations")
     check(len(set(r["split_id"] for r in schedule)) == len(schedule) == 1260, "schedule")
     check(sum(r["ninth"] for r in layouts) == 4, "nine hits")
+    gate_v1 = check_v1(spec, schedule)
+    background = check_background(spec)
     work = workload(p)
+    costs = budgets(p, work)
     field = p["field"]
     check(sum(field["preferred_roles"]) == 20 and
           field["minimum_hits_for_8v8_plus_holdout"] == 8+8+1, "field design")
@@ -302,10 +487,11 @@ def design():
                   checkpoint_files_opened=0, weight_ids_from_historical_manifests=weights,
                   staged_rotations=len(schedule), tests=len(layouts), distinct_layouts=16,
                   role_intersections=0, nested_balance=True,
-                  projected_ETH_calls_excluding_replay_fixed_poles_and_QTF={
-                      key: sum(t[key] for t in work) for key in ("pLSCF", "LSFD")},
+                  gate_V1_0=gate_v1, V3_design_metadata=background,
+                  projected_ETH_calls_excluding_replay_fixed_poles_and_QTF=costs,
                   prior_ETH_release_calls={k: previous_counts[k] for k in ("pLSCF", "LSFD")},
-                  projected_V1_fixed_pole_extra_LSFD=32*(2+len(seeds))*math.comb(8,4)*(3*4+6),
+                  projected_V1_fixed_pole_extra_LSFD=sum(
+                      costs["V1_fixed_pole_extra_LSFD_by_reference"].values()),
                   projected_field_pilot_valid_hits=(field["pilot_new_development_structures"]
                       *field["layouts_per_structure"]*field["axes_per_layout"]
                       *sum(field["preferred_roles"])),
@@ -324,7 +510,7 @@ def main():
         DEST.mkdir(exist_ok=True)
     for name, data in files.items():
         target = DEST / name
-        if args.write:
+        if args.write and (not target.exists() or target.read_bytes() != data):
             target.write_bytes(data)
         check(target.read_bytes() == data, "unexpected planning file: "+name)
     print("Design OK. No training, inference, waveform access or unsealing.")
