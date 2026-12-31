@@ -1,0 +1,233 @@
+{
+  "elapsed": 71.45299999997951,
+  "model_updates": 0,
+  "passed": true,
+  "pilot": {
+    "counts": {
+      "H1": 234,
+      "LSFD": 181,
+      "conditions": 26,
+      "logical_waveforms": 5616,
+      "pLSCF": 143,
+      "reuse_lsfd": 107,
+      "reuse_plscf": 91,
+      "rows": 624
+    },
+    "files": {
+      "native/Q000.json.gz": "579e39830cb03840548e59a287fb0b49bb642048f43bc8e17e53162d34fc11be"
+    },
+    "id": 0,
+    "network": {
+      "B2_rows": 1430,
+      "eb_calibrations": 624,
+      "input_rows": 624,
+      "protected_rows": 1430,
+      "unit_gamma_reused": 874,
+      "zero_gamma_bypass": 192
+    },
+    "panel": "Q",
+    "part": "native",
+    "seconds": 59.687000000150874,
+    "stage_snapshot": "0f94cc1d129509227883cc3c9bab284caebf70c77fcd7e0c6ce3f0f1d93c5da9"
+  },
+  "pilot_counted_and_resumed": true,
+  "pilot_seconds": 59.70299999997951,
+  "plan": "d38d028d46479fe63d2c90649469a1200508a432",
+  "resources": "05ef4a8e66f0bb0ccf0552bd46d321f0791094e35ac99fbb163f4f3d8dcd33af",
+  "route": "7efd3f7885cbd0e0fb459aa4b77d5fd414009846",
+  "serial": {
+    "checks": [
+      {
+        "adapter": "Q",
+        "gamma": "f63792176cc85887aaf5cb96e6943d5f7b829c1a5540dadeb14ddf27466d66de",
+        "isolation": 0,
+        "name": "B00.s0",
+        "odd": 0,
+        "output": "176c7ba62ca806048e394b87716e07e60320918812f95c08f34ef91261ea6f83",
+        "permutation": 0,
+        "scale": 9.881504814345533e-07,
+        "zero": 0
+      },
+      {
+        "adapter": "Q",
+        "gamma": "f63792176cc85887aaf5cb96e6943d5f7b829c1a5540dadeb14ddf27466d66de",
+        "isolation": 0,
+        "name": "B00.s1",
+        "odd": 0,
+        "output": "aeefecfcdca3d8105e4b1ebe92d15866a285f2affda4ecb6bacea5396bab3d4e",
+        "permutation": 0,
+        "scale": 5.584807755465234e-07,
+        "zero": 0
+      },
+      {
+        "adapter": "Q",
+        "gamma": "f63792176cc85887aaf5cb96e6943d5f7b829c1a5540dadeb14ddf27466d66de",
+        "isolation": 0,
+        "name": "B01.s0",
+        "odd": 0,
+        "output": "445c6aea451bfd0956b72a44bd758a0ce093db7a553ddbf4b6d7f7097ef662b7",
+        "permutation": 0,
+        "scale": 9.881504814376562e-07,
+        "zero": 0
+      },
+      {
+        "adapter": "Q",
+        "gamma": "f63792176cc85887aaf5cb96e6943d5f7b829c1a5540dadeb14ddf27466d66de",
+        "isolation": 0,
+        "name": "B01.s1",
+        "odd": 0,
+        "output": "1a9a8c8f6216c8e9d6ca1f286ae78b25a51ad11662d770b3a492f2a57cc8fa2b",
+        "permutation": 0,
+        "scale": 5.584807755345175e-07,
+        "zero": 0
+      },
+      {
+        "adapter": "Q",
+        "gamma": "f63792176cc85887aaf5cb96e6943d5f7b829c1a5540dadeb14ddf27466d66de",
+        "isolation": 0,
+        "name": "B10.s0",
+        "odd": 0,
+        "output": "ce2101113e663ae62327fbb5e014242f82ff730f3d3e3b5b8c1de36e6cac2a80",
+        "permutation": 0,
+        "scale": 4.1703090097069447e-07,
+        "zero": 0
+      },
+      {
+        "adapter": "Q",
+        "gamma": "f63792176cc85887aaf5cb96e6943d5f7b829c1a5540dadeb14ddf27466d66de",
+        "isolation": 0,
+        "name": "B10.s1",
+        "odd": 0,
+        "output": "a9159500cf84635e5716e2c9a4b44b7636e72c036af9714df5b5f504f3eee5c0",
+        "permutation": 0,
+        "scale": 3.8979776250402806e-07,
+        "zero": 0
+      },
+      {
+        "adapter": "Q",
+        "gamma": "f63792176cc85887aaf5cb96e6943d5f7b829c1a5540dadeb14ddf27466d66de",
+        "isolation": 0,
+        "name": "B11.s0",
+        "odd": 0,
+        "output": "75f17bb315dabcdcb17814208da88a64c0bb218f5a1b778f4726c0167b1f1be6",
+        "permutation": 0,
+        "scale": 4.170309009674328e-07,
+        "zero": 0
+      },
+      {
+        "adapter": "Q",
+        "gamma": "f63792176cc85887aaf5cb96e6943d5f7b829c1a5540dadeb14ddf27466d66de",
+        "isolation": 0,
+        "name": "B11.s1",
+        "odd": 0,
+        "output": "9a689fe0623566ed20074f5f055271771d1775d49114e2fb573eec38d2851b08",
+        "permutation": 0,
+        "scale": 3.897977625216661e-07,
+        "zero": 0
+      },
+      {
+        "adapter": "Q",
+        "gamma": "f63792176cc85887aaf5cb96e6943d5f7b829c1a5540dadeb14ddf27466d66de",
+        "isolation": 0,
+        "name": "raw",
+        "odd": 0,
+        "output": "36829e104509eacacd2151189f07b8a6909c2fa6a6fd5ccb481e1f2fd3ba3f09",
+        "permutation": 0,
+        "scale": 4.3026235207108996e-17,
+        "zero": 0
+      },
+      {
+        "adapter": "T",
+        "gamma": "f63792176cc85887aaf5cb96e6943d5f7b829c1a5540dadeb14ddf27466d66de",
+        "isolation": 0,
+        "name": "Raw",
+        "odd": 0,
+        "output": "36829e104509eacacd2151189f07b8a6909c2fa6a6fd5ccb481e1f2fd3ba3f09",
+        "permutation": 0,
+        "scale": 4.3026235207108996e-17,
+        "zero": 0
+      },
+      {
+        "adapter": "T",
+        "gamma": "f63792176cc85887aaf5cb96e6943d5f7b829c1a5540dadeb14ddf27466d66de",
+        "isolation": 0,
+        "name": "Wsingle",
+        "odd": 0,
+        "output": "914c096ea833531e846fb576ab3202d0cea1aace7e98520e98e14fc290c41a48",
+        "permutation": 0,
+        "scale": 1.4204057389737581e-15,
+        "zero": 0
+      },
+      {
+        "adapter": "T",
+        "gamma": "f63792176cc85887aaf5cb96e6943d5f7b829c1a5540dadeb14ddf27466d66de",
+        "isolation": 0,
+        "name": "B11.s0",
+        "odd": 0,
+        "output": "75f17bb315dabcdcb17814208da88a64c0bb218f5a1b778f4726c0167b1f1be6",
+        "permutation": 0,
+        "scale": 4.170309009674328e-07,
+        "zero": 0
+      },
+      {
+        "adapter": "T",
+        "gamma": "f63792176cc85887aaf5cb96e6943d5f7b829c1a5540dadeb14ddf27466d66de",
+        "isolation": 0,
+        "name": "3k-EBP.s0",
+        "odd": 0,
+        "output": "d4083dc738d6ad1c3dd73d4a55be73a9f1aededb2e73b2cdb9bdf62dc0dedc9f",
+        "permutation": 0,
+        "scale": 2.736985067643611e-07,
+        "zero": 0
+      },
+      {
+        "adapter": "F",
+        "gamma": "f63792176cc85887aaf5cb96e6943d5f7b829c1a5540dadeb14ddf27466d66de",
+        "isolation": 0,
+        "name": "B11.s0",
+        "odd": 0,
+        "output": "75f17bb315dabcdcb17814208da88a64c0bb218f5a1b778f4726c0167b1f1be6",
+        "permutation": 0,
+        "scale": 4.170309009674328e-07,
+        "zero": 0
+      },
+      {
+        "adapter": "F",
+        "gamma": "f63792176cc85887aaf5cb96e6943d5f7b829c1a5540dadeb14ddf27466d66de",
+        "isolation": 0,
+        "name": "B11.s1",
+        "odd": 0,
+        "output": "9a689fe0623566ed20074f5f055271771d1775d49114e2fb573eec38d2851b08",
+        "permutation": 0,
+        "scale": 3.897977625216661e-07,
+        "zero": 0
+      }
+    ],
+    "gamma": [
+      0.8187052132935558,
+      0.2701219859986039,
+      0.0,
+      0.0
+    ],
+    "preflight_net": {
+      "B2_3k_rows": 11,
+      "B2_rows": 85,
+      "Wsingle_rows": 16,
+      "eb_calibrations": 105,
+      "input_rows": 63,
+      "proof_reference_rows": 4,
+      "protected_rows": 96,
+      "unit_gamma_reused": 2,
+      "zero_gamma_bypass": 60
+    },
+    "threads": 1
+  },
+  "serial_parallel_bytes": true,
+  "snapshot": "0f94cc1d129509227883cc3c9bab284caebf70c77fcd7e0c6ce3f0f1d93c5da9",
+  "strict_single_channel": true,
+  "third_specimen_accessed": false,
+  "third_specimen_sealed": true,
+  "training": 0,
+  "v1": "04ac6dc7948c0581e8ce6133e0b5e46803c95521",
+  "v3b": "dcdb0e55a45c9be01144b061e350225d9b81d702"
+}

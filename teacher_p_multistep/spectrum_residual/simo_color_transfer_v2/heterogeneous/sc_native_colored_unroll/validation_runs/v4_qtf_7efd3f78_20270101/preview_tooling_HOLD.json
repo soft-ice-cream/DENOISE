@@ -1,0 +1,16 @@
+{
+  "at_utc": "2026-12-31T19:45:17.811043+00:00",
+  "error": "\"['energy'] not in index\"",
+  "model_updates": 0,
+  "plan": "d38d028d46479fe63d2c90649469a1200508a432",
+  "reason": "technical",
+  "route": "7efd3f7885cbd0e0fb459aa4b77d5fd414009846",
+  "stage": "V4.live_diagnostic",
+  "strict_single_channel": true,
+  "third_specimen_accessed": false,
+  "third_specimen_sealed": true,
+  "trace": "Traceback (most recent call last):\n  File \"<ROOT>\\teacher_p_multistep\\spectrum_residual\\simo_color_transfer_v2\\heterogeneous\\sc_native_colored_unroll\\validation_runs\\v5a_7efd3f78_20270101\\phasekit.py\", line 164, in gate\n    return fn()\n  File \"<stdin>\", line 15, in pilot\n  File \"<HOME>\\Documents\\ChatGPT\\denoise\\.sigma-libs\\pandas\\core\\frame.py\", line 4108, in __getitem__\n    indexer = self.columns._get_indexer_strict(key, \"columns\")[1]\n  File \"<HOME>\\Documents\\ChatGPT\\denoise\\.sigma-libs\\pandas\\core\\indexes\\base.py\", line 6200, in _get_indexer_strict\n    self._raise_if_missing(keyarr, indexer, axis_name)\n  File \"<HOME>\\Documents\\ChatGPT\\denoise\\.sigma-libs\\pandas\\core\\indexes\\base.py\", line 6252, in _raise_if_missing\n    raise KeyError(f\"{not_found} not in index\")\nKeyError: \"['energy'] not in index\"\n",
+  "training": 0,
+  "v1": "04ac6dc7948c0581e8ce6133e0b5e46803c95521",
+  "v3b": "dcdb0e55a45c9be01144b061e350225d9b81d702"
+}

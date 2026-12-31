@@ -1,0 +1,16 @@
+{
+  "at_utc": "2026-12-31T20:08:32.763768+00:00",
+  "error": "invalid index to scalar variable.",
+  "model_updates": 0,
+  "plan": "d38d028d46479fe63d2c90649469a1200508a432",
+  "reason": "technical",
+  "route": "7efd3f7885cbd0e0fb459aa4b77d5fd414009846",
+  "stage": "V4.reduce",
+  "strict_single_channel": true,
+  "third_specimen_accessed": false,
+  "third_specimen_sealed": true,
+  "trace": "Traceback (most recent call last):\n  File \"<ROOT>\\teacher_p_multistep\\spectrum_residual\\simo_color_transfer_v2\\heterogeneous\\sc_native_colored_unroll\\validation_runs\\v5a_7efd3f78_20270101\\phasekit.py\", line 164, in gate\n    return fn()\n  File \"<ROOT>\\teacher_p_multistep\\spectrum_residual\\simo_color_transfer_v2\\heterogeneous\\sc_native_colored_unroll\\validation_runs\\v4_qtf_7efd3f78_20270101\\qtf_reduce.py\", line 715, in main\n    verify(A)\n  File \"<ROOT>\\teacher_p_multistep\\spectrum_residual\\simo_color_transfer_v2\\heterogeneous\\sc_native_colored_unroll\\validation_runs\\v4_qtf_7efd3f78_20270101\\qtf_audit.py\", line 168, in verify\n    assert abs(value(line['method'])-value(line['baseline'])-float(line['delta_f1']))<1.e-9\n  File \"<ROOT>\\teacher_p_multistep\\spectrum_residual\\simo_color_transfer_v2\\heterogeneous\\sc_native_colored_unroll\\validation_runs\\v4_qtf_7efd3f78_20270101\\qtf_audit.py\", line 166, in value\n    return np.mean([float(r['f1']) for r in a if r['method']==m and r['gate']=='3' and\n  File \"<ROOT>\\teacher_p_multistep\\spectrum_residual\\simo_color_transfer_v2\\heterogeneous\\sc_native_colored_unroll\\validation_runs\\v4_qtf_7efd3f78_20270101\\qtf_audit.py\", line 166, in <listcomp>\n    return np.mean([float(r['f1']) for r in a if r['method']==m and r['gate']=='3' and\nIndexError: invalid index to scalar variable.\n",
+  "training": 0,
+  "v1": "04ac6dc7948c0581e8ce6133e0b5e46803c95521",
+  "v3b": "dcdb0e55a45c9be01144b061e350225d9b81d702"
+}

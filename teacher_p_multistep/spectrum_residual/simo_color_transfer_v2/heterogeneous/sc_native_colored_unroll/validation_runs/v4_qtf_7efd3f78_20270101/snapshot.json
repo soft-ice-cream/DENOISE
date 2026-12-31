@@ -1,0 +1,129 @@
+{
+  "F": [
+    "B11.s0",
+    "B11.s1"
+  ],
+  "F_comparators": "archived Ws ST0 and ST1",
+  "Q": [
+    "B00.s0",
+    "B00.s1",
+    "B01.s0",
+    "B01.s1",
+    "B10.s0",
+    "B10.s1",
+    "B11.s0",
+    "B11.s1",
+    "raw"
+  ],
+  "R": "EB archive only",
+  "T": [
+    "Raw",
+    "Wsingle",
+    "B11.s0",
+    "3k-EBP.s0"
+  ],
+  "T_categories": [
+    "competition",
+    "representative_boundary",
+    "short3",
+    "unsupported_long",
+    "supported_long"
+  ],
+  "bootstrap": [
+    298021,
+    4000
+  ],
+  "code": {
+    "provenance.json": "ee06a7c51ce38c2f48ad060e812eaad069e8c850369626b3507adc9c1af8f333",
+    "qtf_access.py": "b10fbabc40b92412fd5cbad032f2499ba358c18281acaa2201f0489a6e36627a",
+    "qtf_net.py": "d563a3956d937537f23e547737881b4d4c4778ed37d2bffe6a04507e2443c154",
+    "qtf_score.py": "54900fab2a72fb7725215de7346f624069cbd2b9eddcf1cdc2e2b651a7a55a0c",
+    "resources.json": "05ef4a8e66f0bb0ccf0552bd46d321f0791094e35ac99fbb163f4f3d8dcd33af"
+  },
+  "dependencies": {
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/crosshammer/cross_validation.py": "122dd0546254510e3cc96c1e8affe9e42936414585bad1bdb5f540e785c4736f",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/crosshammer/frame_pairs.py": "c3a09df444897d157b1e24efb4c3153ff2ef96feef22d8362a512590b8c380a9",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/headchoice/chains.py": "a911c7adab976897ba0202dd755df6ad87692de5f5efcbb4e26cfab5c1c0b939",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support/MANIFEST.json": "1a380ddfd2928d27d4fe8bddcc814d970fe3636c5d13228244ae62c58812701c",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_pole_support/sources.py": "49b9382150f0128f274c0a90d2cf663e1c67db3286b3a63b9182ff5a31db6e8c",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/mc_quiet/qe_data.py": "aa755b4e3320e2c694c72bfc85d0a58ce7b3d8accf3cb046db666f862cf99d3a",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/bench.py": "8c18288ab6a81f3a70c36579cc1eafe5259d71d57bcc1eb183796510908cdf49",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_joint_ema/single.py": "3c778beed9ae3f225863cd134fb803c326d3f506ab38f8c3dc3188ee678d279b",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/diag25k_bias.py": "f21f5d41d83471942ba2fd6425c5e3318d0ed1411badff60649773751ed9bd26",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/diag25k_misses.py": "154619055d2c6798aaaa8535292c69c14c9eadfa8219b758828a6215fe4624c8",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/eb_calib/EB_CALIB_SEAL.json": "0817eb74022e98df5834ac03740468a94883436ab0f2a9cc4cce73e04b277886",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/eb_calib/eb_core.py": "a8f4ce7b989521903c0882e1a6c344aeaceb7e5e19bbfbf98e4dd870b351341a",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/eval_full25k.py": "c88d5a0b689cb2c73e2acd22e47459bf9329dbe95b93f4c7c54cb2dcda31ea3c",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/full25k.py": "45279c4c4dbe817e8801b89eb1cb268ac5e5ec1e1045ad75d7b861c876e82888",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/research_review_20261231/results/b2_margins.csv": "8cd5f8e67430cc333bb71ca40ea62af259a9570e93c620582e3605c27f5e883a",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/results/ablation3k/B2-TimeOnly-ema-s0-step3000.pt": "7b515c2096da2296c2dcf2a225c2eb3bd04bf5205b3b9f130096a54114f2cf38",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/validation_runs/v01_d38d028d_20261231/channel.py": "e880e9803f03e913804277b11fbacde27c124e290f03c8164750a3027d357522",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/validation_runs/v01_d38d028d_20261231/results/qtf_diag_fx.json": "bb0b9b6ff90454a44b84202f5e2c73d0e2ffaa4bb27fd893f2090ca2022ef3b5",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/validation_runs/v01_d38d028d_20261231/results/qtf_status.json": "3db8b79703003d2d281cb56546fb663b7f2af480c555b15c4a6755aad04e0a1c",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/sc_native_colored_unroll/validation_runs/v5a_7efd3f78_20270101/phasekit.py": "ff4060fbe5d9c4b60c2df47fd3892698bb10c732eecd031d462ba19108382ce6",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/structure_files.py": "a6912e448f47be990b1c681ad8aa9303e94733404caa4f90cd1e986161ed693e",
+    "teacher_p_multistep/spectrum_residual/simo_color_transfer_v2/heterogeneous/truss.py": "40cfda47368d811a09ff2b7933fcafbf5b99a967625e8e9d8ffdcac5cbb16435"
+  },
+  "diagnostic_gate": 4,
+  "endpoint": "outZ",
+  "frequency_support_hz": 8,
+  "guard": [
+    "20 L16",
+    "30 L4",
+    "30 L16",
+    "30 Hot",
+    "Probe"
+  ],
+  "high_order_min": 48,
+  "logical_H1": 23472,
+  "logical_LSFD": 29088,
+  "main_spectra": [
+    "W",
+    "Mx",
+    "X"
+  ],
+  "model_updates": 0,
+  "native_link": "original public file + site + parent/seed + call + holdout, frozen coordinates, SHA per platform",
+  "physical_calls": "one trace per distinct (unit,holdout,gates,H1), no reference recalc",
+  "plan": "d38d028d46479fe63d2c90649469a1200508a432",
+  "platform": "Compare paired native reconstructions as diagnostic rows, never substitute for sealed gates.",
+  "preparation_seconds": 9.015000000130385,
+  "primary": "B11.s0",
+  "prior_scores": "52968759314 width 1 and joint archive",
+  "repetitions": "OV",
+  "route": "7efd3f7885cbd0e0fb459aa4b77d5fd414009846",
+  "row_width": 1,
+  "signed_gate": 3,
+  "stage": "V3a/V3c/V4",
+  "strict_single_channel": true,
+  "third_specimen_accessed": false,
+  "third_specimen_sealed": true,
+  "training": 0,
+  "unit_counts": {
+    "F": 16,
+    "Q": 96,
+    "T": 6
+  },
+  "v1": "04ac6dc7948c0581e8ce6133e0b5e46803c95521",
+  "v3b": "dcdb0e55a45c9be01144b061e350225d9b81d702",
+  "weights": {
+    "B2-TimeOnly-3k-s0": {
+      "file": "results/ablation3k/B2-TimeOnly-ema-s0-step3000.pt",
+      "seed": 0,
+      "sha256": "7b515c2096da2296c2dcf2a225c2eb3bd04bf5205b3b9f130096a54114f2cf38",
+      "step": 3000
+    },
+    "B2-TimeOnly-s0": {
+      "file": "results/full25k/B2-TimeOnly-s0-step25000-ema.pt",
+      "seed": 0,
+      "sha256": "85693d9c1bc210dc5e7da8ec5fb3b87266f4204aefb68b2afd26beac9712abc8",
+      "step": 25000
+    },
+    "B2-TimeOnly-s1": {
+      "file": "results/full25k/B2-TimeOnly-s1-step25000-ema.pt",
+      "seed": 1,
+      "sha256": "381dafd0566574e16836b6e1b4d84f1ddd63f94872d60dbf6f8928d078f5f066",
+      "step": 25000
+    }
+  }
+}
