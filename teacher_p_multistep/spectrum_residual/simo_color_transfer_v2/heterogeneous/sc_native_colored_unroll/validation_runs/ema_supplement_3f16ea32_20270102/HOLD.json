@@ -1,0 +1,112 @@
+{
+  "training": 0,
+  "model_updates": 0,
+  "third_specimen_sealed": true,
+  "third_specimen_accessed": false,
+  "strict_single_channel": true,
+  "stage": "G0_numeric",
+  "reason": "('He-STSA-adapt', np.float64(0.011593561882345078))",
+  "trace": "Traceback (most recent call last):\n  File \"ROOT\\teacher_p_multistep\\spectrum_residual\\simo_color_transfer_v2\\heterogeneous\\sc_native_colored_unroll\\validation_runs\\ema_supplement_3f16ea32_20270102\\control.py\", line 33, in gate\n    data=job()\n  File \"ROOT\\teacher_p_multistep\\spectrum_residual\\simo_color_transfer_v2\\heterogeneous\\sc_native_colored_unroll\\validation_runs\\ema_supplement_3f16ea32_20270102\\preflight.py\", line 74, in proof\n    need(dif<(1.e-6 if m==b.METHODS[0] else 1.e-5),m,dif)\n  File \"ROOT\\teacher_p_multistep\\spectrum_residual\\simo_color_transfer_v2\\heterogeneous\\sc_native_colored_unroll\\validation_runs\\ema_supplement_3f16ea32_20270102\\control.py\", line 28, in need\n    if not ok: raise ValueError(msg)\nValueError: ('He-STSA-adapt', np.float64(0.011593561882345078))\n",
+  "elapsed": 2.0,
+  "environment": [
+    "3.10.6",
+    "AMD64"
+  ],
+  "completed": [
+    "G0_hash",
+    "G0_model"
+  ],
+  "pLSCF": 0,
+  "LSFD": 0,
+  "formal_rows": 0,
+  "B11_adapter": {
+    "eb_rows": 264,
+    "gamma_zero": 56,
+    "gamma_active": 208,
+    "eb_network_rows": 208
+  },
+  "B11_gradient_forwards": 2,
+  "B11_gradient_rows": 6,
+  "method": "He-STSA-adapt",
+  "shard": "G0_numeric / synthetic / damped cosine",
+  "row": 3,
+  "alpha": -3.7,
+  "limit_exclusive": 1e-06,
+  "actual": 0.011593561882345078,
+  "worst": {
+    "frame": 6,
+    "bin": 44,
+    "hz": 8.59375,
+    "sample": 1619,
+    "peak_second_spectral_change": 0.04434383751373373,
+    "active_bins_previous_current_next": [
+      [
+        35
+      ],
+      [
+        35
+      ],
+      []
+    ],
+    "support_identical": true,
+    "previous_offsets_mod512": [
+      9,
+      79
+    ],
+    "exact_zero_by_window_support": true,
+    "unscaled": {
+      "z": [
+        -4.293054434735468e-18,
+        9.938204207837616e-19
+      ],
+      "z_abs": 4.406585459101943e-18,
+      "phase_deg": 166.9659112457517,
+      "d2": 0.01881555241532595,
+      "prior": 0.03884008089641264,
+      "output": [
+        -0.022899887029114142,
+        0.005301208197835759
+      ],
+      "output_abs": 0.0235054809417504
+    },
+    "scaled_divided_back": {
+      "z": [
+        2.6157415107803403e-20,
+        -3.3263035229172316e-20
+      ],
+      "z_abs": 4.231595299386628e-20,
+      "phase_deg": -51.81916622988202,
+      "d2": 0.018815552415325953,
+      "prior": 0.038840080896412645,
+      "output": [
+        0.014529806817562368,
+        -0.018476805680293047
+      ],
+      "output_abs": 0.0235054809417504
+    },
+    "per_frame_max": [
+      1.3426356273935429e-15,
+      1.831026719408895e-15,
+      4.965068306494546e-16,
+      2.5326962749261384e-16,
+      2.2247786310271853e-16,
+      2.301452477297144e-16,
+      0.04434383751373373,
+      0.030559100891120884,
+      0.0
+    ],
+    "D1_max_change": 6.938893903907228e-17,
+    "D2_max_change": 2.7755575615628914e-17
+  },
+  "versions": {
+    "python": "3.10.6",
+    "device": "cpu",
+    "numpy": "2.2.6",
+    "scipy": "1.15.3",
+    "pandas": "2.2.3",
+    "torch": "2.6.0+cu124",
+    "threadpoolctl": "3.6.0",
+    "PyWavelets": "1.8.0",
+    "matplotlib": "3.10.9"
+  }
+}

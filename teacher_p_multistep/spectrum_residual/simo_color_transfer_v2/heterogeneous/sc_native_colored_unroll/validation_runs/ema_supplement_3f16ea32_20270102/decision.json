@@ -1,0 +1,27 @@
+{
+  "training": 0,
+  "model_updates": 0,
+  "third_specimen_sealed": true,
+  "third_specimen_accessed": false,
+  "strict_single_channel": true,
+  "pLSCF": 0,
+  "LSFD": 0,
+  "formal_rows": 0,
+  "B11_adapter": {
+    "eb_rows": 264,
+    "gamma_zero": 56,
+    "gamma_active": 208,
+    "eb_network_rows": 208
+  },
+  "B11_gradient_forwards": 2,
+  "B11_gradient_rows": 6,
+  "status": "HOLD",
+  "gate": "G0_numeric",
+  "reason": "HE_STSA_SCALE_EQUIVARIANCE",
+  "G0_hash": true,
+  "G0_model": true,
+  "G0_numeric": false,
+  "E4": "WAIT_DATA",
+  "formal_experiments_started": [],
+  "gate_override": false
+}

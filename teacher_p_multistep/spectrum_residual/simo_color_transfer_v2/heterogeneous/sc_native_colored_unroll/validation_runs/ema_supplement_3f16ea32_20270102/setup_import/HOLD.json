@@ -1,0 +1,18 @@
+{
+  "training": 0,
+  "model_updates": 0,
+  "third_specimen_sealed": true,
+  "third_specimen_accessed": false,
+  "strict_single_channel": true,
+  "stage": "G0_model",
+  "reason": "module 'checks' has no attribute 'candidate'",
+  "trace": "Traceback (most recent call last):\n  File \"ROOT\\teacher_p_multistep\\spectrum_residual\\simo_color_transfer_v2\\heterogeneous\\sc_native_colored_unroll\\validation_runs\\ema_supplement_3f16ea32_20270102\\control.py\", line 33, in gate\n    data=job()\n  File \"ROOT\\teacher_p_multistep\\spectrum_residual\\simo_color_transfer_v2\\heterogeneous\\sc_native_colored_unroll\\validation_runs\\ema_supplement_3f16ea32_20270102\\model_check.py\", line 9, in run\n    tests={str(i):t.candidate(m,i,y,s) for i in (0,1)}\n  File \"ROOT\\teacher_p_multistep\\spectrum_residual\\simo_color_transfer_v2\\heterogeneous\\sc_native_colored_unroll\\validation_runs\\ema_supplement_3f16ea32_20270102\\model_check.py\", line 9, in <dictcomp>\n    tests={str(i):t.candidate(m,i,y,s) for i in (0,1)}\nAttributeError: module 'checks' has no attribute 'candidate'\n",
+  "elapsed": 5.688000000081956,
+  "environment": [
+    "3.10.6",
+    "AMD64"
+  ],
+  "completed": [
+    "G0_hash"
+  ]
+}

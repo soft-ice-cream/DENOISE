@@ -1,0 +1,38 @@
+{
+  "training": 0,
+  "model_updates": 0,
+  "third_specimen_sealed": true,
+  "third_specimen_accessed": false,
+  "strict_single_channel": true,
+  "pLSCF": 0,
+  "LSFD": 0,
+  "formal_rows": 0,
+  "B11_adapter": {
+    "eb_rows": 264,
+    "gamma_zero": 56,
+    "gamma_active": 208,
+    "eb_network_rows": 208
+  },
+  "B11_gradient_forwards": 2,
+  "B11_gradient_rows": 6,
+  "plan": "3f16ea32e236be0863f5db5216e1605b4f2390ec",
+  "status": "HOLD",
+  "algorithm_locked": true,
+  "sha256": {
+    "control.py": "a7b0b938687feeea853977dfeffb67be0b6cf2875b00fb8808bb628f0f3a81b0",
+    "baselines.py": "a0751d7c988b006d65d15019a33d3c71f6f4e029fc9adf6c6d41cb6801ef6683",
+    "model_check.py": "9dbff66e0a0c9ea8e09287cf9671b3130f8415609fa50fc0d7f129b39c6c008f",
+    "preflight.py": "f04e38f8d4963046b7fcbd27cd78b488a73259021910c8c9a07bef8a80fca30e",
+    "diagnose.py": "ac9e0510b870770e7044bb61d24cb86b56710a709060f7491e8f8ef439fa1139",
+    "verify.py": "0b3998148fcdba06d399de49474235195e3c0f932efbdbccf21b7d6ced5fbdf5",
+    "G0_hash/flightcheck.json": "a1cf9eb92ec443f2cf50609f5efd648b238f3d34b276bdb7c050846d169a69c8",
+    "G0_model/flightcheck.json": "27f7d12ceded88f19896d2f3d21ae83a2973b649cbc6beadd3d1b7e3fb2a6af7",
+    "G0_numeric/projection.json": "7252133e0692dcb1246c1676cc26ac5a062bd749193a14213e33d81e208a24b9",
+    "G0_numeric/localization.json": "98d47830ad297d0efa026d49b2eda75e2cd21822019ef8a69ab7221f45fa5164",
+    "setup_import/HOLD.json": "421238cafe20a0a5e46570211acfb9991984fda25697694929d190671a240b05",
+    "development_fft/HOLD.json": "3e6c08f48900618d8674b111ab7dd93714ad7cc2093eb4cebca3a5c9d44e1191",
+    "HOLD.json": "b40a81d14c6184e4feec308aac2fd9c1030f3b7eb1d21607c4451211f7ff4727",
+    "REPORT.md": "bedd68234b5281da277a3a4893d3429d63cf1af79758ddf9e51a08ebb0aa474c",
+    "decision.json": "86543d1df2e2264c6e6398e0c14d5a33e6a76cfcb1bdc65081d5190ae53dfca6"
+  }
+}
