@@ -1,0 +1,21 @@
+{
+  "LSFD": 0,
+  "blocks": {
+    "H10_blocks": 128,
+    "H5_blocks": 128,
+    "W5_blocks": 128,
+    "native_blocks": 32,
+    "reference_blocks": 64
+  },
+  "files": 1537,
+  "files_hash": "f69ed14913df6081c88b54be15d3d641463d5d7f1e4575a8b97aa6b88d0abf24",
+  "model_calls": 0,
+  "pLSCF": 0,
+  "raw_checked": false,
+  "scope": "reference and fit caches only, V1 (excluding history) and V2b",
+  "third_specimen_accessed": false,
+  "total_bytes": 6330859703,
+  "training": 0,
+  "verified": true,
+  "weights_checked": false
+}

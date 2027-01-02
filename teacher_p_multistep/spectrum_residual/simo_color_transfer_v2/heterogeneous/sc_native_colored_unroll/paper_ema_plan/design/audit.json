@@ -1,0 +1,46 @@
+{
+  "E2_cases": 6,
+  "E3_line_cells": 864,
+  "E3_parents": 32,
+  "LSFD": 0,
+  "budget": {
+    "E1_processing_rows": 59904,
+    "E2_B11_max_rows": 72,
+    "E3_B11_rows": 84480,
+    "E3_logical_cells": 14080,
+    "E4a_min_windows": 5120,
+    "E5b_paired_edges": 268800,
+    "including_conditional_E4a_LSFD": 66504,
+    "including_conditional_E4a_pLSCF": 33252,
+    "proposed_LSFD": 62664,
+    "proposed_pLSCF": 31332
+  },
+  "cache_receipt_sha256": "3ab694b34c936aec3e6db6cf395f9f16d87e7500379b3587eba43d59b86e4d7d",
+  "d431": {
+    "edges": 1680,
+    "folds": 280,
+    "held": 8,
+    "pair": 28,
+    "references": 70,
+    "single": 8,
+    "triple": 56,
+    "uses_per_pair": 60,
+    "uses_per_single": 210,
+    "uses_per_triple": 30
+  },
+  "force_key_rows": 256,
+  "model_calls": 0,
+  "pLSCF": 0,
+  "protocol_sha256": "3c836687c30d5f398c16041b0b53817c1dd947d5b0ffe85f9f0d586ae7ac110d",
+  "sha256": {
+    "cases.csv": "97e0d3e79361998631a4514af70b3aa10cbeccd3442b95dba52220a2f13ac2bc",
+    "force_key.csv": "b525582d2a614be28057e1a6cde90742629293d472c6d3cf29fcec959dac6c22",
+    "line_grid.csv": "de5f9d816bc5f23d205c3678644c61ca81dff134de724a4459ee0bd9b416d4ac",
+    "parents.csv": "5af382803f6a61f2b32809e06a7a85464916315f8c2aab79beb6417e1e497b88",
+    "source_locks.json": "68ec3cc878512b14757addd250e81b36fe671d94c61cadcb1881772fc9aede51",
+    "workload.csv": "a444baef6957f129fe083a005bca0b084b8c586c9fd555fa4c5555a9bb387db7"
+  },
+  "status": "DESIGN_VALIDATED_NOT_RUN",
+  "third_specimen_accessed": false,
+  "training": 0
+}

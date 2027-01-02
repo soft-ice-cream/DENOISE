@@ -1,0 +1,236 @@
+{
+  "status": "DESIGN_ONLY",
+  "execute": false,
+  "previous_review": "2fc23ef3b6e47a6ef1b9b2910d6c1c9db8153d48",
+  "archive": "c93262d4043c42194875ba091adba1be5f1e5c1b",
+  "protocol": "d38d028d46479fe63d2c90649469a1200508a432",
+  "scope": {
+    "training": 0,
+    "model_updates": 0,
+    "third_specimen_sealed": true,
+    "third_specimen_accessed": false,
+    "strict_single_channel": true
+  },
+  "candidate": {
+    "id": "B11.s0",
+    "network": "B2-TimeOnly",
+    "seed": 0,
+    "step": 25000,
+    "ema": true,
+    "endpoint": "outZ",
+    "post": "single.protect",
+    "psd": "EB-effective for network and protection"
+  },
+  "eth": {
+    "tests": 32,
+    "layouts": 16,
+    "events": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+    ],
+    "channels": 6,
+    "fs_hz": 100,
+    "N": 2048,
+    "band_hz": [
+      0.8,
+      20
+    ],
+    "fit_window": "exp20",
+    "reference": [
+      "R4_short",
+      "R4_long"
+    ],
+    "reference_gate": 3,
+    "primary_gate": 3,
+    "diagnostic_gate": 4,
+    "hit_mac": 0.8,
+    "orders": [
+      8,
+      40,
+      2
+    ],
+    "seeds": {
+      "H5": [
+        2026123101,
+        2026123102,
+        2026123103,
+        2026123104
+      ],
+      "native": [
+        null
+      ],
+      "W5": [
+        2027010101,
+        2027010102,
+        2027010103,
+        2027010104
+      ],
+      "H10": [
+        2027010101,
+        2027010102,
+        2027010103,
+        2027010104
+      ]
+    }
+  },
+  "bootstrap": {
+    "seed": 298021,
+    "replicates": 4000,
+    "unit_eth": "layout",
+    "unit_E3": "excitation_cluster",
+    "family_E1": "H5: three comparators x F1 and LOH",
+    "correction": "max absolute centered bootstrap deviation divided by bootstrap SD, 95th percentile"
+  },
+  "E1": {
+    "added": [
+      "He-STSA-adapt",
+      "DWT-db14",
+      "Hankel-SVD"
+    ],
+    "reuse": [
+      "Raw1",
+      "Raw2",
+      "Wsingle",
+      "W-EBP",
+      "SC-Tune.s0",
+      "B11.s0",
+      "B11.s1"
+    ],
+    "K": 1,
+    "stage_a": [
+      "H5",
+      "native"
+    ],
+    "stage_b": [
+      "W5",
+      "H10"
+    ],
+    "tuning_on_test": false,
+    "he_probes": 64,
+    "he_probe_seed": 298022
+  },
+  "E2": {
+    "trace_conditions": [
+      "H5.fresh1",
+      "native"
+    ],
+    "cases": 6,
+    "replay": [
+      "Raw1",
+      "Raw2",
+      "B11.s0"
+    ],
+    "log_during_E1": [
+      "He-STSA-adapt",
+      "DWT-db14",
+      "Hankel-SVD"
+    ],
+    "max_B11_waveform_rows": 72
+  },
+  "E3": {
+    "grid_hz": [
+      160,
+      1200,
+      4
+    ],
+    "fs_hz": 8192,
+    "N": 2048,
+    "clusters": 16,
+    "kinds": [
+      "isolated",
+      "near"
+    ],
+    "spectrum": "W",
+    "realization": "O",
+    "base_db": 5,
+    "offset_bins": [
+      -4,
+      -2,
+      -1,
+      -0.5,
+      0,
+      0.5,
+      1,
+      2,
+      4
+    ],
+    "levels_db": [
+      -6,
+      0,
+      6
+    ],
+    "states": [
+      "present",
+      "removed"
+    ],
+    "line_exposure": [
+      "both",
+      "response_only"
+    ],
+    "methods": [
+      "Raw",
+      "B11.s0",
+      "W-EBP",
+      "He-STSA-adapt"
+    ]
+  },
+  "E4": {
+    "status": "WAIT_DATA",
+    "methods": [
+      "Raw",
+      "Wsingle",
+      "W-EBP",
+      "SC-Tune.s0",
+      "B11.s0"
+    ],
+    "states": [
+      "present",
+      "removed",
+      "pure_noise"
+    ],
+    "parents": 128,
+    "drives": 4,
+    "hits": 2,
+    "windows_per_hit": 5,
+    "channels": 3,
+    "fs_hz": 8192,
+    "N": 2048,
+    "field": "SEPARATE_APPROVAL"
+  },
+  "E5": {
+    "K3_raw_conditions": [
+      "H5",
+      "native"
+    ],
+    "relative_force_strata": {
+      "low": [
+        1,
+        2
+      ],
+      "mid": [
+        3,
+        4,
+        5,
+        6
+      ],
+      "high": [
+        7,
+        8
+      ]
+    },
+    "max_K": 3,
+    "other_K3_methods": [],
+    "rescore_by_force": [
+      "H5",
+      "native",
+      "W5",
+      "H10"
+    ]
+  }
+}

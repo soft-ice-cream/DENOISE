@@ -1,0 +1,13 @@
+step,status,unit,factors,pLSCF,LSFD_gate3,LSFD_gate4,LSFD_total
+E1a,proposed,H5,32 tests x 8 hits x 4 streams x 3 methods,3072,3072,3072,6144
+E1a,proposed,native,32 tests x 8 hits x 1 streams x 3 methods,768,768,768,1536
+E1b,proposed,W5,32 tests x 8 hits x 4 streams x 3 methods,3072,3072,3072,6144
+E1b,proposed,H10,32 tests x 8 hits x 4 streams x 3 methods,3072,3072,3072,6144
+E2,proposed,archived trace replay,6 cases x 2 inputs x 3 archived methods,36,36,36,72
+E3,proposed,Raw,32 parents x 2 states x (1 + 27 lines),1792,1792,1792,3584
+E3,proposed,processed,32 parents x 2 states x (1 + 2 x 27 lines) x 3 methods,10560,10560,10560,21120
+E4a,WAIT_DATA,measured background,128 parents x 3 states x 5 methods,1920,1920,1920,3840
+E4b,separate_approval,field pilot,no current authorization,0,0,0,0
+E5a,reuse,strata and QC,post-stratification only,0,0,0,0
+E5b,proposed,H5,32 tests x 56 triples x 4 streams,7168,7168,7168,14336
+E5b,proposed,native,32 tests x 56 triples x 1 streams,1792,1792,1792,3584
